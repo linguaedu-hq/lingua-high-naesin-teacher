@@ -1,0 +1,749 @@
+{
+ "meta": {
+  "id": "S1_CTM_2410_21",
+  "grade": "고1",
+  "year": 2024,
+  "month": 10,
+  "item_no": 21,
+  "orig_type": "함축 의미",
+  "words": 160,
+  "exam": "2024학년도 10월 전국연합학력평가 고1 영어",
+  "topic_ko": "기억 재구성이 보는 일과 목격 증언의 신뢰성에 주는 영향",
+  "title_ko": "기억이 다시 짓는 눈앞의 세상",
+  "title_en": "How Our Memory Rebuilds What We See",
+  "gist_ko": "기억은 효율을 위해 추상적으로 재구성되므로 우리는 세상을 실제 모습대로 보지 못하며, 이 때문에 목격자의 증언을 그대로 믿을 수 없다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "When we see something, we naturally and automatically break it up into shapes, colors, and concepts that we have learned through education.",
+   "ko": "우리는 무언가를 볼 때 그것을 교육으로 배운 형태, 색, 개념으로 자연스럽고 자동적으로 쪼개어 받아들인다."
+  },
+  {
+   "n": 2,
+   "en": "We recode what we see through the lens of everything we know.",
+   "ko": "우리는 눈에 들어온 것을 이미 아는 모든 것이라는 렌즈에 비추어 다시 부호화한다."
+  },
+  {
+   "n": 3,
+   "en": "We reconstruct memories rather than retrieving the video from memory.",
+   "ko": "우리는 기억에서 영상을 그대로 꺼내 오는 것이 아니라 기억을 다시 구성한다."
+  },
+  {
+   "n": 4,
+   "en": "This is a useful trait.",
+   "ko": "이것은 쓸모 있는 특성이다."
+  },
+  {
+   "n": 5,
+   "en": "It’s a more efficient way to store information ― a bit like an optimal image compression algorithm such as JPG, rather than storing a raw bitmap image file.",
+   "ko": "원본 비트맵 이미지 파일을 저장하는 대신 JPG 같은 최적의 이미지 압축 알고리즘을 쓰는 것과 조금 비슷하게 정보를 저장하는, 더 효율적인 방식이다."
+  },
+  {
+   "n": 6,
+   "en": "People who lack this ability and remember everything in perfect detail struggle to generalize, learn, and make connections between what they have learned.",
+   "ko": "이 능력이 없고 모든 것을 세세한 부분까지 완벽하게 기억하는 사람들은 일반화하고 배우고 배운 내용 사이의 연결을 만드는 데 어려움을 겪는다."
+  },
+  {
+   "n": 7,
+   "en": "But representing the world as abstract ideas and features comes at a cost of seeing the world as it is.",
+   "ko": "그러나 세상을 추상적인 개념과 특징으로 나타내는 일에는 세상을 있는 그대로 보지 못한다는 대가가 따른다."
+  },
+  {
+   "n": 8,
+   "en": "Instead, we see the world through our assumptions, motivations, and past experiences.",
+   "ko": "대신 우리는 우리의 가정, 동기, 지난 경험이라는 틀로 세상을 본다."
+  },
+  {
+   "n": 9,
+   "en": "The discovery that our memories are reconstructed through abstract representations rather than played back like a movie completely undermined the legal primacy of eyewitness testimony.",
+   "ko": "기억이 영화처럼 재생되는 것이 아니라 추상적인 표상으로 재구성된다는 발견은 목격자 증언이 누리던 법적 우위를 완전히 무너뜨렸다."
+  },
+  {
+   "n": 10,
+   "en": "Seeing is not believing.",
+   "ko": "본다고 해서 믿을 수 있는 것은 아니다."
+  }
+ ],
+ "topic": 7,
+ "gist": 9,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "We reconstruct memories rather than retrieving the video from memory"
+  },
+  {
+   "sent": 7,
+   "text": "comes at a cost of seeing the world as it is"
+  },
+  {
+   "sent": 9,
+   "text": "completely undermined the legal primacy of eyewitness testimony"
+  }
+ ],
+ "con": [
+  {
+   "sent": 7,
+   "text": "But",
+   "rel": "역접"
+  },
+  {
+   "sent": 8,
+   "text": "Instead",
+   "rel": "대안"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "We reconstruct memories rather than retrieving the video from memory",
+   "ko": "기억을 영상처럼 꺼내 오지 않고 다시 구성하는 방식"
+  },
+  {
+   "sent": 5,
+   "text": "It’s",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "a useful trait",
+   "ko": "기억을 다시 구성하는 쓸모 있는 특성"
+  },
+  {
+   "sent": 6,
+   "text": "this ability",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "reconstruct memories",
+   "ko": "기억을 다시 구성하는 능력"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 100,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "concepts 를 꾸미는 목적격 관계대명사 that 이고, 뒤 절에서 learned 의 목적어가 빠져 있다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 10,
+   "text": "what",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what",
+   "wrong": [
+    "that"
+   ],
+   "rule": "선행사 없이 recode 의 목적어 구실을 하는 절이므로 선행사를 포함한 관계대명사 what 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 5,
+   "pos": 26,
+   "text": "to store",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to store",
+   "wrong": [
+    "storing"
+   ],
+   "rule": "way 를 꾸미는 형용사적 용법의 to부정사이다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 6,
+   "pos": 7,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 People 이 사람이고 절의 주어가 되므로 주격 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 6,
+   "pos": 71,
+   "text": "struggle",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "struggle",
+   "wrong": [
+    "struggles"
+   ],
+   "rule": "주어 People 이 복수라 동사는 struggle 이다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 7,
+   "pos": 4,
+   "text": "representing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "representing",
+   "wrong": [
+    "represent"
+   ],
+   "rule": "문장의 주어로 쓰인 동명사구이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 58,
+   "text": "comes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "comes",
+   "wrong": [
+    "come"
+   ],
+   "rule": "동명사구 주어는 단수로 받으므로 comes 이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 77,
+   "text": "seeing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "seeing",
+   "wrong": [
+    "to see"
+   ],
+   "rule": "전치사 of 뒤에는 동명사를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 9,
+   "pos": 14,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "which"
+   ],
+   "rule": "The discovery 의 내용을 설명하는 동격의 that 절이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 9,
+   "pos": 36,
+   "text": "reconstructed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "reconstructed",
+   "wrong": [
+    "reconstructing"
+   ],
+   "rule": "memories 는 재구성되는 쪽이라 are reconstructed 의 수동 꼴을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g13",
+   "sent": 10,
+   "pos": 0,
+   "text": "Seeing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Seeing",
+   "wrong": [
+    "See"
+   ],
+   "rule": "문장의 주어로 쓰인 동명사이다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "concepts",
+   "sent": 1,
+   "ko": "개념",
+   "gloss": "개념",
+   "syn": [
+    "notion"
+   ],
+   "ant": []
+  },
+  {
+   "text": "recode",
+   "sent": 2,
+   "ko": "다시 부호화하다",
+   "gloss": "다시 부호화하다",
+   "syn": [
+    "convert"
+   ],
+   "ant": [
+    "decode"
+   ]
+  },
+  {
+   "text": "reconstruct",
+   "sent": 3,
+   "ko": "재구성하다",
+   "gloss": "재구성하다",
+   "syn": [
+    "rebuild"
+   ],
+   "ant": [
+    "demolish"
+   ]
+  },
+  {
+   "text": "retrieving",
+   "sent": 3,
+   "ko": "불러내다, 되찾아 오다",
+   "gloss": "불러내다",
+   "syn": [
+    "recover"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "efficient",
+   "sent": 5,
+   "ko": "효율적인",
+   "gloss": "효율적인",
+   "syn": [
+    "productive"
+   ],
+   "ant": [
+    "wasteful"
+   ]
+  },
+  {
+   "text": "compression",
+   "sent": 5,
+   "ko": "압축",
+   "gloss": "압축",
+   "syn": [
+    "squeezing"
+   ],
+   "ant": [
+    "expansion"
+   ]
+  },
+  {
+   "text": "generalize",
+   "sent": 6,
+   "ko": "일반화하다",
+   "gloss": "일반화하다",
+   "syn": [
+    "infer"
+   ],
+   "ant": [
+    "specify"
+   ]
+  },
+  {
+   "text": "abstract",
+   "sent": 7,
+   "ko": "추상적인",
+   "gloss": "추상적인",
+   "syn": [
+    "theoretical"
+   ],
+   "ant": [
+    "concrete"
+   ]
+  },
+  {
+   "text": "assumptions",
+   "sent": 8,
+   "ko": "가정, 추정",
+   "gloss": "가정",
+   "syn": [
+    "supposition"
+   ],
+   "ant": [
+    "fact"
+   ]
+  },
+  {
+   "text": "undermined",
+   "sent": 9,
+   "ko": "약화시키다",
+   "gloss": "약화시키다",
+   "syn": [
+    "weaken"
+   ],
+   "ant": [
+    "strengthen"
+   ]
+  },
+  {
+   "text": "primacy",
+   "sent": 9,
+   "ko": "우위, 최고의 지위",
+   "gloss": "우위",
+   "syn": [
+    "supremacy"
+   ],
+   "ant": [
+    "inferiority"
+   ]
+  },
+  {
+   "text": "testimony",
+   "sent": 9,
+   "ko": "증언",
+   "gloss": "증언",
+   "syn": [
+    "statement"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "When we see something, we naturally and automatically break it up into shapes, colors, and "
+   },
+   {
+    "t": "concepts",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " we have learned through education."
+   }
+  ],
+  [
+   {
+    "t": "We "
+   },
+   {
+    "t": "recode",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "what",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " we see through the lens of everything we know."
+   }
+  ],
+  [
+   {
+    "t": "We "
+   },
+   {
+    "t": "reconstruct",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " memories rather than "
+   },
+   {
+    "t": "retrieving",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " the video from memory."
+   }
+  ],
+  [
+   {
+    "t": "This is a useful trait."
+   }
+  ],
+  [
+   {
+    "t": "It’s a more "
+   },
+   {
+    "t": "efficient",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " way "
+   },
+   {
+    "t": "to store",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " information ― a bit like an optimal image "
+   },
+   {
+    "t": "compression",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " algorithm such as JPG, rather than storing a raw bitmap image file."
+   }
+  ],
+  [
+   {
+    "t": "People "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " lack this ability and remember everything in perfect detail "
+   },
+   {
+    "t": "struggle",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " to "
+   },
+   {
+    "t": "generalize",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": ", learn, and make connections between what they have learned."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "representing",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " the world as "
+   },
+   {
+    "t": "abstract",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " ideas and features "
+   },
+   {
+    "t": "comes",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " at a cost of "
+   },
+   {
+    "t": "seeing",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " the world as it is."
+   }
+  ],
+  [
+   {
+    "t": "Instead",
+    "c": "c",
+    "id": "c1",
+    "lab": "대안"
+   },
+   {
+    "t": ", we see the world through our "
+   },
+   {
+    "t": "assumptions",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": ", motivations, and past experiences."
+   }
+  ],
+  [
+   {
+    "t": "The discovery "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " our memories are "
+   },
+   {
+    "t": "reconstructed",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " through abstract representations rather than played back like a movie completely "
+   },
+   {
+    "t": "undermined",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " the legal "
+   },
+   {
+    "t": "primacy",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " of eyewitness "
+   },
+   {
+    "t": "testimony",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Seeing",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " is not believing."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "정의",
+    "sents": [
+     1,
+     3
+    ],
+    "text": "본 것을 아는 틀로 다시 해석하고 기억도 다시 구성한다",
+    "star": false
+   },
+   {
+    "label": "특징",
+    "sents": [
+     4,
+     6
+    ],
+    "text": "재구성은 효율적인 저장 방식이고 세부를 모두 기억하면 일반화가 어렵다",
+    "star": false
+   },
+   {
+    "label": "한계",
+    "sents": [
+     7,
+     8
+    ],
+    "text": "추상화의 대가로 세상을 실제 모습이 아닌 가정의 틀로 본다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     9,
+     10
+    ],
+    "text": "기억이 재구성된다는 발견이 목격 증언의 우위를 무너뜨렸다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "This is a useful trait",
+   "But representing",
+   "The discovery"
+  ]
+ },
+ "src": {
+  "original_marks.json": "0d8404102c311db8",
+  "passage_src.json": "da18d5feec4b2ebe",
+  "study_x.json": "16c0b2477ceb88f2",
+  "workbook_src.json": "2a8cf55d21716a5a"
+ }
+}

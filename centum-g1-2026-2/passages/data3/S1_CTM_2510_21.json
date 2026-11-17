@@ -1,0 +1,726 @@
+{
+ "meta": {
+  "id": "S1_CTM_2510_21",
+  "grade": "고1",
+  "year": 2025,
+  "month": 10,
+  "item_no": 21,
+  "orig_type": "함축 의미",
+  "words": 127,
+  "exam": "2025학년도 10월 전국연합학력평가 고1 영어",
+  "topic_ko": "가난한 동네의 녹지 조성이 원래 주민을 밀어내는 역설",
+  "title_ko": "도와야 할 주민을 내보내는 녹지 사업",
+  "title_en": "Green Projects That Drive Away the People They Were Meant to Help",
+  "gist_ko": "가난한 동네에 녹지를 늘리면 주거비가 올라, 혜택을 받아야 할 주민이 오히려 밀려날 수 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Currently, urban regeneration projects in degraded areas have been promoted as improving the wellbeing of residents and solving environmental injustice problems.",
+   "ko": "현재 낙후된 지역의 도시 재생 사업은 주민의 삶의 질을 높이고 환경 불평등 문제를 해결하는 일로 홍보되어 왔다."
+  },
+  {
+   "n": 2,
+   "en": "However, such environmental improvements in ethnic communities and/or low-income households can create an urban green space paradox.",
+   "ko": "그러나 소수 민족 공동체나 저소득 가구가 사는 곳에서 이루어지는 그러한 환경 개선은 도시 녹지의 역설을 낳을 수 있다."
+  },
+  {
+   "n": 3,
+   "en": "The creation of new, high-quality green spaces can increase attractiveness, making these neighbourhood more desirable.",
+   "ko": "새롭고 질 좋은 녹지를 조성하면 매력이 커져서 이 동네들이 더 살고 싶은 곳이 될 수 있다."
+  },
+  {
+   "n": 4,
+   "en": "By contrast, the cost of housing can rise, and residents may not be able to afford the rent.",
+   "ko": "반면에 주거 비용이 오를 수 있고, 주민들은 집세를 감당하지 못할 수도 있다."
+  },
+  {
+   "n": 5,
+   "en": "This results in the exclusion or displacement of the poor neighbourhood’s residents, who were intended to benefit from the ecosystem services provided by the new green space.",
+   "ko": "이 때문에 가난한 동네의 주민들이 배제되거나 밀려나는데, 이들은 바로 새 녹지가 제공하는 생태계 서비스의 혜택을 받도록 되어 있던 사람들이다."
+  },
+  {
+   "n": 6,
+   "en": "In turn, the residents may only be able to afford to live in a similar degraded neighbourhood to the one they left, with low access to green infrastructure.",
+   "ko": "결국 그 주민들은 떠나온 곳과 비슷하게 낙후된 동네에서만 살 형편이 되어, 녹색 기반 시설을 거의 누리지 못하게 될 수도 있다."
+  }
+ ],
+ "topic": 2,
+ "gist": 5,
+ "hl": [
+  {
+   "sent": 2,
+   "text": "an urban green space paradox"
+  },
+  {
+   "sent": 4,
+   "text": "the cost of housing can rise"
+  },
+  {
+   "sent": 5,
+   "text": "the exclusion or displacement of the poor neighbourhood’s residents"
+  },
+  {
+   "sent": 6,
+   "text": "with low access to green infrastructure"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "However",
+   "rel": "역접"
+  },
+  {
+   "sent": 4,
+   "text": "By contrast",
+   "rel": "대조"
+  },
+  {
+   "sent": 6,
+   "text": "In turn",
+   "rel": "결과"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "such environmental improvements",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "urban regeneration projects",
+   "ko": "낙후 지역의 도시 재생 사업"
+  },
+  {
+   "sent": 5,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "the cost of housing can rise",
+   "ko": "주거비가 올라 주민이 집세를 감당하지 못하게 되는 일"
+  },
+  {
+   "sent": 6,
+   "text": "the one",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "neighbourhood",
+   "ko": "주민들이 원래 살던 동네"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 57,
+   "text": "have been promoted",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "have been promoted",
+   "wrong": [
+    "have promoted"
+   ],
+   "rule": "사업이 남에게 홍보되는 쪽이라 현재완료 수동태 have been p.p. 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 120,
+   "text": "solving",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "solving",
+   "wrong": [
+    "solve",
+    "to solve"
+   ],
+   "rule": "and 앞의 improving 과 같은 동명사 꼴로 맞춘다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 96,
+   "text": "create",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "create",
+   "wrong": [
+    "creating",
+    "creates"
+   ],
+   "rule": "조동사 can 뒤에는 동사원형이 온다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 76,
+   "text": "making",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "making",
+   "wrong": [
+    "made",
+    "makes"
+   ],
+   "rule": "쉼표 뒤 making 은 앞 절의 결과를 덧붙이는 분사구문이다. 접속사 없이 동사 made 를 쓸 수 없다.",
+   "imp": 2,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 108,
+   "text": "desirable",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "desirable",
+   "wrong": [
+    "desirably"
+   ],
+   "rule": "make + 목적어 + 형용사 꼴이다. 목적격보어로는 부사를 쓸 수 없다.",
+   "imp": 2,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 73,
+   "text": "to afford",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to afford",
+   "wrong": [
+    "affording",
+    "afford"
+   ],
+   "rule": "be able 뒤에는 to부정사가 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 5,
+   "text": "results",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "results",
+   "wrong": [
+    "result"
+   ],
+   "rule": "주어 This 가 단수라 동사는 results 이다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 85,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which",
+    "what"
+   ],
+   "rule": "선행사가 사람 residents 이고 쉼표 뒤 계속적 용법이라 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 142,
+   "text": "provided",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "provided",
+   "wrong": [
+    "providing"
+   ],
+   "rule": "생태계 서비스는 새 녹지가 제공하는 것이라 과거분사 provided 가 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 6,
+   "pos": 50,
+   "text": "to live",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to live",
+   "wrong": [
+    "living",
+    "live"
+   ],
+   "rule": "afford 는 to부정사를 목적어로 써서 '~할 형편이 되다'의 뜻이 된다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 6,
+   "pos": 105,
+   "text": "they left",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "they left",
+   "wrong": [
+    "which left"
+   ],
+   "rule": "the one 뒤에 목적격 관계대명사가 빠진 꼴이다. 주어 they 가 있으니 which 를 주어로 쓰지 않는다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "regeneration",
+   "sent": 1,
+   "ko": "재생, 되살림",
+   "gloss": "재생",
+   "syn": [
+    "renewal"
+   ],
+   "ant": [
+    "decline"
+   ]
+  },
+  {
+   "text": "degraded",
+   "sent": 1,
+   "ko": "낙후된, 황폐해진",
+   "gloss": "낙후된",
+   "syn": [
+    "run-down"
+   ],
+   "ant": [
+    "well-kept"
+   ]
+  },
+  {
+   "text": "injustice",
+   "sent": 1,
+   "ko": "불평등, 부당함",
+   "gloss": "불평등",
+   "syn": [
+    "unfairness"
+   ],
+   "ant": [
+    "justice"
+   ]
+  },
+  {
+   "text": "ethnic",
+   "sent": 2,
+   "ko": "민족의, 소수 민족의",
+   "gloss": "민족의",
+   "syn": [
+    "racial"
+   ],
+   "ant": []
+  },
+  {
+   "text": "paradox",
+   "sent": 2,
+   "ko": "역설, 모순",
+   "gloss": "역설",
+   "syn": [
+    "contradiction"
+   ],
+   "ant": []
+  },
+  {
+   "text": "attractiveness",
+   "sent": 3,
+   "ko": "매력",
+   "gloss": "매력",
+   "syn": [
+    "appeal"
+   ],
+   "ant": []
+  },
+  {
+   "text": "desirable",
+   "sent": 3,
+   "ko": "바람직한, 살고 싶은",
+   "gloss": "바람직한",
+   "syn": [
+    "appealing"
+   ],
+   "ant": [
+    "undesirable"
+   ]
+  },
+  {
+   "text": "afford",
+   "sent": 4,
+   "ko": "(비용을) 감당하다, 지불할 여유가 있다",
+   "gloss": "(비용을) 감당하다",
+   "syn": [
+    "manage to pay"
+   ],
+   "ant": []
+  },
+  {
+   "text": "exclusion",
+   "sent": 5,
+   "ko": "배제, 제외",
+   "gloss": "배제",
+   "syn": [
+    "rejection"
+   ],
+   "ant": [
+    "inclusion"
+   ]
+  },
+  {
+   "text": "displacement",
+   "sent": 5,
+   "ko": "(살던 곳에서) 밀려남, 강제 이주",
+   "gloss": "(살던 곳에서) 밀려남",
+   "syn": [
+    "eviction"
+   ],
+   "ant": []
+  },
+  {
+   "text": "ecosystem",
+   "sent": 5,
+   "ko": "생태계",
+   "gloss": "생태계",
+   "syn": [
+    "natural environment"
+   ],
+   "ant": []
+  },
+  {
+   "text": "infrastructure",
+   "sent": 6,
+   "ko": "기반 시설",
+   "gloss": "기반 시설",
+   "syn": [
+    "facilities"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Currently, urban "
+   },
+   {
+    "t": "regeneration",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " projects in "
+   },
+   {
+    "t": "degraded",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " areas "
+   },
+   {
+    "t": "have been promoted",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " as improving the wellbeing of residents and "
+   },
+   {
+    "t": "solving",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " environmental "
+   },
+   {
+    "t": "injustice",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " problems."
+   }
+  ],
+  [
+   {
+    "t": "However",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": ", such environmental improvements in "
+   },
+   {
+    "t": "ethnic",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " communities and/or low-income households can "
+   },
+   {
+    "t": "create",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " an urban green space "
+   },
+   {
+    "t": "paradox",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "The creation of new, high-quality green spaces can increase "
+   },
+   {
+    "t": "attractiveness",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "making",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " these neighbourhood more "
+   },
+   {
+    "t": "desirable",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "desirable",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "By contrast",
+    "c": "c",
+    "id": "c1",
+    "lab": "대조"
+   },
+   {
+    "t": ", the cost of housing can rise, and residents may not be able "
+   },
+   {
+    "t": "to afford",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "afford",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": " the rent."
+   }
+  ],
+  [
+   {
+    "t": "This "
+   },
+   {
+    "t": "results",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " in the "
+   },
+   {
+    "t": "exclusion",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " or "
+   },
+   {
+    "t": "displacement",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " of the poor neighbourhood’s residents, "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " were intended to benefit from the "
+   },
+   {
+    "t": "ecosystem",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " services "
+   },
+   {
+    "t": "provided",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " by the new green space."
+   }
+  ],
+  [
+   {
+    "t": "In turn",
+    "c": "c",
+    "id": "c2",
+    "lab": "결과"
+   },
+   {
+    "t": ", the residents may only be able to afford "
+   },
+   {
+    "t": "to live",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " in a similar degraded neighbourhood to the one "
+   },
+   {
+    "t": "they left",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": ", with low access to green "
+   },
+   {
+    "t": "infrastructure",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "통념",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "도시 재생 사업은 주민 삶을 낫게 한다고 홍보된다",
+    "star": false
+   },
+   {
+    "label": "반박",
+    "sents": [
+     2,
+     2
+    ],
+    "text": "녹지 개선이 도시 녹지의 역설을 낳는다",
+    "star": false
+   },
+   {
+    "label": "반박 근거",
+    "sents": [
+     3,
+     5
+    ],
+    "text": "매력 상승 → 주거비 상승 → 원래 주민이 밀려남",
+    "star": true
+   },
+   {
+    "label": "결론",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "주민은 녹지가 부족한 낙후 동네로 옮긴다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "However",
+   "The creation of",
+   "In turn"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "e9dd66fb8a112bb9",
+  "original_marks.json": "866a1879501d141f",
+  "passage_src.json": "625fc56f203f8957",
+  "study_x.json": "eb13ce7eea32e5ff",
+  "topic_items.json": "5c4a383410a7a7b9",
+  "workbook_src.json": "6985d29bb88ef30d"
+ }
+}

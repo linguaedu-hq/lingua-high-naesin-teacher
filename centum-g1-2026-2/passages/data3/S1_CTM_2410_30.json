@@ -1,0 +1,786 @@
+{
+ "meta": {
+  "id": "S1_CTM_2410_30",
+  "grade": "고1",
+  "year": 2024,
+  "month": 10,
+  "item_no": 30,
+  "orig_type": "어휘",
+  "words": 168,
+  "exam": "2024학년도 10월 전국연합학력평가 고1 영어",
+  "topic_ko": "사회의 집단 두뇌에서 개인이 맡는 계산의 몫",
+  "title_ko": "거대한 계산 속 우리의 작은 몫",
+  "title_en": "Our Small Part in a Giant Calculation",
+  "gist_ko": "인간은 인지 능력의 한계 때문에 큰 계산을 사회 전체에 나누고, 각자는 그 가운데 작은 일부만 맡아 집단 두뇌에 기여한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Herbert Simon won his Nobel Prize for recognizing our limitations in information, time, and cognitive capacity.",
+   "ko": "허버트 사이먼은 우리가 정보, 시간, 인지 능력에 한계가 있음을 인식한 공로로 노벨상을 받았다."
+  },
+  {
+   "n": 2,
+   "en": "As we lack the resources to compute answers independently, we distribute the computation across the population and solve the answer slowly, generation by generation.",
+   "ko": "혼자서 답을 계산할 자원이 부족하므로 우리는 계산을 집단 전체에 분산하고, 세대를 거쳐 가며 천천히 답을 구한다."
+  },
+  {
+   "n": 3,
+   "en": "Then all we have to do is socially learn the right answers.",
+   "ko": "그러면 우리가 해야 할 일은 올바른 답을 사회적으로 배우는 것뿐이다."
+  },
+  {
+   "n": 4,
+   "en": "You don’t need to understand how your computer or toilet works; you just need to be able to use the interface and flush.",
+   "ko": "컴퓨터나 변기가 어떻게 작동하는지까지 이해할 필요는 없고, 인터페이스를 사용해 물을 내릴 줄만 알면 된다."
+  },
+  {
+   "n": 5,
+   "en": "All that needs to be transmitted is which button to push ― essentially how to interact with technologies rather than how they work.",
+   "ko": "전달되어야 하는 것은 어느 버튼을 눌러야 하는지뿐인데, 이는 본질적으로 기술의 작동 방식이 아니라 기술과 상호작용하는 방법이다."
+  },
+  {
+   "n": 6,
+   "en": "And so instead of holding more information than we have mental capacity for and indeed need to know, we could dedicate our large brains to a small piece of a giant calculation.",
+   "ko": "그래서 우리는 정신적 용량으로 감당할 수 있는 것보다, 그리고 실제로 알아야 하는 것보다 더 많은 정보를 담아 두는 대신, 큰 뇌를 거대한 계산의 작은 일부에 쏟을 수 있다."
+  },
+  {
+   "n": 7,
+   "en": "We understand things well enough to benefit from them, but all the while we are making small calculations that contribute to a larger whole.",
+   "ko": "우리는 사물에서 이득을 볼 만큼은 충분히 이해하지만, 그러는 내내 더 큰 전체를 이루는 데 기여하는 작은 계산을 해 나가고 있다."
+  },
+  {
+   "n": 8,
+   "en": "We are just doing our part in a larger computation for our societies’ collective brains.",
+   "ko": "우리는 그저 사회의 집단 두뇌를 위한 더 큰 계산에서 자기 몫을 하고 있을 뿐이다."
+  }
+ ],
+ "topic": 2,
+ "gist": 8,
+ "hl": [
+  {
+   "sent": 2,
+   "text": "we distribute the computation across the population"
+  },
+  {
+   "sent": 5,
+   "text": "how to interact with technologies rather than how they work"
+  },
+  {
+   "sent": 8,
+   "text": "We are just doing our part in a larger computation"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "Then",
+   "rel": "결과"
+  },
+  {
+   "sent": 6,
+   "text": "And so",
+   "rel": "결과"
+  },
+  {
+   "sent": 7,
+   "text": "but",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 5,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "technologies",
+   "ko": "기술"
+  },
+  {
+   "sent": 7,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "things",
+   "ko": "사물"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 38,
+   "text": "recognizing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "recognizing",
+   "wrong": [
+    "to recognize"
+   ],
+   "rule": "전치사 for 뒤라 동명사 recognizing 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 6,
+   "text": "lack",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "lack",
+   "wrong": [
+    "lacks"
+   ],
+   "rule": "주어 we 는 복수 취급이라 lack 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 25,
+   "text": "to compute",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to compute",
+   "wrong": [
+    "compute"
+   ],
+   "rule": "앞의 명사 resources 를 뒤에서 꾸미는 형용사적 용법이라 to compute 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 115,
+   "text": "solve",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "solve",
+   "wrong": [
+    "solving"
+   ],
+   "rule": "주어 we 의 동사 distribute 와 and 로 이어지므로 같은 꼴 solve 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 15,
+   "text": "to understand",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to understand",
+   "wrong": [
+    "understanding"
+   ],
+   "rule": "need 는 to부정사를 목적어로 취하므로 to understand 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 29,
+   "text": "how",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "how",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤에 주어와 동사가 갖춰진 완전한 절이 이어지므로 의문사 how 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 9,
+   "text": "needs",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "needs",
+   "wrong": [
+    "need"
+   ],
+   "rule": "관계대명사 that 의 선행사 All 이 단수로 쓰여 needs 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 15,
+   "text": "to be transmitted",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "to be transmitted",
+   "wrong": [
+    "to transmit"
+   ],
+   "rule": "정보는 전달되는 쪽이라 수동 꼴 to be transmitted 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 18,
+   "text": "holding",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "holding",
+   "wrong": [
+    "hold"
+   ],
+   "rule": "전치사 instead of 뒤라 동명사 holding 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 110,
+   "text": "dedicate",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "dedicate",
+   "wrong": [
+    "dedicates"
+   ],
+   "rule": "조동사 could 뒤에는 동사원형 dedicate 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 33,
+   "text": "to benefit",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to benefit",
+   "wrong": [
+    "benefiting"
+   ],
+   "rule": "well enough 뒤에서 정도를 나타내는 to부정사 to benefit 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 7,
+   "pos": 106,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 calculations 가 앞에 있으므로 what 이 아니라 주격 관계대명사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 7,
+   "pos": 111,
+   "text": "contribute",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "contribute",
+   "wrong": [
+    "contributes"
+   ],
+   "rule": "선행사 calculations 가 복수라 관계절의 동사는 contribute 이다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "limitations",
+   "sent": 1,
+   "ko": "한계, 제한",
+   "gloss": "한계",
+   "syn": [
+    "restriction"
+   ],
+   "ant": [
+    "freedom"
+   ]
+  },
+  {
+   "text": "cognitive",
+   "sent": 1,
+   "ko": "인지의, 인지적인",
+   "gloss": "인지의",
+   "syn": [
+    "intellectual"
+   ],
+   "ant": [
+    "physical"
+   ]
+  },
+  {
+   "text": "capacity",
+   "sent": 1,
+   "ko": "능력, 용량",
+   "gloss": "능력",
+   "syn": [
+    "ability"
+   ],
+   "ant": [
+    "inability"
+   ]
+  },
+  {
+   "text": "compute",
+   "sent": 2,
+   "ko": "계산하다",
+   "gloss": "계산하다",
+   "syn": [
+    "work out"
+   ],
+   "ant": []
+  },
+  {
+   "text": "independently",
+   "sent": 2,
+   "ko": "독립적으로, 혼자서",
+   "gloss": "독립적으로",
+   "syn": [
+    "separately"
+   ],
+   "ant": [
+    "together"
+   ]
+  },
+  {
+   "text": "distribute",
+   "sent": 2,
+   "ko": "분산하다, 나누어 주다",
+   "gloss": "분산하다",
+   "syn": [
+    "spread"
+   ],
+   "ant": [
+    "gather"
+   ]
+  },
+  {
+   "text": "socially",
+   "sent": 3,
+   "ko": "사회적으로",
+   "gloss": "사회적으로",
+   "syn": [
+    "in a group"
+   ],
+   "ant": [
+    "alone"
+   ]
+  },
+  {
+   "text": "interface",
+   "sent": 4,
+   "ko": "인터페이스, 접점",
+   "gloss": "인터페이스",
+   "syn": [
+    "controls"
+   ],
+   "ant": []
+  },
+  {
+   "text": "transmitted",
+   "sent": 5,
+   "ko": "전달하다, 전하다",
+   "gloss": "전달하다",
+   "syn": [
+    "pass on"
+   ],
+   "ant": [
+    "receive"
+   ]
+  },
+  {
+   "text": "dedicate",
+   "sent": 6,
+   "ko": "쏟다, 바치다",
+   "gloss": "쏟다",
+   "syn": [
+    "devote"
+   ],
+   "ant": [
+    "waste"
+   ]
+  },
+  {
+   "text": "benefit",
+   "sent": 7,
+   "ko": "이득을 보다",
+   "gloss": "이득을 보다",
+   "syn": [
+    "gain"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "contribute",
+   "sent": 7,
+   "ko": "기여하다, 이바지하다",
+   "gloss": "기여하다",
+   "syn": [
+    "add"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Herbert Simon won his Nobel Prize for "
+   },
+   {
+    "t": "recognizing",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " our "
+   },
+   {
+    "t": "limitations",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " in information, time, and "
+   },
+   {
+    "t": "cognitive",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "capacity",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "As we "
+   },
+   {
+    "t": "lack",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " the resources "
+   },
+   {
+    "t": "to compute",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "compute",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " answers "
+   },
+   {
+    "t": "independently",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": ", we "
+   },
+   {
+    "t": "distribute",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " the computation across the population and "
+   },
+   {
+    "t": "solve",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " the answer slowly, generation by generation."
+   }
+  ],
+  [
+   {
+    "t": "Then",
+    "c": "c",
+    "id": "c0",
+    "lab": "결과"
+   },
+   {
+    "t": " all we have to do is "
+   },
+   {
+    "t": "socially",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " learn the right answers."
+   }
+  ],
+  [
+   {
+    "t": "You don’t need "
+   },
+   {
+    "t": "to understand",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "how",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " your computer or toilet works; you just need to be able to use the "
+   },
+   {
+    "t": "interface",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " and flush."
+   }
+  ],
+  [
+   {
+    "t": "All that "
+   },
+   {
+    "t": "needs",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to be transmitted",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "to be "
+     },
+     {
+      "t": "transmitted",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " is which button to push ― essentially how to interact with technologies rather than how they work."
+   }
+  ],
+  [
+   {
+    "t": "And so",
+    "c": "c",
+    "id": "c1",
+    "lab": "결과"
+   },
+   {
+    "t": " instead of "
+   },
+   {
+    "t": "holding",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " more information than we have mental capacity for and indeed need to know, we could "
+   },
+   {
+    "t": "dedicate",
+    "c": "g",
+    "id": "g10",
+    "kids": [
+     {
+      "t": "dedicate",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " our large brains to a small piece of a giant calculation."
+   }
+  ],
+  [
+   {
+    "t": "We understand things well enough "
+   },
+   {
+    "t": "to benefit",
+    "c": "g",
+    "id": "g11",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "benefit",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " from them, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c2",
+    "lab": "역접"
+   },
+   {
+    "t": " all the while we are making small calculations "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "contribute",
+    "c": "g",
+    "id": "g13",
+    "kids": [
+     {
+      "t": "contribute",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " to a larger whole."
+   }
+  ],
+  [
+   {
+    "t": "We are just doing our part in a larger computation for our societies’ collective brains."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "인간의 한계 때문에 계산을 집단 전체에 분산한다",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "개인은 올바른 답을 사회적으로 배우기만 하면 된다",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "컴퓨터와 변기는 작동 원리가 아니라 사용법만 전달된다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     6,
+     8
+    ],
+    "text": "개인은 거대한 계산의 작은 일부를 맡아 집단 두뇌에 기여한다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "Then",
+   "You don’t need",
+   "And so"
+  ]
+ },
+ "src": {
+  "original_marks.json": "012cac4214e49abe",
+  "passage_src.json": "19f6da11b8dc4a63",
+  "study_x.json": "9a63beed0d94b757",
+  "workbook_src.json": "e2a7aef111c5dd3c"
+ }
+}

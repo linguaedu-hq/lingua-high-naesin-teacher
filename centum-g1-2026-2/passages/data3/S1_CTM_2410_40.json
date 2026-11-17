@@ -1,0 +1,787 @@
+{
+ "meta": {
+  "id": "S1_CTM_2410_40",
+  "grade": "고1",
+  "year": 2024,
+  "month": 10,
+  "item_no": 40,
+  "orig_type": "요약문",
+  "words": 182,
+  "exam": "2024학년도 10월 전국연합학력평가 고1 영어",
+  "topic_ko": "속임수 벌의 역효과와 잘한 행동에 보상하는 대안",
+  "title_ko": "꾸중이 부르는 역효과",
+  "title_en": "When Scolding Backfires",
+  "gist_ko": "속임수 벌은 아이의 문제 행동을 오히려 부추기므로, 부모는 잘못을 짚기보다 잘한 행동에 보상하는 편이 낫다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Punishing a child may not be effective due to what Álvaro Bilbao, a neuropsychologist, calls ‘trick-punishments.’",
+   "ko": "아이에게 벌을 주는 것은 신경심리학자 알바로 빌바오가 ‘속임수 벌’이라 부르는 것 때문에 효과적이지 않을 수 있다."
+  },
+  {
+   "n": 2,
+   "en": "A trick-punishment is a scolding, a moment of anger or a punishment in the most classic sense of the word.",
+   "ko": "속임수 벌은 꾸짖음이나 순간적인 화, 또는 가장 전형적인 뜻의 벌이다."
+  },
+  {
+   "n": 3,
+   "en": "Instead of discouraging the child from doing something, it encourages them to do it.",
+   "ko": "속임수 벌은 아이가 어떤 일을 하지 못하도록 막는 대신 오히려 그 일을 하도록 부추긴다."
+  },
+  {
+   "n": 4,
+   "en": "For example, Hugh learns that when he hits his little brother, his mother scolds him.",
+   "ko": "예를 들어, 휴는 어린 동생을 때리면 엄마가 자신을 꾸짖는다는 것을 알게 된다."
+  },
+  {
+   "n": 5,
+   "en": "For a child who feels lonely, being scolded is much better than feeling invisible, so he will continue to hit his brother.",
+   "ko": "외롭다고 느끼는 아이에게는 꾸중을 듣는 쪽이 아무도 봐 주지 않는다고 느끼는 것보다 훨씬 낫고, 그래서 그 아이는 동생을 계속 때리게 된다."
+  },
+  {
+   "n": 6,
+   "en": "In this case, his mother would be better adopting a different strategy.",
+   "ko": "이 경우 엄마는 다른 전략을 택하는 편이 더 낫다."
+  },
+  {
+   "n": 7,
+   "en": "For instance, she could congratulate Hugh when he has not hit his brother for a certain length of time.",
+   "ko": "이를테면 엄마는 휴가 일정한 시간 동안 동생을 때리지 않았을 때 그를 칭찬해 줄 수 있다."
+  },
+  {
+   "n": 8,
+   "en": "The mother clearly cannot allow the child to hit his little brother, but instead of constantly pointing out the negatives, she can choose to reward the positives.",
+   "ko": "엄마는 아이가 어린 동생을 때리도록 분명히 허용할 수 없지만, 잘못된 점을 계속 짚는 대신 잘한 점에 보상하는 쪽을 택할 수 있다."
+  },
+  {
+   "n": 9,
+   "en": "In this way, any parent can avoid trick-punishments.",
+   "ko": "이렇게 하면 어떤 부모든 속임수 벌을 피할 수 있다."
+  }
+ ],
+ "topic": 1,
+ "gist": 8,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "Punishing a child may not be effective"
+  },
+  {
+   "sent": 8,
+   "text": "instead of constantly pointing out the negatives, she can choose to reward the positives"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "Instead of",
+   "rel": "대안"
+  },
+  {
+   "sent": 4,
+   "text": "For example",
+   "rel": "예시"
+  },
+  {
+   "sent": 5,
+   "text": "so",
+   "rel": "결과"
+  },
+  {
+   "sent": 7,
+   "text": "For instance",
+   "rel": "예시"
+  },
+  {
+   "sent": 8,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 8,
+   "text": "instead of",
+   "rel": "대안"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "A trick-punishment",
+   "ko": "속임수 벌"
+  },
+  {
+   "sent": 3,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "the child",
+   "ko": "아이"
+  },
+  {
+   "sent": 5,
+   "text": "he",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "a child who feels lonely",
+   "ko": "외로움을 느끼는 아이"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 0,
+   "text": "Punishing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Punishing",
+   "wrong": [
+    "Punish"
+   ],
+   "rule": "주어로 쓰인 동명사구이다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 46,
+   "text": "what",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what",
+   "wrong": [
+    "that"
+   ],
+   "rule": "선행사 없이 calls 의 목적어 구실을 하는 절이므로 선행사를 포함한 관계대명사 what 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 11,
+   "text": "discouraging",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "discouraging",
+   "wrong": [
+    "discourage"
+   ],
+   "rule": "전치사 of 뒤에는 동명사를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 75,
+   "text": "to do",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to do",
+   "wrong": [
+    "doing"
+   ],
+   "rule": "encourage A to B 꼴로 목적어 뒤에 to부정사가 목적격보어로 온다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 25,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "learns 의 목적어가 되는 명사절을 이끄는 접속사 that 이고, 뒤 절이 완전한 문장이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 12,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 a child 가 사람이고 관계절의 주어가 되므로 주격 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 30,
+   "text": "being",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "being",
+   "wrong": [
+    "be"
+   ],
+   "rule": "문장의 주어로 쓰인 동명사 수동형이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 36,
+   "text": "scolded",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "scolded",
+   "wrong": [
+    "scolding"
+   ],
+   "rule": "아이는 꾸중을 듣는 쪽이므로 being 뒤에 과거분사 scolded 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 50,
+   "text": "has not hit",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "has not hit",
+   "wrong": [
+    "had not hit"
+   ],
+   "rule": "when 절이 지금까지 한동안 때리지 않은 상태를 나타내므로 현재완료를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g11",
+   "sent": 8,
+   "pos": 42,
+   "text": "to hit",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to hit",
+   "wrong": [
+    "hitting"
+   ],
+   "rule": "allow A to B 꼴로 목적어 뒤에 to부정사가 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 8,
+   "pos": 95,
+   "text": "pointing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "pointing",
+   "wrong": [
+    "point"
+   ],
+   "rule": "전치사구 instead of 뒤에는 동명사를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "effective",
+   "sent": 1,
+   "ko": "효과적인",
+   "gloss": "효과적인",
+   "syn": [
+    "efficient"
+   ],
+   "ant": [
+    "ineffective"
+   ]
+  },
+  {
+   "text": "scolding",
+   "sent": 2,
+   "ko": "꾸짖음, 꾸지람",
+   "gloss": "꾸짖음",
+   "syn": [
+    "rebuke"
+   ],
+   "ant": [
+    "praise"
+   ]
+  },
+  {
+   "text": "moment",
+   "sent": 2,
+   "ko": "순간",
+   "gloss": "순간",
+   "syn": [
+    "instant"
+   ],
+   "ant": []
+  },
+  {
+   "text": "anger",
+   "sent": 2,
+   "ko": "화, 분노",
+   "gloss": "화",
+   "syn": [
+    "rage"
+   ],
+   "ant": [
+    "calm"
+   ]
+  },
+  {
+   "text": "punishment",
+   "sent": 2,
+   "ko": "벌, 처벌",
+   "gloss": "벌",
+   "syn": [
+    "penalty"
+   ],
+   "ant": [
+    "reward"
+   ]
+  },
+  {
+   "text": "discouraging",
+   "sent": 3,
+   "ko": "못하게 막다, 단념시키다",
+   "gloss": "못하게 막다",
+   "syn": [
+    "deter"
+   ],
+   "ant": [
+    "encourage"
+   ]
+  },
+  {
+   "text": "invisible",
+   "sent": 5,
+   "ko": "눈에 보이지 않는",
+   "gloss": "눈에 보이지 않는",
+   "syn": [
+    "unseen"
+   ],
+   "ant": [
+    "visible"
+   ]
+  },
+  {
+   "text": "strategy",
+   "sent": 6,
+   "ko": "전략, 방법",
+   "gloss": "전략",
+   "syn": [
+    "approach"
+   ],
+   "ant": []
+  },
+  {
+   "text": "congratulate",
+   "sent": 7,
+   "ko": "칭찬하다, 축하하다",
+   "gloss": "칭찬하다",
+   "syn": [
+    "praise"
+   ],
+   "ant": [
+    "blame"
+   ]
+  },
+  {
+   "text": "reward",
+   "sent": 8,
+   "ko": "보상하다, 상을 주다",
+   "gloss": "보상하다",
+   "syn": [
+    "compensate"
+   ],
+   "ant": [
+    "punish"
+   ]
+  },
+  {
+   "text": "positives",
+   "sent": 8,
+   "ko": "잘한 점, 긍정적인 면",
+   "gloss": "잘한 점",
+   "syn": [
+    "merit"
+   ],
+   "ant": [
+    "negative"
+   ]
+  },
+  {
+   "text": "avoid",
+   "sent": 9,
+   "ko": "피하다",
+   "gloss": "피하다",
+   "syn": [
+    "evade"
+   ],
+   "ant": [
+    "face"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Punishing",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " a child may not be "
+   },
+   {
+    "t": "effective",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " due to "
+   },
+   {
+    "t": "what",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " Álvaro Bilbao, a neuropsychologist, calls ‘trick-punishments.’"
+   }
+  ],
+  [
+   {
+    "t": "A trick-punishment is a "
+   },
+   {
+    "t": "scolding",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": ", a "
+   },
+   {
+    "t": "moment",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " of "
+   },
+   {
+    "t": "anger",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " or a "
+   },
+   {
+    "t": "punishment",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " in the most classic sense of the word."
+   }
+  ],
+  [
+   {
+    "t": "Instead of",
+    "c": "c",
+    "id": "c0",
+    "lab": "대안"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "discouraging",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "discouraging",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " the child from doing something, it encourages them "
+   },
+   {
+    "t": "to do",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " it."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c1",
+    "lab": "예시"
+   },
+   {
+    "t": ", Hugh learns "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " when he hits his little brother, his mother scolds him."
+   }
+  ],
+  [
+   {
+    "t": "For a child "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " feels lonely, "
+   },
+   {
+    "t": "being",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "scolded",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " is much better than feeling "
+   },
+   {
+    "t": "invisible",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "so",
+    "c": "c",
+    "id": "c2",
+    "lab": "결과"
+   },
+   {
+    "t": " he will continue to hit his brother."
+   }
+  ],
+  [
+   {
+    "t": "In this case, his mother would be better adopting a different "
+   },
+   {
+    "t": "strategy",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "For instance",
+    "c": "c",
+    "id": "c3",
+    "lab": "예시"
+   },
+   {
+    "t": ", she could "
+   },
+   {
+    "t": "congratulate",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " Hugh when he "
+   },
+   {
+    "t": "has not hit",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " his brother for a certain length of time."
+   }
+  ],
+  [
+   {
+    "t": "The mother clearly cannot allow the child "
+   },
+   {
+    "t": "to hit",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " his little brother, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c4",
+    "lab": "역접"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "instead of",
+    "c": "c",
+    "id": "c5",
+    "lab": "대안"
+   },
+   {
+    "t": " constantly "
+   },
+   {
+    "t": "pointing",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " out the negatives, she can choose to "
+   },
+   {
+    "t": "reward",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "positives",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "In this way, any parent can "
+   },
+   {
+    "t": "avoid",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " trick-punishments."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "문제 제기",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "벌이 효과가 없을 수 있고 속임수 벌은 꾸짖음이나 화 같은 벌이다",
+    "star": false
+   },
+   {
+    "label": "원인",
+    "sents": [
+     3,
+     5
+    ],
+    "text": "속임수 벌은 외로운 아이가 행동을 이어 가도록 부추긴다",
+    "star": false
+   },
+   {
+    "label": "해결책",
+    "sents": [
+     6,
+     8
+    ],
+    "text": "잘못을 짚는 대신 잘한 행동에 칭찬과 보상을 준다",
+    "star": true
+   },
+   {
+    "label": "결론",
+    "sents": [
+     9,
+     9
+    ],
+    "text": "이렇게 하면 부모는 속임수 벌을 피할 수 있다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Instead of discouraging",
+   "In this case",
+   "In this way"
+  ]
+ },
+ "src": {
+  "original_marks.json": "659312ec44c6d6b2",
+  "passage_src.json": "b0f1fa94a2b867d5",
+  "study_x.json": "6f23454e56c1a7a8",
+  "workbook_src.json": "e2a9146f063a728b"
+ }
+}

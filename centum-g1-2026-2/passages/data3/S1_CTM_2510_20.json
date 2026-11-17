@@ -1,0 +1,746 @@
+{
+ "meta": {
+  "id": "S1_CTM_2510_20",
+  "grade": "고1",
+  "year": 2025,
+  "month": 10,
+  "item_no": 20,
+  "orig_type": "기타",
+  "words": 127,
+  "exam": "2025학년도 10월 전국연합학력평가 고1 영어",
+  "topic_ko": "관계를 이어 가려면 의식적으로 꾸준히 연락해야 할 필요성",
+  "title_ko": "연락으로 관계를 이어 가라",
+  "title_en": "Keep the Connection Alive",
+  "gist_ko": "관계가 막히지 않게 하려면 부탁이나 소식을 쉴 새 없이 보내기보다 짧은 메시지나 쓸모 있는 자료로 꾸준하고 다정하게 연락을 이어 가야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "One of the most important aspects of sustaining long-term relationships is communication.",
+   "ko": "오랜 관계를 이어 가는 데 가장 중요한 측면 가운데 하나는 소통이다."
+  },
+  {
+   "n": 2,
+   "en": "It’s easy to connect with someone and then let the relationship get stuck due to a lack of follow-up.",
+   "ko": "누군가와 연결된 뒤, 뒤이은 연락이 모자라서 관계가 꽉 막혀 버리게 두기는 쉽다."
+  },
+  {
+   "n": 3,
+   "en": "To keep the connection alive, make a conscious effort to stay in touch.",
+   "ko": "연결을 살아 있게 하려면 계속 연락하고 지내도록 의식적으로 애를 써라."
+  },
+  {
+   "n": 4,
+   "en": "This doesn’t mean constantly reaching out with requests or updates but rather maintaining a friendly and consistent line of communication.",
+   "ko": "이것은 부탁이나 새 소식을 들고 끊임없이 연락하는 것을 뜻하지 않으며, 오히려 다정하고 꾸준한 소통의 끈을 이어 가는 것을 뜻한다."
+  },
+  {
+   "n": 5,
+   "en": "A simple message to check in or share something of value can go a long way in reinforcing your relationship.",
+   "ko": "안부를 묻거나 쓸모 있는 것을 나누는 짧은 메시지 하나도 관계를 더 단단하게 하는 데 크게 이바지할 수 있다."
+  },
+  {
+   "n": 6,
+   "en": "For example, if you come across an article or resource that you think might interest a connection, share it with them, even if you haven’t spoken in a while.",
+   "ko": "예를 들어, 아는 사람이 흥미를 느낄 것 같다고 생각되는 기사나 자료를 우연히 보게 되면, 한동안 서로 말을 하지 않았더라도 그것을 그 사람에게 보내 주어라."
+  },
+  {
+   "n": 7,
+   "en": "This shows that you’re thinking of them and are invested in maintaining the relationship.",
+   "ko": "이것은 당신이 그 사람을 떠올리며 관계를 지켜 가는 데 정성을 들이고 있음을 보여 준다."
+  }
+ ],
+ "topic": 3,
+ "gist": null,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "a conscious effort to stay in touch"
+  },
+  {
+   "sent": 5,
+   "text": "go a long way"
+  }
+ ],
+ "con": [
+  {
+   "sent": 4,
+   "text": "but rather",
+   "rel": "대안"
+  },
+  {
+   "sent": 6,
+   "text": "For example",
+   "rel": "예시"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "stay in touch",
+   "ko": "계속 연락하고 지내라는 주장"
+  },
+  {
+   "sent": 6,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "an article or resource",
+   "ko": "우연히 본 기사나 자료"
+  },
+  {
+   "sent": 6,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "a connection",
+   "ko": "그 자료에 흥미를 느낄 아는 사람"
+  },
+  {
+   "sent": 7,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "share it with them",
+   "ko": "자료를 그 사람에게 보내 주는 행동"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 72,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어가 One of + 복수 명사(~ 가운데 하나)라 단수 동사 is 를 씁니다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 0,
+   "text": "It’s easy to connect",
+   "cat": "가주어·가목적어",
+   "chip": "가주어·가목적어",
+   "right": "It’s easy to connect",
+   "wrong": [
+    "It’s easy connect"
+   ],
+   "rule": "가주어 It 이 뒤의 진주어 to connect ~ 를 대신하므로 to부정사를 씁니다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 64,
+   "text": "get",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "get",
+   "wrong": [
+    "to get"
+   ],
+   "rule": "사역동사 let + 목적어 뒤에는 동사원형 get 을 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 0,
+   "text": "To keep the connection alive",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "To keep the connection alive",
+   "wrong": [
+    "Keep the connection alive"
+   ],
+   "rule": "연결을 살아 있게 하려는 목적을 나타내므로 to부정사로 쓰고, keep + 목적어 뒤에는 형용사 보어 alive 를 씁니다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 30,
+   "text": "make",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "make",
+   "wrong": [
+    "making"
+   ],
+   "rule": "앞의 to부정사구는 수식어이고 문장의 동사가 와야 하므로 명령문의 동사원형 make 를 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 29,
+   "text": "reaching",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "reaching",
+   "wrong": [
+    "to reach"
+   ],
+   "rule": "mean 뒤에 「~하는 것을 뜻하다」의 뜻이면 동명사를 씁니다(mean to부정사는 「~할 작정이다」).",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 78,
+   "text": "maintaining",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "maintaining",
+   "wrong": [
+    "maintain"
+   ],
+   "rule": "not A but rather B 로 이어지므로 앞의 reaching 과 같은 동명사 maintaining 을 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 32,
+   "text": "share",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "share",
+   "wrong": [
+    "sharing"
+   ],
+   "rule": "or 앞의 to check in 과 이어지는 to부정사라 to 뒤의 동사원형 share 를 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 78,
+   "text": "reinforcing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "reinforcing",
+   "wrong": [
+    "reinforce"
+   ],
+   "rule": "전치사 in 뒤에는 동명사 reinforcing 을 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 55,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 명사(article · resource)를 꾸미고, 끼어든 you think 뒤 절에 주어가 빠져 있으므로 관계대명사 that 을 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 5,
+   "text": "shows",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "shows",
+   "wrong": [
+    "show"
+   ],
+   "rule": "주어 This 가 단수라 동사는 shows 입니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 7,
+   "pos": 44,
+   "text": "are invested",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are invested",
+   "wrong": [
+    "is invested"
+   ],
+   "rule": "and 뒤에서도 주어 you 에 이어지는 동사라 are 를 씁니다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "sustaining",
+   "sent": 1,
+   "ko": "유지하다, 이어 가다",
+   "gloss": "유지하다",
+   "syn": [
+    "keep up"
+   ],
+   "ant": [
+    "abandon"
+   ]
+  },
+  {
+   "text": "long-term",
+   "sent": 1,
+   "ko": "오랜, 장기적인",
+   "gloss": "오랜",
+   "syn": [
+    "lasting"
+   ],
+   "ant": [
+    "short-term"
+   ]
+  },
+  {
+   "text": "communication",
+   "sent": 1,
+   "ko": "소통, 의사소통",
+   "gloss": "소통",
+   "syn": [
+    "contact"
+   ],
+   "ant": [
+    "silence"
+   ]
+  },
+  {
+   "text": "lack",
+   "sent": 2,
+   "ko": "부족",
+   "gloss": "부족",
+   "syn": [
+    "shortage"
+   ],
+   "ant": [
+    "abundance"
+   ]
+  },
+  {
+   "text": "follow-up",
+   "sent": 2,
+   "ko": "뒤이은 연락, 후속 조치",
+   "gloss": "뒤이은 연락",
+   "syn": [
+    "further contact"
+   ],
+   "ant": []
+  },
+  {
+   "text": "conscious",
+   "sent": 3,
+   "ko": "의식적인",
+   "gloss": "의식적인",
+   "syn": [
+    "deliberate"
+   ],
+   "ant": [
+    "unconscious"
+   ]
+  },
+  {
+   "text": "maintaining",
+   "sent": 4,
+   "ko": "유지하다, 지켜 가다",
+   "gloss": "유지하다",
+   "syn": [
+    "preserve"
+   ],
+   "ant": [
+    "neglect"
+   ]
+  },
+  {
+   "text": "consistent",
+   "sent": 4,
+   "ko": "꾸준한, 한결같은",
+   "gloss": "꾸준한",
+   "syn": [
+    "steady"
+   ],
+   "ant": [
+    "inconsistent"
+   ]
+  },
+  {
+   "text": "value",
+   "sent": 5,
+   "ko": "가치",
+   "gloss": "가치",
+   "syn": [
+    "worth"
+   ],
+   "ant": []
+  },
+  {
+   "text": "reinforcing",
+   "sent": 5,
+   "ko": "강화하다, 더 단단하게 하다",
+   "gloss": "강화하다",
+   "syn": [
+    "strengthen"
+   ],
+   "ant": [
+    "weaken"
+   ]
+  },
+  {
+   "text": "interest",
+   "sent": 6,
+   "ko": "관심을 끌다",
+   "gloss": "관심을 끌다",
+   "syn": [
+    "attract"
+   ],
+   "ant": [
+    "bore"
+   ]
+  },
+  {
+   "text": "invested",
+   "sent": 7,
+   "ko": "(시간 · 정성을) 쏟다",
+   "gloss": "(시간 · 정성을) 쏟다",
+   "syn": [
+    "commit"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "One of the most important aspects of "
+   },
+   {
+    "t": "sustaining",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "long-term",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " relationships "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "communication",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "It’s easy to connect",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " with someone and then let the relationship "
+   },
+   {
+    "t": "get",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " stuck due to a "
+   },
+   {
+    "t": "lack",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " of "
+   },
+   {
+    "t": "follow-up",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "To keep the connection alive",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "make",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "conscious",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " effort to stay in touch."
+   }
+  ],
+  [
+   {
+    "t": "This doesn’t mean constantly "
+   },
+   {
+    "t": "reaching",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " out with requests or updates "
+   },
+   {
+    "t": "but rather",
+    "c": "c",
+    "id": "c0",
+    "lab": "대안"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "maintaining",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "maintaining",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " a friendly and "
+   },
+   {
+    "t": "consistent",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " line of communication."
+   }
+  ],
+  [
+   {
+    "t": "A simple message to check in or "
+   },
+   {
+    "t": "share",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " something of "
+   },
+   {
+    "t": "value",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " can go a long way in "
+   },
+   {
+    "t": "reinforcing",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "reinforcing",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " your relationship."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c1",
+    "lab": "예시"
+   },
+   {
+    "t": ", if you come across an article or resource "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " you think might "
+   },
+   {
+    "t": "interest",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " a connection, share it with them, even if you haven’t spoken in a while."
+   }
+  ],
+  [
+   {
+    "t": "This "
+   },
+   {
+    "t": "shows",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " that you’re thinking of them and "
+   },
+   {
+    "t": "are invested",
+    "c": "g",
+    "id": "g12",
+    "kids": [
+     {
+      "t": "are "
+     },
+     {
+      "t": "invested",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " in maintaining the relationship."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "문제 제기",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "연락이 이어지지 않으면 관계가 막히기 쉽다",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "의식적으로 애써 꾸준히 연락해야 한다",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "짧은 메시지나 쓸모 있는 자료가 관계를 단단하게 한다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "상대를 떠올리고 정성을 쏟는다는 것을 보여 준다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "To keep the connection alive",
+   "A simple message",
+   "This shows"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "20b04d431d6c704d",
+  "original_marks.json": "ee04e48e91519612",
+  "passage_src.json": "95a354b207eb2066",
+  "study_x.json": "f1ec850824becede",
+  "topic_items.json": "372960d3a72e8e20",
+  "workbook_src.json": "f00e240b5670fc21"
+ }
+}

@@ -1,0 +1,999 @@
+{
+ "meta": {
+  "id": "S1_CTM_2510_29",
+  "grade": "고1",
+  "year": 2025,
+  "month": 10,
+  "item_no": 29,
+  "orig_type": "어법",
+  "words": 163,
+  "exam": "2025학년도 10월 전국연합학력평가 고1 영어",
+  "topic_ko": "식단을 바꿀 때 필요한 겸손한 태도",
+  "title_ko": "식단을 바꾸기 전에 옛 식단을 존중하라",
+  "title_en": "Respect Old Diets Before Changing Them",
+  "gist_ko": "영양학이 아직 모르는 것이 많으니, 우리는 오래 먹어 온 전통 음식에 이유가 있다고 보고 가공식품보다 먼저 골라야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Human beings have evolved to make the most of the resources available to them in ways that are subtle and complicated.",
+   "ko": "인류는 이용할 수 있는 자원을 미묘하고도 복잡한 방식으로 최대한 활용하도록 진화해 왔다."
+  },
+  {
+   "n": 2,
+   "en": "When we change our diets, especially when we do so quickly, we are effectively conducting huge experiments in nutrition.",
+   "ko": "우리가 식단을 바꿀 때, 특히 빠르게 바꿀 때, 우리는 사실상 거대한 영양 실험을 하고 있는 셈이다."
+  },
+  {
+   "n": 3,
+   "en": "We ought to have more humility.",
+   "ko": "우리는 좀 더 겸손한 태도를 지녀야 한다."
+  },
+  {
+   "n": 4,
+   "en": "Nutritional science is still young and there is so much we do not know.",
+   "ko": "영양학은 아직 역사가 짧은 학문이고, 우리가 알지 못하는 것이 매우 많다."
+  },
+  {
+   "n": 5,
+   "en": "If we have eaten certain foods in certain ways for millennia, we should assume until it is proven otherwise that there is probably a good reason why.",
+   "ko": "어떤 음식을 어떤 방식으로 수천 년 동안 먹어 왔다면, 그렇지 않다는 것이 증명되기 전까지는 그렇게 먹어 온 데에 아마 타당한 이유가 있다고 여겨야 한다."
+  },
+  {
+   "n": 6,
+   "en": "Traditional foods that don’t fit neatly on the contemporary dietary food plate should generally be chosen over highly processed ones that do.",
+   "ko": "오늘날 권장되는 식단 접시에 딱 맞아떨어지지 않는 전통 음식이, 그 접시에 잘 맞는 고도로 가공된 음식보다 대체로 먼저 선택되어야 한다."
+  },
+  {
+   "n": 7,
+   "en": "We should assume that traditionally made fatty blood sausages are preferable to lean, factory-made salamis; that spoonfuls of honey are superior to sprinkles of sweeteners.",
+   "ko": "전통 방식으로 만든 기름진 블러드 소시지가 기름기 적은 공장제 살라미보다 낫고, 꿀 몇 숟가락이 감미료를 조금 뿌린 것보다 낫다고 여겨야 한다."
+  },
+  {
+   "n": 8,
+   "en": "Witnessing how poorly traditional societies are faring as they undergo a nutrition transition should make those who have already completed it question whether their diets have moved too far.",
+   "ko": "전통 사회가 영양 전환을 거치면서 얼마나 힘겹게 지내고 있는지 지켜본다면, 이미 그 전환을 마친 사람들은 자기 식단이 너무 멀리 와 버린 것은 아닌지 되물어야 한다."
+  }
+ ],
+ "topic": 5,
+ "gist": null,
+ "hl": [
+  {
+   "sent": 2,
+   "text": "conducting huge experiments in nutrition"
+  },
+  {
+   "sent": 3,
+   "text": "We ought to have more humility."
+  },
+  {
+   "sent": 4,
+   "text": "there is so much we do not know"
+  },
+  {
+   "sent": 5,
+   "text": "there is probably a good reason why"
+  },
+  {
+   "sent": 6,
+   "text": "should generally be chosen over highly processed ones"
+  },
+  {
+   "sent": 8,
+   "text": "question whether their diets have moved too far"
+  }
+ ],
+ "con": [],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "do so",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "change our diets",
+   "ko": "식단을 바꾸다"
+  },
+  {
+   "sent": 6,
+   "text": "ones",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "foods",
+   "ko": "음식"
+  },
+  {
+   "sent": 8,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 8,
+   "to": "traditional societies",
+   "ko": "전통 사회"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 13,
+   "text": "have evolved",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "have evolved",
+   "wrong": [
+    "has evolved",
+    "have evolve"
+   ],
+   "rule": "주어 Human beings 가 복수이고 오랜 시간에 걸친 변화라 현재완료(have + 과거분사)이다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 60,
+   "text": "available",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "available",
+   "wrong": [
+    "availably"
+   ],
+   "rule": "명사 resources 를 뒤에서 꾸미는 형용사이다(available to them 이 한 덩어리).",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 1,
+   "pos": 86,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what",
+    "where"
+   ],
+   "rule": "선행사 ways 를 받고 뒤 절에 주어가 빠져 있어 주격 관계대명사 that 이다.",
+   "imp": 2,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 2,
+   "pos": 45,
+   "text": "do so",
+   "cat": "대동사·생략",
+   "chip": "대동사·생략",
+   "right": "do so",
+   "wrong": [
+    "do it"
+   ],
+   "rule": "do so 는 앞의 change our diets 를 대신한다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 2,
+   "pos": 67,
+   "text": "effectively",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "effectively",
+   "wrong": [
+    "effective"
+   ],
+   "rule": "동사 conducting 을 꾸미므로 부사이다.",
+   "imp": 2,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 2,
+   "pos": 79,
+   "text": "conducting",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "conducting",
+   "wrong": [
+    "conducted",
+    "conduct"
+   ],
+   "rule": "be동사 are 뒤에서 지금 하고 있는 일을 나타내는 진행형이다. 목적어 experiments 가 있어 수동태가 아니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 3,
+   "pos": 3,
+   "text": "ought to have",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "ought to have",
+   "wrong": [
+    "ought to having"
+   ],
+   "rule": "ought to 는 조동사처럼 쓰여 뒤에 동사원형이 온다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g10",
+   "sent": 4,
+   "pos": 51,
+   "text": "much",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "much",
+   "wrong": [
+    "many"
+   ],
+   "rule": "be동사 is 와 함께 셀 수 없는 '많은 것'을 나타내므로 much 이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 4,
+   "pos": 56,
+   "text": "we do not know",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "we do not know",
+   "wrong": [
+    "what we do not know"
+   ],
+   "rule": "so much 뒤에 목적격 관계대명사 없이 바로 절이 이어진 꼴이다. 선행사가 있으므로 what 은 쓸 수 없다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 5,
+   "pos": 6,
+   "text": "have eaten",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "have eaten",
+   "wrong": [
+    "have ate",
+    "had eat"
+   ],
+   "rule": "수천 년 전부터 지금까지 이어진 일이라 현재완료이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 5,
+   "pos": 88,
+   "text": "is proven",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is proven",
+   "wrong": [
+    "proves"
+   ],
+   "rule": "it(그 판단)이 증명되는 쪽이라 수동태이다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g14",
+   "sent": 5,
+   "pos": 108,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "assume 의 목적어로 주어와 동사를 다 갖춘 완전한 절이 오므로 명사절 접속사 that 이다. what 은 뒤 절에 빠진 성분이 있을 때 쓴다.",
+   "imp": 3,
+   "deck": false
+  },
+  {
+   "id": "g15",
+   "sent": 6,
+   "pos": 18,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 Traditional foods 를 받는 주격 관계대명사이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g16",
+   "sent": 6,
+   "pos": 23,
+   "text": "don’t",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "don’t",
+   "wrong": [
+    "doesn’t"
+   ],
+   "rule": "주격 관계대명사 that 의 선행사 Traditional foods 가 복수라 관계절 동사도 don’t 이다.",
+   "imp": 2,
+   "deck": true
+  },
+  {
+   "id": "g17",
+   "sent": 6,
+   "pos": 96,
+   "text": "be chosen",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "be chosen",
+   "wrong": [
+    "choose",
+    "be choosing"
+   ],
+   "rule": "전통 음식이 선택되는 쪽이라 조동사 뒤 be + 과거분사이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g19",
+   "sent": 6,
+   "pos": 138,
+   "text": "do",
+   "cat": "대동사·생략",
+   "chip": "대동사·생략",
+   "right": "do",
+   "wrong": [
+    "does"
+   ],
+   "rule": "do 는 앞의 fit neatly 를 대신하고, 선행사 ones(복수)에 맞춰 do 이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g20",
+   "sent": 7,
+   "pos": 36,
+   "text": "made",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "made",
+   "wrong": [
+    "making"
+   ],
+   "rule": "소시지가 만들어지는 쪽이라 과거분사이다(부사 traditionally 가 꾸밈).",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g21",
+   "sent": 7,
+   "pos": 66,
+   "text": "preferable to",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "preferable to",
+   "wrong": [
+    "preferable than"
+   ],
+   "rule": "preferable 은 견주는 대상 앞에 than 이 아니라 to 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g22",
+   "sent": 7,
+   "pos": 136,
+   "text": "superior to",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "superior to",
+   "wrong": [
+    "superior than"
+   ],
+   "rule": "superior 도 견주는 대상 앞에 to 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g23",
+   "sent": 8,
+   "pos": 0,
+   "text": "Witnessing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Witnessing",
+   "wrong": [
+    "Witness",
+    "Witnessed"
+   ],
+   "rule": "문장의 주어로 쓰인 동명사이다. 동사원형은 주어가 될 수 없다.",
+   "imp": 2,
+   "deck": false
+  },
+  {
+   "id": "g25",
+   "sent": 8,
+   "pos": 112,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 those(사람들)를 받는 주격 관계대명사이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g26",
+   "sent": 8,
+   "pos": 142,
+   "text": "question",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "question",
+   "wrong": [
+    "to question",
+    "questioning"
+   ],
+   "rule": "사역동사 make + 목적어(those) 뒤에는 동사원형이 온다.",
+   "imp": 2,
+   "deck": false
+  },
+  {
+   "id": "g27",
+   "sent": 8,
+   "pos": 151,
+   "text": "whether",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "whether",
+   "wrong": [
+    "what"
+   ],
+   "rule": "question 의 목적어로 '~인지 아닌지'를 나타내는 명사절 접속사이다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "evolved",
+   "sent": 1,
+   "ko": "진화하다, 서서히 발달하다",
+   "gloss": "진화하다",
+   "syn": [
+    "develop"
+   ],
+   "ant": [
+    "degenerate"
+   ]
+  },
+  {
+   "text": "available",
+   "sent": 1,
+   "ko": "이용할 수 있는",
+   "gloss": "이용할 수 있는",
+   "syn": [
+    "accessible"
+   ],
+   "ant": [
+    "unavailable"
+   ]
+  },
+  {
+   "text": "subtle",
+   "sent": 1,
+   "ko": "미묘한",
+   "gloss": "미묘한",
+   "syn": [
+    "delicate"
+   ],
+   "ant": [
+    "obvious"
+   ]
+  },
+  {
+   "text": "complicated",
+   "sent": 1,
+   "ko": "복잡한",
+   "gloss": "복잡한",
+   "syn": [
+    "complex"
+   ],
+   "ant": [
+    "simple"
+   ]
+  },
+  {
+   "text": "effectively",
+   "sent": 2,
+   "ko": "사실상, 실질적으로",
+   "gloss": "사실상",
+   "syn": [
+    "practically"
+   ],
+   "ant": []
+  },
+  {
+   "text": "conducting",
+   "sent": 2,
+   "ko": "(실험 등을) 하다, 수행하다",
+   "gloss": "(실험 등을) 하다",
+   "syn": [
+    "carry out"
+   ],
+   "ant": []
+  },
+  {
+   "text": "humility",
+   "sent": 3,
+   "ko": "겸손",
+   "gloss": "겸손",
+   "syn": [
+    "modesty"
+   ],
+   "ant": [
+    "arrogance"
+   ]
+  },
+  {
+   "text": "assume",
+   "sent": 5,
+   "ko": "(사실이라고) 여기다, 가정하다",
+   "gloss": "(사실이라고) 여기다",
+   "syn": [
+    "suppose"
+   ],
+   "ant": [
+    "doubt"
+   ]
+  },
+  {
+   "text": "Traditional",
+   "sent": 6,
+   "ko": "전통적인",
+   "gloss": "전통적인",
+   "syn": [
+    "customary"
+   ],
+   "ant": [
+    "modern"
+   ]
+  },
+  {
+   "text": "processed",
+   "sent": 6,
+   "ko": "가공된",
+   "gloss": "가공된",
+   "syn": [
+    "manufactured"
+   ],
+   "ant": [
+    "raw"
+   ]
+  },
+  {
+   "text": "preferable",
+   "sent": 7,
+   "ko": "더 나은, 더 바람직한",
+   "gloss": "더 나은",
+   "syn": [
+    "more desirable"
+   ],
+   "ant": [
+    "inferior"
+   ]
+  },
+  {
+   "text": "transition",
+   "sent": 8,
+   "ko": "전환, 이행",
+   "gloss": "전환",
+   "syn": [
+    "shift"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Human beings "
+   },
+   {
+    "t": "have evolved",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "have "
+     },
+     {
+      "t": "evolved",
+      "c": "v",
+      "id": "v0"
+     }
+    ]
+   },
+   {
+    "t": " to make the most of the resources "
+   },
+   {
+    "t": "available",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "available",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " to them in ways "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " are "
+   },
+   {
+    "t": "subtle",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "complicated",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "When we change our diets, especially when we "
+   },
+   {
+    "t": "do so",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " quickly, we are "
+   },
+   {
+    "t": "effectively",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "effectively",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "conducting",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "conducting",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " huge experiments in nutrition."
+   }
+  ],
+  [
+   {
+    "t": "We "
+   },
+   {
+    "t": "ought to have",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " more "
+   },
+   {
+    "t": "humility",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Nutritional science is still young and there is so "
+   },
+   {
+    "t": "much",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "we do not know",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "If we "
+   },
+   {
+    "t": "have eaten",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " certain foods in certain ways for millennia, we should "
+   },
+   {
+    "t": "assume",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " until it "
+   },
+   {
+    "t": "is proven",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " otherwise "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " there is probably a good reason why."
+   }
+  ],
+  [
+   {
+    "t": "Traditional",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " foods "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g15"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "don’t",
+    "c": "g",
+    "id": "g16"
+   },
+   {
+    "t": " fit neatly on the contemporary dietary food plate should generally "
+   },
+   {
+    "t": "be chosen",
+    "c": "g",
+    "id": "g17"
+   },
+   {
+    "t": " over highly "
+   },
+   {
+    "t": "processed",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " ones that "
+   },
+   {
+    "t": "do",
+    "c": "g",
+    "id": "g19"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "We should assume that traditionally "
+   },
+   {
+    "t": "made",
+    "c": "g",
+    "id": "g20"
+   },
+   {
+    "t": " fatty blood sausages are "
+   },
+   {
+    "t": "preferable to",
+    "c": "g",
+    "id": "g21",
+    "kids": [
+     {
+      "t": "preferable",
+      "c": "v",
+      "id": "v10"
+     },
+     {
+      "t": " to"
+     }
+    ]
+   },
+   {
+    "t": " lean, factory-made salamis; that spoonfuls of honey are "
+   },
+   {
+    "t": "superior to",
+    "c": "g",
+    "id": "g22"
+   },
+   {
+    "t": " sprinkles of sweeteners."
+   }
+  ],
+  [
+   {
+    "t": "Witnessing",
+    "c": "g",
+    "id": "g23"
+   },
+   {
+    "t": " how poorly traditional societies are faring as they undergo a nutrition "
+   },
+   {
+    "t": "transition",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " should make those "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g25"
+   },
+   {
+    "t": " have already completed it "
+   },
+   {
+    "t": "question",
+    "c": "g",
+    "id": "g26"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "whether",
+    "c": "g",
+    "id": "g27"
+   },
+   {
+    "t": " their diets have moved too far."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "식단을 빨리 바꾸는 것은 거대한 영양 실험이다",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "영양학은 모르는 것이 많으니 겸손해야 한다",
+    "star": false
+   },
+   {
+    "label": "제안",
+    "sents": [
+     5,
+     7
+    ],
+    "text": "오래 먹어 온 전통 음식을 가공식품보다 먼저 고른다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     8,
+     8
+    ],
+    "text": "전환을 마친 사회도 식단을 되돌아봐야 한다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "humility",
+   "for millennia",
+   "Witnessing"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "824e94927f511c59",
+  "original_marks.json": "c6fe83935659e7cc",
+  "passage_src.json": "ddf9e19646c273d7",
+  "study_x.json": "0ff2fc82fd835f7f",
+  "topic_items.json": "f0293fd8b2d796bb",
+  "workbook_src.json": "b906d49215ca22b7"
+ }
+}
