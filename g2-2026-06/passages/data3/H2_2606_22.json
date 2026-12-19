@@ -1,0 +1,745 @@
+{
+ "meta": {
+  "id": "H2_2606_22",
+  "grade": "고2",
+  "year": 2026,
+  "month": 6,
+  "item_no": 22,
+  "orig_type": "요지",
+  "words": 142,
+  "exam": "2026학년도 6월 전국연합학력평가 고2 영어",
+  "topic_ko": "확률이 낮은 일을 실제보다 크게 여기는 경향",
+  "title_ko": "작은 확률을 크게 느끼는 마음",
+  "title_en": "Why We Overrate Rare Possibilities",
+  "gist_ko": "사람들은 확률이 낮은 일이 일어날 가능성을 실제보다 크게 여기며, 확률이 작을수록 그 경향이 더 강하다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "For each objective probability — from one percent to 100 percent — we want to know the subjective probability weight.",
+   "ko": "1퍼센트부터 100퍼센트까지 각각의 객관적 확률에 대해, 우리는 주관적인 확률 가중치가 얼마인지 알고 싶다."
+  },
+  {
+   "n": 2,
+   "en": "When we make decisions, do we treat a one-percent chance just like one percent, or like something else?",
+   "ko": "결정을 내릴 때 우리는 1퍼센트의 가능성을 정말 1퍼센트로 다루는가, 아니면 다른 무언가로 다루는가?"
+  },
+  {
+   "n": 3,
+   "en": "Events that could happen but aren’t likely — low-probability events — can be defined as probabilities up to about 25 percent.",
+   "ko": "일어날 수는 있지만 일어날 것 같지 않은 사건, 곧 확률이 낮은 사건은 약 25퍼센트까지의 확률로 정의할 수 있다."
+  },
+  {
+   "n": 4,
+   "en": "Low-probability events tend to factor more into decisions than they should.",
+   "ko": "확률이 낮은 사건은 마땅한 정도보다 결정에 더 크게 반영되는 경향이 있다."
+  },
+  {
+   "n": 5,
+   "en": "That is, an event that has an objective one-percent chance of occurring could subjectively seem like it has a five-percent chance of occurring.",
+   "ko": "즉, 일어날 객관적 가능성이 1퍼센트인 사건이 주관적으로는 5퍼센트의 가능성이 있는 것처럼 보일 수 있다."
+  },
+  {
+   "n": 6,
+   "en": "We overestimate the likelihood of these low-probability events.",
+   "ko": "우리는 이런 확률이 낮은 사건이 일어날 가능성을 과대평가한다."
+  },
+  {
+   "n": 7,
+   "en": "In general, the smaller the probability, the more we overestimate its likelihood.",
+   "ko": "일반적으로 확률이 작을수록 우리는 그 가능성을 더 많이 과대평가한다."
+  },
+  {
+   "n": 8,
+   "en": "For example, people who play the lottery are often optimistic about winning.",
+   "ko": "가령 복권을 구입하는 사람들은 흔히 당첨을 낙관한다."
+  },
+  {
+   "n": 9,
+   "en": "However, the odds of a single ticket winning the largest, most popular U.S. lotteries are on the order of one in 175 million.",
+   "ko": "그러나 미국에서 가장 크고 인기 있는 복권에 복권 한 장이 당첨될 확률은 대략 1억 7,500만분의 1이다."
+  }
+ ],
+ "topic": 4,
+ "gist": 6,
+ "hl": [
+  {
+   "sent": 4,
+   "text": "Low-probability events tend to factor more into decisions than they should."
+  },
+  {
+   "sent": 6,
+   "text": "We overestimate the likelihood of these low-probability events."
+  }
+ ],
+ "con": [
+  {
+   "sent": 5,
+   "text": "That is",
+   "rel": "환언"
+  },
+  {
+   "sent": 7,
+   "text": "In general",
+   "rel": "요약"
+  },
+  {
+   "sent": 8,
+   "text": "For example",
+   "rel": "예시"
+  },
+  {
+   "sent": 9,
+   "text": "However",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "Low-probability events",
+   "ko": "확률이 낮은 사건"
+  },
+  {
+   "sent": 6,
+   "text": "these low-probability events",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "low-probability events",
+   "ko": "약 25퍼센트까지의 확률로 정의한, 확률이 낮은 사건"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 75,
+   "text": "to know",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to know",
+   "wrong": [
+    "knowing"
+   ],
+   "rule": "want 다음에는 하고 싶은 일을 to부정사로 나타내므로 to know 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 3,
+   "pos": 7,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "Events 를 꾸미면서 뒤 절의 주어 구실을 하므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 29,
+   "text": "aren’t",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "aren’t",
+   "wrong": [
+    "isn’t"
+   ],
+   "rule": "관계대명사 that 이 받는 Events 가 복수라 aren’t 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 77,
+   "text": "defined",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "defined",
+   "wrong": [
+    "defining"
+   ],
+   "rule": "사건이 정의되는 쪽이라 can be 뒤에 과거분사 defined 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 23,
+   "text": "tend",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "tend",
+   "wrong": [
+    "tends"
+   ],
+   "rule": "주어 Low-probability events 가 복수라 tend 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 62,
+   "text": "occurring",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "occurring",
+   "wrong": [
+    "occur"
+   ],
+   "rule": "전치사 of 뒤에는 동명사 occurring 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 78,
+   "text": "subjectively",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "subjectively",
+   "wrong": [
+    "subjective"
+   ],
+   "rule": "동사 seem 을 꾸미므로 부사 subjectively 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 12,
+   "text": "the smaller",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "the smaller",
+   "wrong": [
+    "the smallest"
+   ],
+   "rule": "「the + 비교급, the + 비교급」 꼴로 한쪽이 커질수록 다른 쪽도 커짐을 나타내므로 the smaller 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g10",
+   "sent": 8,
+   "pos": 20,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 people 이 사람이라 주격 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 9,
+   "pos": 37,
+   "text": "winning",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "winning",
+   "wrong": [
+    "win"
+   ],
+   "rule": "전치사 of 의 목적어이고 a single ticket 이 그 뜻의 주어인 동명사 winning 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 9,
+   "pos": 86,
+   "text": "are",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are",
+   "wrong": [
+    "is"
+   ],
+   "rule": "주어 the odds 가 복수라 are 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "objective",
+   "sent": 1,
+   "ko": "객관적인",
+   "gloss": "객관적인",
+   "syn": [
+    "factual"
+   ],
+   "ant": [
+    "subjective"
+   ]
+  },
+  {
+   "text": "probability",
+   "sent": 1,
+   "ko": "확률",
+   "gloss": "확률",
+   "syn": [
+    "chance"
+   ],
+   "ant": []
+  },
+  {
+   "text": "subjective",
+   "sent": 1,
+   "ko": "주관적인",
+   "gloss": "주관적인",
+   "syn": [
+    "personal"
+   ],
+   "ant": [
+    "objective"
+   ]
+  },
+  {
+   "text": "weight",
+   "sent": 1,
+   "ko": "가중치, 무게",
+   "gloss": "가중치",
+   "syn": [
+    "importance"
+   ],
+   "ant": []
+  },
+  {
+   "text": "treat",
+   "sent": 2,
+   "ko": "다루다, 여기다",
+   "gloss": "다루다",
+   "syn": [
+    "regard"
+   ],
+   "ant": []
+  },
+  {
+   "text": "defined",
+   "sent": 3,
+   "ko": "정의하다",
+   "gloss": "정의하다",
+   "syn": [
+    "describe"
+   ],
+   "ant": []
+  },
+  {
+   "text": "subjectively",
+   "sent": 5,
+   "ko": "주관적으로",
+   "gloss": "주관적으로",
+   "syn": [
+    "personally"
+   ],
+   "ant": [
+    "objectively"
+   ]
+  },
+  {
+   "text": "overestimate",
+   "sent": 6,
+   "ko": "과대평가하다",
+   "gloss": "과대평가하다",
+   "syn": [
+    "overrate"
+   ],
+   "ant": [
+    "underestimate"
+   ]
+  },
+  {
+   "text": "likelihood",
+   "sent": 6,
+   "ko": "가능성",
+   "gloss": "가능성",
+   "syn": [
+    "probability"
+   ],
+   "ant": [
+    "improbability"
+   ]
+  },
+  {
+   "text": "lottery",
+   "sent": 8,
+   "ko": "복권",
+   "gloss": "복권",
+   "syn": [
+    "draw"
+   ],
+   "ant": []
+  },
+  {
+   "text": "optimistic",
+   "sent": 8,
+   "ko": "낙관적인",
+   "gloss": "낙관적인",
+   "syn": [
+    "hopeful"
+   ],
+   "ant": [
+    "pessimistic"
+   ]
+  },
+  {
+   "text": "odds",
+   "sent": 9,
+   "ko": "확률, 가능성",
+   "gloss": "확률",
+   "syn": [
+    "chances"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "For each "
+   },
+   {
+    "t": "objective",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "probability",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " — from one percent to 100 percent — we want "
+   },
+   {
+    "t": "to know",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "subjective",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " probability "
+   },
+   {
+    "t": "weight",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "When we make decisions, do we "
+   },
+   {
+    "t": "treat",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " a one-percent chance just like one percent, or like something else?"
+   }
+  ],
+  [
+   {
+    "t": "Events "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " could happen but "
+   },
+   {
+    "t": "aren’t",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " likely — low-probability events — can be "
+   },
+   {
+    "t": "defined",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "defined",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " as probabilities up to about 25 percent."
+   }
+  ],
+  [
+   {
+    "t": "Low-probability events "
+   },
+   {
+    "t": "tend",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " to factor more into decisions than they should."
+   }
+  ],
+  [
+   {
+    "t": "That is",
+    "c": "c",
+    "id": "c0",
+    "lab": "환언"
+   },
+   {
+    "t": ", an event that has an objective one-percent chance of "
+   },
+   {
+    "t": "occurring",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " could "
+   },
+   {
+    "t": "subjectively",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "subjectively",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " seem like it has a five-percent chance of occurring."
+   }
+  ],
+  [
+   {
+    "t": "We "
+   },
+   {
+    "t": "overestimate",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "likelihood",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " of these low-probability events."
+   }
+  ],
+  [
+   {
+    "t": "In general",
+    "c": "c",
+    "id": "c1",
+    "lab": "요약"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "the smaller",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " the probability, the more we overestimate its likelihood."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c2",
+    "lab": "예시"
+   },
+   {
+    "t": ", people "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " play the "
+   },
+   {
+    "t": "lottery",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " are often "
+   },
+   {
+    "t": "optimistic",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " about winning."
+   }
+  ],
+  [
+   {
+    "t": "However",
+    "c": "c",
+    "id": "c3",
+    "lab": "역접"
+   },
+   {
+    "t": ", the "
+   },
+   {
+    "t": "odds",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " of a single ticket "
+   },
+   {
+    "t": "winning",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " the largest, most popular U.S. lotteries "
+   },
+   {
+    "t": "are",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " on the order of one in 175 million."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "문제 제기",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "결정할 때 객관적 확률을 그대로 받아들이는지 묻는다",
+    "star": false
+   },
+   {
+    "label": "정의",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "확률이 낮은 사건은 약 25퍼센트까지의 확률이다",
+    "star": false
+   },
+   {
+    "label": "원리",
+    "sents": [
+     4,
+     7
+    ],
+    "text": "확률이 낮을수록 그 가능성을 더 크게 여긴다",
+    "star": true
+   },
+   {
+    "label": "예시",
+    "sents": [
+     8,
+     9
+    ],
+    "text": "당첨 확률이 아주 낮은 복권을 사람들은 낙관한다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Events that could happen",
+   "Low-probability events",
+   "For example"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "1e08884b81edd8f6",
+  "original_marks.json": "12bc7e05cf5a7a6a",
+  "passage_src.json": "2192e49da0159f29",
+  "study_portrait.json": "9927bbf461a0bc8b",
+  "study_x.json": "574918df8e51a050",
+  "topic_items.json": "f963883c5f21bb87",
+  "workbook_src.json": "d4af2f5e41ba0369"
+ }
+}

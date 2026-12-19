@@ -1,0 +1,762 @@
+{
+ "meta": {
+  "id": "H2_2609_37",
+  "grade": "고2",
+  "year": 2026,
+  "month": 9,
+  "item_no": 37,
+  "exam": "2026학년도 9월 전국연합학력평가 고2 영어",
+  "topic_ko": "의사소통 방식과 낱말에 드러나는 문화의 영향",
+  "title_ko": "말에 담긴 문화",
+  "title_en": "How Culture Shapes the Way We Speak",
+  "gist_ko": "언어에는 문화가 드러나서, 아이들은 문화에 따라 직접적이거나 간접적인 말하기 방식을 익힌다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Language is a manifestation of culture.",
+   "ko": "언어는 문화를 드러내는 표현이다."
+  },
+  {
+   "n": 2,
+   "en": "At different language acquisition stages, children do not learn language per se; rather they learn the various patterns and styles of language interaction that enable them to function as competent communicators in different situational contexts.",
+   "ko": "아이들은 언어를 습득해 가는 각 단계에서 언어만 따로 익히지 않고, 상황 맥락이 달라도 유능하게 의사소통할 수 있게 해 주는 갖가지 언어 상호작용의 틀과 방식을 익힌다."
+  },
+  {
+   "n": 3,
+   "en": "They develop a culture-specific communication style that is, for example, direct and explicit in individualistic cultures or indirect and implicit in collectivistic cultures.",
+   "ko": "아이들은 문화에 따라 고유한 의사소통 방식을 발달시키는데, 이를테면 개인주의 문화의 방식은 직접적이고 분명한 반면 집단주의 문화의 방식은 돌려 말하며 함축적이다."
+  },
+  {
+   "n": 4,
+   "en": "Examples of words linked with the direct style are categorical words like absolutely, certainly, or positively.",
+   "ko": "직접적인 방식과 연결된 낱말로는 absolutely, certainly, positively 같은 단정적인 말을 들 수 있다."
+  },
+  {
+   "n": 5,
+   "en": "By contrast, the cultural assumptions of interdependence and harmony require that collectivists limit themselves to implicit and even ambiguous use of words, using terms like maybe, perhaps, or probably.",
+   "ko": "이와 달리, 상호 의존과 조화를 중시하는 문화적 전제 아래에서 집단주의자들은 maybe, perhaps, probably 같은 말을 쓰며 함축적이고 때로는 모호하게 말하는 데 머물러야 한다."
+  },
+  {
+   "n": 6,
+   "en": "The English language is the only language in the world that spells I with a capital letter.",
+   "ko": "영어는 세계에서 유일하게 I를 대문자로 쓰는 언어이다."
+  },
+  {
+   "n": 7,
+   "en": "This phenomenon may reflect the fact that the roots of individualism are in England.",
+   "ko": "이런 현상은 개인주의가 영국에서 비롯되었음을 보여 주는 것일 수도 있다."
+  },
+  {
+   "n": 8,
+   "en": "There is no Japanese equivalent for the English I.",
+   "ko": "일본어에는 영어의 I에 해당하는 말이 없다."
+  },
+  {
+   "n": 9,
+   "en": "Different words are used to refer to the self, depending on the social situation, the speaker’s gender, age, and the other social attributes relative to the listener.",
+   "ko": "일본어에서는 사회적 상황, 말하는 사람의 성별과 나이, 듣는 사람과 견준 그 밖의 사회적 특성에 따라 자기 자신을 가리킬 때 서로 다른 낱말을 쓴다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "Language is a manifestation of culture."
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "rather",
+   "rel": "대안"
+  },
+  {
+   "sent": 3,
+   "text": "for example",
+   "rel": "예시"
+  },
+  {
+   "sent": 5,
+   "text": "By contrast",
+   "rel": "대조"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "They",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "children",
+   "ko": "아이들"
+  },
+  {
+   "sent": 7,
+   "text": "This phenomenon",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "that spells I with a capital letter",
+   "ko": "영어만 I를 대문자로 쓰는 일"
+  },
+  {
+   "sent": 2,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "children",
+   "ko": "아이들"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 9,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어 Language 가 단수이므로 is 를 씁니다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 155,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 명사구 patterns and styles 를 꾸미면서 뒤 절의 주어가 되어야 하므로 that 을 씁니다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 172,
+   "text": "to function",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to function",
+   "wrong": [
+    "function"
+   ],
+   "rule": "enable + 목적어 뒤에는 to부정사가 오므로 to function 을 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 52,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 명사 style 을 꾸미면서 뒤 절의 주어가 되어야 하므로 that 을 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 18,
+   "text": "linked",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "linked",
+   "wrong": [
+    "linking"
+   ],
+   "rule": "낱말이 직접적인 방식과 '연결된' 것이므로 과거분사 linked 를 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 47,
+   "text": "are",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are",
+   "wrong": [
+    "is"
+   ],
+   "rule": "주어의 중심 명사가 복수 Examples 이므로 are 를 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 96,
+   "text": "limit",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "limit",
+   "wrong": [
+    "limits"
+   ],
+   "rule": "require 처럼 요구를 나타내는 동사 뒤 that 절에는 should 가 빠진 동사원형이 오므로 limit 을 씁니다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 102,
+   "text": "themselves",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "themselves",
+   "wrong": [
+    "them"
+   ],
+   "rule": "목적어가 주어 collectivists 와 같은 사람들이므로 재귀대명사 themselves 를 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 158,
+   "text": "using",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "using",
+   "wrong": [
+    "used"
+   ],
+   "rule": "집단주의자들이 말을 '쓰는' 능동의 뜻이므로 현재분사 using 을 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 60,
+   "text": "spells",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "spells",
+   "wrong": [
+    "spell"
+   ],
+   "rule": "관계대명사 that 이 받는 말이 단수 the only language 이므로 spells 를 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 37,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤에 빠진 것 없는 절이 와서 the fact 의 내용을 밝히므로 동격의 that 을 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 9,
+   "pos": 16,
+   "text": "are used",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "are used",
+   "wrong": [
+    "use"
+   ],
+   "rule": "낱말이 '쓰이는' 것이므로 be + 과거분사 are used 를 씁니다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g13",
+   "sent": 9,
+   "pos": 47,
+   "text": "depending",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "depending",
+   "wrong": [
+    "depended"
+   ],
+   "rule": "'~에 따라'라는 뜻은 depending on 으로 나타내므로 depending 을 씁니다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "manifestation",
+   "sent": 1,
+   "ko": "표현, 드러남",
+   "gloss": "표현",
+   "syn": [
+    "expression"
+   ],
+   "ant": [
+    "concealment"
+   ]
+  },
+  {
+   "text": "acquisition",
+   "sent": 2,
+   "ko": "습득, 획득",
+   "gloss": "습득",
+   "syn": [
+    "attainment"
+   ],
+   "ant": [
+    "loss"
+   ]
+  },
+  {
+   "text": "competent",
+   "sent": 2,
+   "ko": "유능한, 능숙한",
+   "gloss": "유능한",
+   "syn": [
+    "capable"
+   ],
+   "ant": [
+    "unskilled"
+   ]
+  },
+  {
+   "text": "explicit",
+   "sent": 3,
+   "ko": "분명한, 명시적인",
+   "gloss": "분명한",
+   "syn": [
+    "clear"
+   ],
+   "ant": [
+    "implicit"
+   ]
+  },
+  {
+   "text": "implicit",
+   "sent": 3,
+   "ko": "함축적인, 암시된",
+   "gloss": "함축적인",
+   "syn": [
+    "unspoken"
+   ],
+   "ant": [
+    "explicit"
+   ]
+  },
+  {
+   "text": "categorical",
+   "sent": 4,
+   "ko": "단정적인, 무조건적인",
+   "gloss": "단정적인",
+   "syn": [
+    "absolute"
+   ],
+   "ant": [
+    "tentative"
+   ]
+  },
+  {
+   "text": "assumptions",
+   "sent": 5,
+   "ko": "전제, 가정",
+   "gloss": "전제",
+   "syn": [
+    "premise"
+   ],
+   "ant": []
+  },
+  {
+   "text": "interdependence",
+   "sent": 5,
+   "ko": "상호 의존",
+   "gloss": "상호 의존",
+   "syn": [
+    "interconnection"
+   ],
+   "ant": [
+    "independence"
+   ]
+  },
+  {
+   "text": "ambiguous",
+   "sent": 5,
+   "ko": "모호한, 애매한",
+   "gloss": "모호한",
+   "syn": [
+    "vague"
+   ],
+   "ant": [
+    "definite"
+   ]
+  },
+  {
+   "text": "reflect",
+   "sent": 7,
+   "ko": "반영하다, 나타내다",
+   "gloss": "반영하다",
+   "syn": [
+    "mirror"
+   ],
+   "ant": [
+    "distort"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Language "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "manifestation",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " of culture."
+   }
+  ],
+  [
+   {
+    "t": "At different language "
+   },
+   {
+    "t": "acquisition",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " stages, children do not learn language per se; "
+   },
+   {
+    "t": "rather",
+    "c": "c",
+    "id": "c0",
+    "lab": "대안"
+   },
+   {
+    "t": " they learn the various patterns and styles of language interaction "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " enable them "
+   },
+   {
+    "t": "to function",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " as "
+   },
+   {
+    "t": "competent",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " communicators in different situational contexts."
+   }
+  ],
+  [
+   {
+    "t": "They develop a culture-specific communication style "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " is, "
+   },
+   {
+    "t": "for example",
+    "c": "c",
+    "id": "c1",
+    "lab": "예시"
+   },
+   {
+    "t": ", direct and "
+   },
+   {
+    "t": "explicit",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " in individualistic cultures or indirect and "
+   },
+   {
+    "t": "implicit",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " in collectivistic cultures."
+   }
+  ],
+  [
+   {
+    "t": "Examples of words "
+   },
+   {
+    "t": "linked",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " with the direct style "
+   },
+   {
+    "t": "are",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "categorical",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " words like absolutely, certainly, or positively."
+   }
+  ],
+  [
+   {
+    "t": "By contrast",
+    "c": "c",
+    "id": "c2",
+    "lab": "대조"
+   },
+   {
+    "t": ", the cultural "
+   },
+   {
+    "t": "assumptions",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " of "
+   },
+   {
+    "t": "interdependence",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " and harmony require that collectivists "
+   },
+   {
+    "t": "limit",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "themselves",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " to implicit and even "
+   },
+   {
+    "t": "ambiguous",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " use of words, "
+   },
+   {
+    "t": "using",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " terms like maybe, perhaps, or probably."
+   }
+  ],
+  [
+   {
+    "t": "The English language is the only language in the world that "
+   },
+   {
+    "t": "spells",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " I with a capital letter."
+   }
+  ],
+  [
+   {
+    "t": "This phenomenon may "
+   },
+   {
+    "t": "reflect",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " the fact "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " the roots of individualism are in England."
+   }
+  ],
+  [
+   {
+    "t": "There is no Japanese equivalent for the English I."
+   }
+  ],
+  [
+   {
+    "t": "Different words "
+   },
+   {
+    "t": "are used",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " to refer to the self, "
+   },
+   {
+    "t": "depending",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " on the social situation, the speaker’s gender, age, and the other social attributes relative to the listener."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "언어는 문화를 드러낸다",
+    "star": true
+   },
+   {
+    "label": "부연",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "아이들은 문화마다 다른 의사소통 방식을 익힌다",
+    "star": false
+   },
+   {
+    "label": "예시 1",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "직접적인 문화는 단정적인 말을, 집단주의 문화는 모호한 말을 쓴다",
+    "star": false
+   },
+   {
+    "label": "예시 2",
+    "sents": [
+     6,
+     9
+    ],
+    "text": "영어의 대문자 I 는 개인주의를 보여 주고 일본어는 상황에 따라 자신을 다르게 부른다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "They",
+   "By contrast",
+   "This phenomenon"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "51a5a2e94320f212",
+  "check_conf.json": "65d0a7e7a21a6663",
+  "original_marks.json": "374850edcc2119b4",
+  "passage_src.json": "0ad07aee0a50a48a",
+  "source_restored.json": "7cbce58cf29b516f",
+  "study_portrait.json": "7ccfdbf767cb277a",
+  "study_x.json": "e91b9155102169bb",
+  "topic_items.json": "a4acbeadf999f301",
+  "workbook_src.json": "62a31b6373707862"
+ }
+}

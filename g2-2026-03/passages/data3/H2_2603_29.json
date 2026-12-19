@@ -1,0 +1,709 @@
+{
+ "meta": {
+  "id": "H2_2603_29",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 29,
+  "orig_type": "어법",
+  "words": 169,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "산업혁명이 낳은 새 제조 방식인 현대식 공장",
+  "title_ko": "피아노 제작을 바꾼 현대식 공장",
+  "title_en": "How the Factory Changed Piano Making",
+  "gist_ko": "산업혁명은 새 기계를 넘어 현대식 공장이라는 새 제조 방식을 만들었고, 피아노 공장은 효율과 품질을 함께 높였다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The Industrial Revolution did more than just invent new materials or machines.",
+   "ko": "산업혁명은 새로운 재료나 기계를 발명하는 데서 그치지 않았다."
+  },
+  {
+   "n": 2,
+   "en": "It invented a new process for manufacturing: the modern factory.",
+   "ko": "산업혁명은 새로운 제조 방식, 곧 현대식 공장을 만들어 냈다."
+  },
+  {
+   "n": 3,
+   "en": "Prior to around 1850, most piano shops used an apprentice system in which a master builder taught younger workers the skills of the trade, usually over the course of many years.",
+   "ko": "1850년 무렵까지 대부분의 피아노 가게는 장인이 젊은 일꾼들에게 대개 여러 해에 걸쳐 일의 기술을 전수하는 도제 제도를 썼다."
+  },
+  {
+   "n": 4,
+   "en": "The larger piano shops did have specialists — for example, one person who specialized in soundboards, another who made hammers, and so on.",
+   "ko": "규모가 큰 피아노 가게에는 전문가가 실제로 있었는데, 이를테면 공명판만 맡는 사람, 해머를 만드는 사람 등이 따로 있었다."
+  },
+  {
+   "n": 5,
+   "en": "But even the largest piano makers of that time produced no more than 5-10 pianos per year per worker, as pianos were still made essentially one at a time.",
+   "ko": "그러나 피아노가 여전히 사실상 한 대씩 만들어졌기 때문에, 당시 가장 큰 피아노 제작자조차 일꾼 한 명이 1년에 피아노를 5~10대밖에 만들지 못했다."
+  },
+  {
+   "n": 6,
+   "en": "The development of a true piano factory occurred first in the United States, led by Jonas Chickering in Boston and later the Steinway family in New York City.",
+   "ko": "진정한 피아노 공장은 미국에서 처음 생겨났는데, 보스턴의 조너스 치커링이 앞장섰고 뒤이어 뉴욕시의 스타인웨이 가문이 이끌었다."
+  },
+  {
+   "n": 7,
+   "en": "These factories led to improvements in both efficiency and quality.",
+   "ko": "이 공장들 덕분에 효율과 품질이 모두 좋아졌다."
+  },
+  {
+   "n": 8,
+   "en": "For example, one of the factories of the time had its own iron casting facility where it made its metal plates, which were thought to be the best available.",
+   "ko": "예를 들어 당시의 한 공장은 자체 철 주조 시설을 갖추고 그곳에서 금속판을 만들었는데, 그 금속판은 구할 수 있는 것 가운데 최고로 여겨졌다."
+  }
+ ],
+ "topic": 2,
+ "gist": 2,
+ "hl": [
+  {
+   "sent": 2,
+   "text": "a new process for manufacturing: the modern factory"
+  },
+  {
+   "sent": 3,
+   "text": "an apprentice system"
+  },
+  {
+   "sent": 5,
+   "text": "pianos were still made essentially one at a time"
+  },
+  {
+   "sent": 7,
+   "text": "improvements in both efficiency and quality"
+  },
+  {
+   "sent": 8,
+   "text": "the best available"
+  }
+ ],
+ "con": [
+  {
+   "sent": 5,
+   "text": "But",
+   "rel": "역접"
+  },
+  {
+   "sent": 8,
+   "text": "For example",
+   "rel": "예시"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "It",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "The Industrial Revolution",
+   "ko": "산업혁명"
+  },
+  {
+   "sent": 7,
+   "text": "These factories",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "a true piano factory",
+   "ko": "미국에서 생겨난 피아노 공장들"
+  },
+  {
+   "sent": 8,
+   "text": "which",
+   "occ": 0,
+   "to_sent": 8,
+   "to": "its metal plates",
+   "ko": "그 공장이 만든 금속판"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 3,
+   "pos": 65,
+   "text": "in which",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "in which",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤따르는 절이 주어와 목적어를 다 갖춘 꼴이라 전치사를 앞세운 in which 로 잇는다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 4,
+   "pos": 23,
+   "text": "did have",
+   "cat": "도치·강조",
+   "chip": "도치·강조",
+   "right": "did have",
+   "wrong": [
+    "did had"
+   ],
+   "rule": "동사를 힘주어 말하는 강조의 did 뒤에는 동사원형 have 가 온다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 4,
+   "pos": 70,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "one person 을 꾸미면서 절 안에서 주어 노릇을 하니 who 로 잇는다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 5,
+   "pos": 112,
+   "text": "were still made",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "were still made",
+   "wrong": [
+    "were still making"
+   ],
+   "rule": "피아노는 만들어지는 쪽이라 were 뒤에 과거분사 made 가 온다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 6,
+   "pos": 40,
+   "text": "occurred",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "occurred",
+   "wrong": [
+    "occurring"
+   ],
+   "rule": "긴 주어 The development of a true piano factory 뒤에 문장의 동사가 있어야 하므로 과거형 occurred 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 6,
+   "pos": 77,
+   "text": "led",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "led",
+   "wrong": [
+    "leading"
+   ],
+   "rule": "공장의 발달은 사람들이 이끈 일이므로 수동의 뜻을 지닌 과거분사 led 로 분사구문을 만든다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 8,
+   "pos": 50,
+   "text": "its own",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "its own",
+   "wrong": [
+    "their own"
+   ],
+   "rule": "가리키는 말이 공장 하나(one of the factories)라 단수 소유격 its 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 8,
+   "pos": 80,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "꾸미는 말이 장소(facility)이고 뒤의 it made its metal plates 가 빠진 것 없는 절이라 관계부사 where 로 잇는다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 8,
+   "pos": 112,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "that"
+   ],
+   "rule": "쉼표 뒤에서 앞말을 덧붙여 설명할 때는 that 을 쓰지 못하고 which 로 잇는다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 8,
+   "pos": 118,
+   "text": "were thought",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "were thought",
+   "wrong": [
+    "was thought"
+   ],
+   "rule": "which 가 받는 말이 복수 its metal plates 이므로 be동사도 복수 were 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Revolution",
+   "sent": 1,
+   "ko": "혁명, 큰 변화",
+   "gloss": "혁명",
+   "syn": [
+    "transformation"
+   ],
+   "ant": []
+  },
+  {
+   "text": "invent",
+   "sent": 1,
+   "ko": "발명하다",
+   "gloss": "발명하다",
+   "syn": [
+    "create"
+   ],
+   "ant": []
+  },
+  {
+   "text": "process",
+   "sent": 2,
+   "ko": "과정, 방식",
+   "gloss": "과정",
+   "syn": [
+    "method"
+   ],
+   "ant": []
+  },
+  {
+   "text": "manufacturing",
+   "sent": 2,
+   "ko": "제조, 생산",
+   "gloss": "제조",
+   "syn": [
+    "production"
+   ],
+   "ant": []
+  },
+  {
+   "text": "modern",
+   "sent": 2,
+   "ko": "현대의, 현대식의",
+   "gloss": "현대의",
+   "syn": [
+    "contemporary"
+   ],
+   "ant": [
+    "traditional"
+   ]
+  },
+  {
+   "text": "apprentice",
+   "sent": 3,
+   "ko": "도제, 견습생",
+   "gloss": "도제",
+   "syn": [
+    "trainee"
+   ],
+   "ant": [
+    "master"
+   ]
+  },
+  {
+   "text": "trade",
+   "sent": 3,
+   "ko": "(손기술이 드는) 직업, 기술직",
+   "gloss": "(손기술이 드는) 직업",
+   "syn": [
+    "craft"
+   ],
+   "ant": []
+  },
+  {
+   "text": "specialists",
+   "sent": 4,
+   "ko": "전문가",
+   "gloss": "전문가",
+   "syn": [
+    "expert"
+   ],
+   "ant": [
+    "amateur"
+   ]
+  },
+  {
+   "text": "produced",
+   "sent": 5,
+   "ko": "생산하다, 만들어 내다",
+   "gloss": "생산하다",
+   "syn": [
+    "make"
+   ],
+   "ant": [
+    "consume"
+   ]
+  },
+  {
+   "text": "essentially",
+   "sent": 5,
+   "ko": "본질적으로, 사실상",
+   "gloss": "본질적으로",
+   "syn": [
+    "basically"
+   ],
+   "ant": []
+  },
+  {
+   "text": "development",
+   "sent": 6,
+   "ko": "발달, 발전",
+   "gloss": "발달",
+   "syn": [
+    "growth"
+   ],
+   "ant": [
+    "decline"
+   ]
+  },
+  {
+   "text": "occurred",
+   "sent": 6,
+   "ko": "일어나다, 생기다",
+   "gloss": "일어나다",
+   "syn": [
+    "happen"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The Industrial "
+   },
+   {
+    "t": "Revolution",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " did more than just "
+   },
+   {
+    "t": "invent",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " new materials or machines."
+   }
+  ],
+  [
+   {
+    "t": "It invented a new "
+   },
+   {
+    "t": "process",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " for "
+   },
+   {
+    "t": "manufacturing",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": ": the "
+   },
+   {
+    "t": "modern",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " factory."
+   }
+  ],
+  [
+   {
+    "t": "Prior to around 1850, most piano shops used an "
+   },
+   {
+    "t": "apprentice",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " system "
+   },
+   {
+    "t": "in which",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " a master builder taught younger workers the skills of the "
+   },
+   {
+    "t": "trade",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": ", usually over the course of many years."
+   }
+  ],
+  [
+   {
+    "t": "The larger piano shops "
+   },
+   {
+    "t": "did have",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "specialists",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " — for example, one person "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " specialized in soundboards, another who made hammers, and so on."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " even the largest piano makers of that time "
+   },
+   {
+    "t": "produced",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " no more than 5-10 pianos per year per worker, as pianos "
+   },
+   {
+    "t": "were still made",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "essentially",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " one at a time."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "development",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " of a true piano factory "
+   },
+   {
+    "t": "occurred",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "occurred",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " first in the United States, "
+   },
+   {
+    "t": "led",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " by Jonas Chickering in Boston and later the Steinway family in New York City."
+   }
+  ],
+  [
+   {
+    "t": "These factories led to improvements in both efficiency and quality."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c1",
+    "lab": "예시"
+   },
+   {
+    "t": ", one of the factories of the time had "
+   },
+   {
+    "t": "its own",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " iron casting facility "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " it made its metal plates, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "were thought",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " to be the best available."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "산업혁명 → 새 재료 · 기계를 넘어 새 제조 방식 = 현대식 공장",
+    "star": true
+   },
+   {
+    "label": "과거",
+    "sents": [
+     3,
+     5
+    ],
+    "text": "1850년 무렵까지 도제 제도 · 전문가는 있었지만 한 대씩 · 1인당 1년 5~10대",
+    "star": false
+   },
+   {
+    "label": "변화",
+    "sents": [
+     6,
+     7
+    ],
+    "text": "미국에서 진정한 피아노 공장(치커링 · 스타인웨이) → 효율과 품질 모두 향상",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     8,
+     8
+    ],
+    "text": "자체 철 주조 시설 → 최고로 꼽힌 금속판",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Prior to around 1850,",
+   "The development",
+   "For example,"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "09d1d5d9532dcfe0",
+  "original_marks.json": "02bb7122801654e3",
+  "passage_src.json": "64f3c8666eea02ed",
+  "study_portrait.json": "923c24897bef36c7",
+  "study_x.json": "7e3dbc8f3e258747",
+  "topic_items.json": "8f00a807bde5b7e5",
+  "workbook_src.json": "498e7d79634c07b6"
+ }
+}

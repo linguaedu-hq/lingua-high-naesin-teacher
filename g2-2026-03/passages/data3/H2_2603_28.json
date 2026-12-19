@@ -1,0 +1,660 @@
+{
+ "meta": {
+  "id": "H2_2603_28",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 28,
+  "orig_type": "안내문 일치",
+  "words": 98,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "주민 센터 물건 대여 서비스 이용 안내",
+  "title_ko": "필요한 물건은 빌려 쓰기",
+  "title_en": "Share Tools and Gear with Your Neighbors",
+  "gist_ko": "주민 센터가 주민을 위한 물건 대여 서비스를 열며 앱 예약, 최대 7일 대여와 한 번 연장, 무료 이용을 알린다."
+ },
+ "kind": "notice",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Library of Things",
+   "ko": "Library of Things(물건 도서관)"
+  },
+  {
+   "n": 2,
+   "en": "Use the “Library of Things” and borrow what you need from our community center.",
+   "ko": "「Library of Things」를 이용해 우리 주민 센터에서 필요한 것을 빌려 가세요."
+  },
+  {
+   "n": 3,
+   "en": "How It Works",
+   "ko": "이용하는 방법"
+  },
+  {
+   "n": 4,
+   "en": "1. To use this service, download the “Library of Things” app and log in.",
+   "ko": "1. 이 서비스를 쓰려면 「Library of Things」 앱을 받아 로그인해 주세요."
+  },
+  {
+   "n": 5,
+   "en": "2. Check out and reserve what you need in the app. (Online reservation only)",
+   "ko": "2. 필요한 것을 앱에서 살펴보고 예약해 주세요. (온라인으로만 예약할 수 있어요)"
+  },
+  {
+   "n": 6,
+   "en": "3. Pick up your item from Monday to Sunday.",
+   "ko": "3. 월요일부터 일요일 사이에 물건을 찾아가세요."
+  },
+  {
+   "n": 7,
+   "en": "4. Return it in good condition for your neighbors.",
+   "ko": "4. 이웃을 생각해서 물건을 좋은 상태로 돌려주세요."
+  },
+  {
+   "n": 8,
+   "en": "Available Items: Household tools and camping gear",
+   "ko": "빌릴 수 있는 물건: 집에서 쓰는 공구와 캠핑 용품"
+  },
+  {
+   "n": 9,
+   "en": "Borrowing Period: Items can be borrowed for up to 7 days, with one possible extension.",
+   "ko": "빌리는 기간: 물건은 7일까지 빌릴 수 있고, 한 번 더 늘릴 수도 있어요."
+  },
+  {
+   "n": 10,
+   "en": "Fee: It’s free.",
+   "ko": "요금: 무료예요."
+  },
+  {
+   "n": 11,
+   "en": "Only if returned late, a late fee of $2 will be charged daily.",
+   "ko": "늦게 돌려줄 때만 하루마다 2달러의 연체료가 붙어요."
+  }
+ ],
+ "topic": 2,
+ "gist": 2,
+ "hl": [
+  {
+   "sent": 4,
+   "text": "download the “Library of Things” app"
+  },
+  {
+   "sent": 5,
+   "text": "Online reservation only"
+  },
+  {
+   "sent": 6,
+   "text": "from Monday to Sunday"
+  },
+  {
+   "sent": 9,
+   "text": "with one possible extension"
+  },
+  {
+   "sent": 10,
+   "text": "It’s free"
+  },
+  {
+   "sent": 11,
+   "text": "a late fee of $2"
+  }
+ ],
+ "con": [],
+ "ref": [
+  {
+   "sent": 7,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "your item",
+   "ko": "찾아간 물건"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 2,
+   "pos": 0,
+   "text": "Use",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "Use",
+   "wrong": [
+    "Using"
+   ],
+   "rule": "주민에게 서비스를 권하는 명령문이므로 문장 첫머리에 동사원형 Use 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 39,
+   "text": "what you need",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what you need",
+   "wrong": [
+    "that you need"
+   ],
+   "rule": "앞에 꾸밀 명사가 없고 borrow 뒤 목적어 덩어리를 이끌어야 하니 선행사를 품은 what 으로 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 4,
+   "pos": 3,
+   "text": "To use",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "To use",
+   "wrong": [
+    "To using"
+   ],
+   "rule": "「이 서비스를 쓰려면」이라는 목적을 나타내므로 to 뒤에 동사원형 use 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 65,
+   "text": "log in",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "log in",
+   "wrong": [
+    "logging in"
+   ],
+   "rule": "and 앞의 download 와 나란한 명령문이라 동사원형 log 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 7,
+   "pos": 10,
+   "text": "it",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "it",
+   "wrong": [
+    "them"
+   ],
+   "rule": "앞 줄의 your item 하나를 가리키므로 단수 대명사 it 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 9,
+   "pos": 24,
+   "text": "can be borrowed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "can be borrowed",
+   "wrong": [
+    "can borrow"
+   ],
+   "rule": "물건은 빌려지는 쪽이라 can be + 과거분사를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 11,
+   "pos": 5,
+   "text": "if returned",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "if returned",
+   "wrong": [
+    "if returning"
+   ],
+   "rule": "물건은 돌려받는 쪽(수동)이라 접속사 if 뒤에 과거분사 returned 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 11,
+   "pos": 40,
+   "text": "will be charged",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "will be charged",
+   "wrong": [
+    "will charge"
+   ],
+   "rule": "연체료는 물리는 쪽이 아니라 물려지는 쪽이라 will be + 과거분사를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "borrow",
+   "sent": 2,
+   "ko": "빌리다",
+   "gloss": "빌리다",
+   "syn": [
+    "rent"
+   ],
+   "ant": [
+    "lend"
+   ]
+  },
+  {
+   "text": "community",
+   "sent": 2,
+   "ko": "지역 사회, 주민",
+   "gloss": "지역 사회",
+   "syn": [
+    "neighborhood"
+   ],
+   "ant": []
+  },
+  {
+   "text": "reserve",
+   "sent": 5,
+   "ko": "예약하다",
+   "gloss": "예약하다",
+   "syn": [
+    "book"
+   ],
+   "ant": [
+    "cancel"
+   ]
+  },
+  {
+   "text": "reservation",
+   "sent": 5,
+   "ko": "예약",
+   "gloss": "예약",
+   "syn": [
+    "booking"
+   ],
+   "ant": [
+    "cancellation"
+   ]
+  },
+  {
+   "text": "Return",
+   "sent": 7,
+   "ko": "돌려주다, 반납하다",
+   "gloss": "돌려주다",
+   "syn": [
+    "give back"
+   ],
+   "ant": [
+    "keep"
+   ]
+  },
+  {
+   "text": "neighbors",
+   "sent": 7,
+   "ko": "이웃",
+   "gloss": "이웃",
+   "syn": [
+    "resident"
+   ],
+   "ant": [
+    "stranger"
+   ]
+  },
+  {
+   "text": "Available",
+   "sent": 8,
+   "ko": "이용할 수 있는",
+   "gloss": "이용할 수 있는",
+   "syn": [
+    "accessible"
+   ],
+   "ant": [
+    "unavailable"
+   ]
+  },
+  {
+   "text": "Household",
+   "sent": 8,
+   "ko": "가정의, 집안의",
+   "gloss": "가정의",
+   "syn": [
+    "domestic"
+   ],
+   "ant": [
+    "commercial"
+   ]
+  },
+  {
+   "text": "gear",
+   "sent": 8,
+   "ko": "장비, 용품",
+   "gloss": "장비",
+   "syn": [
+    "equipment"
+   ],
+   "ant": []
+  },
+  {
+   "text": "extension",
+   "sent": 9,
+   "ko": "(기간) 연장",
+   "gloss": "(기간) 연장",
+   "syn": [
+    "renewal"
+   ],
+   "ant": []
+  },
+  {
+   "text": "late",
+   "sent": 11,
+   "ko": "늦은, 기한이 지난",
+   "gloss": "늦은",
+   "syn": [
+    "overdue"
+   ],
+   "ant": [
+    "early"
+   ]
+  },
+  {
+   "text": "charged",
+   "sent": 11,
+   "ko": "(요금을) 물리다, 부과하다",
+   "gloss": "(요금을) 물리다",
+   "syn": [
+    "bill"
+   ],
+   "ant": [
+    "refund"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Library of Things"
+   }
+  ],
+  [
+   {
+    "t": "Use",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " the “Library of Things” and "
+   },
+   {
+    "t": "borrow",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "what you need",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " from our "
+   },
+   {
+    "t": "community",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " center."
+   }
+  ],
+  [
+   {
+    "t": "How It Works"
+   }
+  ],
+  [
+   {
+    "t": "1. "
+   },
+   {
+    "t": "To use",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " this service, download the “Library of Things” app and "
+   },
+   {
+    "t": "log in",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "2. Check out and "
+   },
+   {
+    "t": "reserve",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " what you need in the app. (Online "
+   },
+   {
+    "t": "reservation",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " only)"
+   }
+  ],
+  [
+   {
+    "t": "3. Pick up your item from Monday to Sunday."
+   }
+  ],
+  [
+   {
+    "t": "4. "
+   },
+   {
+    "t": "Return",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "it",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " in good condition for your "
+   },
+   {
+    "t": "neighbors",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Available",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " Items: "
+   },
+   {
+    "t": "Household",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " tools and camping "
+   },
+   {
+    "t": "gear",
+    "c": "v",
+    "id": "v8"
+   }
+  ],
+  [
+   {
+    "t": "Borrowing Period: Items "
+   },
+   {
+    "t": "can be borrowed",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " for up to 7 days, with one possible "
+   },
+   {
+    "t": "extension",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Fee: It’s free."
+   }
+  ],
+  [
+   {
+    "t": "Only "
+   },
+   {
+    "t": "if returned",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "late",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": ", a late fee of $2 "
+   },
+   {
+    "t": "will be charged",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "will be "
+     },
+     {
+      "t": "charged",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " daily."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "시설 소개",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "주민 센터의 물건 대여 서비스 · 필요한 것을 빌려 가기",
+    "star": true
+   },
+   {
+    "label": "참가 방법",
+    "sents": [
+     3,
+     7
+    ],
+    "text": "앱 받아 로그인 → 앱에서 예약(온라인만) → 월~일 찾아가기 → 좋은 상태로 반납",
+    "star": false
+   },
+   {
+    "label": "세부 사항",
+    "sents": [
+     8,
+     9
+    ],
+    "text": "집에서 쓰는 공구 · 캠핑 용품 · 7일까지 · 한 번 연장",
+    "star": false
+   },
+   {
+    "label": "참가비",
+    "sents": [
+     10,
+     11
+    ],
+    "text": "무료 · 늦으면 하루 2달러 연체료",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "How It Works",
+   "Available Items:",
+   "Fee:"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "2cb392a268e4e4b5",
+  "original_marks.json": "d905d8a63c544e50",
+  "passage_src.json": "ae056cd67ecc0527",
+  "study_portrait.json": "e89eb3b24252fe2e",
+  "study_x.json": "40e9daa34e2490a0",
+  "topic_items.json": "f2ed599945183df5",
+  "workbook_src.json": "bb5291c16f624d49"
+ }
+}

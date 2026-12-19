@@ -1,0 +1,748 @@
+{
+ "meta": {
+  "id": "H2_2603_26",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 26,
+  "orig_type": "내용 불일치",
+  "words": 151,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "물리학자 데니스 시아마의 삶과 업적",
+  "title_ko": "생각을 바꿀 줄 안 물리학자 시아마",
+  "title_en": "Dennis Sciama: A Physicist Open to Change",
+  "gist_ko": "데니스 시아마는 학자의 길을 택해 우주 연구로 이름을 알렸고, 새 증거 앞에서 생각을 바꿨으며, 스승으로서도 널리 알려졌다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Dennis William Sciama was born in Manchester, England, in 1926.",
+   "ko": "데니스 윌리엄 시아마는 1926년 잉글랜드 맨체스터에서 태어났다."
+  },
+  {
+   "n": 2,
+   "en": "He received an education in mathematics and physics at Malvern College.",
+   "ko": "그는 맬번 칼리지에서 수학과 물리학을 배웠다."
+  },
+  {
+   "n": 3,
+   "en": "Despite his father’s wish for him to take over the family business, Sciama chose to continue pursuing his academic career.",
+   "ko": "아버지는 그가 가업을 이어받기를 바랐지만, 시아마는 학자의 길을 계속 걷기로 했다."
+  },
+  {
+   "n": 4,
+   "en": "After earning a doctoral degree in physics from the University of Cambridge in 1953, he became famous for his research on the universe.",
+   "ko": "1953년 케임브리지 대학교에서 물리학 박사 학위를 받은 뒤, 그는 우주 연구로 이름을 알렸다."
+  },
+  {
+   "n": 5,
+   "en": "Early in his career, Sciama supported the steady-state theory, which argued that the universe had no beginning.",
+   "ko": "경력 초기에 시아마는 우주에 시작이 없었다고 주장하는 정상 우주론을 지지했다."
+  },
+  {
+   "n": 6,
+   "en": "However, when new evidence against the theory appeared in the 1960s, he changed his view and accepted the Big Bang model.",
+   "ko": "그러나 1960년대에 이 이론과 맞지 않는 새 증거가 나오자, 그는 생각을 바꿔 빅뱅 모형을 받아들였다."
+  },
+  {
+   "n": 7,
+   "en": "In 1991, he was awarded the Guthrie Medal for outstanding contributions to experimental physics by the British Institute of Physics.",
+   "ko": "1991년에 그는 실험 물리학에 크게 공헌한 공로로 영국 물리학회로부터 거스리 메달을 받았다."
+  },
+  {
+   "n": 8,
+   "en": "Sciama’s role as a mentor became known even outside academic circles.",
+   "ko": "스승으로서 시아마가 한 역할은 학계 밖에도 알려졌다."
+  },
+  {
+   "n": 9,
+   "en": "Later, he was introduced in films about his most famous student, Stephen Hawking, which made Sciama known to a wider audience.",
+   "ko": "뒤에 그는 가장 유명한 제자인 스티븐 호킹을 다룬 영화들에 소개되었고, 이 일로 시아마는 더 많은 사람에게 알려졌다."
+  }
+ ],
+ "topic": 1,
+ "gist": 4,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "Sciama chose to continue pursuing his academic career"
+  },
+  {
+   "sent": 6,
+   "text": "he changed his view and accepted the Big Bang model"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "Despite",
+   "rel": "양보"
+  },
+  {
+   "sent": 6,
+   "text": "However",
+   "rel": "역접"
+  },
+  {
+   "sent": 9,
+   "text": "Later",
+   "rel": "시간"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "He",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "Dennis William Sciama",
+   "ko": "데니스 윌리엄 시아마"
+  },
+  {
+   "sent": 6,
+   "text": "the theory",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "the steady-state theory",
+   "ko": "정상 우주론"
+  },
+  {
+   "sent": 9,
+   "text": "which",
+   "occ": 0,
+   "to_sent": 9,
+   "to": "he was introduced in films",
+   "ko": "호킹을 다룬 영화들에 소개된 일"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 22,
+   "text": "was born",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was born",
+   "wrong": [
+    "born"
+   ],
+   "rule": "「태어나다」는 be born 꼴로 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 3,
+   "pos": 26,
+   "text": "for him to take",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "for him to take",
+   "wrong": [
+    "of him to take"
+   ],
+   "rule": "to take 를 하는 사람을 for him 으로 나타낸 to부정사의 의미상 주어이다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 81,
+   "text": "to continue",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to continue",
+   "wrong": [
+    "continuing"
+   ],
+   "rule": "동사 choose 뒤에는 목적어로 to부정사가 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 0,
+   "text": "After earning",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "After earning",
+   "wrong": [
+    "After earned"
+   ],
+   "rule": "전치사 After 뒤에는 동명사 earning 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 95,
+   "text": "famous",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "famous",
+   "wrong": [
+    "famously"
+   ],
+   "rule": "became 뒤에 보어로 오는 말이라 형용사 famous 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 63,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "that"
+   ],
+   "rule": "쉼표 뒤 계속적 용법에는 that 을 쓰지 않고 which 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 6,
+   "pos": 93,
+   "text": "accepted",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "accepted",
+   "wrong": [
+    "accepting"
+   ],
+   "rule": "changed 와 and 로 나란히 이어지는 동사라 과거형 accepted 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 7,
+   "pos": 12,
+   "text": "was awarded",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was awarded",
+   "wrong": [
+    "awarded"
+   ],
+   "rule": "그가 상을 받는 쪽이라 수동태 was awarded 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 9,
+   "pos": 10,
+   "text": "was introduced",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was introduced",
+   "wrong": [
+    "introduced"
+   ],
+   "rule": "그가 영화에 소개되는 쪽이라 수동태 was introduced 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 9,
+   "pos": 44,
+   "text": "most famous",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "most famous",
+   "wrong": [
+    "more famous"
+   ],
+   "rule": "여러 제자 가운데 가장 유명하다는 뜻이라 최상급 most famous 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 9,
+   "pos": 82,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "that"
+   ],
+   "rule": "앞 절 전체를 받는 계속적 용법이라 which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 9,
+   "pos": 88,
+   "text": "made Sciama known",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "made Sciama known",
+   "wrong": [
+    "made Sciama knowing"
+   ],
+   "rule": "시아마가 알려지는 쪽이라 make + 목적어 뒤에 과거분사 known 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "physics",
+   "sent": 2,
+   "ko": "물리학",
+   "gloss": "물리학",
+   "syn": [
+    "physical science"
+   ],
+   "ant": []
+  },
+  {
+   "text": "Despite",
+   "sent": 3,
+   "ko": "~에도 불구하고",
+   "gloss": "~에도 불구하고",
+   "syn": [
+    "in spite of"
+   ],
+   "ant": []
+  },
+  {
+   "text": "pursuing",
+   "sent": 3,
+   "ko": "추구하다, (일을) 계속해 나가다",
+   "gloss": "추구하다",
+   "syn": [
+    "follow"
+   ],
+   "ant": [
+    "abandon"
+   ]
+  },
+  {
+   "text": "academic",
+   "sent": 3,
+   "ko": "학문의, 학계의",
+   "gloss": "학문의",
+   "syn": [
+    "scholarly"
+   ],
+   "ant": []
+  },
+  {
+   "text": "career",
+   "sent": 3,
+   "ko": "경력, 직업의 길",
+   "gloss": "경력",
+   "syn": [
+    "profession"
+   ],
+   "ant": []
+  },
+  {
+   "text": "degree",
+   "sent": 4,
+   "ko": "학위",
+   "gloss": "학위",
+   "syn": [
+    "diploma"
+   ],
+   "ant": []
+  },
+  {
+   "text": "famous",
+   "sent": 4,
+   "ko": "유명한",
+   "gloss": "유명한",
+   "syn": [
+    "well-known"
+   ],
+   "ant": [
+    "unknown"
+   ]
+  },
+  {
+   "text": "research",
+   "sent": 4,
+   "ko": "연구",
+   "gloss": "연구",
+   "syn": [
+    "study"
+   ],
+   "ant": []
+  },
+  {
+   "text": "supported",
+   "sent": 5,
+   "ko": "지지하다",
+   "gloss": "지지하다",
+   "syn": [
+    "back"
+   ],
+   "ant": [
+    "oppose"
+   ]
+  },
+  {
+   "text": "theory",
+   "sent": 5,
+   "ko": "이론",
+   "gloss": "이론",
+   "syn": [
+    "hypothesis"
+   ],
+   "ant": []
+  },
+  {
+   "text": "argued",
+   "sent": 5,
+   "ko": "주장하다",
+   "gloss": "주장하다",
+   "syn": [
+    "claim"
+   ],
+   "ant": []
+  },
+  {
+   "text": "evidence",
+   "sent": 6,
+   "ko": "증거",
+   "gloss": "증거",
+   "syn": [
+    "proof"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Dennis William Sciama "
+   },
+   {
+    "t": "was born",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " in Manchester, England, in 1926."
+   }
+  ],
+  [
+   {
+    "t": "He received an education in mathematics and "
+   },
+   {
+    "t": "physics",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " at Malvern College."
+   }
+  ],
+  [
+   {
+    "t": "Despite",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " his father’s wish "
+   },
+   {
+    "t": "for him to take",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " over the family business, Sciama chose "
+   },
+   {
+    "t": "to continue",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "pursuing",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " his "
+   },
+   {
+    "t": "academic",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "career",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "After earning",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " a doctoral "
+   },
+   {
+    "t": "degree",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " in physics from the University of Cambridge in 1953, he became "
+   },
+   {
+    "t": "famous",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "famous",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " for his "
+   },
+   {
+    "t": "research",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " on the universe."
+   }
+  ],
+  [
+   {
+    "t": "Early in his career, Sciama "
+   },
+   {
+    "t": "supported",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " the steady-state "
+   },
+   {
+    "t": "theory",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "argued",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " that the universe had no beginning."
+   }
+  ],
+  [
+   {
+    "t": "However",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": ", when new "
+   },
+   {
+    "t": "evidence",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " against the theory appeared in the 1960s, he changed his view and "
+   },
+   {
+    "t": "accepted",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " the Big Bang model."
+   }
+  ],
+  [
+   {
+    "t": "In 1991, he "
+   },
+   {
+    "t": "was awarded",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " the Guthrie Medal for outstanding contributions to experimental physics by the British Institute of Physics."
+   }
+  ],
+  [
+   {
+    "t": "Sciama’s role as a mentor became known even outside academic circles."
+   }
+  ],
+  [
+   {
+    "t": "Later",
+    "c": "c",
+    "id": "c2",
+    "lab": "시간"
+   },
+   {
+    "t": ", he "
+   },
+   {
+    "t": "was introduced",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " in films about his "
+   },
+   {
+    "t": "most famous",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " student, Stephen Hawking, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "made Sciama known",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " to a wider audience."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "인물 소개",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "1926년 맨체스터 출생 · 수학과 물리학 교육",
+    "star": false
+   },
+   {
+    "label": "성장 과정",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "가업 대신 학자의 길 · 1953년 박사 학위 · 우주 연구로 이름을 알림",
+    "star": true
+   },
+   {
+    "label": "주요 활동",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "정상 우주론 지지 → 1960년대 새 증거 → 빅뱅 모형 수용",
+    "star": false
+   },
+   {
+    "label": "업적",
+    "sents": [
+     7,
+     9
+    ],
+    "text": "1991년 거스리 메달 · 스승으로 알려짐 · 호킹 영화로 널리 알려짐",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Despite",
+   "Early in his career",
+   "In 1991"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "c41320b96080f1d9",
+  "original_marks.json": "9bddbaf2fe41bb7e",
+  "passage_src.json": "eeae9d15741d4907",
+  "study_portrait.json": "1c4e7e7f1ccf1fa5",
+  "study_x.json": "cdb3781fea42266c",
+  "topic_items.json": "f7bfe76515eddb71",
+  "workbook_src.json": "ec4232e84ef30813"
+ }
+}

@@ -1,0 +1,777 @@
+{
+ "meta": {
+  "id": "H2_2603_24",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 24,
+  "orig_type": "제목",
+  "words": 173,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "스피커 소리에 방이 미치는 영향",
+  "title_ko": "방이 소리를 바꾸는 까닭",
+  "title_en": "Why Every Room Has Its Own Sound",
+  "gist_ko": "방은 소리 신호 경로에 들어가면 그 소리에 자기 특성을 입히므로, 같은 음악도 방과 위치에 따라 다르게 들린다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Rooms have their own “sound” because they impose their own characteristics on audio signals contained within them.",
+   "ko": "방은 내부의 오디오 신호에 자기만의 특성을 입히기 때문에 저마다 고유한 「소리」를 가진다."
+  },
+  {
+   "n": 2,
+   "en": "It’s actually kind of remarkable.",
+   "ko": "이는 사실 꽤 놀라운 일이다."
+  },
+  {
+   "n": 3,
+   "en": "Sound such as music coming from headphones will sound the same everywhere.",
+   "ko": "헤드폰에서 나오는 음악 같은 소리는 어디에서나 똑같이 들린다."
+  },
+  {
+   "n": 4,
+   "en": "No matter what acoustical environment we are in, the headphones sound the same.",
+   "ko": "우리가 어떤 음향 환경에 머물든 헤드폰 소리는 똑같다."
+  },
+  {
+   "n": 5,
+   "en": "That’s because the room is not part of that playback signal path.",
+   "ko": "방이 그 재생 신호 경로에 들어 있지 않기 때문이다."
+  },
+  {
+   "n": 6,
+   "en": "But sound such as music from a loudspeaker will sound different in every acoustical environment.",
+   "ko": "그러나 스피커에서 나오는 음악 같은 소리는 어떤 음향 환경에 놓이느냐에 따라 달라진다."
+  },
+  {
+   "n": 7,
+   "en": "Every room where you set up the loudspeaker will cause the sound you hear to be different — sometimes dramatically different; that is because the room is now part of the signal path.",
+   "ko": "스피커를 설치하는 방마다 듣는 소리가 달라지고 때로는 크게 달라지는데, 이제는 방이 신호 경로에 들어 있기 때문이다."
+  },
+  {
+   "n": 8,
+   "en": "Also, in the same room, the loudspeaker will sound different when it is placed in different locations in the room and it will sound different as you move around the room.",
+   "ko": "또한 같은 방에서도 스피커를 방 안 어느 위치에 두느냐에 따라 소리가 다르게 들리고, 방 안을 돌아다니면 소리가 또 다르게 들린다."
+  },
+  {
+   "n": 9,
+   "en": "Similarly, when you are recording a musical instrument, the sound you receive at the microphone will be different in every room and the recorded sound will sound different as the instrument or the microphone is moved.",
+   "ko": "마찬가지로 악기를 녹음할 때도 마이크에 들어오는 소리는 방마다 다르고, 악기나 마이크를 옮기면 녹음된 소리도 다르게 들린다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "Rooms have their own “sound”"
+  },
+  {
+   "sent": 7,
+   "text": "the room is now part of the signal path"
+  }
+ ],
+ "con": [
+  {
+   "sent": 6,
+   "text": "But",
+   "rel": "역접"
+  },
+  {
+   "sent": 8,
+   "text": "Also",
+   "rel": "첨가"
+  },
+  {
+   "sent": 9,
+   "text": "Similarly",
+   "rel": "비교"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 1,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "Rooms",
+   "ko": "방"
+  },
+  {
+   "sent": 1,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "Rooms",
+   "ko": "방"
+  },
+  {
+   "sent": 5,
+   "text": "that playback signal path",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "music coming from headphones",
+   "ko": "헤드폰으로 음악을 듣는 신호 경로"
+  },
+  {
+   "sent": 8,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 8,
+   "to": "the loudspeaker",
+   "ko": "스피커"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 6,
+   "text": "have",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "have",
+   "wrong": [
+    "has"
+   ],
+   "rule": "주어 Rooms 가 복수라 have 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 92,
+   "text": "contained",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "contained",
+   "wrong": [
+    "containing"
+   ],
+   "rule": "신호는 방 안에 담기는 쪽이라 과거분사 contained 가 signals 를 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 109,
+   "text": "them",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "them",
+   "wrong": [
+    "it"
+   ],
+   "rule": "앞의 복수 명사 Rooms 를 받으므로 them 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 20,
+   "text": "coming",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "coming",
+   "wrong": [
+    "come"
+   ],
+   "rule": "음악이 헤드폰에서 나오는 쪽이라 현재분사 coming 이 music 을 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 64,
+   "text": "sound",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "sound",
+   "wrong": [
+    "sounds"
+   ],
+   "rule": "주어 the headphones 가 복수라 sound 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 6,
+   "pos": 54,
+   "text": "different",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "different",
+   "wrong": [
+    "differently"
+   ],
+   "rule": "sound 가 「~하게 들리다」라는 뜻이라 보어로 형용사 different 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 7,
+   "pos": 11,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 Every room 이 장소이고 뒤 절에 빠진 말이 없어 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 7,
+   "pos": 74,
+   "text": "to be",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to be",
+   "wrong": [
+    "be"
+   ],
+   "rule": "cause + 목적어 + to부정사 꼴이라 to be 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 102,
+   "text": "dramatically",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "dramatically",
+   "wrong": [
+    "dramatic"
+   ],
+   "rule": "형용사 different 를 꾸미므로 부사 dramatically 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 8,
+   "pos": 69,
+   "text": "is placed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is placed",
+   "wrong": [
+    "places"
+   ],
+   "rule": "스피커는 놓이는 대상이라 수동태 is placed 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g11",
+   "sent": 9,
+   "pos": 136,
+   "text": "recorded",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "recorded",
+   "wrong": [
+    "recording"
+   ],
+   "rule": "소리는 녹음되는 쪽이라 과거분사 recorded 가 sound 를 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 9,
+   "pos": 208,
+   "text": "is moved",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is moved",
+   "wrong": [
+    "moves"
+   ],
+   "rule": "악기나 마이크는 옮겨지는 대상이고, or 로 이어진 주어는 가까운 the microphone 에 맞춰 단수 is 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "impose",
+   "sent": 1,
+   "ko": "(특성 등을) 입히다, 부과하다",
+   "gloss": "(특성 등을) 입히다",
+   "syn": [
+    "place"
+   ],
+   "ant": [
+    "remove"
+   ]
+  },
+  {
+   "text": "characteristics",
+   "sent": 1,
+   "ko": "특성, 특징",
+   "gloss": "특성",
+   "syn": [
+    "feature"
+   ],
+   "ant": []
+  },
+  {
+   "text": "contained",
+   "sent": 1,
+   "ko": "담다, 포함하다",
+   "gloss": "담다",
+   "syn": [
+    "hold"
+   ],
+   "ant": [
+    "exclude"
+   ]
+  },
+  {
+   "text": "remarkable",
+   "sent": 2,
+   "ko": "놀라운, 주목할 만한",
+   "gloss": "놀라운",
+   "syn": [
+    "amazing"
+   ],
+   "ant": [
+    "ordinary"
+   ]
+  },
+  {
+   "text": "acoustical",
+   "sent": 4,
+   "ko": "음향의",
+   "gloss": "음향의",
+   "syn": [
+    "sonic"
+   ],
+   "ant": []
+  },
+  {
+   "text": "environment",
+   "sent": 4,
+   "ko": "환경",
+   "gloss": "환경",
+   "syn": [
+    "surroundings"
+   ],
+   "ant": []
+  },
+  {
+   "text": "path",
+   "sent": 5,
+   "ko": "경로",
+   "gloss": "경로",
+   "syn": [
+    "route"
+   ],
+   "ant": []
+  },
+  {
+   "text": "dramatically",
+   "sent": 7,
+   "ko": "크게, 극적으로",
+   "gloss": "크게",
+   "syn": [
+    "greatly"
+   ],
+   "ant": [
+    "slightly"
+   ]
+  },
+  {
+   "text": "placed",
+   "sent": 8,
+   "ko": "놓다, 두다",
+   "gloss": "놓다",
+   "syn": [
+    "put"
+   ],
+   "ant": [
+    "take away"
+   ]
+  },
+  {
+   "text": "locations",
+   "sent": 8,
+   "ko": "위치, 장소",
+   "gloss": "위치",
+   "syn": [
+    "position"
+   ],
+   "ant": []
+  },
+  {
+   "text": "recording",
+   "sent": 9,
+   "ko": "녹음하다",
+   "gloss": "녹음하다",
+   "syn": [
+    "tape"
+   ],
+   "ant": [
+    "erase"
+   ]
+  },
+  {
+   "text": "receive",
+   "sent": 9,
+   "ko": "받다",
+   "gloss": "받다",
+   "syn": [
+    "get"
+   ],
+   "ant": [
+    "send"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Rooms "
+   },
+   {
+    "t": "have",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " their own “sound” because they "
+   },
+   {
+    "t": "impose",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " their own "
+   },
+   {
+    "t": "characteristics",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " on audio signals "
+   },
+   {
+    "t": "contained",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "contained",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " within "
+   },
+   {
+    "t": "them",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "It’s actually kind of "
+   },
+   {
+    "t": "remarkable",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Sound such as music "
+   },
+   {
+    "t": "coming",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " from headphones will sound the same everywhere."
+   }
+  ],
+  [
+   {
+    "t": "No matter what "
+   },
+   {
+    "t": "acoustical",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "environment",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " we are in, the headphones "
+   },
+   {
+    "t": "sound",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " the same."
+   }
+  ],
+  [
+   {
+    "t": "That’s because the room is not part of that playback signal "
+   },
+   {
+    "t": "path",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " sound such as music from a loudspeaker will sound "
+   },
+   {
+    "t": "different",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " in every acoustical environment."
+   }
+  ],
+  [
+   {
+    "t": "Every room "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " you set up the loudspeaker will cause the sound you hear "
+   },
+   {
+    "t": "to be",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " different — sometimes "
+   },
+   {
+    "t": "dramatically",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "dramatically",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": " different; that is because the room is now part of the signal path."
+   }
+  ],
+  [
+   {
+    "t": "Also",
+    "c": "c",
+    "id": "c1",
+    "lab": "첨가"
+   },
+   {
+    "t": ", in the same room, the loudspeaker will sound different when it "
+   },
+   {
+    "t": "is placed",
+    "c": "g",
+    "id": "g10",
+    "kids": [
+     {
+      "t": "is "
+     },
+     {
+      "t": "placed",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " in different "
+   },
+   {
+    "t": "locations",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " in the room and it will sound different as you move around the room."
+   }
+  ],
+  [
+   {
+    "t": "Similarly",
+    "c": "c",
+    "id": "c2",
+    "lab": "비교"
+   },
+   {
+    "t": ", when you are "
+   },
+   {
+    "t": "recording",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " a musical instrument, the sound you "
+   },
+   {
+    "t": "receive",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " at the microphone will be different in every room and the "
+   },
+   {
+    "t": "recorded",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " sound will sound different as the instrument or the microphone "
+   },
+   {
+    "t": "is moved",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "방은 소리 신호에 자기 특성을 입혀 고유한 소리를 가진다",
+    "star": true
+   },
+   {
+    "label": "비교 대상 1",
+    "sents": [
+     3,
+     5
+    ],
+    "text": "헤드폰 — 방이 경로 밖이라 어디서나 같은 소리",
+    "star": false
+   },
+   {
+    "label": "비교 대상 2",
+    "sents": [
+     6,
+     8
+    ],
+    "text": "스피커 — 방이 경로 안이라 방과 위치마다 다른 소리",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     9,
+     9
+    ],
+    "text": "녹음 — 방과 마이크 위치마다 다른 소리",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Sound such as music",
+   "But",
+   "Similarly"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "195b4fb56fa4bda7",
+  "original_marks.json": "c5a813dfb9bb4265",
+  "passage_src.json": "dfe0ea498b016968",
+  "study_portrait.json": "6f32e39991141e6a",
+  "study_x.json": "be6b3bd5e4f5c6f5",
+  "topic_items.json": "624d8925d48d12fd",
+  "workbook_src.json": "5ce183fff17ddefa"
+ }
+}

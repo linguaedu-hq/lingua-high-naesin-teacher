@@ -1,0 +1,807 @@
+{
+ "meta": {
+  "id": "H2_2606_34",
+  "grade": "고2",
+  "year": 2026,
+  "month": 6,
+  "item_no": 34,
+  "orig_type": "빈칸",
+  "words": 146,
+  "exam": "2026학년도 6월 전국연합학력평가 고2 영어",
+  "topic_ko": "대도시의 비싼 땅값과 자원의 효율적 이용",
+  "title_ko": "비싼 땅값과 보도 노점",
+  "title_en": "Why Street Vendors Choose the Sidewalk",
+  "gist_ko": "대도시의 비싼 땅값은 사람들이 자원을 더 효율적으로 쓰도록 이끈다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The high price of land in metropolitan areas has implications for the efficient employment of resources.",
+   "ko": "대도시 지역의 비싼 땅값은 자원을 효율적으로 쓰는 일에 영향을 미친다."
+  },
+  {
+   "n": 2,
+   "en": "For example, in New York City, as in many large cities, sidewalk vending carts sell everything from hot dogs to ice cream.",
+   "ko": "예를 들어 다른 많은 대도시에서처럼 뉴욕시에서도 보도의 노점 수레가 핫도그부터 아이스크림까지 온갖 것을 판다."
+  },
+  {
+   "n": 3,
+   "en": "Why are these carts so popular, with over 3,000 in New York City alone?",
+   "ko": "뉴욕시에만 3,000개가 넘을 만큼 이 수레들이 그렇게 인기 있는 까닭은 무엇일까?"
+  },
+  {
+   "n": 4,
+   "en": "Consider the resources used to supply hot dogs: land, labor, capital, entrepreneurial ability, plus intermediate goods such as hot dogs, buns, and other ingredients.",
+   "ko": "핫도그를 공급하는 데 쓰이는 자원, 곧 땅, 노동, 자본, 기업가의 능력과 핫도그, 빵, 그 밖의 재료 같은 중간재를 생각해 보라."
+  },
+  {
+   "n": 5,
+   "en": "Which of these do you suppose is most expensive in New York City?",
+   "ko": "이 자원들 가운데 뉴욕시에서 값이 가장 비쌀 것 같은 것은 어느 것인가?"
+  },
+  {
+   "n": 6,
+   "en": "Retail space along Madison Avenue rents for an average of $550 a year per square foot.",
+   "ko": "매디슨가를 따라 늘어선 소매 공간은 1년에 1제곱피트당 평균 550달러에 임대된다."
+  },
+  {
+   "n": 7,
+   "en": "Because operating a hot dog cart requires about 4 square yards, it could cost as much as $20,000 a year to rent that much commercial space.",
+   "ko": "핫도그 수레 하나를 운영하는 데 약 4제곱야드가 드는데, 이 넓이만큼 상업 공간을 빌리면 1년에 2만 달러나 들 수 있다."
+  },
+  {
+   "n": 8,
+   "en": "Aside from the necessary public permits, however, space on the public sidewalk is free to vendors.",
+   "ko": "하지만 필요한 공공 허가를 빼면 공공 보도의 공간은 노점상에게 공짜이다."
+  },
+  {
+   "n": 9,
+   "en": "Profit-maximizing street vendors substitute public sidewalks for costly commercial space.",
+   "ko": "이윤을 최대로 늘리려는 거리 노점상들은 값비싼 상가를 빌리지 않고 공공 보도에서 장사한다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "The high price of land in metropolitan areas has implications for the efficient employment of resources."
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "For example",
+   "rel": "예시"
+  },
+  {
+   "sent": 7,
+   "text": "Because",
+   "rel": "원인"
+  },
+  {
+   "sent": 8,
+   "text": "however",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "these carts",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "sidewalk vending carts",
+   "ko": "보도의 노점 수레"
+  },
+  {
+   "sent": 5,
+   "text": "these",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "the resources",
+   "ko": "핫도그를 공급하는 데 쓰이는 자원"
+  },
+  {
+   "sent": 7,
+   "text": "that much commercial space",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "about 4 square yards",
+   "ko": "약 4제곱야드의 공간"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 45,
+   "text": "has",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "has",
+   "wrong": [
+    "have"
+   ],
+   "rule": "주어의 중심이 단수 명사 price 라 has 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 70,
+   "text": "efficient",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "efficient",
+   "wrong": [
+    "efficiently"
+   ],
+   "rule": "명사 employment 를 꾸미므로 형용사 efficient 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 79,
+   "text": "sell",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "sell",
+   "wrong": [
+    "sells"
+   ],
+   "rule": "주어 sidewalk vending carts 가 복수라 sell 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 4,
+   "text": "are",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are",
+   "wrong": [
+    "is"
+   ],
+   "rule": "의문문의 주어 these carts 가 복수라 are 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 23,
+   "text": "used",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "used",
+   "wrong": [
+    "using"
+   ],
+   "rule": "자원은 쓰이는 쪽이라 과거분사 used 가 앞의 명사 the resources 를 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 28,
+   "text": "to supply",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to supply",
+   "wrong": [
+    "supplying"
+   ],
+   "rule": "'~하는 데 쓰이다'라는 목적의 뜻이라 used 뒤에 to부정사 to supply 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 0,
+   "text": "Which of these do you suppose is",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "Which of these do you suppose is",
+   "wrong": [
+    "Do you suppose which of these is"
+   ],
+   "rule": "suppose 처럼 생각을 나타내는 동사가 끼어든 의문문에서는 의문사가 문장 맨 앞으로 나간다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 34,
+   "text": "rents",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "rents",
+   "wrong": [
+    "rent"
+   ],
+   "rule": "주어 Retail space 가 단수라 rents 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 8,
+   "text": "operating",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "operating",
+   "wrong": [
+    "operate"
+   ],
+   "rule": "Because 절의 주어가 되도록 동명사 operating 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 33,
+   "text": "requires",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "requires",
+   "wrong": [
+    "require"
+   ],
+   "rule": "동명사구 주어는 단수로 받으므로 requires 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 78,
+   "text": "as much as",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "as much as",
+   "wrong": [
+    "as more as"
+   ],
+   "rule": "as 와 as 사이에는 원급이 오므로 much 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 7,
+   "pos": 104,
+   "text": "to rent",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to rent",
+   "wrong": [
+    "renting"
+   ],
+   "rule": "it 은 가주어이고 진주어로 to부정사 to rent 가 뒤에 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 8,
+   "pos": 79,
+   "text": "is free",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is free",
+   "wrong": [
+    "are free"
+   ],
+   "rule": "주어의 중심이 단수 명사 space 라 is 를 쓰고, on the public sidewalk 는 space 를 꾸미는 말이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 9,
+   "pos": 33,
+   "text": "substitute",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "substitute",
+   "wrong": [
+    "substitutes"
+   ],
+   "rule": "주어 street vendors 가 복수라 substitute 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "metropolitan",
+   "sent": 1,
+   "ko": "대도시의",
+   "gloss": "대도시의",
+   "syn": [
+    "urban"
+   ],
+   "ant": [
+    "rural"
+   ]
+  },
+  {
+   "text": "implications",
+   "sent": 1,
+   "ko": "영향, 결과",
+   "gloss": "영향",
+   "syn": [
+    "consequence"
+   ],
+   "ant": []
+  },
+  {
+   "text": "efficient",
+   "sent": 1,
+   "ko": "효율적인",
+   "gloss": "효율적인",
+   "syn": [
+    "productive"
+   ],
+   "ant": [
+    "wasteful"
+   ]
+  },
+  {
+   "text": "resources",
+   "sent": 1,
+   "ko": "자원",
+   "gloss": "자원",
+   "syn": [
+    "asset"
+   ],
+   "ant": []
+  },
+  {
+   "text": "intermediate",
+   "sent": 4,
+   "ko": "중간의",
+   "gloss": "중간의",
+   "syn": [
+    "middle"
+   ],
+   "ant": [
+    "final"
+   ]
+  },
+  {
+   "text": "Retail",
+   "sent": 6,
+   "ko": "소매의",
+   "gloss": "소매의",
+   "syn": [
+    "commercial"
+   ],
+   "ant": [
+    "wholesale"
+   ]
+  },
+  {
+   "text": "operating",
+   "sent": 7,
+   "ko": "운영하다",
+   "gloss": "운영하다",
+   "syn": [
+    "run"
+   ],
+   "ant": []
+  },
+  {
+   "text": "requires",
+   "sent": 7,
+   "ko": "필요로 하다",
+   "gloss": "필요로 하다",
+   "syn": [
+    "need"
+   ],
+   "ant": []
+  },
+  {
+   "text": "commercial",
+   "sent": 7,
+   "ko": "상업의, 상업용의",
+   "gloss": "상업의",
+   "syn": [
+    "retail"
+   ],
+   "ant": [
+    "residential"
+   ]
+  },
+  {
+   "text": "necessary",
+   "sent": 8,
+   "ko": "필요한",
+   "gloss": "필요한",
+   "syn": [
+    "essential"
+   ],
+   "ant": [
+    "optional"
+   ]
+  },
+  {
+   "text": "public",
+   "sent": 8,
+   "ko": "공공의",
+   "gloss": "공공의",
+   "syn": [
+    "common"
+   ],
+   "ant": [
+    "private"
+   ]
+  },
+  {
+   "text": "permits",
+   "sent": 8,
+   "ko": "허가(증)",
+   "gloss": "허가(증)",
+   "syn": [
+    "license"
+   ],
+   "ant": [
+    "ban"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The high price of land in "
+   },
+   {
+    "t": "metropolitan",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " areas "
+   },
+   {
+    "t": "has",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "implications",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " for the "
+   },
+   {
+    "t": "efficient",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "efficient",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " employment of "
+   },
+   {
+    "t": "resources",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", in New York City, as in many large cities, sidewalk vending carts "
+   },
+   {
+    "t": "sell",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " everything from hot dogs to ice cream."
+   }
+  ],
+  [
+   {
+    "t": "Why "
+   },
+   {
+    "t": "are",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " these carts so popular, with over 3,000 in New York City alone?"
+   }
+  ],
+  [
+   {
+    "t": "Consider the resources "
+   },
+   {
+    "t": "used",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to supply",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " hot dogs: land, labor, capital, entrepreneurial ability, plus "
+   },
+   {
+    "t": "intermediate",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " goods such as hot dogs, buns, and other ingredients."
+   }
+  ],
+  [
+   {
+    "t": "Which of these do you suppose is",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " most expensive in New York City?"
+   }
+  ],
+  [
+   {
+    "t": "Retail",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " space along Madison Avenue "
+   },
+   {
+    "t": "rents",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " for an average of $550 a year per square foot."
+   }
+  ],
+  [
+   {
+    "t": "Because",
+    "c": "c",
+    "id": "c1",
+    "lab": "원인"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "operating",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "operating",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " a hot dog cart "
+   },
+   {
+    "t": "requires",
+    "c": "g",
+    "id": "g10",
+    "kids": [
+     {
+      "t": "requires",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": " about 4 square yards, it could cost "
+   },
+   {
+    "t": "as much as",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " $20,000 a year "
+   },
+   {
+    "t": "to rent",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " that much "
+   },
+   {
+    "t": "commercial",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " space."
+   }
+  ],
+  [
+   {
+    "t": "Aside from the "
+   },
+   {
+    "t": "necessary",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "public",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "permits",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "however",
+    "c": "c",
+    "id": "c2",
+    "lab": "역접"
+   },
+   {
+    "t": ", space on the public sidewalk "
+   },
+   {
+    "t": "is free",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " to vendors."
+   }
+  ],
+  [
+   {
+    "t": "Profit-maximizing street vendors "
+   },
+   {
+    "t": "substitute",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " public sidewalks for costly commercial space."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "대도시의 비싼 땅값은 자원을 효율적으로 쓰는 일에 영향을 미친다",
+    "star": true
+   },
+   {
+    "label": "예시",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "뉴욕시의 노점 수레는 3,000개가 넘을 만큼 인기가 많다",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     4,
+     8
+    ],
+    "text": "상업 공간 임대료는 1년에 2만 달러에 이를 수 있지만 보도는 공짜이다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     9,
+     9
+    ],
+    "text": "노점상은 값비싼 상가를 빌리지 않고 공공 보도에서 장사한다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "For example,",
+   "Consider the resources",
+   "Profit-maximizing street vendors"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "9a05a59df71f8712",
+  "original_marks.json": "d4a29d881600d6af",
+  "passage_src.json": "2800e30373e70346",
+  "study_portrait.json": "e440ec8de315b1ed",
+  "study_x.json": "7378c65a4cf75991",
+  "topic_items.json": "b93cd0b95847e606",
+  "workbook_src.json": "d06f3a96a357f1e6"
+ }
+}

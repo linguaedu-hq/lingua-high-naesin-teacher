@@ -1,0 +1,725 @@
+{
+ "meta": {
+  "id": "H2_2606_35",
+  "grade": "고2",
+  "year": 2026,
+  "month": 6,
+  "item_no": 35,
+  "orig_type": "무관한 문장",
+  "words": 169,
+  "exam": "2026학년도 6월 전국연합학력평가 고2 영어",
+  "topic_ko": "미술 작품을 이해할 때 거치는 정신적 과정",
+  "title_ko": "눈과 생각으로 함께 보는 미술 작품",
+  "title_en": "Seeing Art Takes More Than the Eyes",
+  "gist_ko": "미술 작품을 이해하는 일은 눈으로 보는 데 그치지 않고 맥락 정보로 그 뜻을 해석하는 정신적 과정이다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The process we go through when we look at a work of art to determine if we recognize and can make sense of its content is not just a visual one.",
+   "ko": "미술 작품을 보며 그 내용을 알아보고 이해할 수 있는지 판단하려 할 때 우리가 거치는 과정은 눈으로 보는 일에만 그치지 않는다."
+  },
+  {
+   "n": 2,
+   "en": "It is a mental process as well, largely based on the elements within and about the work we can identify and categorize.",
+   "ko": "이 과정은 정신적인 과정이기도 하며, 주로 작품 안에 있거나 작품을 둘러싼 요소 가운데 우리가 알아보고 분류할 수 있는 것에 바탕을 둔다."
+  },
+  {
+   "n": 3,
+   "en": "As we look and think, we may be given clues about what the work means by where it is, when it was made, what culture it came from, who created it, or why it was made.",
+   "ko": "보고 생각하는 동안 우리는 작품이 놓인 곳, 만들어진 때, 작품이 나온 문화, 만든 사람, 만든 까닭에서 작품의 뜻에 관한 단서를 얻기도 한다."
+  },
+  {
+   "n": 4,
+   "en": "We should strive to understand a work of art as we see it, without being influenced by the background of the work, its creator, or its historical context.",
+   "ko": "우리는 작품의 배경이나 만든 사람, 역사적 맥락에 휘둘리지 않고 눈에 보이는 그대로 미술 작품을 이해하려고 애써야 한다."
+  },
+  {
+   "n": 5,
+   "en": "Any information we can gather helps us understand the work’s context, that is, for what historical, social, personal, political, or scientific reasons the work of art was made.",
+   "ko": "우리가 모을 수 있는 정보는 무엇이든 작품의 맥락, 곧 그 작품이 역사나 사회, 개인, 정치, 과학 가운데 어떤 까닭에서 만들어졌는지 알아 가는 데 보탬이 된다."
+  },
+  {
+   "n": 6,
+   "en": "And then, using all the contextual information we have gathered, we interpret the work of art’s content to discover what it means or symbolizes.",
+   "ko": "그런 다음 우리는 모아 둔 맥락 정보를 모두 써서 미술 작품의 내용을 해석하고, 작품이 무엇을 뜻하거나 상징하는지 알아낸다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "The process we go through when we look at a work of art to determine if we recognize and can make sense of its content is not just a visual one."
+  }
+ ],
+ "con": [],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "It",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "The process we go through",
+   "ko": "미술 작품을 볼 때 우리가 거치는 과정"
+  },
+  {
+   "sent": 3,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "the work",
+   "ko": "그 미술 작품"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 56,
+   "text": "to determine",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to determine",
+   "wrong": [
+    "to determining"
+   ],
+   "rule": "'~을 판단하려고'라는 목적을 나타내므로 to 뒤에 동사원형 determine 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 119,
+   "text": "is not just",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is not just",
+   "wrong": [
+    "are not just"
+   ],
+   "rule": "주어 The process 를 we go through ~ its content 가 길게 꾸미므로, 본동사는 단수 주어에 맞춰 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 40,
+   "text": "based",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "based",
+   "wrong": [
+    "basing"
+   ],
+   "rule": "과정이 요소에 바탕을 두는 쪽이라 과거분사 based 가 이끄는 분사구가 앞의 a mental process 를 덧붙여 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 108,
+   "text": "categorize",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "categorize",
+   "wrong": [
+    "categorizing"
+   ],
+   "rule": "and 로 identify 와 나란히 조동사 can 뒤에 이어지므로 동사원형 categorize 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 29,
+   "text": "be given",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "be given",
+   "wrong": [
+    "be giving"
+   ],
+   "rule": "우리는 단서를 받는 쪽이라 조동사 may 뒤에 수동태 be given 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 50,
+   "text": "what the work means",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "what the work means",
+   "wrong": [
+    "what does the work mean"
+   ],
+   "rule": "about 뒤에서 명사 노릇을 하는 의문문은 의문사 what 바로 뒤에 주어 the work, 그다음 동사 means 를 놓는다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 17,
+   "text": "to understand",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to understand",
+   "wrong": [
+    "understanding"
+   ],
+   "rule": "strive 는 to부정사를 목적어로 써서 '~하려고 애쓰다'라는 뜻이 되므로 to understand 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 67,
+   "text": "being influenced",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "being influenced",
+   "wrong": [
+    "being influencing"
+   ],
+   "rule": "전치사 without 뒤에는 동명사가 오고, 우리가 영향을 받는 쪽이라 동명사 수동형 being influenced 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 30,
+   "text": "helps us understand",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "helps us understand",
+   "wrong": [
+    "helps us understanding"
+   ],
+   "rule": "help 는 목적어 뒤에 동사원형이나 to부정사를 쓰므로 understand 를 쓰고, 주어 Any information 이 단수라 helps 이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 167,
+   "text": "was made",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was made",
+   "wrong": [
+    "was making"
+   ],
+   "rule": "작품은 만들어지는 쪽이라 수동태 was made 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 6,
+   "pos": 10,
+   "text": "using",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "using",
+   "wrong": [
+    "used"
+   ],
+   "rule": "쉼표로 떨어져 주절을 꾸미는 분사구문이고, 주어 we 가 정보를 쓰는 쪽이라 현재분사 using 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 6,
+   "pos": 50,
+   "text": "have gathered",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "have gathered",
+   "wrong": [
+    "has gathered"
+   ],
+   "rule": "목적격 관계대명사가 생략된 절의 주어 we 에 맞춰 have gathered 를 쓰고, 해석하기 전에 이미 모아 둔 정보라 현재완료이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 6,
+   "pos": 104,
+   "text": "to discover",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to discover",
+   "wrong": [
+    "discovering"
+   ],
+   "rule": "작품을 해석하는 까닭, 곧 '~하려고'를 뜻하므로 to discover 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "determine",
+   "sent": 1,
+   "ko": "판단하다, 알아내다",
+   "gloss": "판단하다",
+   "syn": [
+    "decide"
+   ],
+   "ant": []
+  },
+  {
+   "text": "recognize",
+   "sent": 1,
+   "ko": "알아보다",
+   "gloss": "알아보다",
+   "syn": [
+    "identify"
+   ],
+   "ant": [
+    "overlook"
+   ]
+  },
+  {
+   "text": "content",
+   "sent": 1,
+   "ko": "내용",
+   "gloss": "내용",
+   "syn": [
+    "substance"
+   ],
+   "ant": [
+    "form"
+   ]
+  },
+  {
+   "text": "visual",
+   "sent": 1,
+   "ko": "시각의, 눈으로 보는",
+   "gloss": "시각의",
+   "syn": [
+    "optical"
+   ],
+   "ant": []
+  },
+  {
+   "text": "mental",
+   "sent": 2,
+   "ko": "정신의, 마음의",
+   "gloss": "정신의",
+   "syn": [
+    "psychological"
+   ],
+   "ant": [
+    "physical"
+   ]
+  },
+  {
+   "text": "elements",
+   "sent": 2,
+   "ko": "요소",
+   "gloss": "요소",
+   "syn": [
+    "component"
+   ],
+   "ant": []
+  },
+  {
+   "text": "identify",
+   "sent": 2,
+   "ko": "알아보다, 확인하다",
+   "gloss": "알아보다",
+   "syn": [
+    "recognize"
+   ],
+   "ant": []
+  },
+  {
+   "text": "categorize",
+   "sent": 2,
+   "ko": "분류하다",
+   "gloss": "분류하다",
+   "syn": [
+    "classify"
+   ],
+   "ant": []
+  },
+  {
+   "text": "strive",
+   "sent": 4,
+   "ko": "애쓰다, 노력하다",
+   "gloss": "애쓰다",
+   "syn": [
+    "try"
+   ],
+   "ant": [
+    "quit"
+   ]
+  },
+  {
+   "text": "influenced",
+   "sent": 4,
+   "ko": "영향을 주다",
+   "gloss": "영향을 주다",
+   "syn": [
+    "affect"
+   ],
+   "ant": []
+  },
+  {
+   "text": "context",
+   "sent": 4,
+   "ko": "맥락, 배경 상황",
+   "gloss": "맥락",
+   "syn": [
+    "circumstances"
+   ],
+   "ant": []
+  },
+  {
+   "text": "gather",
+   "sent": 5,
+   "ko": "모으다",
+   "gloss": "모으다",
+   "syn": [
+    "collect"
+   ],
+   "ant": [
+    "scatter"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The process we go through when we look at a work of art "
+   },
+   {
+    "t": "to determine",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "determine",
+      "c": "v",
+      "id": "v0"
+     }
+    ]
+   },
+   {
+    "t": " if we "
+   },
+   {
+    "t": "recognize",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " and can make sense of its "
+   },
+   {
+    "t": "content",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "is not just",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "visual",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " one."
+   }
+  ],
+  [
+   {
+    "t": "It is a "
+   },
+   {
+    "t": "mental",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " process as well, largely "
+   },
+   {
+    "t": "based",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " on the "
+   },
+   {
+    "t": "elements",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " within and about the work we can "
+   },
+   {
+    "t": "identify",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "categorize",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "categorize",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "As we look and think, we may "
+   },
+   {
+    "t": "be given",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " clues about "
+   },
+   {
+    "t": "what the work means",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " by where it is, when it was made, what culture it came from, who created it, or why it was made."
+   }
+  ],
+  [
+   {
+    "t": "We should "
+   },
+   {
+    "t": "strive",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to understand",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " a work of art as we see it, without "
+   },
+   {
+    "t": "being influenced",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "being "
+     },
+     {
+      "t": "influenced",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " by the background of the work, its creator, or its historical "
+   },
+   {
+    "t": "context",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Any information we can "
+   },
+   {
+    "t": "gather",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "helps us understand",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " the work’s context, that is, for what historical, social, personal, political, or scientific reasons the work of art "
+   },
+   {
+    "t": "was made",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "And then, "
+   },
+   {
+    "t": "using",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " all the contextual information we "
+   },
+   {
+    "t": "have gathered",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": ", we interpret the work of art’s content "
+   },
+   {
+    "t": "to discover",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " what it means or symbolizes."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "미술 작품을 이해하는 과정은 눈으로 보는 일에만 그치지 않는다",
+    "star": true
+   },
+   {
+    "label": "부연 1",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "알아볼 수 있는 요소에 바탕을 둔 정신적 과정 · 놓인 곳 · 때 · 만든 사람에서 얻는 실마리",
+    "star": false
+   },
+   {
+    "label": "관계없는 문장",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "배경 · 만든 사람 · 역사적 맥락에 휘둘리지 말고 보이는 그대로 보라 — 맥락을 쓰는 흐름과 관계없다",
+    "star": false
+   },
+   {
+    "label": "부연 2",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "모은 정보 → 작품이 만들어진 까닭(맥락) 이해",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "맥락 정보를 모두 써서 작품의 뜻 · 상징을 해석",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "It is a mental process",
+   "We should strive",
+   "Any information",
+   "And"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "69298c7a0c4d856f",
+  "original_marks.json": "f7850e4f3aa35d88",
+  "passage_src.json": "d20286f5cb8d730d",
+  "study_portrait.json": "be7b294c5b128365",
+  "study_x.json": "bb1a81d08829bf30",
+  "topic_items.json": "1ae049a056b07e10",
+  "workbook_src.json": "a8081a4cf02c39da"
+ }
+}

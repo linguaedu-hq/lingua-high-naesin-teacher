@@ -1,0 +1,699 @@
+{
+ "meta": {
+  "id": "H2_2609_40",
+  "grade": "고2",
+  "year": 2026,
+  "month": 9,
+  "item_no": 40,
+  "orig_type": "요약문",
+  "words": 212,
+  "exam": "2026학년도 9월 전국연합학력평가 고2 영어",
+  "topic_ko": "자신을 선한 사람으로 보는 인식이 선행에 미치는 영향",
+  "title_ko": "선행이 선행을 부르는 까닭",
+  "title_en": "Doing Good Makes Us Want to Do More Good",
+  "gist_ko": "자신을 좋은 일을 하는 사람으로 여기고 선행 자체에 집중할수록 사람은 더 너그럽게 베푼다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Our adult brains retain a preference for perpetuating good, fair behavior.",
+   "ko": "어른의 뇌에도 착하고 공정한 행동을 이어 가려는 성향이 남아 있다."
+  },
+  {
+   "n": 2,
+   "en": "Simply perceiving ourselves as people who do good deeds and behaving accordingly motivates us to do greater good in the future.",
+   "ko": "자신을 좋은 일을 하는 사람으로 여기고 그에 맞게 행동하기만 해도, 우리는 앞으로 더 큰 선행을 하고 싶어진다."
+  },
+  {
+   "n": 3,
+   "en": "In one paid study of one hundred college students, subjects who wrote down a list of past good deeds and were then asked to donate money to a charity gave, on average, over half the earnings they’d made from the study — almost twice as much as those who had been instructed to recall previous bad deeds.",
+   "ko": "돈을 받고 참여한 대학생 100명의 연구에서, 지난날의 좋은 행동을 적어 본 뒤 자선 단체 기부를 요청받은 학생들은 연구로 번 돈의 절반 넘게를 평균적으로 내놓았다. 이는 지난날의 나쁜 행동을 떠올리라는 지시를 받은 학생들의 거의 두 배였다."
+  },
+  {
+   "n": 4,
+   "en": "In addition, subjects who’d taken pains to describe not only how they’d been nice to others but how people responded were likely to donate significantly less than those who focused purely on the actions themselves.",
+   "ko": "또한 자신이 베푼 친절뿐 아니라 그에 대한 주위의 반응까지 정성껏 적은 학생들은, 행동 자체에만 집중한 학생들보다 기부 금액이 눈에 띄게 적은 경향이 있었다."
+  },
+  {
+   "n": 5,
+   "en": "In other words, people who seemed concerned about appearances (e.g., the impact of their good deed, as much as the deed itself) were less generous than those who cared more about doing good for its own sake.",
+   "ko": "다시 말해, 겉으로 보이는 모습(이를테면 좋은 행동 그 자체만큼이나 그 행동이 미친 영향)에 마음을 쓰는 듯한 사람들은 좋은 일 그 자체를 위해 선행에 마음을 쓴 사람들보다 덜 너그러웠다."
+  }
+ ],
+ "topic": 2,
+ "gist": 2,
+ "hl": [
+  {
+   "sent": 2,
+   "text": "Simply perceiving ourselves as people who do good deeds and behaving accordingly motivates us to do greater good in the future."
+  }
+ ],
+ "con": [
+  {
+   "sent": 4,
+   "text": "In addition",
+   "rel": "첨가"
+  },
+  {
+   "sent": 5,
+   "text": "In other words",
+   "rel": "환언"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "they’d",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "subjects",
+   "ko": "좋은 행동을 적은 학생들"
+  },
+  {
+   "sent": 4,
+   "text": "they’d",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "subjects",
+   "ko": "반응까지 적은 학생들"
+  },
+  {
+   "sent": 5,
+   "text": "their",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "people",
+   "ko": "겉모습에 마음을 쓰는 사람들"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 41,
+   "text": "perpetuating",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "perpetuating",
+   "wrong": [
+    "perpetuate"
+   ],
+   "rule": "전치사 for 뒤에는 동명사가 오므로 perpetuating 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 7,
+   "text": "perceiving",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "perceiving",
+   "wrong": [
+    "perceive"
+   ],
+   "rule": "문장 맨 앞에서 주어 구실을 하는 말이라 동명사 perceiving 이 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 60,
+   "text": "behaving",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "behaving",
+   "wrong": [
+    "behave"
+   ],
+   "rule": "and 앞의 동명사 perceiving 과 꼴을 맞추어 behaving 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 94,
+   "text": "to do",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to do",
+   "wrong": [
+    "do"
+   ],
+   "rule": "motivate 는 목적어 뒤에 to부정사를 받으므로 to do 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 105,
+   "text": "were then asked",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "were then asked",
+   "wrong": [
+    "were then asking"
+   ],
+   "rule": "학생들이 기부해 달라는 요청을 받은 쪽이라 수동태 were asked 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 3,
+   "pos": 227,
+   "text": "twice as much as",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "twice as much as",
+   "wrong": [
+    "twice as more as"
+   ],
+   "rule": "배수사 twice 뒤에는 as + 원급 + as 가 오므로 as much as 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 3,
+   "pos": 254,
+   "text": "had been instructed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "had been instructed",
+   "wrong": [
+    "had been instructing"
+   ],
+   "rule": "학생들이 떠올리라는 지시를 받은 쪽이라 수동태 had been instructed 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 4,
+   "pos": 40,
+   "text": "to describe",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to describe",
+   "wrong": [
+    "describing"
+   ],
+   "rule": "take pains 뒤에는 '~하려고'라는 뜻의 to부정사가 오므로 to describe 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 4,
+   "pos": 117,
+   "text": "were",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "were",
+   "wrong": [
+    "was"
+   ],
+   "rule": "긴 주어의 머리 명사 subjects 가 복수라 were 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g12",
+   "sent": 5,
+   "pos": 34,
+   "text": "concerned",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "concerned",
+   "wrong": [
+    "concerning"
+   ],
+   "rule": "사람이 마음을 쓰게 되는 쪽이라 seemed 뒤에 과거분사 concerned 가 보어로 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 5,
+   "pos": 179,
+   "text": "doing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "doing",
+   "wrong": [
+    "do"
+   ],
+   "rule": "전치사 about 뒤에는 동명사가 오므로 doing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "retain",
+   "sent": 1,
+   "ko": "간직하다, 유지하다",
+   "gloss": "간직하다",
+   "syn": [
+    "keep"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "preference",
+   "sent": 1,
+   "ko": "선호, 성향",
+   "gloss": "선호",
+   "syn": [
+    "liking"
+   ],
+   "ant": [
+    "dislike"
+   ]
+  },
+  {
+   "text": "perpetuating",
+   "sent": 1,
+   "ko": "이어 가다, 계속되게 하다",
+   "gloss": "이어 가다",
+   "syn": [
+    "continue"
+   ],
+   "ant": [
+    "end"
+   ]
+  },
+  {
+   "text": "fair",
+   "sent": 1,
+   "ko": "공정한",
+   "gloss": "공정한",
+   "syn": [
+    "just"
+   ],
+   "ant": [
+    "unfair"
+   ]
+  },
+  {
+   "text": "perceiving",
+   "sent": 2,
+   "ko": "여기다, 인식하다",
+   "gloss": "여기다",
+   "syn": [
+    "regard"
+   ],
+   "ant": [
+    "overlook"
+   ]
+  },
+  {
+   "text": "motivates",
+   "sent": 2,
+   "ko": "동기를 부여하다, 북돋우다",
+   "gloss": "동기를 부여하다",
+   "syn": [
+    "encourage"
+   ],
+   "ant": [
+    "discourage"
+   ]
+  },
+  {
+   "text": "donate",
+   "sent": 3,
+   "ko": "기부하다",
+   "gloss": "기부하다",
+   "syn": [
+    "contribute"
+   ],
+   "ant": [
+    "withhold"
+   ]
+  },
+  {
+   "text": "earnings",
+   "sent": 3,
+   "ko": "번 돈, 소득",
+   "gloss": "번 돈",
+   "syn": [
+    "income"
+   ],
+   "ant": [
+    "expenses"
+   ]
+  },
+  {
+   "text": "recall",
+   "sent": 3,
+   "ko": "떠올리다, 기억해 내다",
+   "gloss": "떠올리다",
+   "syn": [
+    "remember"
+   ],
+   "ant": [
+    "forget"
+   ]
+  },
+  {
+   "text": "previous",
+   "sent": 3,
+   "ko": "이전의, 지난",
+   "gloss": "이전의",
+   "syn": [
+    "prior"
+   ],
+   "ant": [
+    "following"
+   ]
+  },
+  {
+   "text": "purely",
+   "sent": 4,
+   "ko": "오로지, 순전히",
+   "gloss": "오로지",
+   "syn": [
+    "only"
+   ],
+   "ant": [
+    "partly"
+   ]
+  },
+  {
+   "text": "generous",
+   "sent": 5,
+   "ko": "너그러운, 후한",
+   "gloss": "너그러운",
+   "syn": [
+    "giving"
+   ],
+   "ant": [
+    "stingy"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Our adult brains "
+   },
+   {
+    "t": "retain",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "preference",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " for "
+   },
+   {
+    "t": "perpetuating",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "perpetuating",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " good, "
+   },
+   {
+    "t": "fair",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " behavior."
+   }
+  ],
+  [
+   {
+    "t": "Simply "
+   },
+   {
+    "t": "perceiving",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "perceiving",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " ourselves as people who do good deeds and "
+   },
+   {
+    "t": "behaving",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " accordingly "
+   },
+   {
+    "t": "motivates",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " us "
+   },
+   {
+    "t": "to do",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " greater good in the future."
+   }
+  ],
+  [
+   {
+    "t": "In one paid study of one hundred college students, subjects who wrote down a list of past good deeds and "
+   },
+   {
+    "t": "were then asked",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " to "
+   },
+   {
+    "t": "donate",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " money to a charity gave, on average, over half the "
+   },
+   {
+    "t": "earnings",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " they’d made from the study — almost "
+   },
+   {
+    "t": "twice as much as",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " those who "
+   },
+   {
+    "t": "had been instructed",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " to "
+   },
+   {
+    "t": "recall",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "previous",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " bad deeds."
+   }
+  ],
+  [
+   {
+    "t": "In addition",
+    "c": "c",
+    "id": "c0",
+    "lab": "첨가"
+   },
+   {
+    "t": ", subjects who’d taken pains "
+   },
+   {
+    "t": "to describe",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " not only how they’d been nice to others but how people responded "
+   },
+   {
+    "t": "were",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " likely to donate significantly less than those who focused "
+   },
+   {
+    "t": "purely",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " on the actions themselves."
+   }
+  ],
+  [
+   {
+    "t": "In other words",
+    "c": "c",
+    "id": "c1",
+    "lab": "환언"
+   },
+   {
+    "t": ", people who seemed "
+   },
+   {
+    "t": "concerned",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " about appearances (e.g., the impact of their good deed, as much as the deed itself) were less "
+   },
+   {
+    "t": "generous",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " than those who cared more about "
+   },
+   {
+    "t": "doing",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " good for its own sake."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주장",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "자신을 좋은 일을 하는 사람으로 여기면 앞으로 더 큰 선행을 하게 된다",
+    "star": true
+   },
+   {
+    "label": "연구 결과 1",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "좋은 행동을 적은 학생들이 나쁜 행동을 떠올린 학생들의 거의 두 배를 기부했다",
+    "star": false
+   },
+   {
+    "label": "연구 결과 2",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "남의 반응까지 적은 학생들은 행동 자체에 집중한 학생들보다 덜 기부했다",
+    "star": false
+   },
+   {
+    "label": "결과 해석",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "겉모습에 마음을 쓰는 사람은 선행 자체를 위하는 사람보다 덜 너그럽다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "In one paid study",
+   "In addition",
+   "In other words"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "f2aa05ea6eab67c4",
+  "original_marks.json": "395e6858e8d408cd",
+  "passage_src.json": "8765aec72ada0e21",
+  "study_portrait.json": "61c1716901c4685a",
+  "study_x.json": "a621fc3adb4e88ec",
+  "topic_items.json": "862e51ff507f364c",
+  "workbook_src.json": "f97cb7a0651e468b"
+ }
+}

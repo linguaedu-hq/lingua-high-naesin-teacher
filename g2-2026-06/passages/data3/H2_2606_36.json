@@ -1,0 +1,841 @@
+{
+ "meta": {
+  "id": "H2_2606_36",
+  "grade": "고2",
+  "year": 2026,
+  "month": 6,
+  "item_no": 36,
+  "exam": "2026학년도 6월 전국연합학력평가 고2 영어",
+  "topic_ko": "지능 발달로 초기 인류가 얻은 여유 시간",
+  "title_ko": "지능이 가져다준 여유",
+  "title_en": "How Smarter Hunting Gave Our Ancestors Free Time",
+  "gist_ko": "초기 인류는 지능을 키워 효율적으로 사냥하게 되면서 다른 동물과 달리 농경 이전부터 여유를 누렸다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "For most animals the struggle to survive takes up all their time.",
+   "ko": "대부분의 동물은 살아남으려고 몸부림치는 데 모든 시간을 쓴다."
+  },
+  {
+   "n": 2,
+   "en": "Finding food and drink, keeping warm and clean, avoiding predators, migrating and reproducing use up all their energies.",
+   "ko": "먹을 것과 마실 것 구하기, 체온과 몸의 청결 지키기, 포식자 피하기, 이동과 번식이 동물의 에너지를 모두 써 버린다."
+  },
+  {
+   "n": 3,
+   "en": "If they do have any time to spare, they spend it resting or sleeping.",
+   "ko": "혹시 조금이라도 시간이 남으면, 동물은 그 시간을 쉬거나 자면서 보낸다."
+  },
+  {
+   "n": 4,
+   "en": "Only very young animals, under the protection of their parents, have enough surplus energy to engage in lively bouts of play.",
+   "ko": "부모의 보호를 받는 아주 어린 동물만이 활기차게 한바탕 놀 수 있을 만큼 에너지가 넉넉하다."
+  },
+  {
+   "n": 5,
+   "en": "This was also true for our early ancestors.",
+   "ko": "우리의 초기 조상도 이와 다르지 않았다."
+  },
+  {
+   "n": 6,
+   "en": "The constant search for food would have put heavy demands upon them.",
+   "ko": "쉬지 않고 먹이를 찾아다니는 일은 조상들에게 무거운 짐이었을 것이다."
+  },
+  {
+   "n": 7,
+   "en": "But as they slowly evolved into more and more efficient hunters, the situation changed.",
+   "ko": "그러나 조상들이 점점 더 효율적으로 사냥하는 쪽으로 천천히 진화하면서 사정이 달라졌다."
+  },
+  {
+   "n": 8,
+   "en": "The secret of their success was the development of much greater intelligence.",
+   "ko": "조상들이 성공을 거둔 비결은 지능이 훨씬 더 높아졌다는 데 있었다."
+  },
+  {
+   "n": 9,
+   "en": "They used brain not brawn to kill their prey.",
+   "ko": "조상들은 근력 대신 두뇌를 써서 먹잇감을 잡았다."
+  },
+  {
+   "n": 10,
+   "en": "At the end of the long hunting era, before they turned to farming, they were already enjoying some degree of affluence.",
+   "ko": "긴 수렵 시대가 끝나 갈 무렵, 농경으로 넘어가기 전부터 조상들은 이미 어느 정도 풍요를 누리고 있었다."
+  },
+  {
+   "n": 11,
+   "en": "In certain regions, at particular times of year, the prey was sufficiently plentiful and their hunting techniques sufficiently advanced for them to experience a remarkable degree of prosperity.",
+   "ko": "어떤 지역에서는 한 해의 특정한 시기에 먹잇감이 넉넉하고 사냥 기술도 충분히 발달해 있어서, 조상들이 놀라울 만큼 풍족하게 지낼 수 있었다."
+  },
+  {
+   "n": 12,
+   "en": "They had time on their hands.",
+   "ko": "조상들에게는 남아도는 시간이 생겼다."
+  }
+ ],
+ "topic": 10,
+ "gist": 10,
+ "hl": [
+  {
+   "sent": 10,
+   "text": "At the end of the long hunting era, before they turned to farming, they were already enjoying some degree of affluence."
+  }
+ ],
+ "con": [
+  {
+   "sent": 7,
+   "text": "But",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "most animals",
+   "ko": "대부분의 동물"
+  },
+  {
+   "sent": 5,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "the struggle to survive takes up all their time",
+   "ko": "살아남기 위한 몸부림이 모든 시간을 차지한다는 점"
+  },
+  {
+   "sent": 6,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "our early ancestors",
+   "ko": "우리의 초기 조상"
+  },
+  {
+   "sent": 7,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "our early ancestors",
+   "ko": "우리의 초기 조상"
+  },
+  {
+   "sent": 12,
+   "text": "They",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "our early ancestors",
+   "ko": "우리의 초기 조상"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 30,
+   "text": "to survive",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to survive",
+   "wrong": [
+    "surviving"
+   ],
+   "rule": "명사 the struggle 을 뒤에서 꾸며 '살아남기 위한'이라는 뜻을 더하므로 to부정사 to survive 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 41,
+   "text": "takes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "takes",
+   "wrong": [
+    "take"
+   ],
+   "rule": "주어의 중심 명사 the struggle 이 단수라 takes 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 0,
+   "text": "Finding",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Finding",
+   "wrong": [
+    "Find"
+   ],
+   "rule": "문장 맨 앞에서 주어 구실을 하는 말이라 동명사 Finding 이 온다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 94,
+   "text": "use",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "use",
+   "wrong": [
+    "uses"
+   ],
+   "rule": "Finding 부터 reproducing 까지 여러 동명사구가 함께 주어이므로 복수 동사 use 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 3,
+   "pos": 8,
+   "text": "do have",
+   "cat": "도치·강조",
+   "chip": "도치·강조",
+   "right": "do have",
+   "wrong": [
+    "does have"
+   ],
+   "rule": "주어 they 가 복수이므로 강조의 조동사 do 를 쓰고 뒤에 동사원형 have 가 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 49,
+   "text": "resting",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "resting",
+   "wrong": [
+    "to rest"
+   ],
+   "rule": "spend + 시간 + -ing 꼴이라 resting 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 64,
+   "text": "have",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "have",
+   "wrong": [
+    "has"
+   ],
+   "rule": "주어 Only very young animals 가 복수이고 쉼표 사이의 말은 덧붙인 말이라 have 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 91,
+   "text": "to engage",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to engage",
+   "wrong": [
+    "engaging"
+   ],
+   "rule": "enough + 명사 + to부정사 꼴로 '~할 만큼 넉넉한'이라는 뜻이라 to engage 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 29,
+   "text": "would have put",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "would have put",
+   "wrong": [
+    "would has put"
+   ],
+   "rule": "조동사 would 뒤에는 동사원형 have 가 오고, 지난 일을 짐작하므로 would have put 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 46,
+   "text": "efficient",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "efficient",
+   "wrong": [
+    "efficiently"
+   ],
+   "rule": "명사 hunters 를 꾸미므로 형용사 efficient 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 8,
+   "pos": 28,
+   "text": "was",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "was",
+   "wrong": [
+    "were"
+   ],
+   "rule": "주어의 중심 명사가 단수 The secret 이라 was 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 9,
+   "pos": 26,
+   "text": "to kill",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to kill",
+   "wrong": [
+    "killing"
+   ],
+   "rule": "'먹잇감을 잡으려고'라는 목적을 나타내므로 to kill 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 10,
+   "pos": 85,
+   "text": "enjoying",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "enjoying",
+   "wrong": [
+    "enjoyed"
+   ],
+   "rule": "were 와 함께 지난 때에 이어지던 일을 나타내는 과거진행이라 enjoying 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g13",
+   "sent": 11,
+   "pos": 136,
+   "text": "for them to experience",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "for them to experience",
+   "wrong": [
+    "for they to experience"
+   ],
+   "rule": "to experience 의 행위자를 밝힐 때는 for 뒤에 목적격 them 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "struggle",
+   "sent": 1,
+   "ko": "몸부림, 투쟁",
+   "gloss": "몸부림",
+   "syn": [
+    "fight"
+   ],
+   "ant": [
+    "ease"
+   ]
+  },
+  {
+   "text": "migrating",
+   "sent": 2,
+   "ko": "이동하다, 이주하다",
+   "gloss": "이동하다",
+   "syn": [
+    "move"
+   ],
+   "ant": [
+    "settle"
+   ]
+  },
+  {
+   "text": "surplus",
+   "sent": 4,
+   "ko": "남는, 여분의",
+   "gloss": "남는",
+   "syn": [
+    "extra"
+   ],
+   "ant": [
+    "insufficient"
+   ]
+  },
+  {
+   "text": "ancestors",
+   "sent": 5,
+   "ko": "조상",
+   "gloss": "조상",
+   "syn": [
+    "forebear"
+   ],
+   "ant": [
+    "descendant"
+   ]
+  },
+  {
+   "text": "constant",
+   "sent": 6,
+   "ko": "끊임없는",
+   "gloss": "끊임없는",
+   "syn": [
+    "continuous"
+   ],
+   "ant": [
+    "occasional"
+   ]
+  },
+  {
+   "text": "demands",
+   "sent": 6,
+   "ko": "부담, 요구",
+   "gloss": "부담",
+   "syn": [
+    "burden"
+   ],
+   "ant": [
+    "relief"
+   ]
+  },
+  {
+   "text": "evolved",
+   "sent": 7,
+   "ko": "진화하다, 서서히 발전하다",
+   "gloss": "진화하다",
+   "syn": [
+    "develop"
+   ],
+   "ant": [
+    "decline"
+   ]
+  },
+  {
+   "text": "efficient",
+   "sent": 7,
+   "ko": "효율적인",
+   "gloss": "효율적인",
+   "syn": [
+    "effective"
+   ],
+   "ant": [
+    "wasteful"
+   ]
+  },
+  {
+   "text": "intelligence",
+   "sent": 8,
+   "ko": "지능",
+   "gloss": "지능",
+   "syn": [
+    "intellect"
+   ],
+   "ant": [
+    "stupidity"
+   ]
+  },
+  {
+   "text": "affluence",
+   "sent": 10,
+   "ko": "풍요, 부유함",
+   "gloss": "풍요",
+   "syn": [
+    "wealth"
+   ],
+   "ant": [
+    "poverty"
+   ]
+  },
+  {
+   "text": "plentiful",
+   "sent": 11,
+   "ko": "풍부한, 넉넉한",
+   "gloss": "풍부한",
+   "syn": [
+    "abundant"
+   ],
+   "ant": [
+    "scarce"
+   ]
+  },
+  {
+   "text": "prosperity",
+   "sent": 11,
+   "ko": "번영, 번창",
+   "gloss": "번영",
+   "syn": [
+    "success"
+   ],
+   "ant": [
+    "hardship"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "For most animals the "
+   },
+   {
+    "t": "struggle",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to survive",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "takes",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " up all their time."
+   }
+  ],
+  [
+   {
+    "t": "Finding",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " food and drink, keeping warm and clean, avoiding predators, "
+   },
+   {
+    "t": "migrating",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " and reproducing "
+   },
+   {
+    "t": "use",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " up all their energies."
+   }
+  ],
+  [
+   {
+    "t": "If they "
+   },
+   {
+    "t": "do have",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " any time to spare, they spend it "
+   },
+   {
+    "t": "resting",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " or sleeping."
+   }
+  ],
+  [
+   {
+    "t": "Only very young animals, under the protection of their parents, "
+   },
+   {
+    "t": "have",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " enough "
+   },
+   {
+    "t": "surplus",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " energy "
+   },
+   {
+    "t": "to engage",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " in lively bouts of play."
+   }
+  ],
+  [
+   {
+    "t": "This was also true for our early "
+   },
+   {
+    "t": "ancestors",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "constant",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " search for food "
+   },
+   {
+    "t": "would have put",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " heavy "
+   },
+   {
+    "t": "demands",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " upon them."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " as they slowly "
+   },
+   {
+    "t": "evolved",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " into more and more "
+   },
+   {
+    "t": "efficient",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "efficient",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": " hunters, the situation changed."
+   }
+  ],
+  [
+   {
+    "t": "The secret of their success "
+   },
+   {
+    "t": "was",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " the development of much greater "
+   },
+   {
+    "t": "intelligence",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "They used brain not brawn "
+   },
+   {
+    "t": "to kill",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " their prey."
+   }
+  ],
+  [
+   {
+    "t": "At the end of the long hunting era, before they turned to farming, they were already "
+   },
+   {
+    "t": "enjoying",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " some degree of "
+   },
+   {
+    "t": "affluence",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "In certain regions, at particular times of year, the prey was sufficiently "
+   },
+   {
+    "t": "plentiful",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " and their hunting techniques sufficiently advanced "
+   },
+   {
+    "t": "for them to experience",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " a remarkable degree of "
+   },
+   {
+    "t": "prosperity",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "They had time on their hands."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     4
+    ],
+    "text": "대부분의 동물은 살아남는 데 시간과 에너지를 모두 쓴다",
+    "star": false
+   },
+   {
+    "label": "과거",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "초기 인류도 먹이를 찾느라 늘 무거운 부담을 졌다",
+    "star": false
+   },
+   {
+    "label": "변화",
+    "sents": [
+     7,
+     9
+    ],
+    "text": "머리를 써서 사냥 솜씨가 나아지며 사정이 달라졌다",
+    "star": false
+   },
+   {
+    "label": "결과",
+    "sents": [
+     10,
+     12
+    ],
+    "text": "농경 이전에 이미 풍요를 누리며 남는 시간이 생겼다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "This",
+   "But",
+   "At the end of the long hunting era"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "604cdbe7b795b0f1",
+  "check_conf.json": "7a6838d8a391a8b8",
+  "original_marks.json": "8634cf0b227b2be0",
+  "passage_src.json": "33ed2a6c685cc30a",
+  "source_restored.json": "6c0a8880203c23f7",
+  "study_portrait.json": "c927b9f8e6d08e78",
+  "study_x.json": "252c0f75837562bb",
+  "topic_items.json": "03227d09cfe5a5ff",
+  "workbook_src.json": "8c7339757064266c"
+ }
+}

@@ -1,0 +1,776 @@
+{
+ "meta": {
+  "id": "H2_2603_33",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 33,
+  "orig_type": "빈칸",
+  "words": 178,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "도덕적 우월성을 판단할 수 있는 대상의 범위",
+  "title_ko": "도덕적 우열을 따질 수 있는 존재",
+  "title_en": "Who Can Be Morally Superior?",
+  "gist_ko": "도덕적 우열은 도덕 행위자끼리만 따질 수 있으므로, 인간이 동식물보다 도덕적으로 우월하다고 주장할 수는 없다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "One cannot validly argue that humans are morally superior beings on the ground that they possess, while others lack, the capacities of a moral agent.",
+   "ko": "인간에게는 도덕 행위자의 능력이 있고 다른 존재에게는 없다는 이유로 인간이 도덕적으로 우월하다고 주장하는 일은 타당하지 않다."
+  },
+  {
+   "n": 2,
+   "en": "The reason is that, as far as moral standards are concerned, only beings that have the capacities of a moral agent can meaningfully be said to be either morally good or morally bad.",
+   "ko": "그 까닭은 도덕 기준에 관한 한, 도덕 행위자의 능력을 지닌 존재만을 두고 도덕적으로 선하다거나 악하다고 의미 있게 말할 수 있기 때문이다."
+  },
+  {
+   "n": 3,
+   "en": "Only moral agents can be judged to be morally better or worse than others, and the others in question must be moral agents themselves.",
+   "ko": "도덕 행위자만이 다른 존재보다 도덕적으로 낫거나 못하다고 판단될 수 있으며, 견주는 상대 역시 도덕 행위자여야 한다."
+  },
+  {
+   "n": 4,
+   "en": "Judgments of moral superiority are based on the comparative merits or deficiencies of the entities being judged, and these merits and deficiencies are all moral ones, that is, ones determined by moral standards.",
+   "ko": "도덕적 우월성에 관한 판단은 판단 대상인 존재들의 장점과 결점을 견준 결과에 근거하는데, 이 장점과 결점은 모두 도덕적인 성질로 도덕 기준에 따라 정해진다."
+  },
+  {
+   "n": 5,
+   "en": "One entity is correctly judged morally superior to another if it is the case that, when valid moral standards are applied to both entities, the first fulfills them to a greater degree than the second.",
+   "ko": "타당한 도덕 기준을 두 존재에 모두 적용했을 때 앞의 존재가 뒤의 존재보다 그 기준을 더 높은 정도로 충족한다면, 앞의 존재가 도덕적으로 더 우월하다고 보는 판단이 옳다."
+  },
+  {
+   "n": 6,
+   "en": "Both entities, therefore, must fall within the range of application of moral standards.",
+   "ko": "따라서 두 존재는 모두 도덕 기준이 적용되는 범위 안에 들어야 한다."
+  },
+  {
+   "n": 7,
+   "en": "This would not be the case, however, if humans were being judged superior to animals and plants, since the latter are not moral agents.",
+   "ko": "하지만 인간을 동식물보다 우월하다고 판단할 때는 이 조건이 맞지 않는데, 동식물은 도덕 행위자가 아니기 때문이다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "One cannot validly argue that humans are morally superior beings"
+  },
+  {
+   "sent": 6,
+   "text": "must fall within the range of application of moral standards"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "The reason is that",
+   "rel": "원인"
+  },
+  {
+   "sent": 4,
+   "text": "that is",
+   "rel": "환언"
+  },
+  {
+   "sent": 6,
+   "text": "therefore",
+   "rel": "결과"
+  },
+  {
+   "sent": 7,
+   "text": "however",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 6,
+   "text": "Both entities",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "both entities",
+   "ko": "우열을 견주는 두 존재"
+  },
+  {
+   "sent": 7,
+   "text": "the latter",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "animals and plants",
+   "ko": "동물과 식물"
+  },
+  {
+   "sent": 7,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "must fall within the range of application of moral standards",
+   "ko": "두 존재 모두 도덕 기준의 적용 범위 안에 드는 일"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 25,
+   "text": "that humans are",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that humans are",
+   "wrong": [
+    "what humans are"
+   ],
+   "rule": "argue 뒤 목적어 절이 완전한 문장이라 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 79,
+   "text": "that they possess",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that they possess",
+   "wrong": [
+    "which they possess"
+   ],
+   "rule": "the ground 의 내용을 완전한 절로 풀어 주는 동격의 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 78,
+   "text": "have",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "have",
+   "wrong": [
+    "has"
+   ],
+   "rule": "관계절이 꾸미는 beings 가 복수라 관계절 동사도 복수 꼴 have 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 132,
+   "text": "be said",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "be said",
+   "wrong": [
+    "say"
+   ],
+   "rule": "존재가 그렇게 일컬어지는 쪽이라 can 뒤에 수동 be said 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 18,
+   "text": "can be judged",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "can be judged",
+   "wrong": [
+    "can judge"
+   ],
+   "rule": "도덕 행위자가 판단받는 쪽이라 수동 be judged 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 31,
+   "text": "are based",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "are based",
+   "wrong": [
+    "base"
+   ],
+   "rule": "판단이 무엇에 근거를 두는 쪽이라 be based on 꼴로 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 99,
+   "text": "being judged",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "being judged",
+   "wrong": [
+    "judging"
+   ],
+   "rule": "존재들은 판단받는 쪽이라 being judged 가 entities 를 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 181,
+   "text": "determined",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "determined",
+   "wrong": [
+    "determining"
+   ],
+   "rule": "장점과 결점은 기준에 따라 정해지는 쪽이라 과거분사 determined 가 ones 를 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 14,
+   "text": "correctly",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "correctly",
+   "wrong": [
+    "correct"
+   ],
+   "rule": "동사 is judged 를 꾸미므로 부사 correctly 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 110,
+   "text": "are applied",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "are applied",
+   "wrong": [
+    "apply"
+   ],
+   "rule": "기준이 적용되는 쪽이라 수동 are applied 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 5,
+   "pos": 150,
+   "text": "fulfills",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "fulfills",
+   "wrong": [
+    "fulfill"
+   ],
+   "rule": "주어 the first 가 단수라 fulfills 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 7,
+   "pos": 5,
+   "text": "would not be",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "would not be",
+   "wrong": [
+    "will not be"
+   ],
+   "rule": "if 절에 were 가 쓰인 가정법 과거라 주절에 would 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "superior",
+   "sent": 1,
+   "ko": "우월한, 더 나은",
+   "gloss": "우월한",
+   "syn": [
+    "better"
+   ],
+   "ant": [
+    "inferior"
+   ]
+  },
+  {
+   "text": "possess",
+   "sent": 1,
+   "ko": "지니다, 가지다",
+   "gloss": "지니다",
+   "syn": [
+    "own"
+   ],
+   "ant": [
+    "lack"
+   ]
+  },
+  {
+   "text": "lack",
+   "sent": 1,
+   "ko": "~이 없다, 부족하다",
+   "gloss": "~이 없다",
+   "syn": [
+    "be without"
+   ],
+   "ant": [
+    "possess"
+   ]
+  },
+  {
+   "text": "capacities",
+   "sent": 1,
+   "ko": "능력",
+   "gloss": "능력",
+   "syn": [
+    "ability"
+   ],
+   "ant": [
+    "inability"
+   ]
+  },
+  {
+   "text": "judged",
+   "sent": 3,
+   "ko": "판단하다, 평가하다",
+   "gloss": "판단하다",
+   "syn": [
+    "assess"
+   ],
+   "ant": []
+  },
+  {
+   "text": "superiority",
+   "sent": 4,
+   "ko": "우월성",
+   "gloss": "우월성",
+   "syn": [
+    "supremacy"
+   ],
+   "ant": [
+    "inferiority"
+   ]
+  },
+  {
+   "text": "comparative",
+   "sent": 4,
+   "ko": "견준, 상대적인",
+   "gloss": "견준",
+   "syn": [
+    "relative"
+   ],
+   "ant": [
+    "absolute"
+   ]
+  },
+  {
+   "text": "merits",
+   "sent": 4,
+   "ko": "장점",
+   "gloss": "장점",
+   "syn": [
+    "strength"
+   ],
+   "ant": [
+    "deficiency"
+   ]
+  },
+  {
+   "text": "deficiencies",
+   "sent": 4,
+   "ko": "결점, 부족한 점",
+   "gloss": "결점",
+   "syn": [
+    "shortcoming"
+   ],
+   "ant": [
+    "merit"
+   ]
+  },
+  {
+   "text": "entities",
+   "sent": 4,
+   "ko": "존재, 실체",
+   "gloss": "존재",
+   "syn": [
+    "being"
+   ],
+   "ant": []
+  },
+  {
+   "text": "determined",
+   "sent": 4,
+   "ko": "결정하다, 정하다",
+   "gloss": "결정하다",
+   "syn": [
+    "decide"
+   ],
+   "ant": []
+  },
+  {
+   "text": "valid",
+   "sent": 5,
+   "ko": "타당한",
+   "gloss": "타당한",
+   "syn": [
+    "sound"
+   ],
+   "ant": [
+    "invalid"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "One cannot validly argue "
+   },
+   {
+    "t": "that humans are",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " morally "
+   },
+   {
+    "t": "superior",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " beings on the ground "
+   },
+   {
+    "t": "that they possess",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "that they "
+     },
+     {
+      "t": "possess",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": ", while others "
+   },
+   {
+    "t": "lack",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": ", the "
+   },
+   {
+    "t": "capacities",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " of a moral agent."
+   }
+  ],
+  [
+   {
+    "t": "The reason is that",
+    "c": "c",
+    "id": "c0",
+    "lab": "원인"
+   },
+   {
+    "t": ", as far as moral standards are concerned, only beings that "
+   },
+   {
+    "t": "have",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " the capacities of a moral agent can meaningfully "
+   },
+   {
+    "t": "be said",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " to be either morally good or morally bad."
+   }
+  ],
+  [
+   {
+    "t": "Only moral agents "
+   },
+   {
+    "t": "can be judged",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "can be "
+     },
+     {
+      "t": "judged",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " to be morally better or worse than others, and the others in question must be moral agents themselves."
+   }
+  ],
+  [
+   {
+    "t": "Judgments of moral "
+   },
+   {
+    "t": "superiority",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "are based",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " on the "
+   },
+   {
+    "t": "comparative",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "merits",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " or "
+   },
+   {
+    "t": "deficiencies",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " of the "
+   },
+   {
+    "t": "entities",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "being judged",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": ", and these merits and deficiencies are all moral ones, "
+   },
+   {
+    "t": "that is",
+    "c": "c",
+    "id": "c1",
+    "lab": "환언"
+   },
+   {
+    "t": ", ones "
+   },
+   {
+    "t": "determined",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "determined",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " by moral standards."
+   }
+  ],
+  [
+   {
+    "t": "One entity is "
+   },
+   {
+    "t": "correctly",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " judged morally superior to another if it is the case that, when "
+   },
+   {
+    "t": "valid",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " moral standards "
+   },
+   {
+    "t": "are applied",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " to both entities, the first "
+   },
+   {
+    "t": "fulfills",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " them to a greater degree than the second."
+   }
+  ],
+  [
+   {
+    "t": "Both entities, "
+   },
+   {
+    "t": "therefore",
+    "c": "c",
+    "id": "c2",
+    "lab": "결과"
+   },
+   {
+    "t": ", must fall within the range of application of moral standards."
+   }
+  ],
+  [
+   {
+    "t": "This "
+   },
+   {
+    "t": "would not be",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " the case, "
+   },
+   {
+    "t": "however",
+    "c": "c",
+    "id": "c3",
+    "lab": "역접"
+   },
+   {
+    "t": ", if humans were being judged superior to animals and plants, since the latter are not moral agents."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주장",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "도덕 행위자의 능력을 근거로 인간이 우월하다고 할 수 없음",
+    "star": true
+   },
+   {
+    "label": "근거 1",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "도덕적 선악은 도덕 행위자에게만 · 견주는 상대도 도덕 행위자",
+    "star": false
+   },
+   {
+    "label": "근거 2",
+    "sents": [
+     4,
+     6
+    ],
+    "text": "도덕 기준을 충족하는 정도로 견줌 → 두 존재 모두 기준의 적용 범위 안",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "동식물은 도덕 행위자가 아님 → 인간의 우월성 판단은 성립하지 않음",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "The reason is that",
+   "Judgments of moral superiority",
+   "This would not be the case"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "c07194b73bf4082a",
+  "original_marks.json": "7604db51bc81ccac",
+  "passage_src.json": "7608c811f30abe09",
+  "study_portrait.json": "1cfb7ca64d4c85f6",
+  "study_x.json": "20e18d40333398f7",
+  "topic_items.json": "f5578c6436c952fd",
+  "workbook_src.json": "15560b83c9197d67"
+ }
+}

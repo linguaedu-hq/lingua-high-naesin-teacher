@@ -1,0 +1,805 @@
+{
+ "meta": {
+  "id": "H2_2606_29",
+  "grade": "고2",
+  "year": 2026,
+  "month": 6,
+  "item_no": 29,
+  "orig_type": "어법",
+  "words": 174,
+  "exam": "2026학년도 6월 전국연합학력평가 고2 영어",
+  "topic_ko": "돈과 생각의 수고를 함께 덜어 주는 할인 쿠폰",
+  "title_ko": "생각할 수고까지 덜어 주는 쿠폰",
+  "title_en": "Coupons That Save Us from Thinking",
+  "gist_ko": "우리는 할인 쿠폰이 돈을 아껴 줄 뿐 아니라 생각하는 데 드는 시간과 정신적 에너지까지 덜어 주기를 기대한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The renowned British philosopher Alfred North Whitehead asserted that “civilization advances by extending the number of operations we can perform without thinking about them.”",
+   "ko": "저명한 영국 철학자 앨프리드 노스 화이트헤드는 \"문명은 우리가 생각하지 않고도 해낼 수 있는 작업의 수를 늘려 가며 나아간다.\"라고 주장했다."
+  },
+  {
+   "n": 2,
+   "en": "Take, for example, the “advance” offered to civilization by the discount coupon, which allows consumers to assume that they will receive a reduced purchase price by presenting the coupon.",
+   "ko": "할인 쿠폰이 문명에 가져다준 '발전'을 예로 들어 보면, 할인 쿠폰은 소비자가 쿠폰을 내밀기만 하면 구매 가격을 깎아 받으리라고 여길 수 있게 해 준다."
+  },
+  {
+   "n": 3,
+   "en": "The extent to which we have learned to operate mechanically on that assumption is illustrated in the experience of one automobile-tire company.",
+   "ko": "우리가 그 전제에 기대어 기계적으로 움직이는 법을 익힌 정도는 한 자동차 타이어 회사가 겪은 일에서 드러난다."
+  },
+  {
+   "n": 4,
+   "en": "Mailed-out coupons that ― because of a printing error ― offered no savings to recipients produced just as much customer response as did error-free coupons that offered substantial savings.",
+   "ko": "인쇄 실수로 받는 사람에게 아무 할인도 주지 않은 채 우편으로 나간 쿠폰이, 큰 할인을 준 오류 없는 쿠폰과 똑같이 많은 고객 반응을 끌어냈다."
+  },
+  {
+   "n": 5,
+   "en": "The obvious but instructive point here is that we expect discount coupons to do double duty.",
+   "ko": "여기서 드러나는 분명하면서도 배울 점이 있는 사실은, 우리가 할인 쿠폰이 두 가지 일을 해 주기를 기대한다는 점이다."
+  },
+  {
+   "n": 6,
+   "en": "Not only do we expect them to save us money, we also expect them to save us the time and mental energy required to think about how to do it.",
+   "ko": "우리는 쿠폰이 돈을 아껴 주기를 기대할 뿐 아니라, 돈을 아낄 방법을 궁리하는 데 드는 시간과 정신적 에너지까지 덜어 주기를 기대한다."
+  },
+  {
+   "n": 7,
+   "en": "In today’s world, we need the first advantage to handle pocketbook strain; but we need the second advantage to handle something potentially more important ― brain strain.",
+   "ko": "오늘날 세상에서 우리에게는 지갑의 부담을 덜려고 첫째 이점이 필요하지만, 어쩌면 더 중요할지도 모르는 두뇌의 부담을 덜려고 둘째 이점도 필요하다."
+  }
+ ],
+ "topic": 5,
+ "gist": 5,
+ "hl": [
+  {
+   "sent": 5,
+   "text": "The obvious but instructive point here is that we expect discount coupons to do double duty."
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "for example",
+   "rel": "예시"
+  },
+  {
+   "sent": 7,
+   "text": "but",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 1,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "operations",
+   "ko": "작업"
+  },
+  {
+   "sent": 3,
+   "text": "that assumption",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "they will receive a reduced purchase price",
+   "ko": "쿠폰을 내밀면 값을 깎아 받으리라는 생각"
+  },
+  {
+   "sent": 6,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "discount coupons",
+   "ko": "할인 쿠폰"
+  },
+  {
+   "sent": 7,
+   "text": "the first advantage",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "save us money",
+   "ko": "돈을 아껴 주는 일"
+  },
+  {
+   "sent": 7,
+   "text": "the second advantage",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "save us the time and mental energy",
+   "ko": "생각하는 데 드는 시간과 정신적 에너지를 덜어 주는 일"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 2,
+   "pos": 33,
+   "text": "offered",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "offered",
+   "wrong": [
+    "offering"
+   ],
+   "rule": "'발전'은 할인 쿠폰이 가져다준 것, 곧 주어지는 쪽이라 과거분사 offered 가 앞의 명사를 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 81,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "that"
+   ],
+   "rule": "쉼표 뒤 계속적 용법에는 that 을 쓰지 않으므로 which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 104,
+   "text": "to assume",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to assume",
+   "wrong": [
+    "assume"
+   ],
+   "rule": "allow + 목적어 뒤의 목적격보어는 to부정사이므로 to assume 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 11,
+   "text": "to which",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "to which",
+   "wrong": [
+    "which"
+   ],
+   "rule": "learn to operate to an extent 의 전치사 to 가 관계대명사 앞으로 나온 꼴이라 to which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 79,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어의 중심이 단수 명사 The extent 라 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 56,
+   "text": "offered",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "offered",
+   "wrong": [
+    "offering"
+   ],
+   "rule": "주격 관계대명사 that 뒤에는 동사가 와야 하므로 과거형 offered 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 89,
+   "text": "produced",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "produced",
+   "wrong": [
+    "producing"
+   ],
+   "rule": "주어 Mailed-out coupons 뒤에 문장의 본동사가 없으므로 동사 produced 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 132,
+   "text": "did",
+   "cat": "대동사·생략",
+   "chip": "대동사·생략",
+   "right": "did",
+   "wrong": [
+    "were"
+   ],
+   "rule": "앞에 나온 일반동사 produced 를 받으므로 대동사 did 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 42,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤에 주어와 목적어를 다 갖춘 절이 이어지므로 보어 명사절을 이끄는 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 74,
+   "text": "to do",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to do",
+   "wrong": [
+    "doing"
+   ],
+   "rule": "expect + 목적어 뒤의 목적격보어는 to부정사이므로 to do 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 6,
+   "pos": 0,
+   "text": "Not only do",
+   "cat": "도치·강조",
+   "chip": "도치·강조",
+   "right": "Not only do",
+   "wrong": [
+    "Not only we"
+   ],
+   "rule": "부정어 Not only 가 문장 앞에 나오면 조동사 do 가 주어 앞으로 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 6,
+   "pos": 103,
+   "text": "required",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "required",
+   "wrong": [
+    "requiring"
+   ],
+   "rule": "시간과 정신적 에너지는 필요로 되는 쪽이라 과거분사 required 가 앞의 명사를 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 7,
+   "pos": 46,
+   "text": "to handle",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to handle",
+   "wrong": [
+    "handling"
+   ],
+   "rule": "첫째 이점이 무엇을 위해 필요한지 밝히는 목적의 뜻이라 to handle 로 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 7,
+   "pos": 128,
+   "text": "potentially",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "potentially",
+   "wrong": [
+    "potential"
+   ],
+   "rule": "형용사구 more important 를 꾸미므로 부사 potentially 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "renowned",
+   "sent": 1,
+   "ko": "저명한, 유명한",
+   "gloss": "저명한",
+   "syn": [
+    "famous"
+   ],
+   "ant": [
+    "unknown"
+   ]
+  },
+  {
+   "text": "asserted",
+   "sent": 1,
+   "ko": "주장하다",
+   "gloss": "주장하다",
+   "syn": [
+    "claim"
+   ],
+   "ant": [
+    "deny"
+   ]
+  },
+  {
+   "text": "civilization",
+   "sent": 1,
+   "ko": "문명",
+   "gloss": "문명",
+   "syn": [
+    "society"
+   ],
+   "ant": []
+  },
+  {
+   "text": "extending",
+   "sent": 1,
+   "ko": "늘리다, 넓히다",
+   "gloss": "늘리다",
+   "syn": [
+    "expand"
+   ],
+   "ant": [
+    "reduce"
+   ]
+  },
+  {
+   "text": "consumers",
+   "sent": 2,
+   "ko": "소비자",
+   "gloss": "소비자",
+   "syn": [
+    "buyer"
+   ],
+   "ant": [
+    "producer"
+   ]
+  },
+  {
+   "text": "assume",
+   "sent": 2,
+   "ko": "(사실이라고) 여기다, 가정하다",
+   "gloss": "(사실이라고) 여기다",
+   "syn": [
+    "suppose"
+   ],
+   "ant": []
+  },
+  {
+   "text": "reduced",
+   "sent": 2,
+   "ko": "할인된, 줄어든",
+   "gloss": "할인된",
+   "syn": [
+    "lowered"
+   ],
+   "ant": [
+    "increased"
+   ]
+  },
+  {
+   "text": "mechanically",
+   "sent": 3,
+   "ko": "기계적으로",
+   "gloss": "기계적으로",
+   "syn": [
+    "automatically"
+   ],
+   "ant": [
+    "consciously"
+   ]
+  },
+  {
+   "text": "assumption",
+   "sent": 3,
+   "ko": "가정, 전제",
+   "gloss": "가정",
+   "syn": [
+    "belief"
+   ],
+   "ant": []
+  },
+  {
+   "text": "recipients",
+   "sent": 4,
+   "ko": "받는 사람, 수령인",
+   "gloss": "받는 사람",
+   "syn": [
+    "receiver"
+   ],
+   "ant": [
+    "sender"
+   ]
+  },
+  {
+   "text": "substantial",
+   "sent": 4,
+   "ko": "상당한, 많은",
+   "gloss": "상당한",
+   "syn": [
+    "considerable"
+   ],
+   "ant": [
+    "slight"
+   ]
+  },
+  {
+   "text": "obvious",
+   "sent": 5,
+   "ko": "분명한, 뻔한",
+   "gloss": "분명한",
+   "syn": [
+    "clear"
+   ],
+   "ant": [
+    "unclear"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "renowned",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " British philosopher Alfred North Whitehead "
+   },
+   {
+    "t": "asserted",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " that “"
+   },
+   {
+    "t": "civilization",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " advances by "
+   },
+   {
+    "t": "extending",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " the number of operations we can perform without thinking about them.”"
+   }
+  ],
+  [
+   {
+    "t": "Take, "
+   },
+   {
+    "t": "for example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", the “advance” "
+   },
+   {
+    "t": "offered",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " to civilization by the discount coupon, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " allows "
+   },
+   {
+    "t": "consumers",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to assume",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "assume",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " that they will receive a "
+   },
+   {
+    "t": "reduced",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " purchase price by presenting the coupon."
+   }
+  ],
+  [
+   {
+    "t": "The extent "
+   },
+   {
+    "t": "to which",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " we have learned to operate "
+   },
+   {
+    "t": "mechanically",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " on that "
+   },
+   {
+    "t": "assumption",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " illustrated in the experience of one automobile-tire company."
+   }
+  ],
+  [
+   {
+    "t": "Mailed-out coupons that ― because of a printing error ― "
+   },
+   {
+    "t": "offered",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " no savings to "
+   },
+   {
+    "t": "recipients",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "produced",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " just as much customer response as "
+   },
+   {
+    "t": "did",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " error-free coupons that offered "
+   },
+   {
+    "t": "substantial",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " savings."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "obvious",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " but instructive point here is "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " we expect discount coupons "
+   },
+   {
+    "t": "to do",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " double duty."
+   }
+  ],
+  [
+   {
+    "t": "Not only do",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " we expect them to save us money, we also expect them to save us the time and mental energy "
+   },
+   {
+    "t": "required",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " to think about how to do it."
+   }
+  ],
+  [
+   {
+    "t": "In today’s world, we need the first advantage "
+   },
+   {
+    "t": "to handle",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " pocketbook strain; "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": " we need the second advantage to handle something "
+   },
+   {
+    "t": "potentially",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " more important ― brain strain."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "생각 없이 할 수 있는 일이 늘수록 문명이 나아간다",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     2,
+     4
+    ],
+    "text": "할인이 없는 쿠폰도 제대로 된 쿠폰만큼 반응을 얻었다",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "쿠폰에 돈과 생각의 수고를 함께 덜어 주기를 기대한다",
+    "star": true
+   },
+   {
+    "label": "결론",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "두뇌의 부담을 더는 일이 더 중요할 수 있다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Take, for example,",
+   "The obvious but instructive point here",
+   "In today’s world,"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "ea7f82dfbee6dd75",
+  "original_marks.json": "71b3bacf302f2886",
+  "passage_src.json": "d4ee3911d78143f1",
+  "study_portrait.json": "8af58fa503d54ef6",
+  "study_x.json": "9804bec8205dd6b5",
+  "topic_items.json": "fe46ee46dc862cec",
+  "workbook_src.json": "a070b25f7e0f0a63"
+ }
+}

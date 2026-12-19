@@ -1,0 +1,728 @@
+{
+ "meta": {
+  "id": "H2_2603_35",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 35,
+  "orig_type": "무관한 문장",
+  "words": 148,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "인쇄가 가져온 정보의 표준화와 정확성",
+  "title_ko": "인쇄가 가져온 정보의 표준화",
+  "title_en": "How Printing Made Information Standard",
+  "gist_ko": "인쇄는 필사와 달리 정보를 정확하게 복제할 수 있게 해 정보를 표준화했고, 덕분에 사람들은 기록의 정확성을 믿을 수 있게 되었다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Standardization of information was an effect of printing; since it allowed exact reproduction of information in a way that manuscript copying did not.",
+   "ko": "정보의 표준화는 인쇄가 가져온 결과였는데, 인쇄 덕분에 손으로 베끼는 필사로는 할 수 없던 방식으로 정보를 정확하게 복제할 수 있었기 때문이다."
+  },
+  {
+   "n": 2,
+   "en": "This is evident in the contrast between the travel logs of Marco Polo and those of Christopher Columbus.",
+   "ko": "이 점은 마르코 폴로의 여행기와 크리스토퍼 콜럼버스의 여행기를 견주어 보면 분명히 드러난다."
+  },
+  {
+   "n": 3,
+   "en": "After his return from China in 1295, a century and a half before printing, Polo’s narrative was copied in about 150 different manuscripts, with so many differences that we’re not sure which version is authentic.",
+   "ko": "인쇄술이 나오기 150년 전인 1295년에 폴로가 중국에서 돌아온 뒤, 폴로의 이야기는 약 150가지 필사본으로 베껴졌는데, 서로 다른 곳이 너무 많아서 어느 판이 진짜인지 확신할 수 없다."
+  },
+  {
+   "n": 4,
+   "en": "In contrast, there is only one version of Christopher Columbus’s letters about the exploration of the Caribbean in the 1490s, since they were fixed in printed form and widely distributed at the time they were written.",
+   "ko": "반면에 1490년대 카리브해 탐험에 관한 크리스토퍼 콜럼버스의 편지는 판이 하나뿐인데, 편지가 쓰인 그 무렵에 인쇄된 형태로 고정되어 널리 퍼졌기 때문이다."
+  },
+  {
+   "n": 5,
+   "en": "Christopher Columbus’s travel logs are largely lacking in sharp observation, suggestive reflection, or even much of a sense of novelty.",
+   "ko": "크리스토퍼 콜럼버스의 여행기에는 날카로운 관찰이나 생각할 거리를 주는 성찰, 심지어 새로움에 대한 감각조차 대체로 부족하다."
+  },
+  {
+   "n": 6,
+   "en": "So the certainty of accuracy was a way that printing was an improvement over the old oral-manuscript culture.",
+   "ko": "그러므로 정확성을 믿을 수 있게 된 일은 인쇄가 옛 구술 · 필사 문화보다 나아진 한 가지 점이었다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "Standardization of information was an effect of printing"
+  }
+ ],
+ "con": [
+  {
+   "sent": 1,
+   "text": "since",
+   "rel": "원인"
+  },
+  {
+   "sent": 4,
+   "text": "In contrast",
+   "rel": "대조"
+  },
+  {
+   "sent": 4,
+   "text": "since",
+   "rel": "원인"
+  },
+  {
+   "sent": 6,
+   "text": "So",
+   "rel": "결과"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "Standardization of information was an effect of printing",
+   "ko": "정보의 표준화가 인쇄의 결과라는 점"
+  },
+  {
+   "sent": 2,
+   "text": "those",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "the travel logs",
+   "ko": "여행기"
+  },
+  {
+   "sent": 4,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "Christopher Columbus’s letters",
+   "ko": "콜럼버스의 편지"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 67,
+   "text": "allowed",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "allowed",
+   "wrong": [
+    "allowing"
+   ],
+   "rule": "since 가 이끄는 절에 동사가 필요하고 과거의 일이라 allowed 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 109,
+   "text": "in a way that",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "in a way that",
+   "wrong": [
+    "in a way how"
+   ],
+   "rule": "way 뒤에는 how 를 함께 쓰지 않으므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 142,
+   "text": "did not",
+   "cat": "대동사·생략",
+   "chip": "대동사·생략",
+   "right": "did not",
+   "wrong": [
+    "was not"
+   ],
+   "rule": "앞의 일반동사 allowed 를 대신하므로 대동사 did 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 74,
+   "text": "those",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "those",
+   "wrong": [
+    "that"
+   ],
+   "rule": "앞의 복수 명사 the travel logs 를 받으므로 those 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 92,
+   "text": "was copied",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was copied",
+   "wrong": [
+    "copied"
+   ],
+   "rule": "이야기는 베껴지는 쪽이라 수동 was copied 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 144,
+   "text": "so many differences that",
+   "cat": "관용 구문(too~to · so~that 등)",
+   "chip": "관용 구문(too~to · so~that 등)",
+   "right": "so many differences that",
+   "wrong": [
+    "such many differences that"
+   ],
+   "rule": "many 앞에는 so 를 써서 「너무 많아서 ~하다」의 so ~ that 구문을 만든다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 3,
+   "pos": 184,
+   "text": "which version is authentic",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "which version is authentic",
+   "wrong": [
+    "which is version authentic"
+   ],
+   "rule": "간접의문문은 「의문사 + 주어 + 동사」 차례라 which version is 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 13,
+   "text": "there is only one version",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "there is only one version",
+   "wrong": [
+    "there are only one version"
+   ],
+   "rule": "there 뒤의 주어 one version 이 단수라 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 4,
+   "pos": 137,
+   "text": "were fixed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "were fixed",
+   "wrong": [
+    "fixed"
+   ],
+   "rule": "편지는 고정되는 쪽이라 수동 were fixed 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 4,
+   "pos": 168,
+   "text": "widely distributed",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "widely distributed",
+   "wrong": [
+    "widely distributing"
+   ],
+   "rule": "were fixed 와 and 로 나란히 이어져 과거분사 distributed 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 6,
+   "pos": 33,
+   "text": "a way that",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "a way that",
+   "wrong": [
+    "a way how"
+   ],
+   "rule": "way 뒤에 how 를 겹쳐 쓰지 않으므로 that 이 a way 를 꾸민다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Standardization",
+   "sent": 1,
+   "ko": "표준화",
+   "gloss": "표준화",
+   "syn": [
+    "uniformity"
+   ],
+   "ant": [
+    "variation"
+   ]
+  },
+  {
+   "text": "effect",
+   "sent": 1,
+   "ko": "결과, 영향",
+   "gloss": "결과",
+   "syn": [
+    "result"
+   ],
+   "ant": [
+    "cause"
+   ]
+  },
+  {
+   "text": "exact",
+   "sent": 1,
+   "ko": "정확한",
+   "gloss": "정확한",
+   "syn": [
+    "precise"
+   ],
+   "ant": [
+    "approximate"
+   ]
+  },
+  {
+   "text": "reproduction",
+   "sent": 1,
+   "ko": "복제",
+   "gloss": "복제",
+   "syn": [
+    "copying"
+   ],
+   "ant": [
+    "original"
+   ]
+  },
+  {
+   "text": "manuscript",
+   "sent": 1,
+   "ko": "필사본, 손으로 쓴 원고",
+   "gloss": "필사본",
+   "syn": [
+    "script"
+   ],
+   "ant": []
+  },
+  {
+   "text": "evident",
+   "sent": 2,
+   "ko": "분명한",
+   "gloss": "분명한",
+   "syn": [
+    "obvious"
+   ],
+   "ant": [
+    "hidden"
+   ]
+  },
+  {
+   "text": "contrast",
+   "sent": 2,
+   "ko": "차이, 대조",
+   "gloss": "차이",
+   "syn": [
+    "difference"
+   ],
+   "ant": [
+    "similarity"
+   ]
+  },
+  {
+   "text": "narrative",
+   "sent": 3,
+   "ko": "이야기, 기록",
+   "gloss": "이야기",
+   "syn": [
+    "account"
+   ],
+   "ant": []
+  },
+  {
+   "text": "version",
+   "sent": 4,
+   "ko": "판, 버전",
+   "gloss": "판",
+   "syn": [
+    "edition"
+   ],
+   "ant": []
+  },
+  {
+   "text": "observation",
+   "sent": 5,
+   "ko": "관찰",
+   "gloss": "관찰",
+   "syn": [
+    "examination"
+   ],
+   "ant": []
+  },
+  {
+   "text": "reflection",
+   "sent": 5,
+   "ko": "성찰, 깊은 생각",
+   "gloss": "성찰",
+   "syn": [
+    "contemplation"
+   ],
+   "ant": []
+  },
+  {
+   "text": "novelty",
+   "sent": 5,
+   "ko": "새로움",
+   "gloss": "새로움",
+   "syn": [
+    "newness"
+   ],
+   "ant": [
+    "familiarity"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Standardization",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " of information was an "
+   },
+   {
+    "t": "effect",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " of printing; "
+   },
+   {
+    "t": "since",
+    "c": "c",
+    "id": "c0",
+    "lab": "원인"
+   },
+   {
+    "t": " it "
+   },
+   {
+    "t": "allowed",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "exact",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "reproduction",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " of information "
+   },
+   {
+    "t": "in a way that",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "manuscript",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " copying "
+   },
+   {
+    "t": "did not",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "This is "
+   },
+   {
+    "t": "evident",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " in the "
+   },
+   {
+    "t": "contrast",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " between the travel logs of Marco Polo and "
+   },
+   {
+    "t": "those",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " of Christopher Columbus."
+   }
+  ],
+  [
+   {
+    "t": "After his return from China in 1295, a century and a half before printing, Polo’s "
+   },
+   {
+    "t": "narrative",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "was copied",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " in about 150 different manuscripts, with "
+   },
+   {
+    "t": "so many differences that",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " we’re not sure "
+   },
+   {
+    "t": "which version is authentic",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "In contrast",
+    "c": "c",
+    "id": "c1",
+    "lab": "대조"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "there is only one version",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "there is only one "
+     },
+     {
+      "t": "version",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " of Christopher Columbus’s letters about the exploration of the Caribbean in the 1490s, "
+   },
+   {
+    "t": "since",
+    "c": "c",
+    "id": "c2",
+    "lab": "원인"
+   },
+   {
+    "t": " they "
+   },
+   {
+    "t": "were fixed",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " in printed form and "
+   },
+   {
+    "t": "widely distributed",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " at the time they were written."
+   }
+  ],
+  [
+   {
+    "t": "Christopher Columbus’s travel logs are largely lacking in sharp "
+   },
+   {
+    "t": "observation",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": ", suggestive "
+   },
+   {
+    "t": "reflection",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": ", or even much of a sense of "
+   },
+   {
+    "t": "novelty",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "So",
+    "c": "c",
+    "id": "c3",
+    "lab": "결과"
+   },
+   {
+    "t": " the certainty of accuracy was "
+   },
+   {
+    "t": "a way that",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " printing was an improvement over the old oral-manuscript culture."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "정보의 표준화 = 인쇄의 결과 · 필사와 달리 정확하게 복제",
+    "star": true
+   },
+   {
+    "label": "부연",
+    "sents": [
+     2,
+     4
+    ],
+    "text": "폴로의 필사본은 판마다 다름 ↔ 콜럼버스의 인쇄된 편지는 판이 하나",
+    "star": false
+   },
+   {
+    "label": "관계없는 문장",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "콜럼버스 여행기 내용의 밋밋함 — 표준화와 관계없음",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "정확성을 믿을 수 있게 됨 → 필사 문화보다 나아진 점",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "This is evident",
+   "Christopher Columbus’s travel logs",
+   "So the certainty"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "660902351c7eb013",
+  "original_marks.json": "6fcaa3029605410f",
+  "passage_src.json": "65f8379af776e243",
+  "study_portrait.json": "c00710c25de8c2c1",
+  "study_x.json": "790f7f45cfe73ccb",
+  "topic_items.json": "ecbf0a806ec0b104",
+  "workbook_src.json": "3863267b000b1023"
+ }
+}

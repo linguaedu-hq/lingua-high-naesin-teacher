@@ -1,0 +1,801 @@
+{
+ "meta": {
+  "id": "H2_2609_24",
+  "grade": "고2",
+  "year": 2026,
+  "month": 9,
+  "item_no": 24,
+  "orig_type": "제목",
+  "words": 159,
+  "exam": "2026학년도 9월 전국연합학력평가 고2 영어",
+  "topic_ko": "주의를 끄는 매체 설계를 알아보게 하는 교육",
+  "title_ko": "주의를 빼앗는 설계를 읽는 힘",
+  "title_en": "Attention Literacy: Seeing Through Designed Distraction",
+  "gist_ko": "매체와 앱이 주의를 빼앗도록 일부러 설계되었음을 알아보게 하면 학생들은 수동적인 소비자가 아니라 비판적인 사용자가 된다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Progressive educators and librarians are developing curricula to teach what we might call attention literacy.",
+   "ko": "진보적인 교육자와 사서들은 이른바 주의력 리터러시를 익히게 하는 교육 과정을 만들고 있다."
+  },
+  {
+   "n": 2,
+   "en": "This means helping students recognize, for example, how the architecture of a social media feed or a news site is deliberately designed to distract or provoke them.",
+   "ko": "이는 예를 들어 뉴스 사이트나 SNS 피드의 짜임이 보는 사람의 주의를 흩뜨리거나 감정을 건드리도록 일부러 만들어져 있다는 점을 학생이 알아보게 돕는다는 뜻이다."
+  },
+  {
+   "n": 3,
+   "en": "Classes in media literacy traditionally cover how to evaluate the credibility of sources ― now they also include recognizing clickbait, understanding the role of algorithms in what content is served up, and observing one’s own patterns of distraction.",
+   "ko": "미디어 리터러시 수업은 원래 정보 출처가 믿을 만한지 따지는 법을 다뤘지만, 이제는 낚시성 제목을 알아보는 일, 어떤 콘텐츠가 보일지 정하는 알고리즘의 역할을 이해하는 일, 자신이 주의를 빼앗기는 방식을 살피는 일까지 다룬다."
+  },
+  {
+   "n": 4,
+   "en": "A student might be tasked with tracking how many times they switch tasks or check their phone in an hour of homework, to raise self-awareness about fragmentation.",
+   "ko": "학생은 주의가 조각나는 자기 모습을 깨닫도록, 한 시간 동안 숙제를 하며 몇 번이나 하던 일을 바꾸거나 휴대 전화를 확인하는지 기록하는 과제를 받을 수도 있다."
+  },
+  {
+   "n": 5,
+   "en": "Another lesson might involve unpacking the design of popular apps: Why does an app use infinite scrolling instead of pages?",
+   "ko": "또 다른 수업에서는 인기 앱의 설계를 하나하나 뜯어보며, 앱이 왜 페이지를 나누지 않고 끝없이 이어지는 스크롤을 쓰는지 따져 볼 수도 있다."
+  },
+  {
+   "n": 6,
+   "en": "Why do notifications appear with specific colors and sounds?",
+   "ko": "알림은 왜 특정한 색과 소리로 뜨는가?"
+  },
+  {
+   "n": 7,
+   "en": "By treating these as deliberate design choices (often rooted in psychology and profit motives), young people become more critical users rather than passive consumers.",
+   "ko": "이런 요소를 대개 심리학과 이익 추구에서 비롯된, 일부러 고른 설계로 보게 되면 젊은이들은 가만히 받아들이는 소비자에 머물지 않고 한층 따져 보며 쓰는 사용자가 된다."
+  }
+ ],
+ "topic": 1,
+ "gist": 7,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "developing curricula to teach what we might call attention literacy"
+  },
+  {
+   "sent": 7,
+   "text": "young people become more critical users rather than passive consumers"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "for example",
+   "rel": "예시"
+  },
+  {
+   "sent": 5,
+   "text": "Another",
+   "rel": "첨가"
+  },
+  {
+   "sent": 5,
+   "text": "instead of",
+   "rel": "대안"
+  },
+  {
+   "sent": 7,
+   "text": "rather than",
+   "rel": "대안"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "attention literacy",
+   "ko": "주의력 리터러시를 익히게 하는 일"
+  },
+  {
+   "sent": 4,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "A student",
+   "ko": "과제를 받은 학생"
+  },
+  {
+   "sent": 7,
+   "text": "these",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "infinite scrolling",
+   "ko": "끝없는 스크롤, 알림의 색과 소리 같은 앱의 설계 요소"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 62,
+   "text": "to teach",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to teach",
+   "wrong": [
+    "teaching"
+   ],
+   "rule": "교육 과정을 만드는 목적을 나타내므로 to부정사 to teach 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 71,
+   "text": "what",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what",
+   "wrong": [
+    "that"
+   ],
+   "rule": "앞에 선행사가 없고 call 의 목적어가 빠진 절을 이끌므로 관계대명사 what 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 11,
+   "text": "helping",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "helping",
+   "wrong": [
+    "help"
+   ],
+   "rule": "means 의 목적어로 「~하는 것」이라는 뜻이 필요하므로 동명사 helping 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 28,
+   "text": "recognize",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "recognize",
+   "wrong": [
+    "recognizing"
+   ],
+   "rule": "동사 help 는 목적어 다음에 원형부정사를 취할 수 있으므로 recognize 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 2,
+   "pos": 127,
+   "text": "designed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "designed",
+   "wrong": [
+    "designing"
+   ],
+   "rule": "구조가 설계되는 쪽이므로 is 뒤에 과거분사 designed 를 써서 수동태를 만든다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 3,
+   "pos": 46,
+   "text": "how to evaluate",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "how to evaluate",
+   "wrong": [
+    "how evaluating"
+   ],
+   "rule": "「의문사 + to부정사」 꼴로 「~하는 방법」을 나타내므로 how to evaluate 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 3,
+   "pos": 105,
+   "text": "include",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "include",
+   "wrong": [
+    "includes"
+   ],
+   "rule": "주어 they 가 복수이므로 include 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g14",
+   "sent": 3,
+   "pos": 136,
+   "text": "understanding",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "understanding",
+   "wrong": [
+    "understand"
+   ],
+   "rule": "include 의 목적어로 recognizing 과 나란히 쓰여 「~하는 일」을 뜻하므로 동명사 understanding 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 3,
+   "pos": 207,
+   "text": "observing",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "observing",
+   "wrong": [
+    "observe"
+   ],
+   "rule": "recognizing, understanding 과 and 로 나란히 include 의 목적어가 되므로 동명사 observing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 4,
+   "pos": 31,
+   "text": "tracking",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "tracking",
+   "wrong": [
+    "track"
+   ],
+   "rule": "전치사 with 뒤에는 동명사 tracking 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g11",
+   "sent": 4,
+   "pos": 118,
+   "text": "to raise",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to raise",
+   "wrong": [
+    "raising"
+   ],
+   "rule": "기록하는 목적을 나타내므로 to부정사 to raise 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 6,
+   "pos": 21,
+   "text": "appear",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "appear",
+   "wrong": [
+    "appears"
+   ],
+   "rule": "의문문에서 조동사 do 뒤에는 동사원형 appear 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 7,
+   "pos": 3,
+   "text": "treating",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "treating",
+   "wrong": [
+    "treat"
+   ],
+   "rule": "전치사 By 뒤에는 동명사 treating 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Progressive",
+   "sent": 1,
+   "ko": "진보적인",
+   "gloss": "진보적인",
+   "syn": [
+    "innovative"
+   ],
+   "ant": [
+    "conservative"
+   ]
+  },
+  {
+   "text": "curricula",
+   "sent": 1,
+   "ko": "교육 과정",
+   "gloss": "교육 과정",
+   "syn": [
+    "syllabus"
+   ],
+   "ant": []
+  },
+  {
+   "text": "recognize",
+   "sent": 2,
+   "ko": "알아차리다, 인식하다",
+   "gloss": "알아차리다",
+   "syn": [
+    "notice"
+   ],
+   "ant": [
+    "overlook"
+   ]
+  },
+  {
+   "text": "deliberately",
+   "sent": 2,
+   "ko": "일부러, 의도적으로",
+   "gloss": "일부러",
+   "syn": [
+    "intentionally"
+   ],
+   "ant": [
+    "accidentally"
+   ]
+  },
+  {
+   "text": "distract",
+   "sent": 2,
+   "ko": "(주의를) 흩뜨리다",
+   "gloss": "(주의를) 흩뜨리다",
+   "syn": [
+    "divert"
+   ],
+   "ant": [
+    "focus"
+   ]
+  },
+  {
+   "text": "provoke",
+   "sent": 2,
+   "ko": "자극하다, 불러일으키다",
+   "gloss": "자극하다",
+   "syn": [
+    "stir"
+   ],
+   "ant": [
+    "calm"
+   ]
+  },
+  {
+   "text": "evaluate",
+   "sent": 3,
+   "ko": "평가하다",
+   "gloss": "평가하다",
+   "syn": [
+    "assess"
+   ],
+   "ant": []
+  },
+  {
+   "text": "credibility",
+   "sent": 3,
+   "ko": "신뢰성",
+   "gloss": "신뢰성",
+   "syn": [
+    "reliability"
+   ],
+   "ant": []
+  },
+  {
+   "text": "observing",
+   "sent": 3,
+   "ko": "관찰하다, 살피다",
+   "gloss": "관찰하다",
+   "syn": [
+    "watch"
+   ],
+   "ant": [
+    "ignore"
+   ]
+  },
+  {
+   "text": "distraction",
+   "sent": 3,
+   "ko": "주의 분산, 산만함",
+   "gloss": "주의 분산",
+   "syn": [
+    "diversion"
+   ],
+   "ant": [
+    "concentration"
+   ]
+  },
+  {
+   "text": "fragmentation",
+   "sent": 4,
+   "ko": "분열, 조각남",
+   "gloss": "분열",
+   "syn": [
+    "division"
+   ],
+   "ant": [
+    "unity"
+   ]
+  },
+  {
+   "text": "unpacking",
+   "sent": 5,
+   "ko": "(하나하나) 풀어 보다, 분석하다",
+   "gloss": "(하나하나) 풀어 보다",
+   "syn": [
+    "analyze"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Progressive",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " educators and librarians are developing "
+   },
+   {
+    "t": "curricula",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to teach",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "what",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " we might call attention literacy."
+   }
+  ],
+  [
+   {
+    "t": "This means "
+   },
+   {
+    "t": "helping",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " students "
+   },
+   {
+    "t": "recognize",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "recognize",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "for example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", how the architecture of a social media feed or a news site is "
+   },
+   {
+    "t": "deliberately",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "designed",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " to "
+   },
+   {
+    "t": "distract",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " or "
+   },
+   {
+    "t": "provoke",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " them."
+   }
+  ],
+  [
+   {
+    "t": "Classes in media literacy traditionally cover "
+   },
+   {
+    "t": "how to evaluate",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "how to "
+     },
+     {
+      "t": "evaluate",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "credibility",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " of sources ― now they also "
+   },
+   {
+    "t": "include",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " recognizing clickbait, "
+   },
+   {
+    "t": "understanding",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " the role of algorithms in what content is served up, and "
+   },
+   {
+    "t": "observing",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "observing",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " one’s own patterns of "
+   },
+   {
+    "t": "distraction",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "A student might be tasked with "
+   },
+   {
+    "t": "tracking",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " how many times they switch tasks or check their phone in an hour of homework, "
+   },
+   {
+    "t": "to raise",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " self-awareness about "
+   },
+   {
+    "t": "fragmentation",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Another",
+    "c": "c",
+    "id": "c1",
+    "lab": "첨가"
+   },
+   {
+    "t": " lesson might involve "
+   },
+   {
+    "t": "unpacking",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " the design of popular apps: Why does an app use infinite scrolling "
+   },
+   {
+    "t": "instead of",
+    "c": "c",
+    "id": "c2",
+    "lab": "대안"
+   },
+   {
+    "t": " pages?"
+   }
+  ],
+  [
+   {
+    "t": "Why do notifications "
+   },
+   {
+    "t": "appear",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " with specific colors and sounds?"
+   }
+  ],
+  [
+   {
+    "t": "By "
+   },
+   {
+    "t": "treating",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " these as deliberate design choices (often rooted in psychology and profit motives), young people become more critical users "
+   },
+   {
+    "t": "rather than",
+    "c": "c",
+    "id": "c3",
+    "lab": "대안"
+   },
+   {
+    "t": " passive consumers."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "주의력 리터러시를 익히는 교육 과정이 생기고 있다",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "주의를 빼앗는 설계를 알아보고 알고리즘 · 자기 주의 분산까지 살핀다",
+    "star": false
+   },
+   {
+    "label": "예시 1",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "숙제 한 시간 동안 일을 바꾸거나 휴대 전화를 본 횟수를 기록한다",
+    "star": false
+   },
+   {
+    "label": "예시 2",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "끝없는 스크롤과 알림의 색 · 소리가 왜 그런지 따져 본다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "설계 의도를 알면 비판적인 사용자가 된다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "This means",
+   "A student",
+   "Another lesson",
+   "By treating these"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "2170a2b5bd0e579a",
+  "original_marks.json": "974d68d1047c4356",
+  "passage_src.json": "3ec118e74c0cc89c",
+  "study_portrait.json": "0deee20d669f1bc5",
+  "study_x.json": "f38a7c90745d416a",
+  "topic_items.json": "b733722cdba71fc7",
+  "workbook_src.json": "bc6c9dec4891782f"
+ }
+}

@@ -1,0 +1,852 @@
+{
+ "meta": {
+  "id": "H2_2606_30",
+  "grade": "고2",
+  "year": 2026,
+  "month": 6,
+  "item_no": 30,
+  "orig_type": "어휘",
+  "words": 175,
+  "exam": "2026학년도 6월 전국연합학력평가 고2 영어",
+  "topic_ko": "혁신적인 첨단 기술 제품의 낮은 가격 탄력성",
+  "title_ko": "값이 변해도 잘 팔리는 첨단 제품",
+  "title_en": "Why Price Changes Barely Move High-Tech Demand",
+  "gist_ko": "혁신적인 첨단 기술 제품은 가격이 크게 변해도 수요가 거의 달라지지 않는다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Usually, innovative high-tech products have low price elasticity.",
+   "ko": "대개 혁신적인 첨단 기술 제품은 가격 탄력성이 낮다."
+  },
+  {
+   "n": 2,
+   "en": "This means that high variation in price, an increase as well as a decrease, does not significantly modify demand.",
+   "ko": "이는 가격이 오르든 내리든 크게 변해도 수요가 크게 달라지지 않는다는 뜻이다."
+  },
+  {
+   "n": 3,
+   "en": "These high-tech products have few substitutes, meaning that the costs to switch to another product are high.",
+   "ko": "이런 첨단 기술 제품은 대신 쓸 만한 제품이 드문데, 곧 다른 제품으로 갈아타는 데 드는 비용이 크다는 말이다."
+  },
+  {
+   "n": 4,
+   "en": "Additionally, at the first stage of the technology, buyers — either innovators or forerunners — are less sensitive to price than to additional performance; they often have deep pockets or are ready to spend a lot for a new innovative and outstanding product.",
+   "ko": "게다가 기술이 처음 나온 단계의 구매자, 곧 혁신가나 앞선 사용자는 더해진 성능보다 가격에 덜 민감한데, 이들은 흔히 돈이 넉넉하거나 새롭고 혁신적이며 뛰어난 제품에 큰돈을 쓸 준비가 되어 있다."
+  },
+  {
+   "n": 5,
+   "en": "For instance, with its new product range, a high-end mobile phone manufacturer is aiming at the 3% of millionaire households with assets of more than $2.5 million; those are customers who are ready to accept the price range the manufacturer has set.",
+   "ko": "예를 들어 한 고급 휴대 전화 제조사는 새 제품군으로 자산이 250만 달러가 넘는 백만장자 가구의 3%를 겨냥하고 있는데, 이들은 그 제조사가 정한 가격대를 받아들일 준비가 된 고객이다."
+  },
+  {
+   "n": 6,
+   "en": "At that stage, the competitors are not interested in lowering their price significantly whatsoever, because they are chasing the same categories of customers, not sensitive to price.",
+   "ko": "그 단계에서 경쟁사들은 값을 크게 내리는 데 전혀 관심이 없는데, 가격에 민감하지 않은 같은 부류의 고객을 쫓고 있기 때문이다."
+  },
+  {
+   "n": 7,
+   "en": "Furthermore, the high price of these products is often perceived as a sign of quality and reinforces a customer’s confidence in the company.",
+   "ko": "더욱이 이런 제품의 높은 가격은 흔히 품질의 표시로 여겨지고, 그 회사를 향한 고객의 믿음을 더 굳게 한다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "Usually, innovative high-tech products have low price elasticity."
+  }
+ ],
+ "con": [
+  {
+   "sent": 4,
+   "text": "Additionally",
+   "rel": "첨가"
+  },
+  {
+   "sent": 5,
+   "text": "For instance",
+   "rel": "예시"
+  },
+  {
+   "sent": 6,
+   "text": "because",
+   "rel": "원인"
+  },
+  {
+   "sent": 7,
+   "text": "Furthermore",
+   "rel": "첨가"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "innovative high-tech products have low price elasticity",
+   "ko": "첨단 기술 제품의 가격 탄력성이 낮다는 것"
+  },
+  {
+   "sent": 3,
+   "text": "These high-tech products",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "innovative high-tech products",
+   "ko": "혁신적인 첨단 기술 제품"
+  },
+  {
+   "sent": 4,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "buyers",
+   "ko": "기술 초기 단계의 구매자"
+  },
+  {
+   "sent": 5,
+   "text": "those",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "millionaire households",
+   "ko": "백만장자 가구"
+  },
+  {
+   "sent": 6,
+   "text": "that stage",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "the first stage of the technology",
+   "ko": "기술이 처음 나온 단계"
+  },
+  {
+   "sent": 6,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "the competitors",
+   "ko": "경쟁사들"
+  },
+  {
+   "sent": 7,
+   "text": "these products",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "innovative high-tech products",
+   "ko": "혁신적인 첨단 기술 제품"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 39,
+   "text": "have",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "have",
+   "wrong": [
+    "has"
+   ],
+   "rule": "주어 innovative high-tech products 가 복수라 have 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 11,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "means 의 목적어로 주어와 동사를 다 갖춘 절이 오므로 명사절을 이끄는 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 76,
+   "text": "does",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "does",
+   "wrong": [
+    "do"
+   ],
+   "rule": "주어의 중심이 단수 명사 variation 이라 does 를 쓰고, 쉼표 사이 어구는 수에 영향을 주지 않는다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 85,
+   "text": "significantly",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "significantly",
+   "wrong": [
+    "significant"
+   ],
+   "rule": "동사 modify 를 꾸미므로 부사 significantly 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 47,
+   "text": "meaning",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "meaning",
+   "wrong": [
+    "meant"
+   ],
+   "rule": "앞 절의 내용을 받아 '곧 ~을 뜻한다'를 덧붙이는 분사구문이고, 뜻하는 쪽이라 현재분사 meaning 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 70,
+   "text": "to switch",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to switch",
+   "wrong": [
+    "switch"
+   ],
+   "rule": "앞의 명사 the costs 를 꾸미는 to부정사의 형용사적 용법이라 to switch 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 3,
+   "pos": 99,
+   "text": "are",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are",
+   "wrong": [
+    "is"
+   ],
+   "rule": "주어의 중심이 복수 명사 the costs 라 are 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 100,
+   "text": "less",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "less",
+   "wrong": [
+    "least"
+   ],
+   "rule": "뒤에 than 이 이어지므로 비교급 less 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 4,
+   "pos": 198,
+   "text": "to spend",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to spend",
+   "wrong": [
+    "spending"
+   ],
+   "rule": "be ready 뒤에는 to부정사가 와서 '~할 준비가 되어 있다'는 뜻이 된다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 184,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 customers 가 사람이라 주격 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 5,
+   "pos": 241,
+   "text": "has set",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "has set",
+   "wrong": [
+    "has set it"
+   ],
+   "rule": "the price range 뒤에 목적격 관계대명사가 생략된 꼴이라 set 의 목적어를 다시 쓰지 않는다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 6,
+   "pos": 53,
+   "text": "lowering",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "lowering",
+   "wrong": [
+    "lower"
+   ],
+   "rule": "전치사 in 뒤에는 동명사가 오므로 lowering 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 6,
+   "pos": 100,
+   "text": "because",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "because",
+   "wrong": [
+    "because of"
+   ],
+   "rule": "because 다음에 they are chasing 이라는 절이 이어지므로 접속사 because 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 7,
+   "pos": 55,
+   "text": "perceived",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "perceived",
+   "wrong": [
+    "perceiving"
+   ],
+   "rule": "높은 가격은 품질의 표시로 여겨지는 쪽이라 be 뒤에 과거분사 perceived 를 써서 수동태를 만든다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g15",
+   "sent": 7,
+   "pos": 90,
+   "text": "reinforces",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "reinforces",
+   "wrong": [
+    "reinforcing"
+   ],
+   "rule": "and 앞의 is perceived 와 나란히 주어 the high price 의 동사가 되므로 reinforces 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "innovative",
+   "sent": 1,
+   "ko": "혁신적인",
+   "gloss": "혁신적인",
+   "syn": [
+    "creative"
+   ],
+   "ant": [
+    "traditional"
+   ]
+  },
+  {
+   "text": "elasticity",
+   "sent": 1,
+   "ko": "탄력성",
+   "gloss": "탄력성",
+   "syn": [
+    "flexibility"
+   ],
+   "ant": [
+    "rigidity"
+   ]
+  },
+  {
+   "text": "variation",
+   "sent": 2,
+   "ko": "변화, 변동",
+   "gloss": "변화",
+   "syn": [
+    "change"
+   ],
+   "ant": []
+  },
+  {
+   "text": "significantly",
+   "sent": 2,
+   "ko": "크게, 상당히",
+   "gloss": "크게",
+   "syn": [
+    "considerably"
+   ],
+   "ant": [
+    "slightly"
+   ]
+  },
+  {
+   "text": "modify",
+   "sent": 2,
+   "ko": "바꾸다, 수정하다",
+   "gloss": "바꾸다",
+   "syn": [
+    "alter"
+   ],
+   "ant": []
+  },
+  {
+   "text": "demand",
+   "sent": 2,
+   "ko": "수요",
+   "gloss": "수요",
+   "syn": [
+    "need"
+   ],
+   "ant": [
+    "supply"
+   ]
+  },
+  {
+   "text": "substitutes",
+   "sent": 3,
+   "ko": "대체물, 대신하는 것",
+   "gloss": "대체물",
+   "syn": [
+    "replacement"
+   ],
+   "ant": [
+    "original"
+   ]
+  },
+  {
+   "text": "sensitive",
+   "sent": 4,
+   "ko": "민감한",
+   "gloss": "민감한",
+   "syn": [
+    "responsive"
+   ],
+   "ant": [
+    "indifferent"
+   ]
+  },
+  {
+   "text": "additional",
+   "sent": 4,
+   "ko": "추가의, 더해진",
+   "gloss": "추가의",
+   "syn": [
+    "extra"
+   ],
+   "ant": []
+  },
+  {
+   "text": "performance",
+   "sent": 4,
+   "ko": "성능",
+   "gloss": "성능",
+   "syn": [
+    "capability"
+   ],
+   "ant": []
+  },
+  {
+   "text": "outstanding",
+   "sent": 4,
+   "ko": "뛰어난",
+   "gloss": "뛰어난",
+   "syn": [
+    "excellent"
+   ],
+   "ant": [
+    "ordinary"
+   ]
+  },
+  {
+   "text": "manufacturer",
+   "sent": 5,
+   "ko": "제조사, 제조업자",
+   "gloss": "제조사",
+   "syn": [
+    "maker"
+   ],
+   "ant": [
+    "consumer"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Usually, "
+   },
+   {
+    "t": "innovative",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " high-tech products "
+   },
+   {
+    "t": "have",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " low price "
+   },
+   {
+    "t": "elasticity",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "This means "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " high "
+   },
+   {
+    "t": "variation",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " in price, an increase as well as a decrease, "
+   },
+   {
+    "t": "does",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " not "
+   },
+   {
+    "t": "significantly",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "significantly",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "modify",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "demand",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "These high-tech products have few "
+   },
+   {
+    "t": "substitutes",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "meaning",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " that the costs "
+   },
+   {
+    "t": "to switch",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " to another product "
+   },
+   {
+    "t": "are",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " high."
+   }
+  ],
+  [
+   {
+    "t": "Additionally",
+    "c": "c",
+    "id": "c0",
+    "lab": "첨가"
+   },
+   {
+    "t": ", at the first stage of the technology, buyers — either innovators or forerunners — are "
+   },
+   {
+    "t": "less",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "sensitive",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " to price than to "
+   },
+   {
+    "t": "additional",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "performance",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": "; they often have deep pockets or are ready "
+   },
+   {
+    "t": "to spend",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " a lot for a new innovative and "
+   },
+   {
+    "t": "outstanding",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " product."
+   }
+  ],
+  [
+   {
+    "t": "For instance",
+    "c": "c",
+    "id": "c1",
+    "lab": "예시"
+   },
+   {
+    "t": ", with its new product range, a high-end mobile phone "
+   },
+   {
+    "t": "manufacturer",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " is aiming at the 3% of millionaire households with assets of more than $2.5 million; those are customers "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " are ready to accept the price range the manufacturer "
+   },
+   {
+    "t": "has set",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "At that stage, the competitors are not interested in "
+   },
+   {
+    "t": "lowering",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " their price significantly whatsoever, "
+   },
+   {
+    "t": "because",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " they are chasing the same categories of customers, not sensitive to price."
+   }
+  ],
+  [
+   {
+    "t": "Furthermore",
+    "c": "c",
+    "id": "c3",
+    "lab": "첨가"
+   },
+   {
+    "t": ", the high price of these products is often "
+   },
+   {
+    "t": "perceived",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " as a sign of quality and "
+   },
+   {
+    "t": "reinforces",
+    "c": "g",
+    "id": "g15"
+   },
+   {
+    "t": " a customer’s confidence in the company."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "현상",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "첨단 기술 제품은 값이 변해도 수요가 거의 그대로이다",
+    "star": true
+   },
+   {
+    "label": "원인 1",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "대체할 제품이 적어 바꾸는 비용이 크다",
+    "star": false
+   },
+   {
+    "label": "원인 2",
+    "sents": [
+     4,
+     6
+    ],
+    "text": "초기 구매자는 가격에 덜 민감하고 경쟁사도 값을 내리지 않는다",
+    "star": false
+   },
+   {
+    "label": "원인 3",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "높은 가격은 품질의 표시로 여겨져 회사를 더 믿게 한다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "These high-tech products",
+   "Additionally,",
+   "Furthermore,"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "b4e2431e3dc625d5",
+  "original_marks.json": "58c001c259961503",
+  "passage_src.json": "7a4602026442da38",
+  "study_portrait.json": "f00ba788db2a5949",
+  "study_x.json": "e0de640b13bc1711",
+  "topic_items.json": "faa1ee88d5853781",
+  "workbook_src.json": "1ca663f93ded6f2e"
+ }
+}

@@ -1,0 +1,775 @@
+{
+ "meta": {
+  "id": "H2_2603_31",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 31,
+  "orig_type": "빈칸",
+  "words": 164,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "상상과 현실을 가리는 아이의 이해를 흔드는 감정",
+  "title_ko": "아이의 앎을 흔드는 감정",
+  "title_en": "When Fear Beats What Children Know",
+  "gist_ko": "아이들은 상상한 것이 현실이 아님을 알지만, 무서운 것을 상상할 때는 감정 때문에 그 이해를 행동으로 보여 주기 어려워한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Research shows that, by age three, children understand that imaginary objects do not come to life.",
+   "ko": "연구에 따르면 아이들은 세 살 무렵이면 상상 속 물건이 살아 움직이지 않는다는 것을 이해한다."
+  },
+  {
+   "n": 2,
+   "en": "This is especially clear with respect to everyday objects — children know that even though they imagine a pencil in an empty box, the box will remain empty.",
+   "ko": "이 점은 일상의 물건에서 특히 뚜렷해서, 아이들은 빈 상자 속에 연필을 떠올려도 그 상자가 계속 비어 있으리라는 것을 안다."
+  },
+  {
+   "n": 3,
+   "en": "However, emotion can sometimes disrupt this understanding, or at least its expression.",
+   "ko": "그러나 감정은 때로 이런 이해를 흐트러뜨리거나, 적어도 그 이해가 겉으로 드러나지 못하게 할 수 있다."
+  },
+  {
+   "n": 4,
+   "en": "That is, even though a child knows that monsters are not real, the thought of a monster under a bed might be enough to make a child refuse to go into his room at night.",
+   "ko": "즉, 아이는 괴물이 진짜가 아니라는 것을 알면서도 침대 밑에 괴물이 있다는 생각만으로 밤에 자기 방에 들어가지 않으려 할 수 있다."
+  },
+  {
+   "n": 5,
+   "en": "Indeed, research shows that children have a more difficult time displaying their understanding of the causal relations between imagination and reality when they are asked to pretend or imagine scary things, like monsters.",
+   "ko": "실제로 연구에 따르면, 괴물처럼 무서운 것을 꾸며 내거나 상상해 보라는 요청을 받으면 아이들은 상상과 현실 사이의 인과 관계를 이해하고 있음을 보여 주기 더 어려워한다."
+  },
+  {
+   "n": 6,
+   "en": "In one study, preschool children were shown an empty box and were asked to imagine a monster inside.",
+   "ko": "한 연구에서 미취학 아이들에게 빈 상자를 보여 주고 그 안에 괴물이 있다고 상상해 보라고 했다."
+  },
+  {
+   "n": 7,
+   "en": "All children agreed that the box was empty.",
+   "ko": "아이들은 하나같이 상자 속에 아무것도 없다고 동의했다."
+  },
+  {
+   "n": 8,
+   "en": "However, when they were left alone with the box they exhibited fear and avoidance of it.",
+   "ko": "그러나 상자와 단둘이 남겨지자 아이들은 상자를 무서워하며 피했다."
+  }
+ ],
+ "topic": 3,
+ "gist": 5,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "emotion can sometimes disrupt this understanding"
+  },
+  {
+   "sent": 5,
+   "text": "that children have a more difficult time displaying their understanding"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "However",
+   "rel": "역접"
+  },
+  {
+   "sent": 4,
+   "text": "That is",
+   "rel": "환언"
+  },
+  {
+   "sent": 5,
+   "text": "Indeed",
+   "rel": "강조"
+  },
+  {
+   "sent": 8,
+   "text": "However",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "imaginary objects do not come to life",
+   "ko": "상상한 물건이 살아 움직이지 않는다는 이해"
+  },
+  {
+   "sent": 3,
+   "text": "this understanding",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "the box will remain empty",
+   "ko": "상상해도 상자는 비어 있다는 이해"
+  },
+  {
+   "sent": 8,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 8,
+   "to": "the box",
+   "ko": "괴물을 상상한 빈 상자"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 44,
+   "text": "understand",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "understand",
+   "wrong": [
+    "understands"
+   ],
+   "rule": "주어 children 이 복수라 understand 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 143,
+   "text": "remain empty",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "remain empty",
+   "wrong": [
+    "remain emptily"
+   ],
+   "rule": "remain 뒤에는 보어로 형용사 empty 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 4,
+   "pos": 29,
+   "text": "knows",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "knows",
+   "wrong": [
+    "know"
+   ],
+   "rule": "even though 절의 주어 a child 가 단수라 knows 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 119,
+   "text": "make a child refuse",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "make a child refuse",
+   "wrong": [
+    "make a child to refuse"
+   ],
+   "rule": "사역동사 make 뒤 목적격보어는 동사원형 refuse 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 139,
+   "text": "to go",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to go",
+   "wrong": [
+    "going"
+   ],
+   "rule": "동사 refuse 뒤에는 목적어로 to부정사가 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 5,
+   "pos": 44,
+   "text": "more difficult",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "more difficult",
+   "wrong": [
+    "difficulter"
+   ],
+   "rule": "difficult 의 비교급은 more difficult 로 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 64,
+   "text": "displaying",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "displaying",
+   "wrong": [
+    "to display"
+   ],
+   "rule": "have a difficult time 뒤에 -ing 를 두면 「~하기 어려워하다」라는 뜻이 되므로 displaying 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 161,
+   "text": "are asked",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "are asked",
+   "wrong": [
+    "ask"
+   ],
+   "rule": "아이들이 요청을 받는 쪽이라 수동태 are asked 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 185,
+   "text": "imagine",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "imagine",
+   "wrong": [
+    "imagining"
+   ],
+   "rule": "to 뒤의 pretend 와 or 로 나란히 이어지므로 동사원형 imagine 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 33,
+   "text": "were shown",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "were shown",
+   "wrong": [
+    "showed"
+   ],
+   "rule": "아이들이 상자를 보게 되는 쪽이라 수동태 were shown 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 72,
+   "text": "to imagine",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to imagine",
+   "wrong": [
+    "imagining"
+   ],
+   "rule": "be asked 뒤에는 to부정사가 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 8,
+   "pos": 19,
+   "text": "were left",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "were left",
+   "wrong": [
+    "left"
+   ],
+   "rule": "아이들이 남겨지는 쪽이라 수동태 were left 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "imaginary",
+   "sent": 1,
+   "ko": "상상의, 가상의",
+   "gloss": "상상의",
+   "syn": [
+    "fictional"
+   ],
+   "ant": [
+    "real"
+   ]
+  },
+  {
+   "text": "everyday",
+   "sent": 2,
+   "ko": "일상의, 매일의",
+   "gloss": "일상의",
+   "syn": [
+    "ordinary"
+   ],
+   "ant": [
+    "unusual"
+   ]
+  },
+  {
+   "text": "remain",
+   "sent": 2,
+   "ko": "여전히 ~이다, 그대로 있다",
+   "gloss": "여전히 ~이다",
+   "syn": [
+    "stay"
+   ],
+   "ant": [
+    "change"
+   ]
+  },
+  {
+   "text": "emotion",
+   "sent": 3,
+   "ko": "감정",
+   "gloss": "감정",
+   "syn": [
+    "feeling"
+   ],
+   "ant": []
+  },
+  {
+   "text": "disrupt",
+   "sent": 3,
+   "ko": "흐트러뜨리다, 방해하다",
+   "gloss": "흐트러뜨리다",
+   "syn": [
+    "disturb"
+   ],
+   "ant": [
+    "maintain"
+   ]
+  },
+  {
+   "text": "expression",
+   "sent": 3,
+   "ko": "표현, 드러냄",
+   "gloss": "표현",
+   "syn": [
+    "display"
+   ],
+   "ant": []
+  },
+  {
+   "text": "refuse",
+   "sent": 4,
+   "ko": "거부하다",
+   "gloss": "거부하다",
+   "syn": [
+    "reject"
+   ],
+   "ant": [
+    "accept"
+   ]
+  },
+  {
+   "text": "displaying",
+   "sent": 5,
+   "ko": "드러내다, 보이다",
+   "gloss": "드러내다",
+   "syn": [
+    "show"
+   ],
+   "ant": [
+    "hide"
+   ]
+  },
+  {
+   "text": "causal",
+   "sent": 5,
+   "ko": "인과의, 원인이 되는",
+   "gloss": "인과의",
+   "syn": [
+    "causative"
+   ],
+   "ant": []
+  },
+  {
+   "text": "imagination",
+   "sent": 5,
+   "ko": "상상, 상상력",
+   "gloss": "상상",
+   "syn": [
+    "fantasy"
+   ],
+   "ant": [
+    "reality"
+   ]
+  },
+  {
+   "text": "reality",
+   "sent": 5,
+   "ko": "현실",
+   "gloss": "현실",
+   "syn": [
+    "actuality"
+   ],
+   "ant": [
+    "imagination"
+   ]
+  },
+  {
+   "text": "pretend",
+   "sent": 5,
+   "ko": "~인 척하다, 꾸며 내다",
+   "gloss": "~인 척하다",
+   "syn": [
+    "make believe"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Research shows that, by age three, children "
+   },
+   {
+    "t": "understand",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " that "
+   },
+   {
+    "t": "imaginary",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " objects do not come to life."
+   }
+  ],
+  [
+   {
+    "t": "This is especially clear with respect to "
+   },
+   {
+    "t": "everyday",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " objects — children know that even though they imagine a pencil in an empty box, the box will "
+   },
+   {
+    "t": "remain empty",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "remain",
+      "c": "v",
+      "id": "v2"
+     },
+     {
+      "t": " empty"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "However",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "emotion",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " can sometimes "
+   },
+   {
+    "t": "disrupt",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " this understanding, or at least its "
+   },
+   {
+    "t": "expression",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "That is",
+    "c": "c",
+    "id": "c1",
+    "lab": "환언"
+   },
+   {
+    "t": ", even though a child "
+   },
+   {
+    "t": "knows",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " that monsters are not real, the thought of a monster under a bed might be enough to "
+   },
+   {
+    "t": "make a child refuse",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "make a child "
+     },
+     {
+      "t": "refuse",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to go",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " into his room at night."
+   }
+  ],
+  [
+   {
+    "t": "Indeed",
+    "c": "c",
+    "id": "c2",
+    "lab": "강조"
+   },
+   {
+    "t": ", research shows that children have a "
+   },
+   {
+    "t": "more difficult",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " time "
+   },
+   {
+    "t": "displaying",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "displaying",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": " their understanding of the "
+   },
+   {
+    "t": "causal",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " relations between "
+   },
+   {
+    "t": "imagination",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "reality",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " when they "
+   },
+   {
+    "t": "are asked",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " to "
+   },
+   {
+    "t": "pretend",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " or "
+   },
+   {
+    "t": "imagine",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " scary things, like monsters."
+   }
+  ],
+  [
+   {
+    "t": "In one study, preschool children "
+   },
+   {
+    "t": "were shown",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " an empty box and were asked "
+   },
+   {
+    "t": "to imagine",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " a monster inside."
+   }
+  ],
+  [
+   {
+    "t": "All children agreed that the box was empty."
+   }
+  ],
+  [
+   {
+    "t": "However",
+    "c": "c",
+    "id": "c3",
+    "lab": "역접"
+   },
+   {
+    "t": ", when they "
+   },
+   {
+    "t": "were left",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " alone with the box they exhibited fear and avoidance of it."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "세 살 아이도 상상한 물건이 살아 움직이지 않음을 앎 · 빈 상자에 연필을 상상해도 상자는 빔",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "감정이 이 이해를 흐트러뜨릴 수 있음 · 괴물 생각만으로 방에 못 들어감",
+    "star": false
+   },
+   {
+    "label": "연구 결과",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "무서운 것을 상상할 때 인과 관계 이해를 드러내기 더 어려움",
+    "star": true
+   },
+   {
+    "label": "실험 예시",
+    "sents": [
+     6,
+     8
+    ],
+    "text": "빈 상자에 괴물 상상 → 모두 비었다고 동의 → 홀로 남자 상자를 두려워하며 피함",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "However",
+   "Indeed",
+   "In one study"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "b22728b2a3134ef5",
+  "original_marks.json": "01911a0e367c31a7",
+  "passage_src.json": "9f98edfc3a2d7c1a",
+  "study_portrait.json": "94250a17543a00dd",
+  "study_x.json": "647c052408b5e014",
+  "topic_items.json": "02dc9212b77da918",
+  "workbook_src.json": "b35ef0df5786b941"
+ }
+}

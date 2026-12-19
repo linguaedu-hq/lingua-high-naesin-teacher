@@ -1,0 +1,739 @@
+{
+ "meta": {
+  "id": "H2_2606_28",
+  "grade": "고2",
+  "year": 2026,
+  "month": 6,
+  "item_no": 28,
+  "orig_type": "안내문 일치",
+  "words": 86,
+  "exam": "2026학년도 6월 전국연합학력평가 고2 영어",
+  "topic_ko": "유리를 달구어 작품을 만드는 하루 공예 워크숍 안내",
+  "title_ko": "오전 한나절 유리 공예 체험",
+  "title_en": "Turn Hot Glass into Art in One Morning",
+  "gist_ko": "안내문은 유리를 달구고 모양을 잡아 작품을 만드는 하루 워크숍의 시간, 참가 조건, 참가비, 작품 찾는 방법을 알린다."
+ },
+ "kind": "notice",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "One-day Glass Art Workshop",
+   "ko": "하루 유리 공예 워크숍"
+  },
+  {
+   "n": 2,
+   "en": "Have you ever seen glass melt and glow like lava?",
+   "ko": "유리가 용암처럼 녹아 빛나는 모습을 본 적이 있나요?"
+  },
+  {
+   "n": 3,
+   "en": "Come to Spark Studio and learn how to heat and shape glass into a beautiful piece of art.",
+   "ko": "Spark Studio 로 와서 유리를 달구고 모양을 잡아 아름다운 예술 작품으로 만드는 법을 배워 보세요."
+  },
+  {
+   "n": 4,
+   "en": "Time: July 12th, 9:30 - 11:30 a.m.",
+   "ko": "시간: 7월 12일 오전 9시 30분~11시 30분"
+  },
+  {
+   "n": 5,
+   "en": "Participants",
+   "ko": "참가 대상"
+  },
+  {
+   "n": 6,
+   "en": "• For safety, only adults & children over 12",
+   "ko": "• 안전을 위해 어른과 12세가 넘은 어린이만"
+  },
+  {
+   "n": 7,
+   "en": "• 10 people maximum",
+   "ko": "• 최대 10명"
+  },
+  {
+   "n": 8,
+   "en": "Details",
+   "ko": "세부 사항"
+  },
+  {
+   "n": 9,
+   "en": "• $60 per person, including all tools and materials",
+   "ko": "• 모든 도구와 재료를 포함해 1인당 60달러"
+  },
+  {
+   "n": 10,
+   "en": "• You can make one cup, vase, or bowl.",
+   "ko": "• 컵, 꽃병, 그릇 가운데 하나를 만들 수 있어요."
+  },
+  {
+   "n": 11,
+   "en": "Note: Glass objects need 24 hours to cool, so you must pick up your artwork another day.",
+   "ko": "알림: 유리 작품은 식는 데 24시간이 걸려서, 작품은 다른 날에 찾아가야 해요."
+  },
+  {
+   "n": 12,
+   "en": "Sign up now at sp*rk2glass.com.",
+   "ko": "지금 sp*rk2glass.com 에서 신청해 보세요."
+  }
+ ],
+ "topic": 3,
+ "gist": 3,
+ "hl": [
+  {
+   "sent": 4,
+   "text": "July 12th, 9:30 - 11:30 a.m."
+  },
+  {
+   "sent": 6,
+   "text": "only adults & children over 12"
+  },
+  {
+   "sent": 7,
+   "text": "10 people maximum"
+  },
+  {
+   "sent": 9,
+   "text": "including all tools and materials"
+  },
+  {
+   "sent": 10,
+   "text": "one cup, vase, or bowl."
+  },
+  {
+   "sent": 11,
+   "text": "pick up your artwork another day."
+  }
+ ],
+ "con": [
+  {
+   "sent": 11,
+   "text": "so",
+   "rel": "결과"
+  }
+ ],
+ "ref": [],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 2,
+   "pos": 14,
+   "text": "seen glass melt",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "seen glass melt",
+   "wrong": [
+    "seen glass to melt"
+   ],
+   "rule": "지각동사 see + 목적어 뒤에는 동사원형이 오므로 melt 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 30,
+   "text": "and glow",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "and glow",
+   "wrong": [
+    "and glowing"
+   ],
+   "rule": "and 가 melt 와 glow 를 같은 꼴로 이어 주므로 동사원형 glow 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 21,
+   "text": "and learn",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "and learn",
+   "wrong": [
+    "and learning"
+   ],
+   "rule": "and 가 명령문의 동사 Come 과 learn 을 이어 주므로 동사원형 learn 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 31,
+   "text": "how to heat",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "how to heat",
+   "wrong": [
+    "how heating"
+   ],
+   "rule": "의문사 how 뒤에 to부정사가 와서 '~하는 법'이라는 뜻이 된다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 43,
+   "text": "and shape",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "and shape",
+   "wrong": [
+    "and shaping"
+   ],
+   "rule": "and 가 heat 와 shape 를 이어 둘 다 to 뒤의 동사원형으로 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 9,
+   "pos": 18,
+   "text": "including",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "including",
+   "wrong": [
+    "included"
+   ],
+   "rule": "도구와 재료를 안에 넣는다는 뜻으로 뒤에 목적어가 이어지므로 including 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 10,
+   "pos": 6,
+   "text": "can make",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "can make",
+   "wrong": [
+    "can makes"
+   ],
+   "rule": "조동사 can 뒤에는 동사원형 make 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 11,
+   "pos": 34,
+   "text": "to cool",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to cool",
+   "wrong": [
+    "cooling"
+   ],
+   "rule": "need + 시간 뒤에서 그 시간이 드는 일을 나타내므로 to부정사 to cool 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 11,
+   "pos": 50,
+   "text": "must pick up",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "must pick up",
+   "wrong": [
+    "must picked up"
+   ],
+   "rule": "조동사 must 뒤에는 동사원형 pick up 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 12,
+   "pos": 0,
+   "text": "Sign up",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "Sign up",
+   "wrong": [
+    "Signing up"
+   ],
+   "rule": "주어 없이 신청하라고 알리는 명령문이라 동사원형 Sign 으로 시작한다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "melt",
+   "sent": 2,
+   "ko": "녹다",
+   "gloss": "녹다",
+   "syn": [
+    "thaw"
+   ],
+   "ant": [
+    "freeze"
+   ]
+  },
+  {
+   "text": "glow",
+   "sent": 2,
+   "ko": "빛나다",
+   "gloss": "빛나다",
+   "syn": [
+    "shine"
+   ],
+   "ant": [
+    "fade"
+   ]
+  },
+  {
+   "text": "lava",
+   "sent": 2,
+   "ko": "용암",
+   "gloss": "용암",
+   "syn": [
+    "magma"
+   ],
+   "ant": []
+  },
+  {
+   "text": "heat",
+   "sent": 3,
+   "ko": "달구다, 가열하다",
+   "gloss": "달구다",
+   "syn": [
+    "warm"
+   ],
+   "ant": [
+    "cool"
+   ]
+  },
+  {
+   "text": "shape",
+   "sent": 3,
+   "ko": "모양을 만들다",
+   "gloss": "모양을 만들다",
+   "syn": [
+    "form"
+   ],
+   "ant": []
+  },
+  {
+   "text": "beautiful",
+   "sent": 3,
+   "ko": "아름다운",
+   "gloss": "아름다운",
+   "syn": [
+    "lovely"
+   ],
+   "ant": [
+    "ugly"
+   ]
+  },
+  {
+   "text": "safety",
+   "sent": 6,
+   "ko": "안전",
+   "gloss": "안전",
+   "syn": [
+    "security"
+   ],
+   "ant": [
+    "danger"
+   ]
+  },
+  {
+   "text": "adults",
+   "sent": 6,
+   "ko": "어른, 성인",
+   "gloss": "어른",
+   "syn": [
+    "grown-up"
+   ],
+   "ant": [
+    "child"
+   ]
+  },
+  {
+   "text": "maximum",
+   "sent": 7,
+   "ko": "최대(한도)",
+   "gloss": "최대(한도)",
+   "syn": [
+    "upper limit"
+   ],
+   "ant": [
+    "minimum"
+   ]
+  },
+  {
+   "text": "including",
+   "sent": 9,
+   "ko": "포함하다",
+   "gloss": "포함하다",
+   "syn": [
+    "contain"
+   ],
+   "ant": [
+    "exclude"
+   ]
+  },
+  {
+   "text": "materials",
+   "sent": 9,
+   "ko": "재료",
+   "gloss": "재료",
+   "syn": [
+    "supplies"
+   ],
+   "ant": []
+  },
+  {
+   "text": "cool",
+   "sent": 11,
+   "ko": "식다",
+   "gloss": "식다",
+   "syn": [
+    "chill"
+   ],
+   "ant": [
+    "warm"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "One-day Glass Art Workshop"
+   }
+  ],
+  [
+   {
+    "t": "Have you ever "
+   },
+   {
+    "t": "seen glass melt",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "seen glass "
+     },
+     {
+      "t": "melt",
+      "c": "v",
+      "id": "v0"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "and glow",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "and "
+     },
+     {
+      "t": "glow",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " like "
+   },
+   {
+    "t": "lava",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": "?"
+   }
+  ],
+  [
+   {
+    "t": "Come to Spark Studio "
+   },
+   {
+    "t": "and learn",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "how to heat",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "how to "
+     },
+     {
+      "t": "heat",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "and shape",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "and "
+     },
+     {
+      "t": "shape",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " glass into a "
+   },
+   {
+    "t": "beautiful",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " piece of art."
+   }
+  ],
+  [
+   {
+    "t": "Time: July 12th, 9:30 - 11:30 a.m."
+   }
+  ],
+  [
+   {
+    "t": "Participants"
+   }
+  ],
+  [
+   {
+    "t": "• For "
+   },
+   {
+    "t": "safety",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": ", only "
+   },
+   {
+    "t": "adults",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " & children over 12"
+   }
+  ],
+  [
+   {
+    "t": "• 10 people "
+   },
+   {
+    "t": "maximum",
+    "c": "v",
+    "id": "v8"
+   }
+  ],
+  [
+   {
+    "t": "Details"
+   }
+  ],
+  [
+   {
+    "t": "• $60 per person, "
+   },
+   {
+    "t": "including",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "including",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " all tools and "
+   },
+   {
+    "t": "materials",
+    "c": "v",
+    "id": "v10"
+   }
+  ],
+  [
+   {
+    "t": "• You "
+   },
+   {
+    "t": "can make",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " one cup, vase, or bowl."
+   }
+  ],
+  [
+   {
+    "t": "Note: Glass objects need 24 hours "
+   },
+   {
+    "t": "to cool",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "cool",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "so",
+    "c": "c",
+    "id": "c0",
+    "lab": "결과"
+   },
+   {
+    "t": " you "
+   },
+   {
+    "t": "must pick up",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " your artwork another day."
+   }
+  ],
+  [
+   {
+    "t": "Sign up",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " now at sp*rk2glass.com."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "행사 소개",
+    "sents": [
+     1,
+     4
+    ],
+    "text": "유리를 달구고 모양을 잡아 작품을 만드는 하루 워크숍 · 7월 12일 오전",
+    "star": true
+   },
+   {
+    "label": "참가 대상",
+    "sents": [
+     5,
+     7
+    ],
+    "text": "어른과 12세가 넘은 어린이 · 최대 10명",
+    "star": false
+   },
+   {
+    "label": "세부 사항",
+    "sents": [
+     8,
+     10
+    ],
+    "text": "1인당 60달러(도구 · 재료 포함) · 컵 · 꽃병 · 그릇 가운데 하나",
+    "star": false
+   },
+   {
+    "label": "유의 사항",
+    "sents": [
+     11,
+     11
+    ],
+    "text": "식는 데 24시간 · 작품은 다른 날에 찾아감",
+    "star": false
+   },
+   {
+    "label": "참가 방법",
+    "sents": [
+     12,
+     12
+    ],
+    "text": "누리집에서 신청",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Participants",
+   "Details",
+   "Note:",
+   "Sign up"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "fbbf1fb10643d9c7",
+  "original_marks.json": "07df0a4adcd07ffd",
+  "passage_src.json": "518a7b2b1eb9b8d1",
+  "study_portrait.json": "014ff632c23d0962",
+  "study_x.json": "13f35fd0beee8408",
+  "topic_items.json": "eaf8f0e7fd267bec",
+  "workbook_src.json": "67a0cbb78ade8c51"
+ }
+}

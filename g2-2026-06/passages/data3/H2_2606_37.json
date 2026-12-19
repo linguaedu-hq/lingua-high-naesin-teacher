@@ -1,0 +1,808 @@
+{
+ "meta": {
+  "id": "H2_2606_37",
+  "grade": "고2",
+  "year": 2026,
+  "month": 6,
+  "item_no": 37,
+  "exam": "2026학년도 6월 전국연합학력평가 고2 영어",
+  "topic_ko": "위협 앞에서 언어를 억누르는 얼어붙기 반응",
+  "title_ko": "두려움 앞에서 말문이 막히는 까닭",
+  "title_en": "Why Fear Leaves Us Speechless",
+  "gist_ko": "몹시 긴장되는 상황에서는 얼어붙기 반응이 위치를 숨기려고 말을 막으며, 이런 두려움이 늘 이어지면 정신 건강을 해칠 수 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Think about a time when you were startled.",
+   "ko": "깜짝 놀랐던 때를 떠올려 보라."
+  },
+  {
+   "n": 2,
+   "en": "Did you come to a sudden stop, freeze all your movements, and hold your breath as you scanned the environment for a threat?",
+   "ko": "위협이 있는지 주변을 살피는 동안 갑자기 멈춰 서서 온몸을 굳히고 숨을 죽였는가?"
+  },
+  {
+   "n": 3,
+   "en": "All these responses maximize our ability to avoid detection, locate the source of possible danger, and prepare to fight or flee.",
+   "ko": "이 모든 반응은 들키지 않고, 닥칠지 모를 위험이 어디서 오는지 알아내고, 맞서 싸우거나 달아날 채비를 하는 능력을 최대로 끌어올린다."
+  },
+  {
+   "n": 4,
+   "en": "As sophisticated as language has become, it is still the creation of sound that might give away our location to a potential predator.",
+   "ko": "언어가 아무리 정교해졌다 해도, 잠재적인 포식자에게 우리 위치를 드러낼 수 있는 것은 여전히 바로 소리를 내는 일이다."
+  },
+  {
+   "n": 5,
+   "en": "Because of this, the freeze response results in the inhibition of language in highly stressful and traumatic situations.",
+   "ko": "이 때문에 몹시 긴장되고 충격적인 상황에서는 얼어붙기 반응 탓에 언어 사용이 억눌린다."
+  },
+  {
+   "n": 6,
+   "en": "Natural selection promoted the evolution of language but conserved the freeze rule.",
+   "ko": "자연 선택은 언어가 진화하도록 이끌었지만 얼어붙기 규칙은 그대로 남겨 두었다."
+  },
+  {
+   "n": 7,
+   "en": "When the threat passes, we begin to relax and find our voices again, perhaps even to laugh at our own reactions.",
+   "ko": "위협이 지나가면 우리는 긴장을 풀고 다시 목소리를 되찾으며, 어쩌면 자기 반응을 두고 웃음을 터뜨리기까지 한다."
+  },
+  {
+   "n": 8,
+   "en": "But what if we can never relax?",
+   "ko": "그러나 우리가 끝내 긴장을 풀 수 없다면 어떻게 될까?"
+  },
+  {
+   "n": 9,
+   "en": "What if our experiences shape our brain to be in a constant state of fear?",
+   "ko": "경험이 우리 뇌를 늘 두려움에 사로잡힌 상태로 만들어 버린다면 어떻게 될까?"
+  },
+  {
+   "n": 10,
+   "en": "This interference with the proper development and integration of neural networks can result in chronic stress and even mental illness.",
+   "ko": "신경망이 제대로 발달하고 통합되는 일이 이렇게 방해받으면 만성 스트레스, 나아가 정신 질환까지 생길 수 있다."
+  }
+ ],
+ "topic": 5,
+ "gist": 5,
+ "hl": [
+  {
+   "sent": 5,
+   "text": "Because of this, the freeze response results in the inhibition of language in highly stressful and traumatic situations."
+  }
+ ],
+ "con": [
+  {
+   "sent": 5,
+   "text": "Because of",
+   "rel": "원인"
+  },
+  {
+   "sent": 6,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 8,
+   "text": "But",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "All these responses",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "come to a sudden stop, freeze all your movements, and hold your breath",
+   "ko": "갑자기 멈추고 몸을 굳히고 숨을 죽이는 반응"
+  },
+  {
+   "sent": 5,
+   "text": "this",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "the creation of sound that might give away our location",
+   "ko": "소리를 내는 일이 위치를 드러낼 수 있다는 점"
+  },
+  {
+   "sent": 10,
+   "text": "This interference",
+   "occ": 0,
+   "to_sent": 9,
+   "to": "our experiences shape our brain to be in a constant state of fear",
+   "ko": "경험이 뇌를 늘 두려움 속에 있게 만드는 일"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 19,
+   "text": "when",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "when",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 a time 을 꾸미고 뒤의 절이 빠진 성분 없이 갖추어져 있으므로 관계부사 when 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 31,
+   "text": "freeze",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "freeze",
+   "wrong": [
+    "froze"
+   ],
+   "rule": "Did 뒤의 동사원형 come 과 나란히 이어지므로 동사원형 freeze 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 62,
+   "text": "hold",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "hold",
+   "wrong": [
+    "held"
+   ],
+   "rule": "Did 뒤의 come · freeze 와 나란히 이어지므로 동사원형 hold 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 20,
+   "text": "maximize",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "maximize",
+   "wrong": [
+    "maximizes"
+   ],
+   "rule": "주어 All these responses 가 복수라 maximize 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 41,
+   "text": "to avoid",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to avoid",
+   "wrong": [
+    "avoiding"
+   ],
+   "rule": "명사 ability 를 꾸며 '~할 능력'이라는 뜻을 나타내므로 to avoid 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 3,
+   "text": "sophisticated",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "sophisticated",
+   "wrong": [
+    "sophisticatedly"
+   ],
+   "rule": "become 의 보어라 형용사 sophisticated 를 쓰고, 보어를 앞으로 보내 '아무리 ~해도'라는 양보의 뜻을 나타낸다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 75,
+   "text": "that",
+   "cat": "도치·강조",
+   "chip": "도치·강조",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "It is ~ that 강조 구문으로 the creation of sound 를 힘주어 말하므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 37,
+   "text": "results",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "results",
+   "wrong": [
+    "result"
+   ],
+   "rule": "주어 the freeze response 가 단수라 results 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 57,
+   "text": "conserved",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "conserved",
+   "wrong": [
+    "conserving"
+   ],
+   "rule": "but 앞의 동사 promoted 와 나란히 이어지므로 과거형 conserved 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 16,
+   "text": "passes",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "passes",
+   "wrong": [
+    "will pass"
+   ],
+   "rule": "때를 나타내는 부사절에서는 앞으로의 일도 현재시제로 쓰므로 passes 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 46,
+   "text": "find",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "find",
+   "wrong": [
+    "finding"
+   ],
+   "rule": "and 앞의 동사 begin 과 나란히 이어지므로 find 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 9,
+   "pos": 40,
+   "text": "to be",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to be",
+   "wrong": [
+    "being"
+   ],
+   "rule": "shape + 목적어 + to부정사 꼴로 '~가 …하도록 만들다'라는 뜻이라 to be 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 10,
+   "pos": 27,
+   "text": "proper",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "proper",
+   "wrong": [
+    "properly"
+   ],
+   "rule": "명사 development 를 꾸미므로 형용사 proper 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "startled",
+   "sent": 1,
+   "ko": "깜짝 놀라게 하다",
+   "gloss": "깜짝 놀라게 하다",
+   "syn": [
+    "surprise"
+   ],
+   "ant": [
+    "calm"
+   ]
+  },
+  {
+   "text": "scanned",
+   "sent": 2,
+   "ko": "(주변을) 훑어보다, 살피다",
+   "gloss": "(주변을) 훑어보다",
+   "syn": [
+    "examine"
+   ],
+   "ant": [
+    "ignore"
+   ]
+  },
+  {
+   "text": "threat",
+   "sent": 2,
+   "ko": "위협",
+   "gloss": "위협",
+   "syn": [
+    "danger"
+   ],
+   "ant": [
+    "safety"
+   ]
+  },
+  {
+   "text": "maximize",
+   "sent": 3,
+   "ko": "최대로 높이다",
+   "gloss": "최대로 높이다",
+   "syn": [
+    "increase"
+   ],
+   "ant": [
+    "minimize"
+   ]
+  },
+  {
+   "text": "detection",
+   "sent": 3,
+   "ko": "발각, 탐지",
+   "gloss": "발각",
+   "syn": [
+    "discovery"
+   ],
+   "ant": [
+    "concealment"
+   ]
+  },
+  {
+   "text": "flee",
+   "sent": 3,
+   "ko": "달아나다",
+   "gloss": "달아나다",
+   "syn": [
+    "escape"
+   ],
+   "ant": [
+    "stay"
+   ]
+  },
+  {
+   "text": "sophisticated",
+   "sent": 4,
+   "ko": "정교한, 복잡한",
+   "gloss": "정교한",
+   "syn": [
+    "complex"
+   ],
+   "ant": [
+    "simple"
+   ]
+  },
+  {
+   "text": "inhibition",
+   "sent": 5,
+   "ko": "억제, 억누름",
+   "gloss": "억제",
+   "syn": [
+    "restraint"
+   ],
+   "ant": [
+    "encouragement"
+   ]
+  },
+  {
+   "text": "traumatic",
+   "sent": 5,
+   "ko": "충격적인, 정신적 외상을 남기는",
+   "gloss": "충격적인",
+   "syn": [
+    "shocking"
+   ],
+   "ant": [
+    "comforting"
+   ]
+  },
+  {
+   "text": "conserved",
+   "sent": 6,
+   "ko": "보존하다, 남겨 두다",
+   "gloss": "보존하다",
+   "syn": [
+    "preserve"
+   ],
+   "ant": [
+    "waste"
+   ]
+  },
+  {
+   "text": "interference",
+   "sent": 10,
+   "ko": "방해, 간섭",
+   "gloss": "방해",
+   "syn": [
+    "disruption"
+   ],
+   "ant": [
+    "assistance"
+   ]
+  },
+  {
+   "text": "chronic",
+   "sent": 10,
+   "ko": "만성적인",
+   "gloss": "만성적인",
+   "syn": [
+    "persistent"
+   ],
+   "ant": [
+    "temporary"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Think about a time "
+   },
+   {
+    "t": "when",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " you were "
+   },
+   {
+    "t": "startled",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Did you come to a sudden stop, "
+   },
+   {
+    "t": "freeze",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " all your movements, and "
+   },
+   {
+    "t": "hold",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " your breath as you "
+   },
+   {
+    "t": "scanned",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " the environment for a "
+   },
+   {
+    "t": "threat",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": "?"
+   }
+  ],
+  [
+   {
+    "t": "All these responses "
+   },
+   {
+    "t": "maximize",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "maximize",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " our ability "
+   },
+   {
+    "t": "to avoid",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "detection",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": ", locate the source of possible danger, and prepare to fight or "
+   },
+   {
+    "t": "flee",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "As "
+   },
+   {
+    "t": "sophisticated",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "sophisticated",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " as language has become, it is still the creation of sound "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " might give away our location to a potential predator."
+   }
+  ],
+  [
+   {
+    "t": "Because of",
+    "c": "c",
+    "id": "c0",
+    "lab": "원인"
+   },
+   {
+    "t": " this, the freeze response "
+   },
+   {
+    "t": "results",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " in the "
+   },
+   {
+    "t": "inhibition",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " of language in highly stressful and "
+   },
+   {
+    "t": "traumatic",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " situations."
+   }
+  ],
+  [
+   {
+    "t": "Natural selection promoted the evolution of language "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "conserved",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "conserved",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " the freeze rule."
+   }
+  ],
+  [
+   {
+    "t": "When the threat "
+   },
+   {
+    "t": "passes",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": ", we begin to relax and "
+   },
+   {
+    "t": "find",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " our voices again, perhaps even to laugh at our own reactions."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c2",
+    "lab": "역접"
+   },
+   {
+    "t": " what if we can never relax?"
+   }
+  ],
+  [
+   {
+    "t": "What if our experiences shape our brain "
+   },
+   {
+    "t": "to be",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " in a constant state of fear?"
+   }
+  ],
+  [
+   {
+    "t": "This "
+   },
+   {
+    "t": "interference",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " with the "
+   },
+   {
+    "t": "proper",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " development and integration of neural networks can result in "
+   },
+   {
+    "t": "chronic",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " stress and even mental illness."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "현상",
+    "sents": [
+     1,
+     3
+    ],
+    "text": "놀랐을 때 멈추고 숨을 죽이면 들키지 않고 위험에 대비할 수 있다",
+    "star": false
+   },
+   {
+    "label": "원리",
+    "sents": [
+     4,
+     6
+    ],
+    "text": "소리가 위치를 드러내므로 위협 앞에서 얼어붙기 반응이 말을 막는다",
+    "star": true
+   },
+   {
+    "label": "부연",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "위협이 지나가면 긴장이 풀리고 목소리가 돌아온다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     8,
+     10
+    ],
+    "text": "늘 두려움에 갇히면 오래가는 스트레스와 마음의 병이 생길 수 있다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Because of this",
+   "When the threat passes",
+   "But what if"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "9fa321d66d1035ee",
+  "check_conf.json": "7a6838d8a391a8b8",
+  "original_marks.json": "9b5238b38c468f9f",
+  "passage_src.json": "e5a92032e54426fa",
+  "source_restored.json": "0f94fc66e6b2992f",
+  "study_portrait.json": "99ce11b40a536da3",
+  "study_x.json": "9dde82ad4bc93b23",
+  "topic_items.json": "347d995cb40d7528",
+  "workbook_src.json": "87cab5240c37b3ad"
+ }
+}

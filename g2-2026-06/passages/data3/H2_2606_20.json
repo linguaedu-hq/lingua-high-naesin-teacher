@@ -1,0 +1,803 @@
+{
+ "meta": {
+  "id": "H2_2606_20",
+  "grade": "고2",
+  "year": 2026,
+  "month": 6,
+  "item_no": 20,
+  "orig_type": "기타",
+  "words": 153,
+  "exam": "2026학년도 6월 전국연합학력평가 고2 영어",
+  "topic_ko": "팀을 꾸릴 때 개인과 함께 전체를 살펴야 하는 까닭",
+  "title_ko": "개인과 함께 팀 전체를 보라",
+  "title_en": "Look at the Team, Not Just Its Members",
+  "gist_ko": "좋은 사람들을 모았다고 팀이 저절로 잘 돌아가지는 않으므로, 팀을 꾸릴 때는 개인뿐 아니라 전체 모습도 살펴야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "We can sometimes assume that the whole will be as good as each of its parts.",
+   "ko": "우리는 이따금 전체도 그 각 부분만큼 좋으리라 여기기도 한다."
+  },
+  {
+   "n": 2,
+   "en": "Suppose, for example, you’re in charge of a startup, and you know that everyone you’ve brought on board is productive and efficient.",
+   "ko": "예컨대 당신이 신생 기업을 이끌고 있고, 직접 데려온 사람들이 하나같이 성과를 잘 내고 일 처리도 빠르다는 것을 안다고 생각해 보라."
+  },
+  {
+   "n": 3,
+   "en": "It might seem logical to assume that, as a result, the startup will be productive and efficient, too — but this isn’t necessarily true.",
+   "ko": "그렇다면 그 기업 역시 성과를 잘 내고 일 처리도 빠를 것이라고 보는 게 이치에 맞아 보이겠지만, 꼭 그렇지는 않다."
+  },
+  {
+   "n": 4,
+   "en": "The fallacy of composition fails to allow for how the different “parts” interact with each other — if, for example, your efficient administrator and your highly skilled head of IT each assumes the other is in charge of collating prototype test results, then you have a problem.",
+   "ko": "합성의 오류는 서로 다른 ‘부분’이 서로 어떻게 영향을 주고받는지를 고려하지 못하는데, 이를테면 유능한 관리자와 실력이 뛰어난 IT 책임자가 저마다 시제품 시험 결과를 모으는 일은 상대가 맡았다고 생각하면 문제가 생긴다."
+  },
+  {
+   "n": 5,
+   "en": "Equally, a unit composed of good people can still be working on a doomed project, and a project composed of good ideas may lack a stable center.",
+   "ko": "마찬가지로 좋은 사람들로 이루어진 조직도 실패가 정해진 프로젝트를 여전히 붙들고 있을 수 있고, 좋은 아이디어로 이루어진 프로젝트도 단단한 중심이 없을 수 있다."
+  },
+  {
+   "n": 6,
+   "en": "When assembling a team with a common goal, always check the overall view as well as the individuals involved.",
+   "ko": "공동의 목표를 지닌 팀을 꾸릴 때는 관련된 개인들뿐만 아니라 언제나 전체 모습도 살펴라."
+  }
+ ],
+ "topic": 6,
+ "gist": 6,
+ "hl": [
+  {
+   "sent": 6,
+   "text": "always check the overall view as well as the individuals involved"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "for example",
+   "rel": "예시"
+  },
+  {
+   "sent": 3,
+   "text": "as a result",
+   "rel": "결과"
+  },
+  {
+   "sent": 3,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 5,
+   "text": "Equally",
+   "rel": "비교"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "the startup",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "a startup",
+   "ko": "당신이 이끄는 신생 기업"
+  },
+  {
+   "sent": 3,
+   "text": "this",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "the startup will be productive and efficient",
+   "ko": "구성원이 유능하니 기업도 유능할 것이라는 가정"
+  },
+  {
+   "sent": 4,
+   "text": "the other",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "your efficient administrator",
+   "ko": "관리자와 IT 책임자 가운데 상대방"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 24,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤에 빠진 성분이 없는 절이 와서 assume 의 목적어가 되므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 50,
+   "text": "good",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "good",
+   "wrong": [
+    "well"
+   ],
+   "rule": "be동사 뒤 보어가 오는 원급 비교 as ~ as 사이에는 형용사 good 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 87,
+   "text": "brought",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "brought",
+   "wrong": [
+    "bring"
+   ],
+   "rule": "have 와 함께 현재완료를 이루므로 과거분사 brought 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 104,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어 everyone 은 단수로 다루므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 14,
+   "text": "logical",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "logical",
+   "wrong": [
+    "logically"
+   ],
+   "rule": "seem 뒤에는 보어가 오므로 형용사 logical 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 22,
+   "text": "to assume",
+   "cat": "가주어·가목적어",
+   "chip": "가주어·가목적어",
+   "right": "to assume",
+   "wrong": [
+    "assume"
+   ],
+   "rule": "It 은 가주어이고 진주어는 to assume 이 이끄는 to부정사구이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 27,
+   "text": "fails",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "fails",
+   "wrong": [
+    "fail"
+   ],
+   "rule": "주어 The fallacy 가 단수라 fails 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 46,
+   "text": "how",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "how",
+   "wrong": [
+    "what"
+   ],
+   "rule": "전치사 for 의 목적어 절을 이끌고 뒤에 완전한 절이 오므로 의문사 how 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 16,
+   "text": "composed",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "composed",
+   "wrong": [
+    "composing"
+   ],
+   "rule": "조직은 사람들로 이루어지는 대상이라 명사 뒤에서 꾸미는 과거분사 composed 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 53,
+   "text": "working",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "working",
+   "wrong": [
+    "work"
+   ],
+   "rule": "can still be 와 함께 진행형을 이루므로 working 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 5,
+   "pos": 123,
+   "text": "lack",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "lack",
+   "wrong": [
+    "lacks"
+   ],
+   "rule": "조동사 may 뒤에는 동사원형 lack 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g12",
+   "sent": 6,
+   "pos": 5,
+   "text": "assembling",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "assembling",
+   "wrong": [
+    "assembled"
+   ],
+   "rule": "접속사 When 뒤 분사구문이고, 생략된 주어가 팀을 꾸리는 능동이라 현재분사를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 6,
+   "pos": 50,
+   "text": "check",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "check",
+   "wrong": [
+    "checking"
+   ],
+   "rule": "동사원형 check 로 문장을 열어 지시하는 명령문이다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 6,
+   "pos": 100,
+   "text": "involved",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "involved",
+   "wrong": [
+    "involving"
+   ],
+   "rule": "명사 individuals 를 뒤에서 꾸미고 「관련된」이라는 수동의 뜻이라 과거분사 involved 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "assume",
+   "sent": 1,
+   "ko": "가정하다, 여기다",
+   "gloss": "가정하다",
+   "syn": [
+    "suppose"
+   ],
+   "ant": []
+  },
+  {
+   "text": "whole",
+   "sent": 1,
+   "ko": "전체",
+   "gloss": "전체",
+   "syn": [
+    "entirety"
+   ],
+   "ant": [
+    "part"
+   ]
+  },
+  {
+   "text": "productive",
+   "sent": 2,
+   "ko": "생산적인",
+   "gloss": "생산적인",
+   "syn": [
+    "fruitful"
+   ],
+   "ant": [
+    "unproductive"
+   ]
+  },
+  {
+   "text": "efficient",
+   "sent": 2,
+   "ko": "효율적인, 유능한",
+   "gloss": "효율적인",
+   "syn": [
+    "competent"
+   ],
+   "ant": [
+    "inefficient"
+   ]
+  },
+  {
+   "text": "logical",
+   "sent": 3,
+   "ko": "논리적인, 타당한",
+   "gloss": "논리적인",
+   "syn": [
+    "reasonable"
+   ],
+   "ant": [
+    "irrational"
+   ]
+  },
+  {
+   "text": "fallacy",
+   "sent": 4,
+   "ko": "오류, 잘못된 생각",
+   "gloss": "오류",
+   "syn": [
+    "misconception"
+   ],
+   "ant": [
+    "truth"
+   ]
+  },
+  {
+   "text": "composition",
+   "sent": 4,
+   "ko": "구성, 합성",
+   "gloss": "구성",
+   "syn": [
+    "makeup"
+   ],
+   "ant": []
+  },
+  {
+   "text": "interact",
+   "sent": 4,
+   "ko": "서로 영향을 주고받다, 상호 작용하다",
+   "gloss": "서로 영향을 주고받다",
+   "syn": [
+    "engage"
+   ],
+   "ant": []
+  },
+  {
+   "text": "skilled",
+   "sent": 4,
+   "ko": "숙련된, 실력이 뛰어난",
+   "gloss": "숙련된",
+   "syn": [
+    "expert"
+   ],
+   "ant": [
+    "inexperienced"
+   ]
+  },
+  {
+   "text": "doomed",
+   "sent": 5,
+   "ko": "실패가 정해진, 가망 없는",
+   "gloss": "실패가 정해진",
+   "syn": [
+    "hopeless"
+   ],
+   "ant": [
+    "promising"
+   ]
+  },
+  {
+   "text": "lack",
+   "sent": 5,
+   "ko": "~이 없다, 부족하다",
+   "gloss": "~이 없다",
+   "syn": [
+    "miss"
+   ],
+   "ant": [
+    "possess"
+   ]
+  },
+  {
+   "text": "stable",
+   "sent": 5,
+   "ko": "안정된, 단단한",
+   "gloss": "안정된",
+   "syn": [
+    "steady"
+   ],
+   "ant": [
+    "unstable"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "We can sometimes "
+   },
+   {
+    "t": "assume",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "whole",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " will be as "
+   },
+   {
+    "t": "good",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " as each of its parts."
+   }
+  ],
+  [
+   {
+    "t": "Suppose, "
+   },
+   {
+    "t": "for example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", you’re in charge of a startup, and you know that everyone you’ve "
+   },
+   {
+    "t": "brought",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " on board "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "productive",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "efficient",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "It might seem "
+   },
+   {
+    "t": "logical",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "logical",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to assume",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " that, "
+   },
+   {
+    "t": "as a result",
+    "c": "c",
+    "id": "c1",
+    "lab": "결과"
+   },
+   {
+    "t": ", the startup will be productive and efficient, too — "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c2",
+    "lab": "역접"
+   },
+   {
+    "t": " this isn’t necessarily true."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "fallacy",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " of "
+   },
+   {
+    "t": "composition",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "fails",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " to allow for "
+   },
+   {
+    "t": "how",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " the different “parts” "
+   },
+   {
+    "t": "interact",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " with each other — if, for example, your efficient administrator and your highly "
+   },
+   {
+    "t": "skilled",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " head of IT each assumes the other is in charge of collating prototype test results, then you have a problem."
+   }
+  ],
+  [
+   {
+    "t": "Equally",
+    "c": "c",
+    "id": "c3",
+    "lab": "비교"
+   },
+   {
+    "t": ", a unit "
+   },
+   {
+    "t": "composed",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " of good people can still be "
+   },
+   {
+    "t": "working",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " on a "
+   },
+   {
+    "t": "doomed",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " project, and a project composed of good ideas may "
+   },
+   {
+    "t": "lack",
+    "c": "g",
+    "id": "g11",
+    "kids": [
+     {
+      "t": "lack",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "stable",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " center."
+   }
+  ],
+  [
+   {
+    "t": "When "
+   },
+   {
+    "t": "assembling",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " a team with a common goal, always "
+   },
+   {
+    "t": "check",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " the overall view as well as the individuals "
+   },
+   {
+    "t": "involved",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "통념",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "부분이 좋으면 전체도 좋을 것이라고 여긴다",
+    "star": false
+   },
+   {
+    "label": "반박",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "그 생각이 반드시 맞지는 않다",
+    "star": false
+   },
+   {
+    "label": "반박 근거",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "부분끼리 엇갈리거나 중심이 없으면 전체가 실패한다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "팀을 꾸릴 때는 개인과 함께 전체 모습도 살펴라",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "but",
+   "fails to allow for",
+   "always check"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "8a85963de2203322",
+  "original_marks.json": "6663b0cd28a732fa",
+  "passage_src.json": "b20cb75cabb78f2a",
+  "study_portrait.json": "5facf4967d114a49",
+  "study_x.json": "2d531d43e80da319",
+  "topic_items.json": "244c80fc95589f3b",
+  "workbook_src.json": "4e555aa777cee0e6"
+ }
+}

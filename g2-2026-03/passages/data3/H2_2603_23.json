@@ -1,0 +1,761 @@
+{
+ "meta": {
+  "id": "H2_2603_23",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 23,
+  "orig_type": "주제",
+  "words": 152,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "공연에서 조명 변화마다 필요한 동기",
+  "title_ko": "조명 신호의 동기",
+  "title_en": "Every Lighting Change Needs a Reason",
+  "gist_ko": "공연 조명의 변화는 배우의 행동처럼 뚜렷하든 미묘하든 분명한 동기를 갖고 일어나야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Most performance lighting is made up of a number of different looks which we have called lighting states.",
+   "ko": "공연 조명은 대부분 여러 가지 모습으로 이루어지는데, 우리는 이를 조명 상태라고 불러 왔다."
+  },
+  {
+   "n": 2,
+   "en": "Each lighting cue triggers a change to a new state.",
+   "ko": "조명 신호 하나하나가 새로운 상태로 넘어가는 변화를 일으킨다."
+  },
+  {
+   "n": 3,
+   "en": "Like actors, lighting cues usually need a motivation.",
+   "ko": "배우와 마찬가지로 조명 신호에도 대개 동기가 필요하다."
+  },
+  {
+   "n": 4,
+   "en": "This might be something very obvious such as a cue required to brighten a room setting when an actor turns on a light switch or the rapid increase in intensity at the end of a dance number in a traditional musical (known as a button cue).",
+   "ko": "그 동기는 배우가 스위치로 전등을 켜는 순간 방 장면을 밝히는 데 필요한 신호나, 전통 뮤지컬에서 춤곡이 끝날 때 밝기를 빠르게 높이는 신호(버튼 신호라고 부른다)처럼 아주 뚜렷할 수도 있다."
+  },
+  {
+   "n": 5,
+   "en": "At other times we will need a cue to provide a subtle change in atmosphere over a number of minutes, motivated perhaps by the mention of a sunset or the intention to slowly change the feel of the performance from normal to threatening.",
+   "ko": "또 어떤 때에는 몇 분에 걸쳐 분위기를 미묘하게 바꾸는 신호가 필요한데, 그 동기는 해 질 녘이 언급되는 것일 수도 있고 공연의 느낌을 평범한 분위기에서 위협적인 분위기로 천천히 바꾸려는 의도일 수도 있다."
+  },
+  {
+   "n": 6,
+   "en": "The question, ‘What will lighting do for this production?’ needs to be asked for each moment of the production, each dramatic unit or scene, and each transition.",
+   "ko": "「조명이 이 작품에 무엇을 해 줄 것인가?」라는 질문은 작품의 매 순간, 각 극적 단위나 장면, 그리고 각 장면 전환마다 던져야 한다."
+  }
+ ],
+ "topic": 3,
+ "gist": 3,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "lighting cues usually need a motivation"
+  }
+ ],
+ "con": [
+  {
+   "sent": 4,
+   "text": "such as",
+   "rel": "예시"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "a motivation",
+   "ko": "조명 신호의 동기"
+  },
+  {
+   "sent": 2,
+   "text": "a new state",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "lighting states",
+   "ko": "조명 상태"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 26,
+   "text": "is made up",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is made up",
+   "wrong": [
+    "makes up"
+   ],
+   "rule": "조명이 여러 모습으로 짜이는 쪽이라 be made up of(~로 이루어지다)의 수동 꼴을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 68,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 looks 가 있고 called 뒤 목적어가 빠져 있으니, which 가 목적격 관계대명사로 절을 이끈다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 82,
+   "text": "called",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "called",
+   "wrong": [
+    "calling"
+   ],
+   "rule": "have 뒤에 과거분사 called 를 써서 현재완료를 만든다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 18,
+   "text": "triggers",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "triggers",
+   "wrong": [
+    "trigger"
+   ],
+   "rule": "Each 가 붙은 단수 주어 cue 라 triggers 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 35,
+   "text": "need",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "need",
+   "wrong": [
+    "needs"
+   ],
+   "rule": "주어의 핵심은 lighting 이 아니라 복수 명사 cues 라 need 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 51,
+   "text": "required",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "required",
+   "wrong": [
+    "requiring"
+   ],
+   "rule": "신호는 필요로 되는 쪽이라 과거분사 required 가 cue 를 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 60,
+   "text": "to brighten",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to brighten",
+   "wrong": [
+    "brightening"
+   ],
+   "rule": "be required to V(~하는 데 필요하다)의 꼴이라 to brighten 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 101,
+   "text": "turns",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "turns",
+   "wrong": [
+    "turn"
+   ],
+   "rule": "when 절의 주어 actor 가 단수라 turns 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 4,
+   "pos": 215,
+   "text": "known",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "known",
+   "wrong": [
+    "knowing"
+   ],
+   "rule": "이 신호는 그 이름으로 알려진 쪽이라 과거분사 known 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 34,
+   "text": "to provide",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to provide",
+   "wrong": [
+    "providing"
+   ],
+   "rule": "to provide 이하가 cue 를 뒤에서 꾸며 「변화를 주는 신호」의 뜻이 된다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g11",
+   "sent": 5,
+   "pos": 101,
+   "text": "motivated",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "motivated",
+   "wrong": [
+    "motivating"
+   ],
+   "rule": "신호는 동기를 얻는 쪽이라 과거분사 motivated 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 5,
+   "pos": 166,
+   "text": "slowly",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "slowly",
+   "wrong": [
+    "slow"
+   ],
+   "rule": "동사 change 를 꾸미므로 부사 slowly 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 6,
+   "pos": 59,
+   "text": "needs",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "needs",
+   "wrong": [
+    "need"
+   ],
+   "rule": "주어의 핵심 question 이 단수라 needs 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 6,
+   "pos": 68,
+   "text": "be asked",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "be asked",
+   "wrong": [
+    "ask"
+   ],
+   "rule": "질문은 던져지는 대상이라 to 뒤에 be asked 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "cue",
+   "sent": 2,
+   "ko": "(무대) 신호",
+   "gloss": "(무대) 신호",
+   "syn": [
+    "signal"
+   ],
+   "ant": []
+  },
+  {
+   "text": "triggers",
+   "sent": 2,
+   "ko": "일으키다, 촉발하다",
+   "gloss": "일으키다",
+   "syn": [
+    "cause"
+   ],
+   "ant": [
+    "prevent"
+   ]
+  },
+  {
+   "text": "motivation",
+   "sent": 3,
+   "ko": "동기, 이유",
+   "gloss": "동기",
+   "syn": [
+    "reason"
+   ],
+   "ant": []
+  },
+  {
+   "text": "obvious",
+   "sent": 4,
+   "ko": "뚜렷한, 분명한",
+   "gloss": "뚜렷한",
+   "syn": [
+    "clear"
+   ],
+   "ant": [
+    "subtle"
+   ]
+  },
+  {
+   "text": "required",
+   "sent": 4,
+   "ko": "필요로 하다",
+   "gloss": "필요로 하다",
+   "syn": [
+    "need"
+   ],
+   "ant": []
+  },
+  {
+   "text": "brighten",
+   "sent": 4,
+   "ko": "밝게 하다",
+   "gloss": "밝게 하다",
+   "syn": [
+    "illuminate"
+   ],
+   "ant": [
+    "darken"
+   ]
+  },
+  {
+   "text": "intensity",
+   "sent": 4,
+   "ko": "강도, 세기",
+   "gloss": "강도",
+   "syn": [
+    "strength"
+   ],
+   "ant": []
+  },
+  {
+   "text": "subtle",
+   "sent": 5,
+   "ko": "미묘한, 은근한",
+   "gloss": "미묘한",
+   "syn": [
+    "delicate"
+   ],
+   "ant": [
+    "obvious"
+   ]
+  },
+  {
+   "text": "atmosphere",
+   "sent": 5,
+   "ko": "분위기",
+   "gloss": "분위기",
+   "syn": [
+    "mood"
+   ],
+   "ant": []
+  },
+  {
+   "text": "motivated",
+   "sent": 5,
+   "ko": "동기를 부여하다",
+   "gloss": "동기를 부여하다",
+   "syn": [
+    "inspire"
+   ],
+   "ant": [
+    "discourage"
+   ]
+  },
+  {
+   "text": "threatening",
+   "sent": 5,
+   "ko": "위협적인",
+   "gloss": "위협적인",
+   "syn": [
+    "menacing"
+   ],
+   "ant": [
+    "reassuring"
+   ]
+  },
+  {
+   "text": "transition",
+   "sent": 6,
+   "ko": "전환, 넘어감",
+   "gloss": "전환",
+   "syn": [
+    "shift"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Most performance lighting "
+   },
+   {
+    "t": "is made up",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " of a number of different looks "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " we have "
+   },
+   {
+    "t": "called",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " lighting states."
+   }
+  ],
+  [
+   {
+    "t": "Each lighting "
+   },
+   {
+    "t": "cue",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "triggers",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "triggers",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " a change to a new state."
+   }
+  ],
+  [
+   {
+    "t": "Like actors, lighting cues usually "
+   },
+   {
+    "t": "need",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "motivation",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "This might be something very "
+   },
+   {
+    "t": "obvious",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "such as",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": " a cue "
+   },
+   {
+    "t": "required",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "required",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to brighten",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "brighten",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " a room setting when an actor "
+   },
+   {
+    "t": "turns",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " on a light switch or the rapid increase in "
+   },
+   {
+    "t": "intensity",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " at the end of a dance number in a traditional musical ("
+   },
+   {
+    "t": "known",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " as a button cue)."
+   }
+  ],
+  [
+   {
+    "t": "At other times we will need a cue "
+   },
+   {
+    "t": "to provide",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "subtle",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " change in "
+   },
+   {
+    "t": "atmosphere",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " over a number of minutes, "
+   },
+   {
+    "t": "motivated",
+    "c": "g",
+    "id": "g11",
+    "kids": [
+     {
+      "t": "motivated",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " perhaps by the mention of a sunset or the intention to "
+   },
+   {
+    "t": "slowly",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " change the feel of the performance from normal to "
+   },
+   {
+    "t": "threatening",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "The question, ‘What will lighting do for this production?’ "
+   },
+   {
+    "t": "needs",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " to "
+   },
+   {
+    "t": "be asked",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " for each moment of the production, each dramatic unit or scene, and each "
+   },
+   {
+    "t": "transition",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "조명은 여러 상태로 이루어지고 신호가 상태를 바꾼다",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "조명 신호에도 동기가 필요하다",
+    "star": true
+   },
+   {
+    "label": "예시 1",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "뚜렷한 동기 — 전등 스위치 · 춤곡 끝",
+    "star": false
+   },
+   {
+    "label": "예시 2",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "미묘한 동기 — 해 질 녘 언급 · 분위기를 바꾸려는 의도",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "매 순간 조명의 몫을 묻는다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Like actors",
+   "This might be",
+   "At other times",
+   "The question"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "bcb0a888c401a6b9",
+  "original_marks.json": "764c9abd98fcc8c6",
+  "passage_src.json": "56668420a09df5af",
+  "study_portrait.json": "00552beda4679224",
+  "study_x.json": "40e8576c578e8276",
+  "topic_items.json": "8fc7f4eddff602d6",
+  "workbook_src.json": "b5fd6140fe9e5262"
+ }
+}

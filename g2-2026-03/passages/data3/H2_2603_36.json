@@ -1,0 +1,759 @@
+{
+ "meta": {
+  "id": "H2_2603_36",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 36,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "늘어나는 식량 수요와 줄어드는 농지 사이의 격차",
+  "title_ko": "늘어나는 입, 줄어드는 농지",
+  "title_en": "More Mouths to Feed, Less Land to Farm",
+  "gist_ko": "세계 인구가 늘어 식량이 더 필요하지만, 농사에 적합한 땅은 적고 실제 농지도 줄어 왔다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Archaeological evidence suggests that various crops were being cultivated as early as 9500 BC in the Levant.",
+   "ko": "고고학적 증거에 따르면 레반트 지역에서는 일찍이 기원전 9500년에 이미 여러 작물을 재배하고 있었다."
+  },
+  {
+   "n": 2,
+   "en": "Over the millennia, continuous innovations have boosted agricultural productivity while reducing manual labor.",
+   "ko": "수천 년에 걸쳐 끊임없이 이어진 혁신은 손으로 하는 노동을 줄이면서 농업 생산성을 끌어올렸다."
+  },
+  {
+   "n": 3,
+   "en": "However, the growing global population will always demand more food.",
+   "ko": "그러나 세계 인구가 늘어나면 더 많은 식량이 늘 필요해진다."
+  },
+  {
+   "n": 4,
+   "en": "It is projected that by 2050, the world’s population will increase to 9.7 billion, which will require global food production to rise by at least 70% to meet demand.",
+   "ko": "2050년이면 세계 인구가 97억 명까지 늘 것으로 예측되는데, 그 수요를 맞추려면 세계 식량 생산이 적어도 70% 늘어나야 한다."
+  },
+  {
+   "n": 5,
+   "en": "Despite this need, only a small portion of the Earth’s surface is suitable for farming due to limitations such as climate, topography, soil quality, and technology.",
+   "ko": "이렇게 식량이 더 필요한데도, 기후, 지형, 토질, 기술 같은 제약 때문에 농사에 적합한 땅은 지구 표면의 작은 부분뿐이다."
+  },
+  {
+   "n": 6,
+   "en": "Political and economic factors, including land ownership patterns, environmental laws, and population density, also influence agricultural land use.",
+   "ko": "토지 소유 형태, 환경 법률, 인구 밀도를 비롯한 정치적, 경제적 요인도 농지 이용에 영향을 준다."
+  },
+  {
+   "n": 7,
+   "en": "In fact, the amount of land used for agriculture has been declining.",
+   "ko": "실제로 농사에 쓰이는 땅의 넓이는 계속 줄어 왔다."
+  },
+  {
+   "n": 8,
+   "en": "In 2013, around 18.6 million square miles was used for food production, compared to 19.5 million square miles in 1991.",
+   "ko": "1991년에는 1,950만 제곱마일이 식량 생산에 쓰였지만, 2013년에는 약 1,860만 제곱마일만 쓰였다."
+  }
+ ],
+ "topic": 3,
+ "gist": 5,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "will always demand more food"
+  },
+  {
+   "sent": 5,
+   "text": "only a small portion of the Earth’s surface is suitable for farming"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "However",
+   "rel": "역접"
+  },
+  {
+   "sent": 7,
+   "text": "In fact",
+   "rel": "강조"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 5,
+   "text": "this need",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "require global food production to rise by at least 70%",
+   "ko": "세계 식량 생산을 적어도 70% 늘려야 하는 필요"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 24,
+   "text": "suggests",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "suggests",
+   "wrong": [
+    "suggest"
+   ],
+   "rule": "주어 evidence 가 셀 수 없는 단수 명사이므로 suggests 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 52,
+   "text": "were being cultivated",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "were being cultivated",
+   "wrong": [
+    "were cultivating"
+   ],
+   "rule": "작물은 재배되는 쪽이라 과거진행 수동태 were being cultivated 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 43,
+   "text": "have boosted",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "have boosted",
+   "wrong": [
+    "has boosted"
+   ],
+   "rule": "주어 innovations 가 복수이므로 have boosted 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 82,
+   "text": "while reducing",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "while reducing",
+   "wrong": [
+    "while reduced"
+   ],
+   "rule": "혁신이 노동을 줄이는 쪽이라 접속사 while 뒤에 현재분사 reducing 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 13,
+   "text": "growing",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "growing",
+   "wrong": [
+    "grown"
+   ],
+   "rule": "인구는 스스로 늘어나는 쪽이라 명사 앞에 현재분사 growing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 0,
+   "text": "It is projected that",
+   "cat": "가주어·가목적어",
+   "chip": "가주어·가목적어",
+   "right": "It is projected that",
+   "wrong": [
+    "It projects that"
+   ],
+   "rule": "It 은 가주어이고 that 절이 진짜 주어이며, 내용은 예측되는 쪽이라 is projected 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 83,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "that"
+   ],
+   "rule": "쉼표 뒤 계속적 용법에는 that 을 쓸 수 없으므로 which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 125,
+   "text": "to rise",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to rise",
+   "wrong": [
+    "rise"
+   ],
+   "rule": "require + 목적어 뒤 목적격보어로 to부정사 to rise 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 63,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어의 핵심이 단수 portion 이므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 116,
+   "text": "influence",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "influence",
+   "wrong": [
+    "influences"
+   ],
+   "rule": "주어의 핵심이 복수 factors 이므로 influence 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 28,
+   "text": "used",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "used",
+   "wrong": [
+    "using"
+   ],
+   "rule": "땅은 쓰이는 쪽이라 명사 land 를 뒤에서 꾸미는 과거분사 used 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 7,
+   "pos": 49,
+   "text": "has been declining",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "has been declining",
+   "wrong": [
+    "have been declining"
+   ],
+   "rule": "주어의 핵심이 단수 amount 이므로 has been declining 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 8,
+   "pos": 72,
+   "text": "compared",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "compared",
+   "wrong": [
+    "comparing"
+   ],
+   "rule": "앞 수치가 1991년 수치와 견주어지는 쪽이라 과거분사 compared 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "evidence",
+   "sent": 1,
+   "ko": "증거",
+   "gloss": "증거",
+   "syn": [
+    "proof"
+   ],
+   "ant": []
+  },
+  {
+   "text": "various",
+   "sent": 1,
+   "ko": "여러 가지의, 다양한",
+   "gloss": "여러 가지의",
+   "syn": [
+    "diverse"
+   ],
+   "ant": [
+    "uniform"
+   ]
+  },
+  {
+   "text": "cultivated",
+   "sent": 1,
+   "ko": "재배하다, 기르다",
+   "gloss": "재배하다",
+   "syn": [
+    "grow"
+   ],
+   "ant": []
+  },
+  {
+   "text": "continuous",
+   "sent": 2,
+   "ko": "끊임없는, 계속되는",
+   "gloss": "끊임없는",
+   "syn": [
+    "constant"
+   ],
+   "ant": [
+    "intermittent"
+   ]
+  },
+  {
+   "text": "innovations",
+   "sent": 2,
+   "ko": "혁신, 새로운 방법",
+   "gloss": "혁신",
+   "syn": [
+    "breakthrough"
+   ],
+   "ant": []
+  },
+  {
+   "text": "boosted",
+   "sent": 2,
+   "ko": "끌어올리다, 늘리다",
+   "gloss": "끌어올리다",
+   "syn": [
+    "raise"
+   ],
+   "ant": [
+    "lower"
+   ]
+  },
+  {
+   "text": "productivity",
+   "sent": 2,
+   "ko": "생산성",
+   "gloss": "생산성",
+   "syn": [
+    "efficiency"
+   ],
+   "ant": []
+  },
+  {
+   "text": "reducing",
+   "sent": 2,
+   "ko": "줄이다",
+   "gloss": "줄이다",
+   "syn": [
+    "cut"
+   ],
+   "ant": [
+    "expand"
+   ]
+  },
+  {
+   "text": "manual",
+   "sent": 2,
+   "ko": "손으로 하는, 육체의",
+   "gloss": "손으로 하는",
+   "syn": [
+    "physical"
+   ],
+   "ant": [
+    "automatic"
+   ]
+  },
+  {
+   "text": "demand",
+   "sent": 3,
+   "ko": "요구하다, 필요로 하다",
+   "gloss": "요구하다",
+   "syn": [
+    "call for"
+   ],
+   "ant": []
+  },
+  {
+   "text": "projected",
+   "sent": 4,
+   "ko": "예측하다, 추정하다",
+   "gloss": "예측하다",
+   "syn": [
+    "forecast"
+   ],
+   "ant": []
+  },
+  {
+   "text": "require",
+   "sent": 4,
+   "ko": "필요로 하다, 요구하다",
+   "gloss": "필요로 하다",
+   "syn": [
+    "need"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Archaeological "
+   },
+   {
+    "t": "evidence",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "suggests",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " that "
+   },
+   {
+    "t": "various",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " crops "
+   },
+   {
+    "t": "were being cultivated",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "were being "
+     },
+     {
+      "t": "cultivated",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " as early as 9500 BC in the Levant."
+   }
+  ],
+  [
+   {
+    "t": "Over the millennia, "
+   },
+   {
+    "t": "continuous",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "innovations",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "have boosted",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "have "
+     },
+     {
+      "t": "boosted",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " agricultural "
+   },
+   {
+    "t": "productivity",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "while reducing",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "while "
+     },
+     {
+      "t": "reducing",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "manual",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " labor."
+   }
+  ],
+  [
+   {
+    "t": "However",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": ", the "
+   },
+   {
+    "t": "growing",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " global population will always "
+   },
+   {
+    "t": "demand",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " more food."
+   }
+  ],
+  [
+   {
+    "t": "It is projected that",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "It is "
+     },
+     {
+      "t": "projected",
+      "c": "v",
+      "id": "v10"
+     },
+     {
+      "t": " that"
+     }
+    ]
+   },
+   {
+    "t": " by 2050, the world’s population will increase to 9.7 billion, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " will "
+   },
+   {
+    "t": "require",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " global food production "
+   },
+   {
+    "t": "to rise",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " by at least 70% to meet demand."
+   }
+  ],
+  [
+   {
+    "t": "Despite this need, only a small portion of the Earth’s surface "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " suitable for farming due to limitations such as climate, topography, soil quality, and technology."
+   }
+  ],
+  [
+   {
+    "t": "Political and economic factors, including land ownership patterns, environmental laws, and population density, also "
+   },
+   {
+    "t": "influence",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " agricultural land use."
+   }
+  ],
+  [
+   {
+    "t": "In fact",
+    "c": "c",
+    "id": "c1",
+    "lab": "강조"
+   },
+   {
+    "t": ", the amount of land "
+   },
+   {
+    "t": "used",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " for agriculture "
+   },
+   {
+    "t": "has been declining",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "In 2013, around 18.6 million square miles was used for food production, "
+   },
+   {
+    "t": "compared",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " to 19.5 million square miles in 1991."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "과거",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "기원전 9500년부터 이어진 농사 · 혁신으로 생산성 상승",
+    "star": false
+   },
+   {
+    "label": "문제 제기",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "늘어나는 세계 인구 → 2050년까지 식량 생산 70% 이상 늘려야 함",
+    "star": false
+   },
+   {
+    "label": "한계",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "농사에 적합한 땅은 지구 표면의 작은 부분 · 정치 · 경제 요인도 작용",
+    "star": true
+   },
+   {
+    "label": "현재",
+    "sents": [
+     7,
+     8
+    ],
+    "text": "실제 농지 감소(1991년 1,950만 → 2013년 1,860만 제곱마일)",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "However",
+   "Despite this need",
+   "In fact"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "40c3801748952522",
+  "check_conf.json": "2aa57bbe855a1f0d",
+  "original_marks.json": "1f84406b7427ef8c",
+  "passage_src.json": "d63349e525b0fcc5",
+  "source_restored.json": "33c638df18013990",
+  "study_portrait.json": "d440e707c0e082e2",
+  "study_x.json": "21b8431d1b167a42",
+  "topic_items.json": "64a0831436c61ea8",
+  "workbook_src.json": "6ddebd45a466009b"
+ }
+}

@@ -1,0 +1,805 @@
+{
+ "meta": {
+  "id": "H2_2606_39",
+  "grade": "고2",
+  "year": 2026,
+  "month": 6,
+  "item_no": 39,
+  "exam": "2026학년도 6월 전국연합학력평가 고2 영어",
+  "topic_ko": "브랜드의 사회적 목적에 필요한 진정한 헌신",
+  "title_ko": "홍보용 사회적 목적의 한계",
+  "title_en": "Social Purpose Needs Real Commitment, Not Just Publicity",
+  "gist_ko": "사회적 목적이 실제 변화를 이루려면 홍보가 아니라 회사 전체의 진정한 헌신에서 나와야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Realising the benefits of differentiation, some brands broadcast their social purpose before they do much actual good.",
+   "ko": "몇몇 브랜드는 차별화가 주는 이로움을 알아차리고, 실제로 좋은 일을 많이 하기도 전에 자기들의 사회적 목적부터 널리 알린다."
+  },
+  {
+   "n": 2,
+   "en": "Their marketers are using social purpose to boost the brand’s reputation, rather than embracing the purpose itself.",
+   "ko": "이런 브랜드의 마케터들은 목적 자체를 진심으로 품기보다 사회적 목적을 브랜드 평판을 높이는 도구로 쓰고 있다."
+  },
+  {
+   "n": 3,
+   "en": "Making a real difference with social problems is hard enough; to succeed, it has to follow from an authentic, company-wide commitment to the purpose.",
+   "ko": "사회 문제에서 실제 변화를 이루어 내기란 그 자체로 충분히 어려운 일이어서, 성공하려면 목적을 향한 회사 전체의 진정한 헌신이 바탕이 되어야 한다."
+  },
+  {
+   "n": 4,
+   "en": "Otherwise the mission is just window-dressing, or what we call “purpose-washing” ― similar to green-washing, where purpose-driven activities serve mainly for publicity purposes.",
+   "ko": "그렇지 않으면 그 사명은 겉치레, 곧 우리가 '목적 세탁'이라 부르는 것에 그치는데, 이는 목적을 내세운 활동이 주로 홍보에 쓰이는 그린워싱과 비슷하다."
+  },
+  {
+   "n": 5,
+   "en": "We end up with what Anand Giridhardas describes in Winners Take All : “social purpose that just furthers the charade of elites disrupting the old order without giving much back”.",
+   "ko": "결국 우리는 Anand Giridhardas가 'Winners Take All'에서 말한 것, 곧 '옛 질서를 흔들면서도 돌려주는 것은 별로 없는 엘리트들의 뻔한 속임수에 힘을 보탤 뿐인 사회적 목적'을 마주하게 된다."
+  },
+  {
+   "n": 6,
+   "en": "Purpose-washing brands gain one of the benefits of social purpose, differentiation, but only for a short while.",
+   "ko": "목적 세탁 브랜드는 사회적 목적이 주는 이로움 가운데 하나인 차별화를 얻지만, 그 효과는 잠깐뿐이다."
+  },
+  {
+   "n": 7,
+   "en": "They lose out on positioning for future markets, and they might even make employees feel worse about working for them.",
+   "ko": "이런 브랜드는 미래 시장에서 입지를 다질 기회를 놓치고, 심지어 직원들이 그 회사에서 일하는 것을 더 언짢게 여기도록 만들 수도 있다."
+  }
+ ],
+ "topic": 3,
+ "gist": 3,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "Making a real difference with social problems is hard enough; to succeed, it has to follow from an authentic, company-wide commitment to the purpose."
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "rather than",
+   "rel": "대안"
+  },
+  {
+   "sent": 4,
+   "text": "Otherwise",
+   "rel": "조건"
+  },
+  {
+   "sent": 6,
+   "text": "but",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "Their marketers",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "some brands",
+   "ko": "몇몇 브랜드"
+  },
+  {
+   "sent": 3,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "Making a real difference with social problems",
+   "ko": "사회 문제에서 실제 변화를 이루어 내는 일"
+  },
+  {
+   "sent": 7,
+   "text": "They",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "Purpose-washing brands",
+   "ko": "목적 세탁 브랜드"
+  },
+  {
+   "sent": 7,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "Purpose-washing brands",
+   "ko": "목적 세탁 브랜드"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 0,
+   "text": "Realising",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "Realising",
+   "wrong": [
+    "Realised"
+   ],
+   "rule": "주절의 주어 some brands 가 이로움을 알아차리는 쪽이라 현재분사로 시작하는 분사구문 Realising 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 16,
+   "text": "are using",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are using",
+   "wrong": [
+    "is using"
+   ],
+   "rule": "주어 Their marketers 가 복수라 are using 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 86,
+   "text": "embracing",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "embracing",
+   "wrong": [
+    "embraced"
+   ],
+   "rule": "rather than 앞의 using 과 꼴을 맞추어 -ing 꼴 embracing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 0,
+   "text": "Making",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Making",
+   "wrong": [
+    "Make"
+   ],
+   "rule": "문장 맨 앞에서 주어 구실을 하는 말이라 동명사 Making 이 온다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 46,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "동명사구 주어는 단수로 받으므로 바로 앞의 problems 와 상관없이 is 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 62,
+   "text": "to succeed",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to succeed",
+   "wrong": [
+    "succeeding"
+   ],
+   "rule": "'성공하기 위해서'라는 뜻을 더하는 말이라 to succeed 꼴로 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 50,
+   "text": "what",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what",
+   "wrong": [
+    "that"
+   ],
+   "rule": "앞에 꾸밀 명사가 없고 call 의 목적어가 빠진 절을 이끌므로 관계대명사 what 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 109,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤의 절이 주어 purpose-driven activities 와 자동사 serve 로 빠진 것 없이 갖추어져 있으므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 38,
+   "text": "describes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "describes",
+   "wrong": [
+    "describe"
+   ],
+   "rule": "what 절의 주어 Anand Giridhardas 가 한 사람이라 describes 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 86,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 명사 social purpose 를 꾸미고 절 안에 주어가 없으니 that 이 주격 관계대명사로 쓰였다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 5,
+   "pos": 127,
+   "text": "disrupting",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "disrupting",
+   "wrong": [
+    "disrupted"
+   ],
+   "rule": "엘리트들이 옛 질서를 흔드는 쪽이라 현재분사 disrupting 이 명사 elites 를 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 5,
+   "pos": 160,
+   "text": "giving",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "giving",
+   "wrong": [
+    "give"
+   ],
+   "rule": "전치사 without 뒤에는 동명사가 오므로 giving 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 7,
+   "pos": 84,
+   "text": "feel",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "feel",
+   "wrong": [
+    "to feel"
+   ],
+   "rule": "사역동사 make 는 목적어 뒤에 동사원형을 쓰므로 feel 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 7,
+   "pos": 101,
+   "text": "working",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "working",
+   "wrong": [
+    "work"
+   ],
+   "rule": "전치사 about 뒤에는 동명사가 오므로 working 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "differentiation",
+   "sent": 1,
+   "ko": "차별화",
+   "gloss": "차별화",
+   "syn": [
+    "distinction"
+   ],
+   "ant": [
+    "similarity"
+   ]
+  },
+  {
+   "text": "broadcast",
+   "sent": 1,
+   "ko": "널리 알리다",
+   "gloss": "널리 알리다",
+   "syn": [
+    "announce"
+   ],
+   "ant": [
+    "conceal"
+   ]
+  },
+  {
+   "text": "boost",
+   "sent": 2,
+   "ko": "끌어올리다, 높이다",
+   "gloss": "끌어올리다",
+   "syn": [
+    "increase"
+   ],
+   "ant": [
+    "reduce"
+   ]
+  },
+  {
+   "text": "reputation",
+   "sent": 2,
+   "ko": "평판, 명성",
+   "gloss": "평판",
+   "syn": [
+    "fame"
+   ],
+   "ant": []
+  },
+  {
+   "text": "embracing",
+   "sent": 2,
+   "ko": "(기꺼이) 받아들이다",
+   "gloss": "(기꺼이) 받아들이다",
+   "syn": [
+    "accept"
+   ],
+   "ant": [
+    "reject"
+   ]
+  },
+  {
+   "text": "authentic",
+   "sent": 3,
+   "ko": "진정한, 진짜의",
+   "gloss": "진정한",
+   "syn": [
+    "genuine"
+   ],
+   "ant": [
+    "fake"
+   ]
+  },
+  {
+   "text": "commitment",
+   "sent": 3,
+   "ko": "헌신, 전념",
+   "gloss": "헌신",
+   "syn": [
+    "dedication"
+   ],
+   "ant": [
+    "indifference"
+   ]
+  },
+  {
+   "text": "publicity",
+   "sent": 4,
+   "ko": "홍보, 널리 알림",
+   "gloss": "홍보",
+   "syn": [
+    "advertising"
+   ],
+   "ant": [
+    "privacy"
+   ]
+  },
+  {
+   "text": "furthers",
+   "sent": 5,
+   "ko": "진척시키다, 부채질하다",
+   "gloss": "진척시키다",
+   "syn": [
+    "advance"
+   ],
+   "ant": [
+    "hinder"
+   ]
+  },
+  {
+   "text": "disrupting",
+   "sent": 5,
+   "ko": "뒤흔들다, 혼란에 빠뜨리다",
+   "gloss": "뒤흔들다",
+   "syn": [
+    "disturb"
+   ],
+   "ant": [
+    "maintain"
+   ]
+  },
+  {
+   "text": "gain",
+   "sent": 6,
+   "ko": "얻다",
+   "gloss": "얻다",
+   "syn": [
+    "obtain"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "employees",
+   "sent": 7,
+   "ko": "직원, 고용인",
+   "gloss": "직원",
+   "syn": [
+    "worker"
+   ],
+   "ant": [
+    "employer"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Realising",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " the benefits of "
+   },
+   {
+    "t": "differentiation",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": ", some brands "
+   },
+   {
+    "t": "broadcast",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " their social purpose before they do much actual good."
+   }
+  ],
+  [
+   {
+    "t": "Their marketers "
+   },
+   {
+    "t": "are using",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " social purpose to "
+   },
+   {
+    "t": "boost",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " the brand’s "
+   },
+   {
+    "t": "reputation",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "rather than",
+    "c": "c",
+    "id": "c0",
+    "lab": "대안"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "embracing",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "embracing",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " the purpose itself."
+   }
+  ],
+  [
+   {
+    "t": "Making",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " a real difference with social problems "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " hard enough; "
+   },
+   {
+    "t": "to succeed",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": ", it has to follow from an "
+   },
+   {
+    "t": "authentic",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": ", company-wide "
+   },
+   {
+    "t": "commitment",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " to the purpose."
+   }
+  ],
+  [
+   {
+    "t": "Otherwise",
+    "c": "c",
+    "id": "c1",
+    "lab": "조건"
+   },
+   {
+    "t": " the mission is just window-dressing, or "
+   },
+   {
+    "t": "what",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " we call “purpose-washing” ― similar to green-washing, "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " purpose-driven activities serve mainly for "
+   },
+   {
+    "t": "publicity",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " purposes."
+   }
+  ],
+  [
+   {
+    "t": "We end up with what Anand Giridhardas "
+   },
+   {
+    "t": "describes",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " in Winners Take All : “social purpose "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " just "
+   },
+   {
+    "t": "furthers",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " the charade of elites "
+   },
+   {
+    "t": "disrupting",
+    "c": "g",
+    "id": "g11",
+    "kids": [
+     {
+      "t": "disrupting",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " the old order without "
+   },
+   {
+    "t": "giving",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " much back”."
+   }
+  ],
+  [
+   {
+    "t": "Purpose-washing brands "
+   },
+   {
+    "t": "gain",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " one of the benefits of social purpose, differentiation, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c2",
+    "lab": "역접"
+   },
+   {
+    "t": " only for a short while."
+   }
+  ],
+  [
+   {
+    "t": "They lose out on positioning for future markets, and they might even make "
+   },
+   {
+    "t": "employees",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "feel",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " worse about "
+   },
+   {
+    "t": "working",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " for them."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "문제 제기",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "몇몇 브랜드는 좋은 일을 하기도 전에 사회적 목적을 평판 높이기에만 쓴다",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "실제 변화를 이루려면 회사 전체의 진정한 헌신이 바탕이 되어야 한다",
+    "star": true
+   },
+   {
+    "label": "문제점",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "헌신이 없으면 사명은 겉치레, 곧 목적 세탁에 그친다",
+    "star": false
+   },
+   {
+    "label": "결과",
+    "sents": [
+     6,
+     7
+    ],
+    "text": "차별화 효과는 잠깐뿐이고 미래 시장과 직원의 마음까지 잃는다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Making a real difference",
+   "Otherwise",
+   "Purpose-washing brands gain"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "ffd727d47709d0b2",
+  "check_conf.json": "e7da1a2736b2cfe7",
+  "original_marks.json": "0b19fb6908e0fd72",
+  "passage_src.json": "dad16e260d608fcd",
+  "source_restored.json": "0bb3e99ca3c5752e",
+  "study_portrait.json": "851f48db5e4f2bf8",
+  "study_x.json": "de60eacee7f646c6",
+  "topic_items.json": "b1efdb7a5358f387",
+  "workbook_src.json": "1f0b3abfe4b5fe6a"
+ }
+}

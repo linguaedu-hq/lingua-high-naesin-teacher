@@ -1,0 +1,725 @@
+{
+ "meta": {
+  "id": "H2_2609_20",
+  "grade": "고2",
+  "year": 2026,
+  "month": 9,
+  "item_no": 20,
+  "orig_type": "기타",
+  "words": 124,
+  "exam": "2026학년도 9월 전국연합학력평가 고2 영어",
+  "topic_ko": "작품을 보여 줄 독자를 고르는 기준",
+  "title_ko": "작품을 보여 줄 독자 고르기",
+  "title_en": "Choose Readers Who Can Really Help",
+  "gist_ko": "작품을 보여 줄 독자는 가까운 사이인지가 아니라 날카롭게 보는 안목이 있는지를 보고 골라야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Only when you’re happy that you’ve done the best you can for your story should you show it to someone else.",
+   "ko": "자기 이야기에 할 수 있는 최선을 다했다고 만족할 때에만 그 글을 다른 누군가에게 보여 주어야 한다."
+  },
+  {
+   "n": 2,
+   "en": "You may well want to show it to your nearest and dearest, and that’s fine, but in most cases you shouldn’t look to their reading for any great benefit to your work.",
+   "ko": "자기와 가장 가깝고 아끼는 사람들에게 글을 보여 주고 싶은 것도 당연하고 그래도 괜찮지만, 대부분의 경우 가까운 이들이 읽어 준다고 해서 작품에 큰 도움이 되리라 기대해서는 안 된다."
+  },
+  {
+   "n": 3,
+   "en": "The most valuable feedback is likely to come from other sources: you should choose readers for their critical insight, not their closeness to you.",
+   "ko": "가장 값진 피드백은 다른 데서 나오기 쉬우니, 독자는 자신과 얼마나 가까운지가 아니라 날카롭게 보는 눈을 보고 골라야 한다."
+  },
+  {
+   "n": 4,
+   "en": "Fellow writers are ideal, but don’t imagine that any writer will do.",
+   "ko": "함께 글을 쓰는 동료가 가장 좋지만, 아무 작가라도 괜찮으리라 생각해서는 안 된다."
+  },
+  {
+   "n": 5,
+   "en": "If you are part of a writers’ circle or class, you’ll know whose writing you admire, and if you’ve had feedback in the past you’ll know whose opinions have been helpful ― and whose have not.",
+   "ko": "작가 모임이나 수업에 속해 있으면 어떤 사람의 글을 높이 사는지 알게 되고, 전에 피드백을 받아 본 적이 있다면 어떤 사람의 의견이 쓸모 있었고 어떤 사람의 의견은 아니었는지도 알게 된다."
+  }
+ ],
+ "topic": 3,
+ "gist": 3,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "you should choose readers for their critical insight, not their closeness to you"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 4,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 5,
+   "text": "If",
+   "rel": "조건"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "your story",
+   "ko": "글쓴이가 최선을 다한 자기 이야기"
+  },
+  {
+   "sent": 2,
+   "text": "their reading",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "your nearest and dearest",
+   "ko": "가장 가깝고 소중한 사람들"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 35,
+   "text": "done",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "done",
+   "wrong": [
+    "did"
+   ],
+   "rule": "have 뒤에 과거분사가 와야 현재완료가 되므로 done 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 72,
+   "text": "should you show",
+   "cat": "도치·강조",
+   "chip": "도치·강조",
+   "right": "should you show",
+   "wrong": [
+    "you should show"
+   ],
+   "rule": "Only when 이 이끄는 부사절이 문장 앞에 나와, 조동사 should 가 주어 you 앞으로 나간 도치 꼴을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 18,
+   "text": "to show",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to show",
+   "wrong": [
+    "showing"
+   ],
+   "rule": "want 뒤에 오는 목적어는 to부정사 꼴이라 to show 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 107,
+   "text": "look",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "look",
+   "wrong": [
+    "looking"
+   ],
+   "rule": "조동사 shouldn’t 뒤에는 동사원형 look 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 4,
+   "text": "most valuable",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "most valuable",
+   "wrong": [
+    "more valuable"
+   ],
+   "rule": "여러 피드백 가운데 가장 값진 것을 말하므로 the 뒤에 최상급 most valuable 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 37,
+   "text": "to come",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to come",
+   "wrong": [
+    "coming"
+   ],
+   "rule": "be likely 뒤에 to부정사가 와서 「~할 가능성이 크다」는 뜻을 만든다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 3,
+   "pos": 76,
+   "text": "choose",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "choose",
+   "wrong": [
+    "to choose"
+   ],
+   "rule": "조동사 should 뒤에는 동사원형 choose 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 36,
+   "text": "imagine",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "imagine",
+   "wrong": [
+    "imagining"
+   ],
+   "rule": "don’t 뒤에 동사원형 imagine 을 써서 「~하지 마라」라는 부정 명령문을 만든다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 4,
+   "pos": 44,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "imagine 의 목적어 절을 이끌고 뒤에 빠진 것 없는 절이 오므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 73,
+   "text": "you admire",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "you admire",
+   "wrong": [
+    "do you admire"
+   ],
+   "rule": "know 뒤에 의문사 whose 가 이끄는 절이 오면 조동사를 넣지 않고 「의문사 + 주어 + 동사」 차례인 you admire 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 5,
+   "pos": 151,
+   "text": "have been",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "have been",
+   "wrong": [
+    "has been"
+   ],
+   "rule": "간접의문문의 주어 whose opinions 가 복수라 have been 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g12",
+   "sent": 5,
+   "pos": 161,
+   "text": "helpful",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "helpful",
+   "wrong": [
+    "helpfully"
+   ],
+   "rule": "have been 뒤에서 주어를 설명하는 보어로 쓰이므로 형용사 helpful 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "happy",
+   "sent": 1,
+   "ko": "만족한, 흡족한",
+   "gloss": "만족한",
+   "syn": [
+    "satisfied"
+   ],
+   "ant": [
+    "dissatisfied"
+   ]
+  },
+  {
+   "text": "story",
+   "sent": 1,
+   "ko": "이야기, 소설",
+   "gloss": "이야기",
+   "syn": [
+    "tale"
+   ],
+   "ant": []
+  },
+  {
+   "text": "cases",
+   "sent": 2,
+   "ko": "경우",
+   "gloss": "경우",
+   "syn": [
+    "instance"
+   ],
+   "ant": []
+  },
+  {
+   "text": "benefit",
+   "sent": 2,
+   "ko": "이익, 도움",
+   "gloss": "이익",
+   "syn": [
+    "advantage"
+   ],
+   "ant": [
+    "harm"
+   ]
+  },
+  {
+   "text": "feedback",
+   "sent": 3,
+   "ko": "의견, 피드백",
+   "gloss": "의견",
+   "syn": [
+    "comment"
+   ],
+   "ant": []
+  },
+  {
+   "text": "likely",
+   "sent": 3,
+   "ko": "~할 가능성이 큰",
+   "gloss": "~할 가능성이 큰",
+   "syn": [
+    "probable"
+   ],
+   "ant": [
+    "unlikely"
+   ]
+  },
+  {
+   "text": "choose",
+   "sent": 3,
+   "ko": "고르다, 선택하다",
+   "gloss": "고르다",
+   "syn": [
+    "select"
+   ],
+   "ant": [
+    "reject"
+   ]
+  },
+  {
+   "text": "critical",
+   "sent": 3,
+   "ko": "비판적인, 날카롭게 따지는",
+   "gloss": "비판적인",
+   "syn": [
+    "analytical"
+   ],
+   "ant": [
+    "uncritical"
+   ]
+  },
+  {
+   "text": "insight",
+   "sent": 3,
+   "ko": "통찰력, 안목",
+   "gloss": "통찰력",
+   "syn": [
+    "perception"
+   ],
+   "ant": []
+  },
+  {
+   "text": "ideal",
+   "sent": 4,
+   "ko": "이상적인, 가장 잘 맞는",
+   "gloss": "이상적인",
+   "syn": [
+    "perfect"
+   ],
+   "ant": [
+    "unsuitable"
+   ]
+  },
+  {
+   "text": "admire",
+   "sent": 5,
+   "ko": "높이 평가하다, 감탄하다",
+   "gloss": "높이 평가하다",
+   "syn": [
+    "respect"
+   ],
+   "ant": [
+    "despise"
+   ]
+  },
+  {
+   "text": "helpful",
+   "sent": 5,
+   "ko": "도움이 되는",
+   "gloss": "도움이 되는",
+   "syn": [
+    "useful"
+   ],
+   "ant": [
+    "useless"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Only when you’re "
+   },
+   {
+    "t": "happy",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " that you’ve "
+   },
+   {
+    "t": "done",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " the best you can for your "
+   },
+   {
+    "t": "story",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "should you show",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " it to someone else."
+   }
+  ],
+  [
+   {
+    "t": "You may well want "
+   },
+   {
+    "t": "to show",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " it to your nearest and dearest, and that’s fine, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " in most "
+   },
+   {
+    "t": "cases",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " you shouldn’t "
+   },
+   {
+    "t": "look",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " to their reading for any great "
+   },
+   {
+    "t": "benefit",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " to your work."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "most valuable",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "feedback",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " is "
+   },
+   {
+    "t": "likely",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to come",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " from other sources: you should "
+   },
+   {
+    "t": "choose",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "choose",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " readers for their "
+   },
+   {
+    "t": "critical",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "insight",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": ", not their closeness to you."
+   }
+  ],
+  [
+   {
+    "t": "Fellow writers are "
+   },
+   {
+    "t": "ideal",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": " don’t "
+   },
+   {
+    "t": "imagine",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " any writer will do."
+   }
+  ],
+  [
+   {
+    "t": "If",
+    "c": "c",
+    "id": "c2",
+    "lab": "조건"
+   },
+   {
+    "t": " you are part of a writers’ circle or class, you’ll know whose writing "
+   },
+   {
+    "t": "you admire",
+    "c": "g",
+    "id": "g10",
+    "kids": [
+     {
+      "t": "you "
+     },
+     {
+      "t": "admire",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": ", and if you’ve had feedback in the past you’ll know whose opinions "
+   },
+   {
+    "t": "have been",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "helpful",
+    "c": "g",
+    "id": "g12",
+    "kids": [
+     {
+      "t": "helpful",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " ― and whose have not."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "최선을 다했다고 만족할 때에만 남에게 보여 준다",
+    "star": false
+   },
+   {
+    "label": "양보",
+    "sents": [
+     2,
+     2
+    ],
+    "text": "가까운 사람에게 보여 주어도 괜찮지만 큰 도움은 안 된다",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "독자는 가까운 정도가 아니라 비판적 안목을 보고 고른다",
+    "star": true
+   },
+   {
+    "label": "부연",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "동료 작가가 좋지만 아무나는 아니며 지난 피드백으로 알 수 있다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "but",
+   "you should choose readers",
+   "Fellow writers"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "4184dec9f886a01d",
+  "original_marks.json": "8bc178670f932311",
+  "passage_src.json": "2d26229e4c7fb8e1",
+  "study_portrait.json": "d7a693628cd7660e",
+  "study_x.json": "706890c78709ab32",
+  "topic_items.json": "a3f299c721b98f17",
+  "workbook_src.json": "f61180f969eaebb9"
+ }
+}

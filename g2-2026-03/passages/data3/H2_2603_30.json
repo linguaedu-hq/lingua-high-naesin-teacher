@@ -1,0 +1,724 @@
+{
+ "meta": {
+  "id": "H2_2603_30",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 30,
+  "orig_type": "어휘",
+  "words": 162,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "논문 중심 박사 과정의 한계와 체계적인 과정의 도입",
+  "title_ko": "더 넓게 배우는 박사 과정",
+  "title_en": "Why Doctoral Programmes Need More Structure",
+  "gist_ko": "한 주제만 깊이 파는 박사 과정은 지식과 기술의 폭을 좁힐 수 있어, 유럽의 몇몇 대학은 수업과 훈련을 더한 체계적인 과정을 도입하고 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "In a thesis-based doctoral programme, students typically spend a significant amount of time and effort researching a specific topic.",
+   "ko": "논문 중심의 박사 과정에서 학생들은 대개 한 가지 주제를 연구하는 데 많은 시간과 노력을 들인다."
+  },
+  {
+   "n": 2,
+   "en": "While this deep dive into a particular area allows for thorough exploration and understanding, it can also result in narrowing the focus.",
+   "ko": "한 분야를 이렇게 깊이 파고들면 철저하게 탐구하고 이해할 수 있지만, 시야가 좁아질 수도 있다."
+  },
+  {
+   "n": 3,
+   "en": "As students become deeply absorbed in their research, they may spend less time exploring related fields or acquiring skills outside their immediate area of study.",
+   "ko": "연구에 깊이 빠져들수록 학생들은 관련 분야를 살피거나 자기 전공 밖의 기술을 익히는 데 시간을 덜 쓰게 될 수 있다."
+  },
+  {
+   "n": 4,
+   "en": "Consequently, this singular focus may limit the breadth of knowledge and skills developed during the programme, potentially hindering students’ ability to adapt to diverse career paths or address interdisciplinary challenges.",
+   "ko": "그 결과 한 곳에만 쏠린 관심은 박사 과정에서 쌓는 지식과 기술의 폭을 좁혀, 학생들이 여러 진로에 적응하거나 여러 학문에 걸친 과제를 다루는 능력을 떨어뜨릴 수 있다."
+  },
+  {
+   "n": 5,
+   "en": "Some universities in Europe have recognised the limitations of traditional thesis-based doctoral programmes and have started to implement more structured approaches.",
+   "ko": "유럽의 몇몇 대학은 전통적인 논문 중심 박사 과정의 한계를 알아차리고 더 체계적인 방식을 도입하기 시작했다."
+  },
+  {
+   "n": 6,
+   "en": "These structured programmes often combine research with coursework and training in transferable skills.",
+   "ko": "이처럼 짜임새 있는 과정은 흔히 연구와 수업, 그리고 다른 분야에서도 쓸 수 있는 기술의 훈련을 함께 묶는다."
+  },
+  {
+   "n": 7,
+   "en": "By incorporating coursework, seminars, workshops and internships into the curriculum, they aim to provide students with a broader skill set and better prepare them for a variety of career paths beyond academia.",
+   "ko": "이런 과정은 교육 과정 안에 수업과 세미나, 워크숍, 인턴십까지 담아, 학생들에게 더 폭넓은 기술을 길러 주고 학계 밖의 다양한 진로에도 더 잘 대비하게 하려 한다."
+  }
+ ],
+ "topic": 5,
+ "gist": 5,
+ "hl": [
+  {
+   "sent": 5,
+   "text": "and have started to implement more structured approaches"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "While",
+   "rel": "양보"
+  },
+  {
+   "sent": 4,
+   "text": "Consequently",
+   "rel": "결과"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "this deep dive",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "researching a specific topic",
+   "ko": "한 가지 주제를 깊이 연구하는 일"
+  },
+  {
+   "sent": 4,
+   "text": "this singular focus",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "deeply absorbed in their research",
+   "ko": "자기 연구에만 깊이 빠져드는 일"
+  },
+  {
+   "sent": 6,
+   "text": "These structured programmes",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "more structured approaches",
+   "ko": "더 체계적인 박사 과정"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 103,
+   "text": "researching",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "researching",
+   "wrong": [
+    "to research"
+   ],
+   "rule": "spend + 시간 · 노력 + -ing 꼴이라 researching 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 117,
+   "text": "narrowing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "narrowing",
+   "wrong": [
+    "narrow"
+   ],
+   "rule": "전치사 in 뒤에는 동명사 narrowing 이 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 26,
+   "text": "absorbed",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "absorbed",
+   "wrong": [
+    "absorbing"
+   ],
+   "rule": "학생이 연구에 빠져드는 쪽이라 과거분사 absorbed 를 보어로 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 107,
+   "text": "acquiring",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "acquiring",
+   "wrong": [
+    "acquire"
+   ],
+   "rule": "exploring 과 or 로 나란히 이어지므로 acquiring 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 80,
+   "text": "developed",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "developed",
+   "wrong": [
+    "developing"
+   ],
+   "rule": "지식과 기술은 길러지는 쪽이라 과거분사 developed 가 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 124,
+   "text": "hindering",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "hindering",
+   "wrong": [
+    "hindered"
+   ],
+   "rule": "앞 절의 결과를 덧붙이는 분사구문이고 관심이 능력을 방해하는 쪽이라 현재분사 hindering 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 152,
+   "text": "to adapt",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to adapt",
+   "wrong": [
+    "adapting"
+   ],
+   "rule": "명사 ability 뒤에서 그 내용을 꾸미는 to부정사 to adapt 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 28,
+   "text": "have recognised",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "have recognised",
+   "wrong": [
+    "has recognised"
+   ],
+   "rule": "주어 Some universities 가 복수라 have recognised 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 34,
+   "text": "combine",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "combine",
+   "wrong": [
+    "combines"
+   ],
+   "rule": "주어의 핵심 programmes 가 복수라 combine 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 0,
+   "text": "By incorporating",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "By incorporating",
+   "wrong": [
+    "By incorporate"
+   ],
+   "rule": "전치사 By 뒤에는 동명사 incorporating 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 95,
+   "text": "to provide",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to provide",
+   "wrong": [
+    "providing"
+   ],
+   "rule": "동사 aim 뒤에는 목적어로 to부정사가 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 7,
+   "pos": 151,
+   "text": "prepare",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "prepare",
+   "wrong": [
+    "preparing"
+   ],
+   "rule": "to 뒤의 provide 와 and 로 나란히 이어지므로 동사원형 prepare 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "significant",
+   "sent": 1,
+   "ko": "상당한, 중요한",
+   "gloss": "상당한",
+   "syn": [
+    "considerable"
+   ],
+   "ant": [
+    "insignificant"
+   ]
+  },
+  {
+   "text": "specific",
+   "sent": 1,
+   "ko": "특정한, 구체적인",
+   "gloss": "특정한",
+   "syn": [
+    "particular"
+   ],
+   "ant": [
+    "general"
+   ]
+  },
+  {
+   "text": "thorough",
+   "sent": 2,
+   "ko": "철저한, 빈틈없는",
+   "gloss": "철저한",
+   "syn": [
+    "complete"
+   ],
+   "ant": [
+    "superficial"
+   ]
+  },
+  {
+   "text": "narrowing",
+   "sent": 2,
+   "ko": "좁히다",
+   "gloss": "좁히다",
+   "syn": [
+    "limit"
+   ],
+   "ant": [
+    "broaden"
+   ]
+  },
+  {
+   "text": "absorbed",
+   "sent": 3,
+   "ko": "몰두한, 빠져든",
+   "gloss": "몰두한",
+   "syn": [
+    "immersed"
+   ],
+   "ant": [
+    "distracted"
+   ]
+  },
+  {
+   "text": "acquiring",
+   "sent": 3,
+   "ko": "습득하다, 익히다",
+   "gloss": "습득하다",
+   "syn": [
+    "gain"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "Consequently",
+   "sent": 4,
+   "ko": "그 결과, 따라서",
+   "gloss": "그 결과",
+   "syn": [
+    "therefore"
+   ],
+   "ant": []
+  },
+  {
+   "text": "singular",
+   "sent": 4,
+   "ko": "단 하나의, 한 곳에만 쏠린",
+   "gloss": "단 하나의",
+   "syn": [
+    "single"
+   ],
+   "ant": [
+    "multiple"
+   ]
+  },
+  {
+   "text": "limit",
+   "sent": 4,
+   "ko": "제한하다",
+   "gloss": "제한하다",
+   "syn": [
+    "restrict"
+   ],
+   "ant": [
+    "expand"
+   ]
+  },
+  {
+   "text": "breadth",
+   "sent": 4,
+   "ko": "폭, 너비",
+   "gloss": "폭",
+   "syn": [
+    "scope"
+   ],
+   "ant": []
+  },
+  {
+   "text": "hindering",
+   "sent": 4,
+   "ko": "방해하다",
+   "gloss": "방해하다",
+   "syn": [
+    "impede"
+   ],
+   "ant": [
+    "facilitate"
+   ]
+  },
+  {
+   "text": "diverse",
+   "sent": 4,
+   "ko": "다양한",
+   "gloss": "다양한",
+   "syn": [
+    "varied"
+   ],
+   "ant": [
+    "uniform"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "In a thesis-based doctoral programme, students typically spend a "
+   },
+   {
+    "t": "significant",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " amount of time and effort "
+   },
+   {
+    "t": "researching",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "specific",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " topic."
+   }
+  ],
+  [
+   {
+    "t": "While",
+    "c": "c",
+    "id": "c0",
+    "lab": "양보"
+   },
+   {
+    "t": " this deep dive into a particular area allows for "
+   },
+   {
+    "t": "thorough",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " exploration and understanding, it can also result in "
+   },
+   {
+    "t": "narrowing",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "narrowing",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " the focus."
+   }
+  ],
+  [
+   {
+    "t": "As students become deeply "
+   },
+   {
+    "t": "absorbed",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "absorbed",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " in their research, they may spend less time exploring related fields or "
+   },
+   {
+    "t": "acquiring",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "acquiring",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " skills outside their immediate area of study."
+   }
+  ],
+  [
+   {
+    "t": "Consequently",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": ", this "
+   },
+   {
+    "t": "singular",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " focus may "
+   },
+   {
+    "t": "limit",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "breadth",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " of knowledge and skills "
+   },
+   {
+    "t": "developed",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " during the programme, potentially "
+   },
+   {
+    "t": "hindering",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "hindering",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " students’ ability "
+   },
+   {
+    "t": "to adapt",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " to "
+   },
+   {
+    "t": "diverse",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " career paths or address interdisciplinary challenges."
+   }
+  ],
+  [
+   {
+    "t": "Some universities in Europe "
+   },
+   {
+    "t": "have recognised",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " the limitations of traditional thesis-based doctoral programmes and have started to implement more structured approaches."
+   }
+  ],
+  [
+   {
+    "t": "These structured programmes often "
+   },
+   {
+    "t": "combine",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " research with coursework and training in transferable skills."
+   }
+  ],
+  [
+   {
+    "t": "By incorporating",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " coursework, seminars, workshops and internships into the curriculum, they aim "
+   },
+   {
+    "t": "to provide",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " students with a broader skill set and better "
+   },
+   {
+    "t": "prepare",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " them for a variety of career paths beyond academia."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "문제 제기",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "한 주제를 깊이 파는 논문 중심 박사 과정 · 시야가 좁아질 위험",
+    "star": false
+   },
+   {
+    "label": "문제점",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "다른 분야 · 기술에 쓰는 시간이 줄어듦 → 지식과 기술의 폭이 좁아짐",
+    "star": false
+   },
+   {
+    "label": "해결책",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "유럽의 몇몇 대학 · 연구에 수업과 기술 훈련을 더한 체계적인 과정",
+    "star": true
+   },
+   {
+    "label": "기대 효과",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "더 폭넓은 기술 · 학계 밖 진로에도 대비",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "As students become",
+   "Some universities in Europe",
+   "By incorporating"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "c8ca8a828c1f55e0",
+  "original_marks.json": "b62b9c83c168bcd1",
+  "passage_src.json": "f418ce8018e6cf14",
+  "study_portrait.json": "9d7dfc6292e4c6ee",
+  "study_x.json": "6175715e006fe0f0",
+  "topic_items.json": "c78d7ca04d9d7f73",
+  "workbook_src.json": "7ce0d53f4a9a6b24"
+ }
+}

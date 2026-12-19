@@ -1,0 +1,771 @@
+{
+ "meta": {
+  "id": "H2_2603_20",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 20,
+  "orig_type": "기타",
+  "words": 114,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "전환기에 관계를 줄이기보다 새 인맥을 쌓아야 하는 까닭",
+  "title_ko": "전환기는 새 인맥을 쌓을 기회",
+  "title_en": "Turn a Transition into a Chance to Connect",
+  "gist_ko": "새로운 상황에서 한 가지에만 몰두하면 스트레스를 덜어 줄 곳이 없어지므로, 전환기를 새로운 인맥을 쌓는 출발점으로 삼아야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "When moving into a new situation, many people decide that they need to master what’s new.",
+   "ko": "새로운 상황에 들어설 때 많은 사람은 새로운 것을 완전히 익혀야 한다고 마음먹는다."
+  },
+  {
+   "n": 2,
+   "en": "To this end, they reduce their connections to people or activities that might distract them from their goal.",
+   "ko": "이를 위해 목표에서 주의를 흐트러뜨릴 수 있는 사람이나 활동과의 관계를 줄인다."
+  },
+  {
+   "n": 3,
+   "en": "But that is a mistake.",
+   "ko": "그러나 이는 잘못이다."
+  },
+  {
+   "n": 4,
+   "en": "Being too focused can lead to becoming unidimensional — you have few remedies to the microstresses that are inevitably bombarding you at that time.",
+   "ko": "지나치게 한 가지에만 몰두하는 것은 한쪽 면만 지닌 사람이 되는 결과로 이어질 수 있는데, 그러면 그 시기에 어쩔 수 없이 쏟아지는 자잘한 스트레스를 풀 해결책이 거의 없다."
+  },
+  {
+   "n": 5,
+   "en": "So when things are tough during such a transition, you have almost nothing else in your life to counterbalance the stress.",
+   "ko": "그래서 그런 전환기에 일이 힘들어지면 삶에서 그 스트레스를 상쇄해 줄 다른 것이 거의 없다."
+  },
+  {
+   "n": 6,
+   "en": "Instead of staying laser-focused, use this transition as the jumping-off point for building new networks to shape the work you want to do and whom you want to do it with.",
+   "ko": "한 가지에만 매달리는 대신, 이 전환기를 새로운 인맥을 쌓는 출발점으로 삼아 원하는 일과 그 일을 누구와 함께할지를 만들어 가라."
+  }
+ ],
+ "topic": 6,
+ "gist": 6,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "But that is a mistake."
+  },
+  {
+   "sent": 6,
+   "text": "use this transition"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "But",
+   "rel": "역접"
+  },
+  {
+   "sent": 5,
+   "text": "So",
+   "rel": "결과"
+  },
+  {
+   "sent": 6,
+   "text": "Instead of",
+   "rel": "대안"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "many people",
+   "ko": "새로운 상황에 들어서는 많은 사람"
+  },
+  {
+   "sent": 3,
+   "text": "that",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "they reduce their connections",
+   "ko": "목표에 집중하려고 다른 사람 · 활동과의 관계를 줄이는 일"
+  },
+  {
+   "sent": 5,
+   "text": "such a transition",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "moving into a new situation",
+   "ko": "새로운 상황으로 옮겨 가는 시기"
+  },
+  {
+   "sent": 6,
+   "text": "this transition",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "moving into a new situation",
+   "ko": "새로운 상황으로 옮겨 가는 시기"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 5,
+   "text": "moving",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "moving",
+   "wrong": [
+    "moved"
+   ],
+   "rule": "접속사 When 뒤에 주어 없이 이어지는 분사구문이고, 사람들이 스스로 옮겨 가는 능동이라 현재분사를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 53,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "decide 의 목적어가 되는 완전한 절을 이끌므로 명사절 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 78,
+   "text": "what’s",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what’s",
+   "wrong": [
+    "that’s"
+   ],
+   "rule": "선행사 없이 「~것」의 뜻으로 master 의 목적어 절을 이끌므로 관계대명사 what 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 18,
+   "text": "reduce",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "reduce",
+   "wrong": [
+    "reduces"
+   ],
+   "rule": "주어 they 가 복수라 reduce 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 2,
+   "pos": 67,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 people or activities 를 꾸미는 주격 관계대명사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 0,
+   "text": "Being",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Being",
+   "wrong": [
+    "Be"
+   ],
+   "rule": "문장의 주어 역할을 하므로 동명사 Being 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 30,
+   "text": "becoming",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "becoming",
+   "wrong": [
+    "become"
+   ],
+   "rule": "lead to 의 to 는 전치사라 뒤에 동명사 becoming 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 104,
+   "text": "are",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are",
+   "wrong": [
+    "is"
+   ],
+   "rule": "관계대명사 that 의 선행사 microstresses 가 복수라 are 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 19,
+   "text": "tough",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "tough",
+   "wrong": [
+    "toughly"
+   ],
+   "rule": "be동사 are 뒤 보어가 오는 위치라 형용사 tough 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g11",
+   "sent": 5,
+   "pos": 93,
+   "text": "to counterbalance",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to counterbalance",
+   "wrong": [
+    "counterbalancing"
+   ],
+   "rule": "앞의 nothing else 를 꾸미는 형용사적 용법의 to부정사를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 6,
+   "pos": 11,
+   "text": "staying",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "staying",
+   "wrong": [
+    "stay"
+   ],
+   "rule": "Instead of 의 of 는 전치사라 뒤에 동명사 staying 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 6,
+   "pos": 83,
+   "text": "building",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "building",
+   "wrong": [
+    "build"
+   ],
+   "rule": "전치사 for 뒤에는 동명사 building 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g15",
+   "sent": 6,
+   "pos": 105,
+   "text": "to shape",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to shape",
+   "wrong": [
+    "shaping"
+   ],
+   "rule": "새로운 인맥을 쌓는 목적을 나타내는 to부정사를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "master",
+   "sent": 1,
+   "ko": "완전히 익히다, 숙달하다",
+   "gloss": "완전히 익히다",
+   "syn": [
+    "grasp"
+   ],
+   "ant": []
+  },
+  {
+   "text": "connections",
+   "sent": 2,
+   "ko": "관계, 연결",
+   "gloss": "관계",
+   "syn": [
+    "link"
+   ],
+   "ant": [
+    "separation"
+   ]
+  },
+  {
+   "text": "distract",
+   "sent": 2,
+   "ko": "주의를 흐트러뜨리다",
+   "gloss": "주의를 흐트러뜨리다",
+   "syn": [
+    "divert"
+   ],
+   "ant": [
+    "concentrate"
+   ]
+  },
+  {
+   "text": "mistake",
+   "sent": 3,
+   "ko": "잘못, 실수",
+   "gloss": "잘못",
+   "syn": [
+    "error"
+   ],
+   "ant": []
+  },
+  {
+   "text": "focused",
+   "sent": 4,
+   "ko": "집중한, 몰두한",
+   "gloss": "집중한",
+   "syn": [
+    "concentrated"
+   ],
+   "ant": [
+    "distracted"
+   ]
+  },
+  {
+   "text": "unidimensional",
+   "sent": 4,
+   "ko": "일차원적인, 한쪽 면만 지닌",
+   "gloss": "일차원적인",
+   "syn": [
+    "one-sided"
+   ],
+   "ant": [
+    "multidimensional"
+   ]
+  },
+  {
+   "text": "remedies",
+   "sent": 4,
+   "ko": "해결책, 치료법",
+   "gloss": "해결책",
+   "syn": [
+    "cure"
+   ],
+   "ant": []
+  },
+  {
+   "text": "inevitably",
+   "sent": 4,
+   "ko": "어쩔 수 없이, 불가피하게",
+   "gloss": "어쩔 수 없이",
+   "syn": [
+    "unavoidably"
+   ],
+   "ant": []
+  },
+  {
+   "text": "transition",
+   "sent": 5,
+   "ko": "전환기, 변화의 시기",
+   "gloss": "전환기",
+   "syn": [
+    "shift"
+   ],
+   "ant": [
+    "stability"
+   ]
+  },
+  {
+   "text": "counterbalance",
+   "sent": 5,
+   "ko": "상쇄하다, 균형을 맞추다",
+   "gloss": "상쇄하다",
+   "syn": [
+    "offset"
+   ],
+   "ant": [
+    "intensify"
+   ]
+  },
+  {
+   "text": "networks",
+   "sent": 6,
+   "ko": "인맥, 관계망",
+   "gloss": "인맥",
+   "syn": [
+    "contacts"
+   ],
+   "ant": [
+    "isolation"
+   ]
+  },
+  {
+   "text": "shape",
+   "sent": 6,
+   "ko": "만들어 가다, 형성하다",
+   "gloss": "만들어 가다",
+   "syn": [
+    "form"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "When "
+   },
+   {
+    "t": "moving",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " into a new situation, many people decide "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " they need to "
+   },
+   {
+    "t": "master",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "what’s",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " new."
+   }
+  ],
+  [
+   {
+    "t": "To this end, they "
+   },
+   {
+    "t": "reduce",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " their "
+   },
+   {
+    "t": "connections",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " to people or activities "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " might "
+   },
+   {
+    "t": "distract",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " them from their goal."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " that is a "
+   },
+   {
+    "t": "mistake",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Being",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " too "
+   },
+   {
+    "t": "focused",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " can lead to "
+   },
+   {
+    "t": "becoming",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "unidimensional",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " — you have few "
+   },
+   {
+    "t": "remedies",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " to the microstresses that "
+   },
+   {
+    "t": "are",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "inevitably",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " bombarding you at that time."
+   }
+  ],
+  [
+   {
+    "t": "So",
+    "c": "c",
+    "id": "c1",
+    "lab": "결과"
+   },
+   {
+    "t": " when things are "
+   },
+   {
+    "t": "tough",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " during such a "
+   },
+   {
+    "t": "transition",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": ", you have almost nothing else in your life "
+   },
+   {
+    "t": "to counterbalance",
+    "c": "g",
+    "id": "g11",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "counterbalance",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " the stress."
+   }
+  ],
+  [
+   {
+    "t": "Instead of",
+    "c": "c",
+    "id": "c2",
+    "lab": "대안"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "staying",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " laser-focused, use this transition as the jumping-off point for "
+   },
+   {
+    "t": "building",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " new "
+   },
+   {
+    "t": "networks",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to shape",
+    "c": "g",
+    "id": "g15",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "shape",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " the work you want to do and whom you want to do it with."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "통념",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "새 상황에서는 새것을 익히려고 다른 관계를 줄인다",
+    "star": false
+   },
+   {
+    "label": "반박",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "그것은 잘못이다",
+    "star": false
+   },
+   {
+    "label": "반박 근거",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "한 곳에만 몰두하면 스트레스를 덜어 줄 것이 없다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "전환기를 새 인맥을 쌓는 출발점으로 삼아라",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "But",
+   "Being too focused",
+   "Instead of"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "304a0e11faeb4341",
+  "original_marks.json": "b99892bcc28cddd9",
+  "passage_src.json": "4f5c21c2d5576c5e",
+  "study_portrait.json": "d5e3cfdeafc7e62f",
+  "study_x.json": "47784758d6437945",
+  "topic_items.json": "751ecb368ca222af",
+  "workbook_src.json": "49a6999c8bf923b8"
+ }
+}

@@ -1,0 +1,643 @@
+{
+ "meta": {
+  "id": "H2_2603_18",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 18,
+  "orig_type": "기타",
+  "words": 93,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "지하 주차장 공사 기간의 임시 야외 주차장 이용 요청",
+  "title_ko": "공사 기간에는 임시 주차장으로",
+  "title_en": "Where to Park While the Garage Is Repaired",
+  "gist_ko": "스포츠 센터가 회원들에게 지하 주차장 정비 공사 기간에는 정문 건너편 야외에 마련한 임시 주차장에 차를 세워 달라고 요청한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Dear Members of the City Sports Center, We greatly appreciate your continued use of our sports center.",
+   "ko": "City Sports Center 회원 여러분께, 저희 스포츠 센터를 꾸준히 이용해 주셔서 깊이 감사드려요."
+  },
+  {
+   "n": 2,
+   "en": "As previously announced, we will be conducting essential maintenance on our underground parking lot.",
+   "ko": "앞서 알려 드린 대로, 저희는 지하 주차장에서 꼭 필요한 정비 공사를 진행할 예정이에요."
+  },
+  {
+   "n": 3,
+   "en": "As a result, the underground parking facility will be unavailable from April 1st to April 7th.",
+   "ko": "이 때문에 4월 1일부터 7일까지는 지하 주차 시설을 쓰실 수 없어요."
+  },
+  {
+   "n": 4,
+   "en": "During this period, we kindly ask you to use the temporary outdoor parking lot located across from the main entrance.",
+   "ko": "이 기간에는 정문 건너편에 있는 임시 야외 주차장을 써 주시기를 부탁드려요."
+  },
+  {
+   "n": 5,
+   "en": "We are committed to completing the work as quickly as possible.",
+   "ko": "저희는 되도록 빨리 공사를 마치려고 힘쓰고 있어요."
+  },
+  {
+   "n": 6,
+   "en": "We sincerely apologize for any inconvenience this may cause and appreciate your patience and cooperation.",
+   "ko": "이번 공사로 불편을 드릴 수 있어 진심으로 사과드리고, 참고 협조해 주셔서 고마워요."
+  }
+ ],
+ "topic": 4,
+ "gist": 4,
+ "hl": [
+  {
+   "sent": 4,
+   "text": "we kindly ask you to use the temporary outdoor parking lot"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "As a result",
+   "rel": "결과"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "the underground parking facility",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "our underground parking lot",
+   "ko": "정비 공사를 하는 센터의 지하 주차장"
+  },
+  {
+   "sent": 4,
+   "text": "this period",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "from April 1st to April 7th",
+   "ko": "지하 주차장을 쓸 수 없는 4월 1일부터 7일까지"
+  },
+  {
+   "sent": 5,
+   "text": "the work",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "essential maintenance",
+   "ko": "지하 주차장의 정비 공사"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 43,
+   "text": "greatly",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "greatly",
+   "wrong": [
+    "great"
+   ],
+   "rule": "동사 appreciate 를 꾸미므로 부사 greatly 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 14,
+   "text": "announced",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "announced",
+   "wrong": [
+    "announcing"
+   ],
+   "rule": "As 뒤에 주어와 be동사가 빠진 꼴이고, 공사 소식은 알려지는 대상이라 과거분사를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 36,
+   "text": "conducting",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "conducting",
+   "wrong": [
+    "conducted"
+   ],
+   "rule": "will be 뒤에서 앞으로 진행할 일을 나타내는 미래진행형이라 현재분사 conducting 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 38,
+   "text": "to use",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to use",
+   "wrong": [
+    "use",
+    "using"
+   ],
+   "rule": "ask 뒤 목적어 you 다음에는 to부정사가 와야 하므로 to use 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 79,
+   "text": "located",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "located",
+   "wrong": [
+    "locating"
+   ],
+   "rule": "주차장은 어떤 곳에 놓이는 대상이라, 명사 parking lot 을 뒤에서 꾸미는 과거분사 located 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 20,
+   "text": "completing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "completing",
+   "wrong": [
+    "complete"
+   ],
+   "rule": "be committed to 의 to 는 전치사라 뒤에 동명사 completing 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 43,
+   "text": "quickly",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "quickly",
+   "wrong": [
+    "quick"
+   ],
+   "rule": "동명사 completing 을 꾸미므로 as ~ as 사이에 부사 quickly 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 3,
+   "text": "sincerely",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "sincerely",
+   "wrong": [
+    "sincere"
+   ],
+   "rule": "동사 apologize 를 꾸미므로 부사 sincerely 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 64,
+   "text": "appreciate",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "appreciate",
+   "wrong": [
+    "appreciating"
+   ],
+   "rule": "and 앞의 apologize 와 같은 주어 We 의 동사로 나란히 이어지므로 appreciate 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "appreciate",
+   "sent": 1,
+   "ko": "고맙게 여기다, 감사하다",
+   "gloss": "고맙게 여기다",
+   "syn": [
+    "value"
+   ],
+   "ant": []
+  },
+  {
+   "text": "continued",
+   "sent": 1,
+   "ko": "계속되는, 꾸준한",
+   "gloss": "계속되는",
+   "syn": [
+    "ongoing"
+   ],
+   "ant": [
+    "interrupted"
+   ]
+  },
+  {
+   "text": "announced",
+   "sent": 2,
+   "ko": "알리다, 발표하다",
+   "gloss": "알리다",
+   "syn": [
+    "declare"
+   ],
+   "ant": [
+    "conceal"
+   ]
+  },
+  {
+   "text": "conducting",
+   "sent": 2,
+   "ko": "(일을) 하다, 시행하다",
+   "gloss": "(일을) 하다",
+   "syn": [
+    "perform"
+   ],
+   "ant": []
+  },
+  {
+   "text": "essential",
+   "sent": 2,
+   "ko": "꼭 필요한, 필수적인",
+   "gloss": "꼭 필요한",
+   "syn": [
+    "necessary"
+   ],
+   "ant": [
+    "optional"
+   ]
+  },
+  {
+   "text": "maintenance",
+   "sent": 2,
+   "ko": "정비, 유지 보수",
+   "gloss": "정비",
+   "syn": [
+    "upkeep"
+   ],
+   "ant": []
+  },
+  {
+   "text": "facility",
+   "sent": 3,
+   "ko": "시설",
+   "gloss": "시설",
+   "syn": [
+    "amenity"
+   ],
+   "ant": []
+  },
+  {
+   "text": "unavailable",
+   "sent": 3,
+   "ko": "이용할 수 없는",
+   "gloss": "이용할 수 없는",
+   "syn": [
+    "inaccessible"
+   ],
+   "ant": [
+    "available"
+   ]
+  },
+  {
+   "text": "temporary",
+   "sent": 4,
+   "ko": "임시의, 일시적인",
+   "gloss": "임시의",
+   "syn": [
+    "short-term"
+   ],
+   "ant": [
+    "permanent"
+   ]
+  },
+  {
+   "text": "inconvenience",
+   "sent": 6,
+   "ko": "불편",
+   "gloss": "불편",
+   "syn": [
+    "trouble"
+   ],
+   "ant": [
+    "convenience"
+   ]
+  },
+  {
+   "text": "patience",
+   "sent": 6,
+   "ko": "인내, 참을성",
+   "gloss": "인내",
+   "syn": [
+    "tolerance"
+   ],
+   "ant": []
+  },
+  {
+   "text": "cooperation",
+   "sent": 6,
+   "ko": "협조, 협력",
+   "gloss": "협조",
+   "syn": [
+    "collaboration"
+   ],
+   "ant": [
+    "opposition"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Dear Members of the City Sports Center, We "
+   },
+   {
+    "t": "greatly",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "appreciate",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " your "
+   },
+   {
+    "t": "continued",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " use of our sports center."
+   }
+  ],
+  [
+   {
+    "t": "As previously "
+   },
+   {
+    "t": "announced",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "announced",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": ", we will be "
+   },
+   {
+    "t": "conducting",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "conducting",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "essential",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "maintenance",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " on our underground parking lot."
+   }
+  ],
+  [
+   {
+    "t": "As a result",
+    "c": "c",
+    "id": "c0",
+    "lab": "결과"
+   },
+   {
+    "t": ", the underground parking "
+   },
+   {
+    "t": "facility",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " will be "
+   },
+   {
+    "t": "unavailable",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " from April 1st to April 7th."
+   }
+  ],
+  [
+   {
+    "t": "During this period, we kindly ask you "
+   },
+   {
+    "t": "to use",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "temporary",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " outdoor parking lot "
+   },
+   {
+    "t": "located",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " across from the main entrance."
+   }
+  ],
+  [
+   {
+    "t": "We are committed to "
+   },
+   {
+    "t": "completing",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " the work as "
+   },
+   {
+    "t": "quickly",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " as possible."
+   }
+  ],
+  [
+   {
+    "t": "We "
+   },
+   {
+    "t": "sincerely",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " apologize for any "
+   },
+   {
+    "t": "inconvenience",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " this may cause and "
+   },
+   {
+    "t": "appreciate",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " your "
+   },
+   {
+    "t": "patience",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "cooperation",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "인사",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "센터를 꾸준히 이용해 준 회원들에게 감사한다",
+    "star": false
+   },
+   {
+    "label": "상황 설명",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "정비 공사로 4월 1일부터 7일까지 지하 주차장을 쓸 수 없다",
+    "star": false
+   },
+   {
+    "label": "요청",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "그동안 정문 건너편 임시 야외 주차장을 써 달라고 부탁한다",
+    "star": true
+   },
+   {
+    "label": "맺음말",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "빨리 마치겠다며 불편에 사과하고 협조에 감사한다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "As previously announced",
+   "During this period",
+   "We are committed"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "fdc49c6af9c6ce7a",
+  "original_marks.json": "cac6778dfae389b2",
+  "passage_src.json": "c551d18a099de3be",
+  "study_portrait.json": "8dbf90de51a90b37",
+  "study_x.json": "f11576b22b724af8",
+  "topic_items.json": "5dada8120a15109b",
+  "workbook_src.json": "bccfc571aef47c6e"
+ }
+}

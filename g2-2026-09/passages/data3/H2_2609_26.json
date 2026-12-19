@@ -1,0 +1,747 @@
+{
+ "meta": {
+  "id": "H2_2609_26",
+  "grade": "고2",
+  "year": 2026,
+  "month": 9,
+  "item_no": 26,
+  "orig_type": "내용 불일치",
+  "words": 146,
+  "exam": "2026학년도 9월 전국연합학력평가 고2 영어",
+  "topic_ko": "미국 조경의 아버지 옴스테드의 삶과 업적",
+  "title_ko": "미국 조경의 아버지 옴스테드",
+  "title_en": "Frederick Law Olmsted, Who Shaped American Parks",
+  "gist_ko": "옴스테드는 시력 문제로 대학에 가지 못했지만 여러 일을 거친 뒤 센트럴 파크 설계 공모에서 뽑혔고, 그의 업적은 지금도 기려진다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Frederick Law Olmsted, known as the father of American landscape architecture, was born in 1822.",
+   "ko": "미국 조경의 아버지라고 불리는 프레더릭 로 옴스테드는 1822년에 태어났다."
+  },
+  {
+   "n": 2,
+   "en": "When Olmsted was young, he often went on trips to the countryside with his father, who loved scenery.",
+   "ko": "옴스테드는 어린 시절 경치를 무척 좋아하던 아버지를 따라 시골로 여행을 자주 떠났다."
+  },
+  {
+   "n": 3,
+   "en": "At age 14, he was preparing himself to study at Yale College, but he could not enter due to a severe sumac poisoning that damaged his eyesight.",
+   "ko": "열네 살에 그는 예일 칼리지에 들어가려고 준비하고 있었지만, 심한 옻 중독으로 시력이 상해 입학하지 못했다."
+  },
+  {
+   "n": 4,
+   "en": "Instead of attending a college, he gained experience working as a clerk, a sailor, and a farmer.",
+   "ko": "그는 대학에 다니지 않고 사무원과 선원, 농부 일을 하면서 경험을 넓혔다."
+  },
+  {
+   "n": 5,
+   "en": "In 1858, he worked with Calvert Vaux and won the design competition for New York City’s Central Park with the “Greensward Plan.”",
+   "ko": "1858년에 그는 캘버트 복스와 손잡고 「그린스워드 계획」을 내놓아 뉴욕시 센트럴 파크 설계 공모에서 뽑혔다."
+  },
+  {
+   "n": 6,
+   "en": "During the Civil War, Olmsted served as General Secretary of the United States Sanitary Commission.",
+   "ko": "남북 전쟁 때 옴스테드는 미국 위생 위원회에서 사무총장으로 일했다."
+  },
+  {
+   "n": 7,
+   "en": "Although he passed away in 1903, his sons and successors continued his design philosophy.",
+   "ko": "그는 1903년에 세상을 떠났지만, 아들들과 뒤를 이은 사람들이 그의 설계 철학을 이어 갔다."
+  },
+  {
+   "n": 8,
+   "en": "In 1979, the National Park Service designated his home and office in Brookline, Massachusetts, as a National Historic Site to honor his legacy.",
+   "ko": "1979년에 국립공원관리청은 그가 남긴 업적을 기리려고 매사추세츠주 브루클린에 있는 그의 집과 사무실을 국가 사적지로 지정했다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "known as the father of American landscape architecture"
+  },
+  {
+   "sent": 3,
+   "text": "he could not enter due to a severe sumac poisoning"
+  },
+  {
+   "sent": 5,
+   "text": "won the design competition for New York City’s Central Park"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 4,
+   "text": "Instead of",
+   "rel": "대안"
+  },
+  {
+   "sent": 7,
+   "text": "Although",
+   "rel": "양보"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "he",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "Olmsted",
+   "ko": "프레더릭 로 옴스테드"
+  },
+  {
+   "sent": 2,
+   "text": "who",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "his father",
+   "ko": "옴스테드의 아버지"
+  },
+  {
+   "sent": 8,
+   "text": "his",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "Olmsted",
+   "ko": "프레더릭 로 옴스테드"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g11",
+   "sent": 1,
+   "pos": 23,
+   "text": "known",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "known",
+   "wrong": [
+    "knowing"
+   ],
+   "rule": "옴스테드가 그렇게 알려진 쪽이라 과거분사 known 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 79,
+   "text": "was born",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was born",
+   "wrong": [
+    "born"
+   ],
+   "rule": "「태어나다」는 be born 꼴로 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 83,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 his father 가 사람이고 쉼표 뒤 계속적 용법이라 who 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 14,
+   "text": "was preparing",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "was preparing",
+   "wrong": [
+    "is preparing"
+   ],
+   "rule": "열네 살 때 한창 하던 일이라 과거진행형 was preparing 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 28,
+   "text": "himself",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "himself",
+   "wrong": [
+    "him"
+   ],
+   "rule": "준비시키는 대상이 주어 he 자신이라 재귀대명사 himself 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 36,
+   "text": "to study",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to study",
+   "wrong": [
+    "studying"
+   ],
+   "rule": "준비한 목적을 나타내므로 to부정사 to study 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 117,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 a severe sumac poisoning 을 꾸미고 주어가 빠진 절을 이끌므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 11,
+   "text": "attending",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "attending",
+   "wrong": [
+    "attend"
+   ],
+   "rule": "전치사 of 뒤에는 동명사 attending 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 41,
+   "text": "won",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "won",
+   "wrong": [
+    "winning"
+   ],
+   "rule": "worked 와 and 로 나란히 이어지는 동사라 과거형 won 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 0,
+   "text": "Although",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "Although",
+   "wrong": [
+    "Despite"
+   ],
+   "rule": "Although 다음에 「주어 + 동사」를 갖춘 절이 이어지므로 접속사를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 8,
+   "pos": 123,
+   "text": "to honor",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to honor",
+   "wrong": [
+    "honoring"
+   ],
+   "rule": "사적지로 지정한 목적을 나타내므로 to부정사 to honor 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "landscape",
+   "sent": 1,
+   "ko": "조경, 풍경",
+   "gloss": "조경",
+   "syn": [
+    "scenery"
+   ],
+   "ant": []
+  },
+  {
+   "text": "countryside",
+   "sent": 2,
+   "ko": "시골",
+   "gloss": "시골",
+   "syn": [
+    "country"
+   ],
+   "ant": [
+    "city"
+   ]
+  },
+  {
+   "text": "severe",
+   "sent": 3,
+   "ko": "심한, 극심한",
+   "gloss": "심한",
+   "syn": [
+    "serious"
+   ],
+   "ant": [
+    "mild"
+   ]
+  },
+  {
+   "text": "damaged",
+   "sent": 3,
+   "ko": "손상시키다",
+   "gloss": "손상시키다",
+   "syn": [
+    "harm"
+   ],
+   "ant": [
+    "repair"
+   ]
+  },
+  {
+   "text": "eyesight",
+   "sent": 3,
+   "ko": "시력",
+   "gloss": "시력",
+   "syn": [
+    "vision"
+   ],
+   "ant": [
+    "blindness"
+   ]
+  },
+  {
+   "text": "attending",
+   "sent": 4,
+   "ko": "(학교에) 다니다",
+   "gloss": "(학교에) 다니다",
+   "syn": [
+    "go to"
+   ],
+   "ant": [
+    "skip"
+   ]
+  },
+  {
+   "text": "gained",
+   "sent": 4,
+   "ko": "얻다, 쌓다",
+   "gloss": "얻다",
+   "syn": [
+    "acquire"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "experience",
+   "sent": 4,
+   "ko": "경험",
+   "gloss": "경험",
+   "syn": [
+    "practice"
+   ],
+   "ant": [
+    "inexperience"
+   ]
+  },
+  {
+   "text": "competition",
+   "sent": 5,
+   "ko": "공모전, 대회",
+   "gloss": "공모전",
+   "syn": [
+    "contest"
+   ],
+   "ant": []
+  },
+  {
+   "text": "successors",
+   "sent": 7,
+   "ko": "후계자, 뒤를 잇는 사람",
+   "gloss": "후계자",
+   "syn": [
+    "heir"
+   ],
+   "ant": [
+    "predecessor"
+   ]
+  },
+  {
+   "text": "continued",
+   "sent": 7,
+   "ko": "이어 가다, 계속하다",
+   "gloss": "이어 가다",
+   "syn": [
+    "maintain"
+   ],
+   "ant": [
+    "stop"
+   ]
+  },
+  {
+   "text": "philosophy",
+   "sent": 7,
+   "ko": "철학, 신념",
+   "gloss": "철학",
+   "syn": [
+    "belief"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Frederick Law Olmsted, "
+   },
+   {
+    "t": "known",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " as the father of American "
+   },
+   {
+    "t": "landscape",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " architecture, "
+   },
+   {
+    "t": "was born",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " in 1822."
+   }
+  ],
+  [
+   {
+    "t": "When Olmsted was young, he often went on trips to the "
+   },
+   {
+    "t": "countryside",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " with his father, "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " loved scenery."
+   }
+  ],
+  [
+   {
+    "t": "At age 14, he "
+   },
+   {
+    "t": "was preparing",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "himself",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to study",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " at Yale College, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " he could not enter due to a "
+   },
+   {
+    "t": "severe",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " sumac poisoning "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "damaged",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " his "
+   },
+   {
+    "t": "eyesight",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Instead of",
+    "c": "c",
+    "id": "c1",
+    "lab": "대안"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "attending",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "attending",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " a college, he "
+   },
+   {
+    "t": "gained",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "experience",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " working as a clerk, a sailor, and a farmer."
+   }
+  ],
+  [
+   {
+    "t": "In 1858, he worked with Calvert Vaux and "
+   },
+   {
+    "t": "won",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " the design "
+   },
+   {
+    "t": "competition",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " for New York City’s Central Park with the “Greensward Plan.”"
+   }
+  ],
+  [
+   {
+    "t": "During the Civil War, Olmsted served as General Secretary of the United States Sanitary Commission."
+   }
+  ],
+  [
+   {
+    "t": "Although",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " he passed away in 1903, his sons and "
+   },
+   {
+    "t": "successors",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "continued",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " his design "
+   },
+   {
+    "t": "philosophy",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "In 1979, the National Park Service designated his home and office in Brookline, Massachusetts, as a National Historic Site "
+   },
+   {
+    "t": "to honor",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " his legacy."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "인물 소개",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "미국 조경의 아버지 · 1822년 출생",
+    "star": true
+   },
+   {
+    "label": "성장 과정",
+    "sents": [
+     2,
+     4
+    ],
+    "text": "아버지와 시골 여행 · 옻 중독으로 예일 입학 좌절 · 사무원 · 선원 · 농부 경험",
+    "star": false
+   },
+   {
+    "label": "주요 활동",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "1858년 복스와 센트럴 파크 공모 우승 · 남북 전쟁 때 위생 위원회 사무총장",
+    "star": false
+   },
+   {
+    "label": "말년",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "1903년 사망 · 아들들과 후계자들이 설계 철학을 이어 감",
+    "star": false
+   },
+   {
+    "label": "사후 평가",
+    "sents": [
+     8,
+     8
+    ],
+    "text": "1979년 집과 사무실이 국가 사적지로 지정",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "When Olmsted was young",
+   "In 1858",
+   "Although",
+   "In 1979"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "254385df0ff27c2f",
+  "original_marks.json": "1cc41813b955f662",
+  "passage_src.json": "801d240a38da8a7b",
+  "study_portrait.json": "859c57e6165e6187",
+  "study_x.json": "f05e7fa4a2aa5001",
+  "topic_items.json": "200418859a35783b",
+  "workbook_src.json": "5ba5962c7cc6dad4"
+ }
+}

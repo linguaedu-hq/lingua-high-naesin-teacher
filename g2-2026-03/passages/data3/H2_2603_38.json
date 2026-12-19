@@ -1,0 +1,773 @@
+{
+ "meta": {
+  "id": "H2_2603_38",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 38,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "상상 놀이 참여자들이 가상 세계 정보를 나누는 방식",
+  "title_ko": "역할 밖으로 나와 맞추는 놀이",
+  "title_en": "Stepping Out of the Story to Keep the Game Going",
+  "gist_ko": "상상 놀이에서 역할 속 행동만으로 정보가 부족하면 참여자들은 부분적으로 역할에서 벗어나 필요한 정보를 준다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "There are several ways that participants in a make-believe can communicate things about the fictional world to other participants.",
+   "ko": "상상 놀이에 참여한 사람들이 가상 세계에 관한 것을 다른 참여자에게 전하는 방법은 여러 가지이다."
+  },
+  {
+   "n": 2,
+   "en": "Sometimes these messages are emitted naturally as a result of full participation in the fictional world — i.e., something said or done by a player while in character communicates some things that are fictional of that world.",
+   "ko": "때로는 이런 메시지가 가상 세계에 온전히 참여한 결과로 자연스럽게 나오는데, 곧 참가자가 역할을 맡은 채로 한 말이나 행동이 그 세계에서 가상인 어떤 것들을 전하는 경우이다."
+  },
+  {
+   "n": 3,
+   "en": "For example, a child pretending to be Peter Pan might gasp and draw a plastic knife.",
+   "ko": "예를 들어, 피터 팬 흉내를 내는 아이가 헉 하고 숨을 들이쉬고는 장난감 칼을 꺼내 들기도 한다."
+  },
+  {
+   "n": 4,
+   "en": "This might be sufficient to communicate that fictionally one of Peter’s enemies, such as Captain Hook, is approaching.",
+   "ko": "이것만으로도 후크 선장 같은 피터의 적 가운데 하나가 다가오고 있다는 가상의 상황을 전하기에 충분할 수 있다."
+  },
+  {
+   "n": 5,
+   "en": "These in-character behaviors can be insufficient, however, to maintain the necessary amount of common ground about what is fictional in the world of the make-believe.",
+   "ko": "그러나 이런 역할 속 행동만으로는 상상 놀이 세계에서 무엇이 가상인지에 관해 필요한 만큼의 공통 이해를 유지하기에 부족할 수 있다."
+  },
+  {
+   "n": 6,
+   "en": "At these times participants often come at least partly out of character to give other participants the information they need.",
+   "ko": "이럴 때 참여자들은 흔히 적어도 부분적으로 역할에서 벗어나 다른 참여자에게 필요한 정보를 준다."
+  },
+  {
+   "n": 7,
+   "en": "For example, it would be important to avoid confusion about who is playing which character: “No, you’re Captain Hook, and I’m Peter Pan!”",
+   "ko": "예를 들어, 누가 어느 역을 맡고 있는지 헷갈리지 않게 하는 것이 중요할 텐데, 「아니야, 후크 선장은 너고 피터 팬은 나야!」처럼 말이다."
+  }
+ ],
+ "topic": 1,
+ "gist": 6,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "several ways"
+  },
+  {
+   "sent": 5,
+   "text": "can be insufficient"
+  },
+  {
+   "sent": 6,
+   "text": "come at least partly out of character"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "For example",
+   "rel": "예시"
+  },
+  {
+   "sent": 5,
+   "text": "however",
+   "rel": "역접"
+  },
+  {
+   "sent": 7,
+   "text": "For example",
+   "rel": "예시"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "these messages",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "things about the fictional world",
+   "ko": "가상 세계에 관해 전하는 것"
+  },
+  {
+   "sent": 4,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "gasp and draw a plastic knife",
+   "ko": "헉 하고 숨을 쉬며 플라스틱 칼을 뽑는 행동"
+  },
+  {
+   "sent": 5,
+   "text": "These in-character behaviors",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "gasp and draw a plastic knife",
+   "ko": "역할을 맡은 채로 하는 몸짓과 행동"
+  },
+  {
+   "sent": 6,
+   "text": "these times",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "can be insufficient",
+   "ko": "역할 속 행동만으로는 부족한 때"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 23,
+   "text": "that",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 ways 뒤에서 방법을 나타내는 관계부사 대신 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 25,
+   "text": "are emitted",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "are emitted",
+   "wrong": [
+    "emit"
+   ],
+   "rule": "메시지는 내보내지는 쪽이라 수동태 are emitted 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 122,
+   "text": "said or done",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "said or done",
+   "wrong": [
+    "said or doing"
+   ],
+   "rule": "something 을 뒤에서 꾸미는 과거분사 said 와 or 로 이어지므로 done 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 166,
+   "text": "communicates",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "communicates",
+   "wrong": [
+    "communicate"
+   ],
+   "rule": "주어 something 이 단수이므로 communicates 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 21,
+   "text": "pretending",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "pretending",
+   "wrong": [
+    "pretended"
+   ],
+   "rule": "아이가 피터 팬인 척하는 쪽이라 명사 child 를 꾸미는 현재분사 pretending 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 63,
+   "text": "draw",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "draw",
+   "wrong": [
+    "drawing"
+   ],
+   "rule": "조동사 might 뒤 gasp 와 and 로 이어지므로 동사원형 draw 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 25,
+   "text": "to communicate",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to communicate",
+   "wrong": [
+    "communicating"
+   ],
+   "rule": "형용사 sufficient 뒤에서 「~하기에」를 나타내는 to부정사 to communicate 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 103,
+   "text": "is approaching",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is approaching",
+   "wrong": [
+    "are approaching"
+   ],
+   "rule": "주어가 one of + 복수 명사 꼴이라 핵심 one 에 맞추어 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g12",
+   "sent": 5,
+   "pos": 36,
+   "text": "insufficient",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "insufficient",
+   "wrong": [
+    "insufficiently"
+   ],
+   "rule": "be 동사 뒤 보어로 쓰였으므로 형용사 insufficient 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 59,
+   "text": "to maintain",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to maintain",
+   "wrong": [
+    "maintaining"
+   ],
+   "rule": "형용사 insufficient 뒤에서 「~하기에」를 나타내는 to부정사 to maintain 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 72,
+   "text": "to give",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to give",
+   "wrong": [
+    "giving"
+   ],
+   "rule": "역할에서 벗어나는 목적을 나타내므로 to부정사 to give 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 35,
+   "text": "to avoid",
+   "cat": "가주어·가목적어",
+   "chip": "가주어·가목적어",
+   "right": "to avoid",
+   "wrong": [
+    "avoiding"
+   ],
+   "rule": "가주어 it 이 대신하는 진짜 주어이므로 to부정사 to avoid 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "participants",
+   "sent": 1,
+   "ko": "참여자, 참가자",
+   "gloss": "참여자",
+   "syn": [
+    "player"
+   ],
+   "ant": [
+    "spectator"
+   ]
+  },
+  {
+   "text": "make-believe",
+   "sent": 1,
+   "ko": "상상 놀이, 흉내 놀이",
+   "gloss": "상상 놀이",
+   "syn": [
+    "pretend play"
+   ],
+   "ant": [
+    "reality"
+   ]
+  },
+  {
+   "text": "communicate",
+   "sent": 1,
+   "ko": "전하다, 알리다",
+   "gloss": "전하다",
+   "syn": [
+    "convey"
+   ],
+   "ant": []
+  },
+  {
+   "text": "fictional",
+   "sent": 1,
+   "ko": "가상의, 허구의",
+   "gloss": "가상의",
+   "syn": [
+    "imaginary"
+   ],
+   "ant": [
+    "real"
+   ]
+  },
+  {
+   "text": "emitted",
+   "sent": 2,
+   "ko": "내보내다, 내다",
+   "gloss": "내보내다",
+   "syn": [
+    "give off"
+   ],
+   "ant": [
+    "absorb"
+   ]
+  },
+  {
+   "text": "naturally",
+   "sent": 2,
+   "ko": "자연스럽게",
+   "gloss": "자연스럽게",
+   "syn": [
+    "spontaneously"
+   ],
+   "ant": [
+    "artificially"
+   ]
+  },
+  {
+   "text": "participation",
+   "sent": 2,
+   "ko": "참여",
+   "gloss": "참여",
+   "syn": [
+    "involvement"
+   ],
+   "ant": []
+  },
+  {
+   "text": "pretending",
+   "sent": 3,
+   "ko": "~인 척하다",
+   "gloss": "~인 척하다",
+   "syn": [
+    "feign"
+   ],
+   "ant": []
+  },
+  {
+   "text": "sufficient",
+   "sent": 4,
+   "ko": "충분한",
+   "gloss": "충분한",
+   "syn": [
+    "enough"
+   ],
+   "ant": [
+    "insufficient"
+   ]
+  },
+  {
+   "text": "approaching",
+   "sent": 4,
+   "ko": "다가오다",
+   "gloss": "다가오다",
+   "syn": [
+    "near"
+   ],
+   "ant": [
+    "retreat"
+   ]
+  },
+  {
+   "text": "maintain",
+   "sent": 5,
+   "ko": "유지하다",
+   "gloss": "유지하다",
+   "syn": [
+    "keep"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "necessary",
+   "sent": 5,
+   "ko": "필요한",
+   "gloss": "필요한",
+   "syn": [
+    "essential"
+   ],
+   "ant": [
+    "unnecessary"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "There are several ways "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "participants",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " in a "
+   },
+   {
+    "t": "make-believe",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " can "
+   },
+   {
+    "t": "communicate",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " things about the "
+   },
+   {
+    "t": "fictional",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " world to other participants."
+   }
+  ],
+  [
+   {
+    "t": "Sometimes these messages "
+   },
+   {
+    "t": "are emitted",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "are "
+     },
+     {
+      "t": "emitted",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "naturally",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " as a result of full "
+   },
+   {
+    "t": "participation",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " in the fictional world — i.e., something "
+   },
+   {
+    "t": "said or done",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " by a player while in character "
+   },
+   {
+    "t": "communicates",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " some things that are fictional of that world."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", a child "
+   },
+   {
+    "t": "pretending",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "pretending",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": " to be Peter Pan might gasp and "
+   },
+   {
+    "t": "draw",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " a plastic knife."
+   }
+  ],
+  [
+   {
+    "t": "This might be "
+   },
+   {
+    "t": "sufficient",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to communicate",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " that fictionally one of Peter’s enemies, such as Captain Hook, "
+   },
+   {
+    "t": "is approaching",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "is "
+     },
+     {
+      "t": "approaching",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "These in-character behaviors can be "
+   },
+   {
+    "t": "insufficient",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "however",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "to maintain",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "maintain",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "necessary",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " amount of common ground about what is fictional in the world of the make-believe."
+   }
+  ],
+  [
+   {
+    "t": "At these times participants often come at least partly out of character "
+   },
+   {
+    "t": "to give",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " other participants the information they need."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c2",
+    "lab": "예시"
+   },
+   {
+    "t": ", it would be important "
+   },
+   {
+    "t": "to avoid",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " confusion about who is playing which character: “No, you’re Captain Hook, and I’m Peter Pan!”"
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "상상 놀이 참여자가 가상 세계의 정보를 나누는 방법은 여러 가지",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     2,
+     4
+    ],
+    "text": "역할 속 말과 행동이 자연스럽게 정보를 전함(피터 팬 역 아이의 몸짓 → 적이 다가옴)",
+    "star": false
+   },
+   {
+    "label": "한계",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "역할 속 행동만으로는 공통 이해를 유지하기에 부족할 수 있음",
+    "star": false
+   },
+   {
+    "label": "해결책",
+    "sents": [
+     6,
+     7
+    ],
+    "text": "부분적으로 역할 밖으로 나와 필요한 정보를 줌(누가 어느 역인지 말해 줌)",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "Sometimes",
+   "however",
+   "At these times"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "87b6cce58df9acd9",
+  "check_conf.json": "2ef4440af485a9e2",
+  "original_marks.json": "efac48442863b1bc",
+  "passage_src.json": "55dbe3bf1e6e1411",
+  "source_restored.json": "8c8c24db55b4e268",
+  "study_portrait.json": "d5fabdb88d1d4b54",
+  "study_x.json": "152cf839560b5a27",
+  "topic_items.json": "35613bf1514d2d33",
+  "workbook_src.json": "ac3e76d794f90745"
+ }
+}

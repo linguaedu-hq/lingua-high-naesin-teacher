@@ -1,0 +1,1060 @@
+{
+ "meta": {
+  "id": "H2_2603_43",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 43,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "평범한 돌을 통해 관찰의 가치를 깨닫는 젊은 화가",
+  "title_ko": "평범한 돌에서 배운 관찰의 힘",
+  "title_en": "Learning to See the Beauty in a Plain Stone",
+  "gist_ko": "예술은 화려한 기법으로 무언가를 지어내는 일이 아니라 대상을 오래 주의 깊게 관찰하는 데서 시작된다."
+ },
+ "kind": "long",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Aiden was a young aspiring painter who dreamed of becoming the greatest artist in the kingdom.",
+   "ko": "Aiden은 왕국에서 으뜸가는 예술가가 되기를 꿈꾸던 젊은 화가 지망생이었다."
+  },
+  {
+   "n": 2,
+   "en": "He traveled far to meet Master Rowan, a legendary artist known for capturing nature’s soul.",
+   "ko": "그는 자연의 영혼을 그림에 담아내는 솜씨로 이름난 전설적인 예술가, Rowan 선생을 만나러 먼 길을 떠났다."
+  },
+  {
+   "n": 3,
+   "en": "When Aiden arrived at Rowan’s cottage, his heart pounded with excitement and fear.",
+   "ko": "Rowan의 오두막에 다다르자 Aiden의 가슴은 설렘과 두려움으로 마구 뛰었다."
+  },
+  {
+   "n": 4,
+   "en": "He knocked on the old wooden door, holding his paintings to his chest.",
+   "ko": "그는 자기 그림들을 가슴에 꼭 끌어안은 채 낡은 나무 문을 두드렸다."
+  },
+  {
+   "n": 5,
+   "en": "A moment later, an old man with eyes as deep as the ocean opened the door.",
+   "ko": "잠시 뒤 바다처럼 깊은 눈을 지닌 노인 한 사람이 문을 열어 주었다."
+  },
+  {
+   "n": 6,
+   "en": "Without saying a word, Rowan gestured for him to enter.",
+   "ko": "Rowan은 아무 말 없이 손짓으로 그를 안으로 들였다."
+  },
+  {
+   "n": 7,
+   "en": "On entering, Aiden eagerly spread his best landscape drawings, waiting for praise.",
+   "ko": "들어서자마자 Aiden은 칭찬을 기대하며 자신이 가장 잘 그린 풍경화들을 서둘러 펼쳐 보였다."
+  },
+  {
+   "n": 8,
+   "en": "However, Rowan scanned them quickly and pushed them aside.",
+   "ko": "그런데 Rowan은 그림을 한 번 쓱 보더니 곧장 한쪽으로 치워 버렸다."
+  },
+  {
+   "n": 9,
+   "en": "Not giving any comments that Aiden expected, he walked to his garden.",
+   "ko": "Aiden이 바라던 평은 한마디도 하지 않은 채 그는 정원으로 걸어 나갔다."
+  },
+  {
+   "n": 10,
+   "en": "He picked up a plain, gray stone and handed it to Aiden.",
+   "ko": "그는 수수한 회색 돌멩이 하나를 주워 Aiden에게 건넸다."
+  },
+  {
+   "n": 11,
+   "en": "“Paint this,” Rowan said.",
+   "ko": "“이걸 그려 보게.” Rowan이 말했다."
+  },
+  {
+   "n": 12,
+   "en": "“But forget your fancy techniques.",
+   "ko": "“다만 자네가 익힌 화려한 기법은 잊게.”"
+  },
+  {
+   "n": 13,
+   "en": "Paint what is truly inside.”",
+   "ko": "“그 안에 정말로 들어 있는 것을 그리게.”"
+  },
+  {
+   "n": 14,
+   "en": "Aiden felt a wave of disappointment.",
+   "ko": "Aiden은 실망감이 밀려오는 것을 느꼈다."
+  },
+  {
+   "n": 15,
+   "en": "He thought the master was mocking him.",
+   "ko": "그는 선생이 자신을 놀리고 있다고 생각했다."
+  },
+  {
+   "n": 16,
+   "en": "How could a dull, ugly rock have anything inside?",
+   "ko": "칙칙하고 볼품없는 돌 안에 대체 무엇이 들어 있을 수 있단 말인가?"
+  },
+  {
+   "n": 17,
+   "en": "Reluctantly, Aiden took the stone to his place.",
+   "ko": "Aiden은 마지못해 그 돌을 자기 집으로 가져갔다."
+  },
+  {
+   "n": 18,
+   "en": "For days and nights, he stared at it, frustrated.",
+   "ko": "며칠 밤낮을 그는 답답한 마음으로 돌을 뚫어지게 바라보았다."
+  },
+  {
+   "n": 19,
+   "en": "It seemed just a rough, gray lump.",
+   "ko": "돌은 그저 울퉁불퉁한 잿빛 덩어리로만 보였다."
+  },
+  {
+   "n": 20,
+   "en": "But as he watched the stone in the changing light of sunrise and sunset over time, something changed.",
+   "ko": "그런데 해가 뜨고 질 때마다 달라지는 빛 속에서 오랫동안 돌을 지켜보자 무언가가 바뀌었다."
+  },
+  {
+   "n": 21,
+   "en": "Aiden noticed the gray stone held tiny pieces of quartz catching light and patches of dried moss telling a story of time.",
+   "ko": "Aiden은 그 잿빛 돌에 빛을 받아 반짝이는 작은 석영 알갱이들과 세월을 이야기해 주는 마른 이끼 조각들이 박혀 있음을 알아차렸다."
+  },
+  {
+   "n": 22,
+   "en": "The more he looked at the stone, the more beauty he found in the rough surface.",
+   "ko": "돌을 들여다볼수록 그 거친 겉면에서 더 많은 아름다움이 눈에 들어왔다."
+  },
+  {
+   "n": 23,
+   "en": "Fascinated, he grabbed his brush and began to mix colors.",
+   "ko": "그 모습에 빠져든 그는 붓을 집어 들고 물감을 섞기 시작했다."
+  },
+  {
+   "n": 24,
+   "en": "Several days later, Aiden returned with his canvas to Master Rowan.",
+   "ko": "며칠 뒤 Aiden은 캔버스를 들고 Rowan 선생을 다시 찾아갔다."
+  },
+  {
+   "n": 25,
+   "en": "His hands shook as he handed the canvas to the master.",
+   "ko": "캔버스를 건네는 그의 손이 떨렸다."
+  },
+  {
+   "n": 26,
+   "en": "After the master looked at the stone in Aiden’s painting for a long time, a warm smile broke across his face.",
+   "ko": "선생이 Aiden의 그림 속 돌을 한참 동안 들여다보더니 그의 얼굴에 따뜻한 미소가 번졌다."
+  },
+  {
+   "n": 27,
+   "en": "In Aiden’s interpretation, the stone sparkled with hidden colors of blue, green, and gold.",
+   "ko": "Aiden이 그려 낸 돌은 숨어 있던 파랑, 초록, 금빛으로 반짝이고 있었다."
+  },
+  {
+   "n": 28,
+   "en": "“To be an artist is not to invent, but to observe,” the master said softly.",
+   "ko": "“예술가가 된다는 건 지어내는 일이 아니라 관찰하는 일이라네.” 선생이 나직이 말했다."
+  },
+  {
+   "n": 29,
+   "en": "Aiden realized the lesson was not about painting, but about seeing.",
+   "ko": "Aiden은 그 교훈이 그림 그리기가 아니라 보는 법에 관한 것이었음을 깨달았다."
+  }
+ ],
+ "topic": 29,
+ "gist": 29,
+ "hl": [
+  {
+   "sent": 13,
+   "text": "Paint what is truly inside.”"
+  },
+  {
+   "sent": 28,
+   "text": "“To be an artist is not to invent, but to observe,” the master said softly."
+  },
+  {
+   "sent": 29,
+   "text": "Aiden realized the lesson was not about painting, but about seeing."
+  }
+ ],
+ "con": [
+  {
+   "sent": 8,
+   "text": "However",
+   "rel": "역접"
+  },
+  {
+   "sent": 20,
+   "text": "But",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "He",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "Aiden",
+   "ko": "Aiden"
+  },
+  {
+   "sent": 9,
+   "text": "he",
+   "occ": 0,
+   "to_sent": 8,
+   "to": "Rowan",
+   "ko": "Rowan 선생"
+  },
+  {
+   "sent": 15,
+   "text": "He",
+   "occ": 0,
+   "to_sent": 14,
+   "to": "Aiden",
+   "ko": "Aiden"
+  },
+  {
+   "sent": 23,
+   "text": "he",
+   "occ": 0,
+   "to_sent": 21,
+   "to": "Aiden",
+   "ko": "Aiden"
+  },
+  {
+   "sent": 24,
+   "text": "his",
+   "occ": 0,
+   "to_sent": 24,
+   "to": "Aiden",
+   "ko": "Aiden"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 35,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 painter 가 사람이고 뒤 절에 주어가 빠져 있어서 주격 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 50,
+   "text": "becoming",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "becoming",
+   "wrong": [
+    "become"
+   ],
+   "rule": "전치사 of 뒤에는 동명사 becoming 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 57,
+   "text": "known",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "known",
+   "wrong": [
+    "knowing"
+   ],
+   "rule": "예술가는 이름이 알려진 쪽이라 과거분사 known 이 명사 artist 를 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 35,
+   "text": "holding",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "holding",
+   "wrong": [
+    "held"
+   ],
+   "rule": "쉼표 뒤에서 주절을 꾸미는 분사구문이고, 그가 그림을 안는 능동 관계라 현재분사 holding 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 40,
+   "text": "deep",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "deep",
+   "wrong": [
+    "deeply"
+   ],
+   "rule": "as ~ as 사이에서 명사 eyes 의 상태를 나타내므로 형용사 deep 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 6,
+   "pos": 46,
+   "text": "to enter",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to enter",
+   "wrong": [
+    "entering"
+   ],
+   "rule": "gesture for 뒤 의미상 주어 him 다음에는 to부정사 to enter 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 7,
+   "pos": 63,
+   "text": "waiting",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "waiting",
+   "wrong": [
+    "waited"
+   ],
+   "rule": "쉼표 뒤에서 동시에 일어나는 일을 나타내는 분사구문이고, Aiden 이 기다리는 능동 관계라 waiting 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 9,
+   "pos": 24,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 comments 가 있고 expected 의 목적어가 빠져 있어서 목적격 관계대명사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 13,
+   "pos": 6,
+   "text": "what",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what",
+   "wrong": [
+    "that"
+   ],
+   "rule": "동사 Paint 뒤에서 목적어가 되는 명사절을 선행사 없이 '~하는 것'이라는 뜻으로 이끌므로 관계대명사 what 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 18,
+   "pos": 38,
+   "text": "frustrated",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "frustrated",
+   "wrong": [
+    "frustrating"
+   ],
+   "rule": "그가 답답함을 느끼는 쪽이라 과거분사 frustrated 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 21,
+   "pos": 56,
+   "text": "catching",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "catching",
+   "wrong": [
+    "caught"
+   ],
+   "rule": "석영 조각이 빛을 받는 능동 관계라 현재분사 catching 이 명사 quartz 를 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 23,
+   "pos": 0,
+   "text": "Fascinated",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "Fascinated",
+   "wrong": [
+    "Fascinating"
+   ],
+   "rule": "그가 매료된 쪽이라 과거분사로 시작하는 분사구문 Fascinated 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 23,
+   "pos": 37,
+   "text": "began",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "began",
+   "wrong": [
+    "beginning"
+   ],
+   "rule": "and 로 앞의 과거형 grabbed 와 나란히 이어지므로 과거형 began 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g15",
+   "sent": 28,
+   "pos": 39,
+   "text": "to observe",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "to observe",
+   "wrong": [
+    "observing"
+   ],
+   "rule": "not A but B 로 to invent 와 나란히 이어지므로 to부정사 to observe 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g16",
+   "sent": 29,
+   "pos": 60,
+   "text": "seeing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "seeing",
+   "wrong": [
+    "see"
+   ],
+   "rule": "전치사 about 뒤에는 동명사 seeing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "legendary",
+   "sent": 2,
+   "ko": "전설적인, 이름난",
+   "gloss": "전설적인",
+   "syn": [
+    "famous"
+   ],
+   "ant": [
+    "unknown"
+   ]
+  },
+  {
+   "text": "excitement",
+   "sent": 3,
+   "ko": "설렘, 흥분",
+   "gloss": "설렘",
+   "syn": [
+    "thrill"
+   ],
+   "ant": [
+    "boredom"
+   ]
+  },
+  {
+   "text": "eagerly",
+   "sent": 7,
+   "ko": "들뜬 마음으로, 간절히",
+   "gloss": "들뜬 마음으로",
+   "syn": [
+    "keenly"
+   ],
+   "ant": [
+    "reluctantly"
+   ]
+  },
+  {
+   "text": "praise",
+   "sent": 7,
+   "ko": "칭찬",
+   "gloss": "칭찬",
+   "syn": [
+    "compliment"
+   ],
+   "ant": [
+    "criticism"
+   ]
+  },
+  {
+   "text": "plain",
+   "sent": 10,
+   "ko": "평범한, 수수한",
+   "gloss": "평범한",
+   "syn": [
+    "simple"
+   ],
+   "ant": [
+    "fancy"
+   ]
+  },
+  {
+   "text": "fancy",
+   "sent": 12,
+   "ko": "화려한, 공들인",
+   "gloss": "화려한",
+   "syn": [
+    "elaborate"
+   ],
+   "ant": [
+    "plain"
+   ]
+  },
+  {
+   "text": "disappointment",
+   "sent": 14,
+   "ko": "실망, 낙담",
+   "gloss": "실망",
+   "syn": [
+    "letdown"
+   ],
+   "ant": [
+    "satisfaction"
+   ]
+  },
+  {
+   "text": "mocking",
+   "sent": 15,
+   "ko": "놀리다, 조롱하다",
+   "gloss": "놀리다",
+   "syn": [
+    "ridicule"
+   ],
+   "ant": [
+    "respect"
+   ]
+  },
+  {
+   "text": "dull",
+   "sent": 16,
+   "ko": "칙칙한, 따분한",
+   "gloss": "칙칙한",
+   "syn": [
+    "boring"
+   ],
+   "ant": [
+    "bright"
+   ]
+  },
+  {
+   "text": "Reluctantly",
+   "sent": 17,
+   "ko": "마지못해, 내키지 않아",
+   "gloss": "마지못해",
+   "syn": [
+    "unwillingly"
+   ],
+   "ant": [
+    "willingly"
+   ]
+  },
+  {
+   "text": "frustrated",
+   "sent": 18,
+   "ko": "좌절한, 답답해하는",
+   "gloss": "좌절한",
+   "syn": [
+    "annoyed"
+   ],
+   "ant": [
+    "satisfied"
+   ]
+  },
+  {
+   "text": "rough",
+   "sent": 19,
+   "ko": "거친, 울퉁불퉁한",
+   "gloss": "거친",
+   "syn": [
+    "coarse"
+   ],
+   "ant": [
+    "smooth"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Aiden was a young aspiring painter "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " dreamed of "
+   },
+   {
+    "t": "becoming",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " the greatest artist in the kingdom."
+   }
+  ],
+  [
+   {
+    "t": "He traveled far to meet Master Rowan, a "
+   },
+   {
+    "t": "legendary",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " artist "
+   },
+   {
+    "t": "known",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " for capturing nature’s soul."
+   }
+  ],
+  [
+   {
+    "t": "When Aiden arrived at Rowan’s cottage, his heart pounded with "
+   },
+   {
+    "t": "excitement",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " and fear."
+   }
+  ],
+  [
+   {
+    "t": "He knocked on the old wooden door, "
+   },
+   {
+    "t": "holding",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " his paintings to his chest."
+   }
+  ],
+  [
+   {
+    "t": "A moment later, an old man with eyes as "
+   },
+   {
+    "t": "deep",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " as the ocean opened the door."
+   }
+  ],
+  [
+   {
+    "t": "Without saying a word, Rowan gestured for him "
+   },
+   {
+    "t": "to enter",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "On entering, Aiden "
+   },
+   {
+    "t": "eagerly",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " spread his best landscape drawings, "
+   },
+   {
+    "t": "waiting",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " for "
+   },
+   {
+    "t": "praise",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "However",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": ", Rowan scanned them quickly and pushed them aside."
+   }
+  ],
+  [
+   {
+    "t": "Not giving any comments "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " Aiden expected, he walked to his garden."
+   }
+  ],
+  [
+   {
+    "t": "He picked up a "
+   },
+   {
+    "t": "plain",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": ", gray stone and handed it to Aiden."
+   }
+  ],
+  [
+   {
+    "t": "“Paint this,” Rowan said."
+   }
+  ],
+  [
+   {
+    "t": "“But forget your "
+   },
+   {
+    "t": "fancy",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " techniques."
+   }
+  ],
+  [
+   {
+    "t": "Paint "
+   },
+   {
+    "t": "what",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " is truly inside.”"
+   }
+  ],
+  [
+   {
+    "t": "Aiden felt a wave of "
+   },
+   {
+    "t": "disappointment",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "He thought the master was "
+   },
+   {
+    "t": "mocking",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " him."
+   }
+  ],
+  [
+   {
+    "t": "How could a "
+   },
+   {
+    "t": "dull",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": ", ugly rock have anything inside?"
+   }
+  ],
+  [
+   {
+    "t": "Reluctantly",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": ", Aiden took the stone to his place."
+   }
+  ],
+  [
+   {
+    "t": "For days and nights, he stared at it, "
+   },
+   {
+    "t": "frustrated",
+    "c": "g",
+    "id": "g11",
+    "kids": [
+     {
+      "t": "frustrated",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "It seemed just a "
+   },
+   {
+    "t": "rough",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": ", gray lump."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": " as he watched the stone in the changing light of sunrise and sunset over time, something changed."
+   }
+  ],
+  [
+   {
+    "t": "Aiden noticed the gray stone held tiny pieces of quartz "
+   },
+   {
+    "t": "catching",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " light and patches of dried moss telling a story of time."
+   }
+  ],
+  [
+   {
+    "t": "The more he looked at the stone, the more beauty he found in the rough surface."
+   }
+  ],
+  [
+   {
+    "t": "Fascinated",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": ", he grabbed his brush and "
+   },
+   {
+    "t": "began",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " to mix colors."
+   }
+  ],
+  [
+   {
+    "t": "Several days later, Aiden returned with his canvas to Master Rowan."
+   }
+  ],
+  [
+   {
+    "t": "His hands shook as he handed the canvas to the master."
+   }
+  ],
+  [
+   {
+    "t": "After the master looked at the stone in Aiden’s painting for a long time, a warm smile broke across his face."
+   }
+  ],
+  [
+   {
+    "t": "In Aiden’s interpretation, the stone sparkled with hidden colors of blue, green, and gold."
+   }
+  ],
+  [
+   {
+    "t": "“To be an artist is not to invent, but "
+   },
+   {
+    "t": "to observe",
+    "c": "g",
+    "id": "g15"
+   },
+   {
+    "t": ",” the master said softly."
+   }
+  ],
+  [
+   {
+    "t": "Aiden realized the lesson was not about painting, but about "
+   },
+   {
+    "t": "seeing",
+    "c": "g",
+    "id": "g16"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "발단",
+    "sents": [
+     1,
+     6
+    ],
+    "text": "화가 지망생 Aiden · 설렘과 두려움을 안고 전설적인 예술가 Rowan 을 찾아감",
+    "star": false
+   },
+   {
+    "label": "전개 1",
+    "sents": [
+     7,
+     16
+    ],
+    "text": "칭찬 대신 평범한 돌을 받음 · 안에 든 것을 그리라는 말 → 실망",
+    "star": false
+   },
+   {
+    "label": "전개 2",
+    "sents": [
+     17,
+     23
+    ],
+    "text": "며칠 동안 돌을 지켜봄 · 석영과 이끼에서 아름다움을 찾고 붓을 듦",
+    "star": false
+   },
+   {
+    "label": "절정",
+    "sents": [
+     24,
+     27
+    ],
+    "text": "그림을 오래 본 Rowan 의 미소 · 숨은 색으로 반짝이는 돌",
+    "star": false
+   },
+   {
+    "label": "깨달음",
+    "sents": [
+     28,
+     29
+    ],
+    "text": "예술가는 지어내지 않고 관찰함 → 교훈은 보는 법",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "On entering,",
+   "Reluctantly,",
+   "Several days later,",
+   "“To be an artist"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "b1fac13d44893196",
+  "check_conf.json": "2aa57bbe855a1f0d",
+  "original_marks.json": "da707d13e7c8066c",
+  "passage_src.json": "f9ff96ed011d4314",
+  "source_restored.json": "d85b68564a05bd63",
+  "study_portrait.json": "70ce03090aaeb2e0",
+  "study_x.json": "e1d0fcc8fd9908d1",
+  "topic_items.json": "f0aa3f65083b1f1d",
+  "workbook_src.json": "2423ee91f7aea6d9"
+ }
+}

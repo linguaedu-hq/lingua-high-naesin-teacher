@@ -1,0 +1,754 @@
+{
+ "meta": {
+  "id": "H2_2609_29",
+  "grade": "고2",
+  "year": 2026,
+  "month": 9,
+  "item_no": 29,
+  "orig_type": "어법",
+  "words": 143,
+  "exam": "2026학년도 9월 전국연합학력평가 고2 영어",
+  "topic_ko": "값싼 자연을 찾아 변경으로 나아가는 자본주의",
+  "title_ko": "값싼 것을 찾아 변경으로 가는 자본주의",
+  "title_en": "Why Capitalism Keeps Looking for New Frontiers",
+  "gist_ko": "현금 교환의 섬 안에서는 삶을 이어 가는 비용이 갈수록 커지므로, 자본주의는 값싼 것을 새로 빼앗을 수 있는 변경에 기댄다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Capitalism is not a system where cash is everywhere but rather one in which islands of cash exchange exist within oceans of cheap ―or potentially cheap ―natures.",
+   "ko": "자본주의에서 현금이 모든 곳에 도는 것은 아니며, 자본주의는 값싸거나 값싸게 쓸 수 있는 자연이라는 넓은 바다 안에 현금 교환의 섬들이 떠 있는 체계이다."
+  },
+  {
+   "n": 2,
+   "en": "Reproducing life within the cash nexus is expensive, and it grows more expensive over time.",
+   "ko": "현금 관계 안에서 삶을 이어 가는 데에는 돈이 많이 들고, 그 비용은 시간이 흐를수록 커진다."
+  },
+  {
+   "n": 3,
+   "en": "Workers’ wages can be frozen, even rolled back, but in the end inequality leads to crises of the kind we’ve recently seen bring about populist protests in the United States and the United Kingdom.",
+   "ko": "임금을 묶어 두거나 오히려 깎아 버릴 수는 있어도, 결국 불평등은 최근 미국과 영국에서 포퓰리즘 시위를 불러온 것과 같은 위기로 번진다."
+  },
+  {
+   "n": 4,
+   "en": "Workers demand dignity, and their labor becomes expensive.",
+   "ko": "노동자는 존엄을 요구하고, 그러면 노동의 값이 오른다."
+  },
+  {
+   "n": 5,
+   "en": "Production processes burn through an island, and energy is no longer cheap.",
+   "ko": "생산 과정이 섬 하나의 자원을 다 써 버리면, 에너지는 더 이상 값싸지 않다."
+  },
+  {
+   "n": 6,
+   "en": "The climate changes, and crops can no longer grow as abundantly as they once did.",
+   "ko": "기후가 바뀌고, 농작물은 예전만큼 풍성하게 자라지 못한다."
+  },
+  {
+   "n": 7,
+   "en": "Frontiers are so important in these processes because they offer places where the new cheap things can be seized ―and the cheap work of humans and other natures can be forcefully taken.",
+   "ko": "변경이 이러한 과정에서 그토록 중요한 까닭은, 새로운 값싼 것들을 차지하고 인간과 다른 자연의 값싼 노동을 강제로 빼앗을 수 있는 장소를 내주기 때문이다."
+  }
+ ],
+ "topic": 1,
+ "gist": 7,
+ "hl": [
+  {
+   "sent": 7,
+   "text": "Frontiers are so important in these processes because they offer places where the new cheap things can be seized ―and the cheap work of humans and other natures can be forcefully taken."
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 7,
+   "text": "because",
+   "rel": "원인"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "Reproducing life within the cash nexus",
+   "ko": "현금 관계 안에서 삶을 이어 가는 일"
+  },
+  {
+   "sent": 4,
+   "text": "their",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "Workers",
+   "ko": "노동자"
+  },
+  {
+   "sent": 6,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "crops",
+   "ko": "농작물"
+  },
+  {
+   "sent": 7,
+   "text": "these processes",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "grows more expensive over time",
+   "ko": "섬 안의 비용이 갈수록 커지는 과정"
+  },
+  {
+   "sent": 7,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "Frontiers",
+   "ko": "변경"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 27,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤에 주어와 동사를 다 갖춘 절이 이어지고 선행사 a system 이 장소처럼 쓰였으므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 63,
+   "text": "one",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "one",
+   "wrong": [
+    "it"
+   ],
+   "rule": "앞의 a system 과 같은 종류의 막연한 하나를 가리키므로 부정대명사 one 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 67,
+   "text": "in which",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "in which",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤에 빠진 것 없는 절이 이어지므로 관계대명사 앞에 전치사 in 을 붙인 in which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 0,
+   "text": "Reproducing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Reproducing",
+   "wrong": [
+    "Reproduce"
+   ],
+   "rule": "문장의 주어가 오는 위치라 동사원형이 아니라 동명사 Reproducing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 2,
+   "pos": 39,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "동명사구 주어는 단수로 받으므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 22,
+   "text": "frozen",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "frozen",
+   "wrong": [
+    "freezing"
+   ],
+   "rule": "임금은 동결되는 쪽이므로 can be 뒤에 과거분사 frozen 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 3,
+   "pos": 122,
+   "text": "bring",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "bring",
+   "wrong": [
+    "to bring"
+   ],
+   "rule": "지각동사 see 의 목적격보어는 동사원형이므로 bring 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 40,
+   "text": "becomes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "becomes",
+   "wrong": [
+    "become"
+   ],
+   "rule": "주어 their labor 가 단수이므로 becomes 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 53,
+   "text": "abundantly",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "abundantly",
+   "wrong": [
+    "abundant"
+   ],
+   "rule": "동사 grow 를 꾸미므로 부사 abundantly 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 77,
+   "text": "did",
+   "cat": "대동사·생략",
+   "chip": "대동사·생략",
+   "right": "did",
+   "wrong": [
+    "were"
+   ],
+   "rule": "앞 절의 grow 를 다시 쓰지 않으려고 대동사 did 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 72,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤에 주어와 동사를 다 갖춘 절이 이어지고 선행사가 places 이므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 7,
+   "pos": 168,
+   "text": "forcefully",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "forcefully",
+   "wrong": [
+    "forceful"
+   ],
+   "rule": "과거분사 taken 을 꾸미므로 부사 forcefully 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Capitalism",
+   "sent": 1,
+   "ko": "자본주의",
+   "gloss": "자본주의",
+   "syn": [
+    "market economy"
+   ],
+   "ant": [
+    "socialism"
+   ]
+  },
+  {
+   "text": "exchange",
+   "sent": 1,
+   "ko": "교환, 거래",
+   "gloss": "교환",
+   "syn": [
+    "trade"
+   ],
+   "ant": []
+  },
+  {
+   "text": "expensive",
+   "sent": 2,
+   "ko": "비싼, 돈이 많이 드는",
+   "gloss": "비싼",
+   "syn": [
+    "costly"
+   ],
+   "ant": [
+    "cheap"
+   ]
+  },
+  {
+   "text": "wages",
+   "sent": 3,
+   "ko": "임금",
+   "gloss": "임금",
+   "syn": [
+    "pay"
+   ],
+   "ant": []
+  },
+  {
+   "text": "frozen",
+   "sent": 3,
+   "ko": "(임금 · 가격을) 동결하다",
+   "gloss": "(임금 · 가격을) 동결하다",
+   "syn": [
+    "fix"
+   ],
+   "ant": [
+    "raise"
+   ]
+  },
+  {
+   "text": "inequality",
+   "sent": 3,
+   "ko": "불평등",
+   "gloss": "불평등",
+   "syn": [
+    "unfairness"
+   ],
+   "ant": [
+    "equality"
+   ]
+  },
+  {
+   "text": "crises",
+   "sent": 3,
+   "ko": "위기",
+   "gloss": "위기",
+   "syn": [
+    "emergency"
+   ],
+   "ant": [
+    "stability"
+   ]
+  },
+  {
+   "text": "protests",
+   "sent": 3,
+   "ko": "시위, 항의",
+   "gloss": "시위",
+   "syn": [
+    "demonstration"
+   ],
+   "ant": [
+    "support"
+   ]
+  },
+  {
+   "text": "demand",
+   "sent": 4,
+   "ko": "요구하다",
+   "gloss": "요구하다",
+   "syn": [
+    "call for"
+   ],
+   "ant": [
+    "give up"
+   ]
+  },
+  {
+   "text": "dignity",
+   "sent": 4,
+   "ko": "존엄, 품위",
+   "gloss": "존엄",
+   "syn": [
+    "respect"
+   ],
+   "ant": [
+    "shame"
+   ]
+  },
+  {
+   "text": "labor",
+   "sent": 4,
+   "ko": "노동",
+   "gloss": "노동",
+   "syn": [
+    "work"
+   ],
+   "ant": [
+    "rest"
+   ]
+  },
+  {
+   "text": "abundantly",
+   "sent": 6,
+   "ko": "풍부하게, 풍성하게",
+   "gloss": "풍부하게",
+   "syn": [
+    "plentifully"
+   ],
+   "ant": [
+    "scarcely"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Capitalism",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " is not a system "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " cash is everywhere but rather "
+   },
+   {
+    "t": "one",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "in which",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " islands of cash "
+   },
+   {
+    "t": "exchange",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " exist within oceans of cheap ―or potentially cheap ―natures."
+   }
+  ],
+  [
+   {
+    "t": "Reproducing",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " life within the cash nexus "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "expensive",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": ", and it grows more expensive over time."
+   }
+  ],
+  [
+   {
+    "t": "Workers’ "
+   },
+   {
+    "t": "wages",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " can be "
+   },
+   {
+    "t": "frozen",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "frozen",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": ", even rolled back, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " in the end "
+   },
+   {
+    "t": "inequality",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " leads to "
+   },
+   {
+    "t": "crises",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " of the kind we’ve recently seen "
+   },
+   {
+    "t": "bring",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " about populist "
+   },
+   {
+    "t": "protests",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " in the United States and the United Kingdom."
+   }
+  ],
+  [
+   {
+    "t": "Workers "
+   },
+   {
+    "t": "demand",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "dignity",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": ", and their "
+   },
+   {
+    "t": "labor",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "becomes",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " expensive."
+   }
+  ],
+  [
+   {
+    "t": "Production processes burn through an island, and energy is no longer cheap."
+   }
+  ],
+  [
+   {
+    "t": "The climate changes, and crops can no longer grow as "
+   },
+   {
+    "t": "abundantly",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "abundantly",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " as they once "
+   },
+   {
+    "t": "did",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Frontiers are so important in these processes "
+   },
+   {
+    "t": "because",
+    "c": "c",
+    "id": "c1",
+    "lab": "원인"
+   },
+   {
+    "t": " they offer places "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " the new cheap things can be seized ―and the cheap work of humans and other natures can be "
+   },
+   {
+    "t": "forcefully",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " taken."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "자본주의 = 값싼 자연의 바다 안에 있는 현금 교환의 섬들",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     2,
+     2
+    ],
+    "text": "섬 안에서 삶을 이어 가는 비용은 갈수록 커진다",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     3,
+     6
+    ],
+    "text": "임금 · 노동 · 에너지 · 농작물이 모두 비싸지거나 줄어든다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "변경은 값싼 것을 새로 빼앗을 장소를 내주어 중요하다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "Reproducing life",
+   "Workers’ wages",
+   "Frontiers are so important"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "86655518ae44751a",
+  "original_marks.json": "a508bf6ab62744d1",
+  "passage_src.json": "8b320094da36ee06",
+  "study_portrait.json": "44d779c57440592d",
+  "study_x.json": "4270d561aad75c46",
+  "topic_items.json": "a60c59b54b818bcf",
+  "workbook_src.json": "2f8d4e0d457df82b"
+ }
+}

@@ -1,0 +1,801 @@
+{
+ "meta": {
+  "id": "H2_2609_39",
+  "grade": "고2",
+  "year": 2026,
+  "month": 9,
+  "item_no": 39,
+  "exam": "2026학년도 9월 전국연합학력평가 고2 영어",
+  "topic_ko": "조직 내 배제가 낳는 손해와 예방 조치의 필요성",
+  "title_ko": "조직 내 배제를 막아야 하는 까닭",
+  "title_en": "Organizational Exclusion Calls for Precautions",
+  "gist_ko": "조직 내 배제는 개인의 기여와 업무 성과를 떨어뜨리므로 기업은 이를 막는 조치를 마련해야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Exclusion is a state that is ignored by the organization psychologists.",
+   "ko": "배제는 조직 심리학자들이 관심을 두지 않는 상태이다."
+  },
+  {
+   "n": 2,
+   "en": "Therefore, it is possible that precautions regarding organizational exclusion are not taken.",
+   "ko": "그래서 조직 내 배제를 막는 조치가 마련되지 않을 가능성이 있다."
+  },
+  {
+   "n": 3,
+   "en": "Individuals react to organizational exclusion by trying to strengthen their basic needs, which are threatened.",
+   "ko": "사람들은 조직에서 배제되면 위협받는 자신의 기본 욕구를 더 튼튼히 하려고 애쓰며 반응한다."
+  },
+  {
+   "n": 4,
+   "en": "Positive social behaviors develop belonging and self-respect.",
+   "ko": "긍정적 사회 행동은 소속감과 자존감을 길러 준다."
+  },
+  {
+   "n": 5,
+   "en": "The likelihood that individuals who try to adapt to positive social behaviors will experience organizational exclusion decreases.",
+   "ko": "긍정적 사회 행동에 맞추어 가려고 애쓰는 사람은 조직에서 배제를 겪을 가능성이 낮아진다."
+  },
+  {
+   "n": 6,
+   "en": "However, individuals may be faced with more exclusion when they cannot adapt to a group.",
+   "ko": "하지만 집단에 적응하지 못하는 사람은 더 심한 배제를 겪을 수도 있다."
+  },
+  {
+   "n": 7,
+   "en": "When excluded individuals grow away from communication and social activities, their contribution to the organization they are in may decrease.",
+   "ko": "배제된 사람이 소통과 사회 활동에서 멀어지면, 자기가 속한 조직에 하는 기여도 줄어들 수 있다."
+  },
+  {
+   "n": 8,
+   "en": "When this situation is not avoided, exclusion increases even more and strongly affects the performance of the employee in a negative way.",
+   "ko": "이런 상황을 막지 못하면 배제는 한층 더 커지고, 직원의 업무 성과에도 크게 나쁜 영향을 준다."
+  },
+  {
+   "n": 9,
+   "en": "Precautions need to be taken regarding organizational exclusion, which is very important for business.",
+   "ko": "조직 내 배제는 기업에 매우 중요한 문제이므로, 이를 막는 조치를 마련해야 한다."
+  }
+ ],
+ "topic": 9,
+ "gist": 9,
+ "hl": [
+  {
+   "sent": 9,
+   "text": "Precautions need to be taken regarding organizational exclusion, which is very important for business."
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "Therefore",
+   "rel": "결과"
+  },
+  {
+   "sent": 6,
+   "text": "However",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 6,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "individuals",
+   "ko": "적응하지 못하는 사람들"
+  },
+  {
+   "sent": 7,
+   "text": "their",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "excluded individuals",
+   "ko": "배제된 사람들"
+  },
+  {
+   "sent": 8,
+   "text": "this situation",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "excluded individuals grow away from communication and social activities",
+   "ko": "배제된 사람이 소통과 사회 활동에서 멀어져 기여가 줄어드는 상황"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 21,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "a state 를 뒤에서 꾸미는 절에 주어가 빠져 있어 that 이 주격 관계대명사로 쓰였다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 26,
+   "text": "is ignored",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is ignored",
+   "wrong": [
+    "ignores"
+   ],
+   "rule": "상태가 무시를 당하는 쪽이라 수동태 is ignored 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 11,
+   "text": "it is possible that",
+   "cat": "가주어·가목적어",
+   "chip": "가주어·가목적어",
+   "right": "it is possible that",
+   "wrong": [
+    "it is possible what"
+   ],
+   "rule": "it 은 가주어이고 that 이 이끄는 절이 진짜 주어이므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 78,
+   "text": "are not taken",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "are not taken",
+   "wrong": [
+    "are not taking"
+   ],
+   "rule": "예방 조치는 마련되는 쪽이라 수동태 are not taken 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 49,
+   "text": "trying",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "trying",
+   "wrong": [
+    "try"
+   ],
+   "rule": "전치사 by 뒤에는 동명사가 오므로 trying 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 89,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "what"
+   ],
+   "rule": "쉼표 뒤에서 앞의 their basic needs 를 받는 계속적 용법이므로 which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 15,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤의 절이 빠진 성분 없이 갖추어져 있고 The likelihood 의 내용을 풀어 주므로 동격의 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 119,
+   "text": "decreases",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "decreases",
+   "wrong": [
+    "decrease"
+   ],
+   "rule": "긴 주어의 머리 명사가 단수 The likelihood 이므로 decreases 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 28,
+   "text": "faced",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "faced",
+   "wrong": [
+    "facing"
+   ],
+   "rule": "사람이 배제에 맞닥뜨리게 되는 쪽이라 be faced with 꼴로 faced 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 5,
+   "text": "excluded",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "excluded",
+   "wrong": [
+    "excluding"
+   ],
+   "rule": "사람이 배제를 당하는 쪽이라 과거분사 excluded 가 individuals 를 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 8,
+   "pos": 20,
+   "text": "is not avoided",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is not avoided",
+   "wrong": [
+    "does not avoid"
+   ],
+   "rule": "상황이 막아지는 쪽이라 수동태 is not avoided 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 8,
+   "pos": 79,
+   "text": "affects",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "affects",
+   "wrong": [
+    "affect"
+   ],
+   "rule": "and 앞의 increases 와 같은 주어 exclusion 을 받는 동사이므로 같은 꼴 affects 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 9,
+   "pos": 17,
+   "text": "to be taken",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "to be taken",
+   "wrong": [
+    "to take"
+   ],
+   "rule": "예방 조치가 마련되는 쪽이라 need 뒤에 to부정사 수동형 to be taken 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 9,
+   "pos": 65,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "what"
+   ],
+   "rule": "쉼표 뒤에서 앞의 organizational exclusion 을 받는 계속적 용법이므로 which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Exclusion",
+   "sent": 1,
+   "ko": "배제, 따돌림",
+   "gloss": "배제",
+   "syn": [
+    "rejection"
+   ],
+   "ant": [
+    "inclusion"
+   ]
+  },
+  {
+   "text": "ignored",
+   "sent": 1,
+   "ko": "무시하다, 관심을 두지 않다",
+   "gloss": "무시하다",
+   "syn": [
+    "neglect"
+   ],
+   "ant": [
+    "notice"
+   ]
+  },
+  {
+   "text": "precautions",
+   "sent": 2,
+   "ko": "예방 조치, 대비",
+   "gloss": "예방 조치",
+   "syn": [
+    "safeguard"
+   ],
+   "ant": [
+    "carelessness"
+   ]
+  },
+  {
+   "text": "strengthen",
+   "sent": 3,
+   "ko": "강화하다, 튼튼히 하다",
+   "gloss": "강화하다",
+   "syn": [
+    "reinforce"
+   ],
+   "ant": [
+    "weaken"
+   ]
+  },
+  {
+   "text": "threatened",
+   "sent": 3,
+   "ko": "위협하다",
+   "gloss": "위협하다",
+   "syn": [
+    "endanger"
+   ],
+   "ant": [
+    "protect"
+   ]
+  },
+  {
+   "text": "Positive",
+   "sent": 4,
+   "ko": "긍정적인",
+   "gloss": "긍정적인",
+   "syn": [
+    "constructive"
+   ],
+   "ant": [
+    "negative"
+   ]
+  },
+  {
+   "text": "likelihood",
+   "sent": 5,
+   "ko": "가능성",
+   "gloss": "가능성",
+   "syn": [
+    "probability"
+   ],
+   "ant": []
+  },
+  {
+   "text": "adapt",
+   "sent": 5,
+   "ko": "적응하다",
+   "gloss": "적응하다",
+   "syn": [
+    "adjust"
+   ],
+   "ant": []
+  },
+  {
+   "text": "decreases",
+   "sent": 5,
+   "ko": "줄어들다",
+   "gloss": "줄어들다",
+   "syn": [
+    "decline"
+   ],
+   "ant": [
+    "increase"
+   ]
+  },
+  {
+   "text": "contribution",
+   "sent": 7,
+   "ko": "기여, 공헌",
+   "gloss": "기여",
+   "syn": [
+    "input"
+   ],
+   "ant": []
+  },
+  {
+   "text": "avoided",
+   "sent": 8,
+   "ko": "막다, 피하다",
+   "gloss": "막다",
+   "syn": [
+    "prevent"
+   ],
+   "ant": [
+    "allow"
+   ]
+  },
+  {
+   "text": "employee",
+   "sent": 8,
+   "ko": "직원, 고용인",
+   "gloss": "직원",
+   "syn": [
+    "worker"
+   ],
+   "ant": [
+    "employer"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Exclusion",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " is a state "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "is ignored",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "is "
+     },
+     {
+      "t": "ignored",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " by the organization psychologists."
+   }
+  ],
+  [
+   {
+    "t": "Therefore",
+    "c": "c",
+    "id": "c0",
+    "lab": "결과"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "it is possible that",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "precautions",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " regarding organizational exclusion "
+   },
+   {
+    "t": "are not taken",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Individuals react to organizational exclusion by "
+   },
+   {
+    "t": "trying",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " to "
+   },
+   {
+    "t": "strengthen",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " their basic needs, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " are "
+   },
+   {
+    "t": "threatened",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Positive",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " social behaviors develop belonging and self-respect."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "likelihood",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " individuals who try to "
+   },
+   {
+    "t": "adapt",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " to positive social behaviors will experience organizational exclusion "
+   },
+   {
+    "t": "decreases",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "decreases",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "However",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": ", individuals may be "
+   },
+   {
+    "t": "faced",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " with more exclusion when they cannot adapt to a group."
+   }
+  ],
+  [
+   {
+    "t": "When "
+   },
+   {
+    "t": "excluded",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " individuals grow away from communication and social activities, their "
+   },
+   {
+    "t": "contribution",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " to the organization they are in may decrease."
+   }
+  ],
+  [
+   {
+    "t": "When this situation "
+   },
+   {
+    "t": "is not avoided",
+    "c": "g",
+    "id": "g11",
+    "kids": [
+     {
+      "t": "is not "
+     },
+     {
+      "t": "avoided",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": ", exclusion increases even more and strongly "
+   },
+   {
+    "t": "affects",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " the performance of the "
+   },
+   {
+    "t": "employee",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " in a negative way."
+   }
+  ],
+  [
+   {
+    "t": "Precautions need "
+   },
+   {
+    "t": "to be taken",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " regarding organizational exclusion, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " is very important for business."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "문제 제기",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "조직 내 배제는 관심을 받지 못해 예방 조치가 없을 수 있다",
+    "star": false
+   },
+   {
+    "label": "원리",
+    "sents": [
+     3,
+     5
+    ],
+    "text": "긍정적 사회 행동에 맞추어 가면 배제를 겪을 가능성이 낮아진다",
+    "star": false
+   },
+   {
+    "label": "문제점",
+    "sents": [
+     6,
+     8
+    ],
+    "text": "적응하지 못하면 배제가 커져 조직 기여와 업무 성과가 떨어진다",
+    "star": false
+   },
+   {
+    "label": "제안",
+    "sents": [
+     9,
+     9
+    ],
+    "text": "기업에 중요한 조직 내 배제를 막는 조치를 마련해야 한다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "Therefore",
+   "However",
+   "this situation"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "13dfea4a872dbbc5",
+  "check_conf.json": "726d426afa485662",
+  "original_marks.json": "ca11b5e502e0660d",
+  "passage_src.json": "f02ea11c2be47b41",
+  "source_restored.json": "961c6305d92e10d6",
+  "study_portrait.json": "889e17fad5c87359",
+  "study_x.json": "97d20fc801442880",
+  "topic_items.json": "f6844bddb8b2d716",
+  "workbook_src.json": "988a3fbadda8bdcc"
+ }
+}

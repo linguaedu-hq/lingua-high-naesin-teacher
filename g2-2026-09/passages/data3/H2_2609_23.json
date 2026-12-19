@@ -1,0 +1,808 @@
+{
+ "meta": {
+  "id": "H2_2609_23",
+  "grade": "고2",
+  "year": 2026,
+  "month": 9,
+  "item_no": 23,
+  "orig_type": "주제",
+  "words": 135,
+  "exam": "2026학년도 9월 전국연합학력평가 고2 영어",
+  "topic_ko": "음악에서 긴장을 만드는 과정의 역할",
+  "title_ko": "긴장이 만드는 음악의 즐거움",
+  "title_en": "Tension: The Hidden Engine of Music",
+  "gist_ko": "음악은 긴장을 만들고 그 긴장을 푸는 과정을 거칠 때 더 큰 만족과 즐거움을 준다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Music can bring us into a very comfortable rhythm, and it can be satisfying in and of itself.",
+   "ko": "음악은 우리를 아주 편안한 리듬 안으로 데려갈 수 있고, 그 자체로도 흡족함을 안겨 줄 수 있다."
+  },
+  {
+   "n": 2,
+   "en": "Most of the time, however, we want something more to happen.",
+   "ko": "하지만 대개 우리는 무언가가 더 일어나기를 바란다."
+  },
+  {
+   "n": 3,
+   "en": "There needs to be a process that creates tension and drives the movement towards something in particular.",
+   "ko": "긴장을 만들어 내고 특정한 무언가를 향해 움직임을 몰고 가는 과정이 있어야 한다."
+  },
+  {
+   "n": 4,
+   "en": "The excitement that arises in this process creates satisfaction and pleasure.",
+   "ko": "이 과정에서 생겨나는 설렘이 만족과 즐거움을 낳는다."
+  },
+  {
+   "n": 5,
+   "en": "This is seen in the measureless prelude as well.",
+   "ko": "이런 모습은 박자가 정해지지 않은 전주곡에서도 볼 수 있다."
+  },
+  {
+   "n": 6,
+   "en": "But there the tension might be caused by the ambiguity of the rhythm.",
+   "ko": "하지만 거기서는 리듬이 모호해서 긴장이 생길 수도 있다."
+  },
+  {
+   "n": 7,
+   "en": "Therefore, the fluid movement in the prelude usually creates a tension that can be released in the subsequent movement with a set rhythm.",
+   "ko": "그래서 전주곡의 자유롭게 흐르는 움직임은 대개 긴장을 만들어 내고, 그 긴장은 정해진 리듬을 가진 다음 악장에서 풀릴 수 있다."
+  },
+  {
+   "n": 8,
+   "en": "This, in turn, creates new and other types of tensions, where the rhythm is unambiguous and predictable, but where unexpected chords and modulations create drama and an experience of development in the piece.",
+   "ko": "이것이 다시 새롭고 다른 종류의 긴장을 만들어 내는데, 거기서는 리듬이 분명하고 예측할 수 있지만 뜻밖의 화음과 조바꿈이 곡에 극적인 분위기와 발전해 가는 느낌을 낳는다."
+  }
+ ],
+ "topic": 3,
+ "gist": 3,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "There needs to be a process that creates tension"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "however",
+   "rel": "역접"
+  },
+  {
+   "sent": 6,
+   "text": "But",
+   "rel": "역접"
+  },
+  {
+   "sent": 7,
+   "text": "Therefore",
+   "rel": "결과"
+  },
+  {
+   "sent": 8,
+   "text": "but",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 1,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "Music",
+   "ko": "음악"
+  },
+  {
+   "sent": 4,
+   "text": "this process",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "a process",
+   "ko": "긴장을 만들고 움직임을 이끄는 과정"
+  },
+  {
+   "sent": 6,
+   "text": "there",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "the measureless prelude",
+   "ko": "박자가 정해지지 않은 전주곡"
+  },
+  {
+   "sent": 8,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "a tension",
+   "ko": "다음 악장에서 풀리는 긴장"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 65,
+   "text": "satisfying",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "satisfying",
+   "wrong": [
+    "satisfied"
+   ],
+   "rule": "음악이 만족감을 「주는」 쪽이라 현재분사 satisfying 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 50,
+   "text": "to happen",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to happen",
+   "wrong": [
+    "happen"
+   ],
+   "rule": "want 뒤 목적어 something more 의 목적격보어로 to부정사 to happen 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 6,
+   "text": "needs",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "needs",
+   "wrong": [
+    "need"
+   ],
+   "rule": "There 뒤에 오는 주어 a process 가 단수라 needs 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 28,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 a process 를 꾸미고 절 안에서 주어가 빠져 있으므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 53,
+   "text": "drives",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "drives",
+   "wrong": [
+    "driving"
+   ],
+   "rule": "관계절의 동사 creates 와 and 로 나란히 이어지므로 drives 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 15,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 The excitement 를 꾸미고 절 안에서 주어가 빠져 있으므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 43,
+   "text": "creates",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "creates",
+   "wrong": [
+    "create"
+   ],
+   "rule": "주어 The excitement 가 단수라 creates 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 8,
+   "text": "seen",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "seen",
+   "wrong": [
+    "seeing"
+   ],
+   "rule": "이런 모습은 「보이는」 쪽이라 is 뒤에 과거분사 seen 을 써서 수동태를 만든다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 31,
+   "text": "caused",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "caused",
+   "wrong": [
+    "causing"
+   ],
+   "rule": "긴장은 모호함 때문에 「생기는」 쪽이라 might be 뒤에 과거분사 caused 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 83,
+   "text": "released",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "released",
+   "wrong": [
+    "releasing"
+   ],
+   "rule": "긴장은 「풀리는」 쪽이라 can be 뒤에 과거분사 released 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 8,
+   "pos": 56,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤에 빠진 것 없는 완전한 절이 오므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 8,
+   "pos": 76,
+   "text": "unambiguous",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "unambiguous",
+   "wrong": [
+    "unambiguously"
+   ],
+   "rule": "is 뒤에서 주어 the rhythm 을 설명하는 보어이므로 형용사 unambiguous 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 8,
+   "pos": 149,
+   "text": "create",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "create",
+   "wrong": [
+    "creates"
+   ],
+   "rule": "주어 unexpected chords and modulations 가 복수라 create 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "comfortable",
+   "sent": 1,
+   "ko": "편안한",
+   "gloss": "편안한",
+   "syn": [
+    "relaxing"
+   ],
+   "ant": [
+    "uncomfortable"
+   ]
+  },
+  {
+   "text": "tension",
+   "sent": 3,
+   "ko": "긴장",
+   "gloss": "긴장",
+   "syn": [
+    "strain"
+   ],
+   "ant": [
+    "relaxation"
+   ]
+  },
+  {
+   "text": "excitement",
+   "sent": 4,
+   "ko": "흥분, 설렘",
+   "gloss": "흥분",
+   "syn": [
+    "thrill"
+   ],
+   "ant": [
+    "boredom"
+   ]
+  },
+  {
+   "text": "arises",
+   "sent": 4,
+   "ko": "생기다, 일어나다",
+   "gloss": "생기다",
+   "syn": [
+    "emerge"
+   ],
+   "ant": [
+    "disappear"
+   ]
+  },
+  {
+   "text": "measureless",
+   "sent": 5,
+   "ko": "박자가 정해지지 않은, 끝없는",
+   "gloss": "박자가 정해지지 않은",
+   "syn": [
+    "unmeasured"
+   ],
+   "ant": []
+  },
+  {
+   "text": "prelude",
+   "sent": 5,
+   "ko": "전주곡",
+   "gloss": "전주곡",
+   "syn": [
+    "introduction"
+   ],
+   "ant": []
+  },
+  {
+   "text": "ambiguity",
+   "sent": 6,
+   "ko": "모호함",
+   "gloss": "모호함",
+   "syn": [
+    "vagueness"
+   ],
+   "ant": [
+    "clarity"
+   ]
+  },
+  {
+   "text": "fluid",
+   "sent": 7,
+   "ko": "유동적인, 자유롭게 흐르는",
+   "gloss": "유동적인",
+   "syn": [
+    "flowing"
+   ],
+   "ant": [
+    "rigid"
+   ]
+  },
+  {
+   "text": "subsequent",
+   "sent": 7,
+   "ko": "다음의, 뒤따르는",
+   "gloss": "다음의",
+   "syn": [
+    "following"
+   ],
+   "ant": [
+    "previous"
+   ]
+  },
+  {
+   "text": "unambiguous",
+   "sent": 8,
+   "ko": "분명한, 모호하지 않은",
+   "gloss": "분명한",
+   "syn": [
+    "clear"
+   ],
+   "ant": [
+    "ambiguous"
+   ]
+  },
+  {
+   "text": "predictable",
+   "sent": 8,
+   "ko": "예측할 수 있는",
+   "gloss": "예측할 수 있는",
+   "syn": [
+    "foreseeable"
+   ],
+   "ant": [
+    "unpredictable"
+   ]
+  },
+  {
+   "text": "unexpected",
+   "sent": 8,
+   "ko": "예상하지 못한",
+   "gloss": "예상하지 못한",
+   "syn": [
+    "surprising"
+   ],
+   "ant": [
+    "expected"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Music can bring us into a very "
+   },
+   {
+    "t": "comfortable",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " rhythm, and it can be "
+   },
+   {
+    "t": "satisfying",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " in and of itself."
+   }
+  ],
+  [
+   {
+    "t": "Most of the time, "
+   },
+   {
+    "t": "however",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": ", we want something more "
+   },
+   {
+    "t": "to happen",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "There "
+   },
+   {
+    "t": "needs",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " to be a process "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " creates "
+   },
+   {
+    "t": "tension",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "drives",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " the movement towards something in particular."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "excitement",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "arises",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " in this process "
+   },
+   {
+    "t": "creates",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " satisfaction and pleasure."
+   }
+  ],
+  [
+   {
+    "t": "This is "
+   },
+   {
+    "t": "seen",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " in the "
+   },
+   {
+    "t": "measureless",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "prelude",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " as well."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": " there the tension might be "
+   },
+   {
+    "t": "caused",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " by the "
+   },
+   {
+    "t": "ambiguity",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " of the rhythm."
+   }
+  ],
+  [
+   {
+    "t": "Therefore",
+    "c": "c",
+    "id": "c2",
+    "lab": "결과"
+   },
+   {
+    "t": ", the "
+   },
+   {
+    "t": "fluid",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " movement in the prelude usually creates a tension that can be "
+   },
+   {
+    "t": "released",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " in the "
+   },
+   {
+    "t": "subsequent",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " movement with a set rhythm."
+   }
+  ],
+  [
+   {
+    "t": "This, in turn, creates new and other types of tensions, "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " the rhythm is "
+   },
+   {
+    "t": "unambiguous",
+    "c": "g",
+    "id": "g12",
+    "kids": [
+     {
+      "t": "unambiguous",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "predictable",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c3",
+    "lab": "역접"
+   },
+   {
+    "t": " where "
+   },
+   {
+    "t": "unexpected",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " chords and modulations "
+   },
+   {
+    "t": "create",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " drama and an experience of development in the piece."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "현상",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "편안한 리듬도 만족스럽지만 대개 무언가가 더 일어나기를 바란다",
+    "star": false
+   },
+   {
+    "label": "원리",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "긴장을 만드는 과정에서 생기는 설렘이 만족과 즐거움을 준다",
+    "star": true
+   },
+   {
+    "label": "예시",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "박자가 정해지지 않은 전주곡에서는 리듬의 모호함이 긴장을 만든다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     7,
+     8
+    ],
+    "text": "그 긴장은 다음 악장에서 풀리고 다시 새로운 긴장이 생긴다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "There needs to be",
+   "This is seen",
+   "Therefore"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "894851eb90af5b5e",
+  "original_marks.json": "dc1a905e6286f5dd",
+  "passage_src.json": "fe1d2b06c7a74022",
+  "study_portrait.json": "09af7b27ca6d7669",
+  "study_x.json": "ed1adda9a9c829f3",
+  "topic_items.json": "6c3d2a2439056068",
+  "workbook_src.json": "f8ef33e40914acd5"
+ }
+}

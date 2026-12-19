@@ -1,0 +1,640 @@
+{
+ "meta": {
+  "id": "H2_2609_36",
+  "grade": "고2",
+  "year": 2026,
+  "month": 9,
+  "item_no": 36,
+  "exam": "2026학년도 9월 전국연합학력평가 고2 영어",
+  "topic_ko": "앞으로의 필요까지 내다보는 동물의 장소 선택",
+  "title_ko": "앞날을 내다보는 동물의 집 고르기",
+  "title_en": "Animals Choose Homes for the Future",
+  "gist_ko": "동물은 좋은 장소를 찾아낼 뿐 아니라 그 장소가 앞으로의 필요에 어떻게 쓸모 있을지도 예상해서 고른다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The ability to select a set of surroundings suitable for foraging, shelter from predators, and the availability of mates is one of the most important determinants of biological success ― measured as survival to reproductive age and the production of offspring.",
+   "ko": "먹이 찾기, 포식자로부터의 피신, 짝 구하기에 적합한 환경을 고르는 능력은 생물학적 성공을 결정하는 가장 중요한 요인 가운데 하나이며, 이 성공은 번식 연령까지 살아남는 것과 자손을 낳는 것으로 측정된다."
+  },
+  {
+   "n": 2,
+   "en": "Many studies have shown that not only do animals have a remarkable ability to seek out the best available locations for the necessities of life, but that they are able to anticipate how a setting will serve their future needs.",
+   "ko": "많은 연구에 따르면, 동물은 삶에 꼭 필요한 것들을 얻기에 가장 좋은 장소를 찾아내는 놀라운 능력을 지녔을 뿐 아니라, 어떤 환경이 앞으로의 필요에 어떻게 쓸모 있을지도 예상할 수 있다."
+  },
+  {
+   "n": 3,
+   "en": "For example, the black-throated green warbler, a small songbird that nests in spruce forests of eastern North America, establishes territories preferentially among the red spruce trees early in the summer months, even though these trees offer less food than the neighboring white spruce trees.",
+   "ko": "예를 들어, 몸집이 작은 명금인 검은목초록솔새는 북아메리카 동부의 가문비나무 숲에서 번식하는데, 붉은가문비나무의 먹이가 바로 옆 흰가문비나무보다 적은데도 초여름이면 붉은가문비나무들 사이에 먼저 영역을 정한다."
+  },
+  {
+   "n": 4,
+   "en": "Later, though, when nests are built and hungry baby birds need nourishment, it is the red spruce forest that offers the easier pickings.",
+   "ko": "하지만 시간이 지나 둥지가 다 지어지고 배고픈 새끼 새들이 먹이를 필요로 하게 되면, 먹이를 더 쉽게 내주는 쪽은 오히려 붉은가문비나무 숲이다."
+  },
+  {
+   "n": 5,
+   "en": "Somehow, the warbler has been guided to settle in locations that will suit its future parenting needs better than its present ones.",
+   "ko": "어찌 된 일인지 솔새는 지금의 필요보다 앞으로 새끼를 키울 때의 필요에 더 잘 맞는 장소에 정착하도록 이끌려 왔다."
+  }
+ ],
+ "topic": 2,
+ "gist": 2,
+ "hl": [
+  {
+   "sent": 2,
+   "text": "Many studies have shown that not only do animals have a remarkable ability to seek out the best available locations for the necessities of life, but that they are able to anticipate how a setting will serve their future needs."
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "For example",
+   "rel": "예시"
+  },
+  {
+   "sent": 4,
+   "text": "though",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "animals",
+   "ko": "동물"
+  },
+  {
+   "sent": 3,
+   "text": "these trees",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "the red spruce trees",
+   "ko": "붉은가문비나무"
+  },
+  {
+   "sent": 5,
+   "text": "ones",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "needs",
+   "ko": "필요"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 121,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어의 중심 명사가 단수 The ability 이므로 is 를 씁니다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 187,
+   "text": "measured",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "measured",
+   "wrong": [
+    "measuring"
+   ],
+   "rule": "생물학적 성공이 '측정되는' 것이므로 과거분사 measured 를 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 38,
+   "text": "do",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "do",
+   "wrong": [
+    "does"
+   ],
+   "rule": "not only 가 절 앞에 나와 조동사가 주어 앞으로 온 도치이고, 주어 animals 가 복수라 do 를 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 168,
+   "text": "to anticipate",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to anticipate",
+   "wrong": [
+    "anticipating"
+   ],
+   "rule": "be able to 뒤에는 동사원형이 오므로 to anticipate 를 씁니다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 64,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 명사 songbird 를 꾸미면서 뒤 절의 주어가 되는 말이 와야 하므로 that 을 씁니다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 119,
+   "text": "establishes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "establishes",
+   "wrong": [
+    "establish"
+   ],
+   "rule": "쉼표 사이의 동격 말을 건너뛰면 주어의 중심은 단수 명사 warbler 이므로 establishes 를 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 30,
+   "text": "built",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "built",
+   "wrong": [
+    "building"
+   ],
+   "rule": "둥지는 '지어지는' 것이므로 be동사 뒤에 과거분사 built 를 씁니다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 76,
+   "text": "it is the red spruce forest that",
+   "cat": "도치·강조",
+   "chip": "도치·강조",
+   "right": "it is the red spruce forest that",
+   "wrong": [
+    "it is the red spruce forest what"
+   ],
+   "rule": "It is 와 that 사이에 강조할 말을 넣는 강조 구문이므로 that 을 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 30,
+   "text": "guided",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "guided",
+   "wrong": [
+    "guiding"
+   ],
+   "rule": "솔새가 정착하도록 '이끌려 온' 것이므로 has been 뒤에 과거분사 guided 를 씁니다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 126,
+   "text": "ones",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "ones",
+   "wrong": [
+    "one"
+   ],
+   "rule": "앞의 복수 명사 needs 를 대신하므로 ones 를 씁니다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "suitable",
+   "sent": 1,
+   "ko": "적합한, 어울리는",
+   "gloss": "적합한",
+   "syn": [
+    "appropriate"
+   ],
+   "ant": [
+    "inappropriate"
+   ]
+  },
+  {
+   "text": "availability",
+   "sent": 1,
+   "ko": "구할 수 있음, 이용 가능성",
+   "gloss": "구할 수 있음",
+   "syn": [
+    "accessibility"
+   ],
+   "ant": [
+    "scarcity"
+   ]
+  },
+  {
+   "text": "offspring",
+   "sent": 1,
+   "ko": "자손, 새끼",
+   "gloss": "자손",
+   "syn": [
+    "descendant"
+   ],
+   "ant": [
+    "ancestor"
+   ]
+  },
+  {
+   "text": "remarkable",
+   "sent": 2,
+   "ko": "놀라운, 뛰어난",
+   "gloss": "놀라운",
+   "syn": [
+    "extraordinary"
+   ],
+   "ant": [
+    "ordinary"
+   ]
+  },
+  {
+   "text": "necessities",
+   "sent": 2,
+   "ko": "필수품, 꼭 필요한 것",
+   "gloss": "필수품",
+   "syn": [
+    "essential"
+   ],
+   "ant": [
+    "luxury"
+   ]
+  },
+  {
+   "text": "anticipate",
+   "sent": 2,
+   "ko": "예상하다, 내다보다",
+   "gloss": "예상하다",
+   "syn": [
+    "foresee"
+   ],
+   "ant": []
+  },
+  {
+   "text": "establishes",
+   "sent": 3,
+   "ko": "세우다, 정하다",
+   "gloss": "세우다",
+   "syn": [
+    "set up"
+   ],
+   "ant": [
+    "abandon"
+   ]
+  },
+  {
+   "text": "neighboring",
+   "sent": 3,
+   "ko": "이웃한, 인접한",
+   "gloss": "이웃한",
+   "syn": [
+    "adjacent"
+   ],
+   "ant": [
+    "distant"
+   ]
+  },
+  {
+   "text": "nourishment",
+   "sent": 4,
+   "ko": "영양분, 먹이",
+   "gloss": "영양분",
+   "syn": [
+    "nutrition"
+   ],
+   "ant": [
+    "starvation"
+   ]
+  },
+  {
+   "text": "present",
+   "sent": 5,
+   "ko": "현재의, 지금의",
+   "gloss": "현재의",
+   "syn": [
+    "current"
+   ],
+   "ant": [
+    "future"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The ability to select a set of surroundings "
+   },
+   {
+    "t": "suitable",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " for foraging, shelter from predators, and the "
+   },
+   {
+    "t": "availability",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " of mates "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " one of the most important determinants of biological success ― "
+   },
+   {
+    "t": "measured",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " as survival to reproductive age and the production of "
+   },
+   {
+    "t": "offspring",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Many studies have shown that not only "
+   },
+   {
+    "t": "do",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " animals have a "
+   },
+   {
+    "t": "remarkable",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " ability to seek out the best available locations for the "
+   },
+   {
+    "t": "necessities",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " of life, but that they are able "
+   },
+   {
+    "t": "to anticipate",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "anticipate",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " how a setting will serve their future needs."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", the black-throated green warbler, a small songbird "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " nests in spruce forests of eastern North America, "
+   },
+   {
+    "t": "establishes",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "establishes",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " territories preferentially among the red spruce trees early in the summer months, even though these trees offer less food than the "
+   },
+   {
+    "t": "neighboring",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " white spruce trees."
+   }
+  ],
+  [
+   {
+    "t": "Later, "
+   },
+   {
+    "t": "though",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": ", when nests are "
+   },
+   {
+    "t": "built",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " and hungry baby birds need "
+   },
+   {
+    "t": "nourishment",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "it is the red spruce forest that",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " offers the easier pickings."
+   }
+  ],
+  [
+   {
+    "t": "Somehow, the warbler has been "
+   },
+   {
+    "t": "guided",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " to settle in locations that will suit its future parenting needs better than its "
+   },
+   {
+    "t": "present",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "ones",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "적합한 환경을 고르는 능력은 생물학적 성공을 좌우한다",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     2,
+     2
+    ],
+    "text": "동물은 좋은 장소를 찾고 앞으로의 필요까지 예상한다",
+    "star": true
+   },
+   {
+    "label": "예시",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "솔새는 먹이가 적은 붉은가문비나무를 먼저 고르고 나중에 이득을 본다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "솔새는 지금보다 앞으로 새끼를 키울 필요에 맞춰 장소를 고른다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Many studies",
+   "For example",
+   "Somehow"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "6b24359b494207b4",
+  "check_conf.json": "65d0a7e7a21a6663",
+  "original_marks.json": "14659675e28b1331",
+  "passage_src.json": "6bcf2ff36206632a",
+  "source_restored.json": "c8df4675e98d03c6",
+  "study_portrait.json": "ed4b337414319e29",
+  "study_x.json": "d1013ad31c7a20ba",
+  "topic_items.json": "b1cbb47f2d1cc38a",
+  "workbook_src.json": "7de56688af30434c"
+ }
+}

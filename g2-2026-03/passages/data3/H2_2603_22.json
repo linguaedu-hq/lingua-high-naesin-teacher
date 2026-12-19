@@ -1,0 +1,812 @@
+{
+ "meta": {
+  "id": "H2_2603_22",
+  "grade": "고2",
+  "year": 2026,
+  "month": 3,
+  "item_no": 22,
+  "orig_type": "요지",
+  "words": 162,
+  "exam": "2026학년도 3월 전국연합학력평가 고2 영어",
+  "topic_ko": "역에서 장거리 여행객과 통근자의 동선을 나눌 필요성",
+  "title_ko": "두 승객 무리의 동선 나누기",
+  "title_en": "Give Travelers and Commuters Separate Paths",
+  "gist_ko": "기차역은 충돌과 혼란을 막기 위해 느긋한 장거리 여행객과 바쁜 통근자의 이동 흐름을 서로 나눠야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The usual intercity traveler moves slowly through the station area.",
+   "ko": "일반적인 장거리 여행객은 역 구역을 천천히 지나간다."
+  },
+  {
+   "n": 2,
+   "en": "The passenger may not be familiar with the routine, have baggage to handle and check or retrieve, have a long wait for connections or delayed trains, and may require information, food, and a comfortable place to sit.",
+   "ko": "이 승객은 역의 절차에 익숙하지 않을 수 있고, 다루고 부치거나 찾아야 할 짐이 있으며, 갈아탈 열차나 늦어진 열차를 오래 기다려야 하고, 정보와 음식과 앉을 편안한 곳이 필요할 수 있다."
+  },
+  {
+   "n": 3,
+   "en": "Commuters, on the other hand, are familiar with the route through the station, have little or no luggage, and are usually in a hurry.",
+   "ko": "반면에 통근자는 역을 지나는 길에 익숙하고, 짐이 거의 없거나 아예 없으며, 대개 서두른다."
+  },
+  {
+   "n": 4,
+   "en": "They want direct access to or from local streets and transport.",
+   "ko": "통근자는 인근 거리와 교통수단으로 곧바로 드나들기를 바란다."
+  },
+  {
+   "n": 5,
+   "en": "These two types of traffic should be kept separate to avoid conflict and confusion.",
+   "ko": "충돌과 혼란을 피하려면 이 두 종류의 이동 흐름을 서로 떼어 놓아야 한다."
+  },
+  {
+   "n": 6,
+   "en": "In some large stations such as Grand Central Terminal in New York City, commuter and intercity trains arrive and depart on different levels.",
+   "ko": "뉴욕시의 그랜드 센트럴 터미널 같은 몇몇 큰 역에서는 통근 열차와 장거리 열차가 서로 다른 층에서 도착하고 출발한다."
+  },
+  {
+   "n": 7,
+   "en": "In smaller stations, separate platforms should be used and traffic routed so that the two lines of movement do not cross.",
+   "ko": "더 작은 역에서는 별도의 승강장을 쓰고, 두 이동 흐름이 엇갈리지 않도록 동선을 정해야 한다."
+  },
+  {
+   "n": 8,
+   "en": "In some instances, separate stations are in use.",
+   "ko": "어떤 경우에는 아예 별도의 역을 쓰기도 한다."
+  },
+  {
+   "n": 9,
+   "en": "Clear and concise direction and routing signs and other means of channelization are desirable.",
+   "ko": "분명하고 간결한 방향 · 경로 표지판과 그 밖의 동선 유도 수단이 있으면 좋다."
+  }
+ ],
+ "topic": 5,
+ "gist": 5,
+ "hl": [
+  {
+   "sent": 5,
+   "text": "These two types of traffic should be kept separate"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "on the other hand",
+   "rel": "대조"
+  },
+  {
+   "sent": 6,
+   "text": "such as",
+   "rel": "예시"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "The passenger",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "The usual intercity traveler",
+   "ko": "일반적인 장거리 여행객"
+  },
+  {
+   "sent": 4,
+   "text": "They",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "Commuters",
+   "ko": "통근자"
+  },
+  {
+   "sent": 5,
+   "text": "These two types of traffic",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "The usual intercity traveler",
+   "ko": "장거리 여행객과 통근자의 이동 흐름"
+  },
+  {
+   "sent": 7,
+   "text": "the two lines of movement",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "These two types of traffic",
+   "ko": "장거리 여행객과 통근자의 이동 흐름"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 29,
+   "text": "moves",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "moves",
+   "wrong": [
+    "move"
+   ],
+   "rule": "주어 traveler 가 단수라 moves 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 35,
+   "text": "slowly",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "slowly",
+   "wrong": [
+    "slow"
+   ],
+   "rule": "동사 moves 를 꾸미므로 부사 slowly 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 25,
+   "text": "familiar",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "familiar",
+   "wrong": [
+    "familiarly"
+   ],
+   "rule": "be동사 뒤 보어가 오는 위치라 형용사 familiar 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 65,
+   "text": "to handle",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to handle",
+   "wrong": [
+    "handling"
+   ],
+   "rule": "to handle 이 baggage 를 뒤에서 꾸며 「다룰 짐」이라는 뜻이 된다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 2,
+   "pos": 134,
+   "text": "delayed",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "delayed",
+   "wrong": [
+    "delaying"
+   ],
+   "rule": "열차는 늦춰지는 쪽이라 과거분사 delayed 가 trains 를 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 2,
+   "pos": 209,
+   "text": "to sit",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to sit",
+   "wrong": [
+    "sitting"
+   ],
+   "rule": "앞의 place 를 꾸미는 to부정사 to sit 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 3,
+   "pos": 79,
+   "text": "have",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "have",
+   "wrong": [
+    "having"
+   ],
+   "rule": "are familiar 와 and 로 나란히 이어지는 동사이고 주어 Commuters 가 복수라 have 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 4,
+   "pos": 10,
+   "text": "direct",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "direct",
+   "wrong": [
+    "directly"
+   ],
+   "rule": "명사 access 를 꾸미므로 형용사 direct 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 37,
+   "text": "kept",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "kept",
+   "wrong": [
+    "keep"
+   ],
+   "rule": "두 이동 흐름은 떼어 놓이는 대상이라 should be 뒤에 과거분사 kept 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g12",
+   "sent": 5,
+   "pos": 51,
+   "text": "to avoid",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to avoid",
+   "wrong": [
+    "avoiding"
+   ],
+   "rule": "충돌과 혼란을 피하려는 목적을 나타내는 to부정사를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 6,
+   "pos": 113,
+   "text": "depart",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "depart",
+   "wrong": [
+    "departs"
+   ],
+   "rule": "주어 trains 가 복수이고 arrive 와 and 로 이어지므로 depart 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 7,
+   "pos": 47,
+   "text": "be used",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "be used",
+   "wrong": [
+    "use"
+   ],
+   "rule": "승강장은 쓰이는 대상이라 should 뒤에 be used 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g15",
+   "sent": 7,
+   "pos": 67,
+   "text": "routed",
+   "cat": "대동사·생략",
+   "chip": "대동사·생략",
+   "right": "routed",
+   "wrong": [
+    "routing"
+   ],
+   "rule": "traffic 뒤에 앞의 should be 가 빠져 과거분사 routed 만 남았다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g16",
+   "sent": 9,
+   "pos": 80,
+   "text": "are",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are",
+   "wrong": [
+    "is"
+   ],
+   "rule": "주어가 signs and other means 로 복수라 are 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "intercity",
+   "sent": 1,
+   "ko": "도시 간의, 장거리의",
+   "gloss": "도시 간의",
+   "syn": [
+    "long-distance"
+   ],
+   "ant": [
+    "local"
+   ]
+  },
+  {
+   "text": "familiar",
+   "sent": 2,
+   "ko": "익숙한, 잘 아는",
+   "gloss": "익숙한",
+   "syn": [
+    "acquainted"
+   ],
+   "ant": [
+    "unfamiliar"
+   ]
+  },
+  {
+   "text": "routine",
+   "sent": 2,
+   "ko": "정해진 절차, 일상",
+   "gloss": "정해진 절차",
+   "syn": [
+    "procedure"
+   ],
+   "ant": []
+  },
+  {
+   "text": "baggage",
+   "sent": 2,
+   "ko": "짐, 수하물",
+   "gloss": "짐",
+   "syn": [
+    "luggage"
+   ],
+   "ant": []
+  },
+  {
+   "text": "retrieve",
+   "sent": 2,
+   "ko": "되찾다, 찾아오다",
+   "gloss": "되찾다",
+   "syn": [
+    "recover"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "Commuters",
+   "sent": 3,
+   "ko": "통근자",
+   "gloss": "통근자",
+   "syn": [
+    "daily traveler"
+   ],
+   "ant": []
+  },
+  {
+   "text": "access",
+   "sent": 4,
+   "ko": "접근, 출입",
+   "gloss": "접근",
+   "syn": [
+    "entry"
+   ],
+   "ant": []
+  },
+  {
+   "text": "separate",
+   "sent": 5,
+   "ko": "분리된, 따로 떨어진",
+   "gloss": "분리된",
+   "syn": [
+    "divided"
+   ],
+   "ant": [
+    "joined"
+   ]
+  },
+  {
+   "text": "conflict",
+   "sent": 5,
+   "ko": "충돌, 갈등",
+   "gloss": "충돌",
+   "syn": [
+    "clash"
+   ],
+   "ant": [
+    "harmony"
+   ]
+  },
+  {
+   "text": "confusion",
+   "sent": 5,
+   "ko": "혼란",
+   "gloss": "혼란",
+   "syn": [
+    "disorder"
+   ],
+   "ant": [
+    "order"
+   ]
+  },
+  {
+   "text": "concise",
+   "sent": 9,
+   "ko": "간결한",
+   "gloss": "간결한",
+   "syn": [
+    "brief"
+   ],
+   "ant": [
+    "wordy"
+   ]
+  },
+  {
+   "text": "desirable",
+   "sent": 9,
+   "ko": "바람직한",
+   "gloss": "바람직한",
+   "syn": [
+    "preferable"
+   ],
+   "ant": [
+    "unwanted"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The usual "
+   },
+   {
+    "t": "intercity",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " traveler "
+   },
+   {
+    "t": "moves",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "slowly",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " through the station area."
+   }
+  ],
+  [
+   {
+    "t": "The passenger may not be "
+   },
+   {
+    "t": "familiar",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "familiar",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " with the "
+   },
+   {
+    "t": "routine",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": ", have "
+   },
+   {
+    "t": "baggage",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to handle",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " and check or "
+   },
+   {
+    "t": "retrieve",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": ", have a long wait for connections or "
+   },
+   {
+    "t": "delayed",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " trains, and may require information, food, and a comfortable place "
+   },
+   {
+    "t": "to sit",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Commuters",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "on the other hand",
+    "c": "c",
+    "id": "c0",
+    "lab": "대조"
+   },
+   {
+    "t": ", are familiar with the route through the station, "
+   },
+   {
+    "t": "have",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " little or no luggage, and are usually in a hurry."
+   }
+  ],
+  [
+   {
+    "t": "They want "
+   },
+   {
+    "t": "direct",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "access",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " to or from local streets and transport."
+   }
+  ],
+  [
+   {
+    "t": "These two types of traffic should be "
+   },
+   {
+    "t": "kept",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "separate",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to avoid",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "conflict",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "confusion",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "In some large stations "
+   },
+   {
+    "t": "such as",
+    "c": "c",
+    "id": "c1",
+    "lab": "예시"
+   },
+   {
+    "t": " Grand Central Terminal in New York City, commuter and intercity trains arrive and "
+   },
+   {
+    "t": "depart",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " on different levels."
+   }
+  ],
+  [
+   {
+    "t": "In smaller stations, separate platforms should "
+   },
+   {
+    "t": "be used",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " and traffic "
+   },
+   {
+    "t": "routed",
+    "c": "g",
+    "id": "g15"
+   },
+   {
+    "t": " so that the two lines of movement do not cross."
+   }
+  ],
+  [
+   {
+    "t": "In some instances, separate stations are in use."
+   }
+  ],
+  [
+   {
+    "t": "Clear and "
+   },
+   {
+    "t": "concise",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " direction and routing signs and other means of channelization "
+   },
+   {
+    "t": "are",
+    "c": "g",
+    "id": "g16"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "desirable",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "비교 대상 1",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "장거리 여행객은 짐이 많고 천천히 움직인다",
+    "star": false
+   },
+   {
+    "label": "비교 대상 2",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "통근자는 짐이 적고 서두른다",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "두 이동 흐름을 서로 떼어 놓아야 한다",
+    "star": true
+   },
+   {
+    "label": "해결책",
+    "sents": [
+     6,
+     9
+    ],
+    "text": "다른 층 · 별도 승강장 · 별도 역 · 표지판",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "on the other hand",
+   "These two types of traffic",
+   "In some large stations"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "0792b25c7fa2ce80",
+  "original_marks.json": "c18bdc51ce95ebd4",
+  "passage_src.json": "4b4ee714ee43464f",
+  "study_portrait.json": "7f724929646ec198",
+  "study_x.json": "c89ddce7ecb6eed2",
+  "topic_items.json": "80f3a62dbcbabe0b",
+  "workbook_src.json": "bf944b2cced1b664"
+ }
+}
