@@ -1,0 +1,705 @@
+{
+ "meta": {
+  "id": "H2_2606_25",
+  "grade": "고2",
+  "year": 2026,
+  "month": 6,
+  "item_no": 25,
+  "orig_type": "도표",
+  "words": 132,
+  "exam": "2026학년도 6월 전국연합학력평가 고2 영어",
+  "topic_ko": "지역별 65세 초과 · 15세 미만 인구 비율",
+  "title_ko": "지역별 노인과 어린이 인구 비율",
+  "title_en": "Older and Younger Populations in Five Regions",
+  "gist_ko": "2024년 다섯 지역 가운데 유럽을 뺀 모든 지역에서 15세 미만 인구 비율이 65세 초과 인구 비율보다 높거나 같았다."
+ },
+ "kind": "chart",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The graph above shows the proportions of people aged over 65 and under 15 in five selected regions in 2024.",
+   "ko": "위 도표는 2024년 선정된 다섯 지역에서 65세를 넘는 사람과 15세 미만인 사람이 각각 차지하는 비율을 보여 준다."
+  },
+  {
+   "n": 2,
+   "en": "North America was the only region where the proportions of people over 65 and under 15 were identical, both standing at 18%.",
+   "ko": "북아메리카는 65세 초과 인구 비율과 15세 미만 인구 비율이 둘 다 18%로 같은 유일한 지역이었다."
+  },
+  {
+   "n": 3,
+   "en": "In Europe, the proportion of people over 65 exceeded the proportion of those under 15 by 4 percentage points.",
+   "ko": "유럽에서는 65세 초과 인구 비율이 15세 미만 인구 비율보다 4퍼센트포인트 높았다."
+  },
+  {
+   "n": 4,
+   "en": "In Oceania, the proportion of people under 15 was higher than that in Europe, whereas the reverse was true for the proportion of people over 65.",
+   "ko": "오세아니아에서는 15세 미만 인구 비율이 유럽보다 높았지만, 65세 초과 인구 비율은 그 반대였다."
+  },
+  {
+   "n": 5,
+   "en": "The gap between the proportions of the selected age groups in Central Asia was smaller than that in Oceania.",
+   "ko": "중앙아시아에서 두 연령층 비율의 차이는 오세아니아보다 작았다(도표와 다름: 중앙아시아 25%p · 오세아니아 10%p)."
+  },
+  {
+   "n": 6,
+   "en": "Compared to the other regions, Sub-Saharan Africa showed the greatest proportion of people under 15.",
+   "ko": "다른 지역들과 비교해 사하라 이남 아프리카의 15세 미만 인구 비율이 가장 컸다."
+  }
+ ],
+ "topic": 1,
+ "gist": null,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "the proportions of people aged over 65 and under 15 in five selected regions in 2024."
+  }
+ ],
+ "con": [
+  {
+   "sent": 4,
+   "text": "whereas",
+   "rel": "대조"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "those",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "people",
+   "ko": "사람들"
+  },
+  {
+   "sent": 4,
+   "text": "that",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "the proportion of people under 15",
+   "ko": "15세 미만 인구 비율"
+  },
+  {
+   "sent": 5,
+   "text": "that",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "The gap",
+   "ko": "두 연령층 비율의 차이"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 16,
+   "text": "shows",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "shows",
+   "wrong": [
+    "show"
+   ],
+   "rule": "주어 The graph 가 단수라 shows 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 48,
+   "text": "aged",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "aged",
+   "wrong": [
+    "aging"
+   ],
+   "rule": "'나이가 ~인'이라는 뜻으로 명사 people 을 뒤에서 꾸미므로 aged 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 34,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 region 뒤의 절이 빠진 성분 없이 완전하므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 87,
+   "text": "were",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "were",
+   "wrong": [
+    "was"
+   ],
+   "rule": "관계절의 주어 the proportions 가 복수라 were 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 2,
+   "pos": 108,
+   "text": "standing",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "standing",
+   "wrong": [
+    "stood"
+   ],
+   "rule": "both 를 의미상 주어로 하는 분사구문이라 standing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 71,
+   "text": "those",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "those",
+   "wrong": [
+    "that"
+   ],
+   "rule": "앞의 복수 명사 people 을 받으므로 those 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 50,
+   "text": "higher",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "higher",
+   "wrong": [
+    "high"
+   ],
+   "rule": "뒤에 than 이 오므로 비교급 higher 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 62,
+   "text": "that",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "that",
+   "wrong": [
+    "those"
+   ],
+   "rule": "앞의 단수 명사 the proportion 을 받으므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 4,
+   "pos": 78,
+   "text": "whereas",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "whereas",
+   "wrong": [
+    "despite"
+   ],
+   "rule": "whereas 다음에 주어와 동사를 갖춘 절이 이어지므로 접속사 whereas 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 75,
+   "text": "was",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "was",
+   "wrong": [
+    "were"
+   ],
+   "rule": "긴 주어의 중심이 단수 명사 The gap 이라 was 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 6,
+   "pos": 0,
+   "text": "Compared",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "Compared",
+   "wrong": [
+    "Comparing"
+   ],
+   "rule": "사하라 이남 아프리카가 비교되는 쪽이라 수동의 과거분사 Compared 로 분사구문을 시작한다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 6,
+   "pos": 61,
+   "text": "greatest",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "greatest",
+   "wrong": [
+    "greater"
+   ],
+   "rule": "다섯 지역 가운데 하나를 고르므로 the 뒤에 최상급 greatest 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "graph",
+   "sent": 1,
+   "ko": "도표, 그래프",
+   "gloss": "도표",
+   "syn": [
+    "chart"
+   ],
+   "ant": []
+  },
+  {
+   "text": "proportions",
+   "sent": 1,
+   "ko": "비율",
+   "gloss": "비율",
+   "syn": [
+    "ratio"
+   ],
+   "ant": []
+  },
+  {
+   "text": "selected",
+   "sent": 1,
+   "ko": "선정된, 고른",
+   "gloss": "선정된",
+   "syn": [
+    "chosen"
+   ],
+   "ant": []
+  },
+  {
+   "text": "regions",
+   "sent": 1,
+   "ko": "지역",
+   "gloss": "지역",
+   "syn": [
+    "area"
+   ],
+   "ant": []
+  },
+  {
+   "text": "identical",
+   "sent": 2,
+   "ko": "똑같은",
+   "gloss": "똑같은",
+   "syn": [
+    "same"
+   ],
+   "ant": [
+    "different"
+   ]
+  },
+  {
+   "text": "exceeded",
+   "sent": 3,
+   "ko": "넘어서다",
+   "gloss": "넘어서다",
+   "syn": [
+    "surpass"
+   ],
+   "ant": [
+    "fall below"
+   ]
+  },
+  {
+   "text": "reverse",
+   "sent": 4,
+   "ko": "반대",
+   "gloss": "반대",
+   "syn": [
+    "opposite"
+   ],
+   "ant": [
+    "same"
+   ]
+  },
+  {
+   "text": "true",
+   "sent": 4,
+   "ko": "사실인, 맞는",
+   "gloss": "사실인",
+   "syn": [
+    "correct"
+   ],
+   "ant": [
+    "false"
+   ]
+  },
+  {
+   "text": "gap",
+   "sent": 5,
+   "ko": "차이",
+   "gloss": "차이",
+   "syn": [
+    "difference"
+   ],
+   "ant": [
+    "similarity"
+   ]
+  },
+  {
+   "text": "smaller",
+   "sent": 5,
+   "ko": "작은",
+   "gloss": "작은",
+   "syn": [
+    "little"
+   ],
+   "ant": [
+    "large"
+   ]
+  },
+  {
+   "text": "showed",
+   "sent": 6,
+   "ko": "보여 주다",
+   "gloss": "보여 주다",
+   "syn": [
+    "display"
+   ],
+   "ant": [
+    "hide"
+   ]
+  },
+  {
+   "text": "greatest",
+   "sent": 6,
+   "ko": "큰",
+   "gloss": "큰",
+   "syn": [
+    "large"
+   ],
+   "ant": [
+    "small"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "graph",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " above "
+   },
+   {
+    "t": "shows",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "proportions",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " of people "
+   },
+   {
+    "t": "aged",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " over 65 and under 15 in five "
+   },
+   {
+    "t": "selected",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "regions",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " in 2024."
+   }
+  ],
+  [
+   {
+    "t": "North America was the only region "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " the proportions of people over 65 and under 15 "
+   },
+   {
+    "t": "were",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "identical",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": ", both "
+   },
+   {
+    "t": "standing",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " at 18%."
+   }
+  ],
+  [
+   {
+    "t": "In Europe, the proportion of people over 65 "
+   },
+   {
+    "t": "exceeded",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " the proportion of "
+   },
+   {
+    "t": "those",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " under 15 by 4 percentage points."
+   }
+  ],
+  [
+   {
+    "t": "In Oceania, the proportion of people under 15 was "
+   },
+   {
+    "t": "higher",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " than "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " in Europe, "
+   },
+   {
+    "t": "whereas",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "reverse",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " was "
+   },
+   {
+    "t": "true",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " for the proportion of people over 65."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "gap",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " between the proportions of the selected age groups in Central Asia "
+   },
+   {
+    "t": "was",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "smaller",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " than that in Oceania."
+   }
+  ],
+  [
+   {
+    "t": "Compared",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " to the other regions, Sub-Saharan Africa "
+   },
+   {
+    "t": "showed",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "greatest",
+    "c": "g",
+    "id": "g12",
+    "kids": [
+     {
+      "t": "greatest",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " proportion of people under 15."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도표 소개",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "다섯 지역의 65세 초과 · 15세 미만 인구 비율(2024년)",
+    "star": false
+   },
+   {
+    "label": "수치 비교 1",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "북아메리카는 두 비율이 같고 유럽은 65세 초과가 더 많다",
+    "star": false
+   },
+   {
+    "label": "수치 비교 2",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "오세아니아와 유럽 · 중앙아시아와 오세아니아를 견준다",
+    "star": false
+   },
+   {
+    "label": "수치 비교 3",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "사하라 이남 아프리카의 15세 미만 비율이 가장 크다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "North America",
+   "In Oceania,",
+   "Compared to"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "441446b0d757a31c",
+  "original_marks.json": "515dda535ae5031d",
+  "passage_src.json": "1f95e185bf37e1bb",
+  "study_portrait.json": "e4ee397ff2b60cc2",
+  "study_x.json": "583036361beda318",
+  "topic_items.json": "d593ef855fae2ac5",
+  "workbook_src.json": "c13ab65b42aedb0b"
+ }
+}

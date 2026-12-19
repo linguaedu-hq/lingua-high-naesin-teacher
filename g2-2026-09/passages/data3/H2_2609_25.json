@@ -1,0 +1,628 @@
+{
+ "meta": {
+  "id": "H2_2609_25",
+  "grade": "고2",
+  "year": 2026,
+  "month": 9,
+  "item_no": 25,
+  "orig_type": "도표",
+  "words": 133,
+  "exam": "2026학년도 9월 전국연합학력평가 고2 영어",
+  "topic_ko": "연령대별 스포츠 콘텐츠 이용료 지불 의향",
+  "title_ko": "연령대별 스포츠 콘텐츠 지불 의향",
+  "title_en": "Who Will Pay to Watch Sports?",
+  "gist_ko": "스포츠 콘텐츠에 돈을 낼 의향은 16~24세에서 가장 크고, 돈을 낼 의향이 전혀 없다는 비율은 나이가 많을수록 커진다."
+ },
+ "kind": "chart",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The graph above shows the willingness to pay for access to sports content across five different age groups, ranging from 16-24 to 55-64.",
+   "ko": "위 그래프는 16~24세부터 55~64세까지 다섯 연령대가 스포츠 콘텐츠를 이용하려고 돈을 낼 의향이 얼마나 있는지를 보여 준다."
+  },
+  {
+   "n": 2,
+   "en": "The proportion of respondents who are Willing to pay is highest in the 16-24 age group, and it is lowest in the 55-64 age group.",
+   "ko": "돈을 낼 의향이 있다(Willing)고 답한 응답자의 비율은 16~24세 집단에서 가장 높고, 55~64세 집단에서 가장 낮다."
+  },
+  {
+   "n": 3,
+   "en": "The percentage of those who are Willing to pay in the 25-34 age group is higher than that of those who are Willing to pay in the 35-44 age group.",
+   "ko": "25~34세 집단에서 돈을 낼 의향이 있다고 답한 사람의 비율은 35~44세 집단의 같은 응답 비율보다 높다."
+  },
+  {
+   "n": 4,
+   "en": "The 45-54 age group has the same percentage of respondents who are Very unwilling to pay and Unwilling to pay.",
+   "ko": "45~54세 집단은 돈을 낼 의향이 전혀 없다(Very unwilling)고 답한 응답자와 의향이 없다(Unwilling)고 답한 응답자의 비율이 같다."
+  },
+  {
+   "n": 5,
+   "en": "In the 55-64 age group, the combined percentage of those who are Very willing and Willing to pay is below 25 percent.",
+   "ko": "55~64세 집단에서 돈을 낼 의향이 매우 크다(Very willing)고 답한 사람과 의향이 있다고 답한 사람을 합친 비율은 25퍼센트 미만이다(도표와 다름: 4% + 24% = 28%)."
+  },
+  {
+   "n": 6,
+   "en": "Throughout the five age groups, the percentage of those who are Very unwilling to pay increases as the age range goes up.",
+   "ko": "다섯 연령대 전체에서 돈을 낼 의향이 전혀 없다고 답한 사람의 비율은 나이대가 올라갈수록 늘어난다."
+  }
+ ],
+ "topic": 1,
+ "gist": null,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "the willingness to pay for access to sports content across five different age groups"
+  },
+  {
+   "sent": 5,
+   "text": "is below 25 percent"
+  }
+ ],
+ "con": [],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "The proportion of respondents",
+   "ko": "돈을 낼 의향이 있다고 답한 응답자의 비율"
+  },
+  {
+   "sent": 3,
+   "text": "that",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "The percentage",
+   "ko": "돈을 낼 의향이 있다고 답한 사람의 비율"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 16,
+   "text": "shows",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "shows",
+   "wrong": [
+    "show"
+   ],
+   "rule": "주어 The graph 가 단수라 shows 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 30,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 respondents 가 사람이라 주격 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 56,
+   "text": "highest",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "highest",
+   "wrong": [
+    "higher"
+   ],
+   "rule": "다섯 연령대 가운데 가장 높다는 뜻이라 최상급 highest 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 73,
+   "text": "higher",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "higher",
+   "wrong": [
+    "highest"
+   ],
+   "rule": "than 과 짝을 이루어 두 연령대를 견주므로 비교급 higher 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 85,
+   "text": "that",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "that",
+   "wrong": [
+    "those"
+   ],
+   "rule": "앞의 단수 명사 The percentage 를 받으므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 20,
+   "text": "has",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "has",
+   "wrong": [
+    "have"
+   ],
+   "rule": "주어 The 45-54 age group 이 단수라 has 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 97,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어의 중심이 단수 the combined percentage 라 is 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 86,
+   "text": "increases",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "increases",
+   "wrong": [
+    "increase"
+   ],
+   "rule": "주어의 중심이 단수 the percentage 라 increases 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 113,
+   "text": "goes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "goes",
+   "wrong": [
+    "go"
+   ],
+   "rule": "as 절의 주어 the age range 가 단수라 goes 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "willingness",
+   "sent": 1,
+   "ko": "기꺼이 하려는 마음, 의향",
+   "gloss": "기꺼이 하려는 마음",
+   "syn": [
+    "readiness"
+   ],
+   "ant": [
+    "reluctance"
+   ]
+  },
+  {
+   "text": "access",
+   "sent": 1,
+   "ko": "이용, 접근",
+   "gloss": "이용",
+   "syn": [
+    "entry"
+   ],
+   "ant": []
+  },
+  {
+   "text": "different",
+   "sent": 1,
+   "ko": "서로 다른",
+   "gloss": "서로 다른",
+   "syn": [
+    "various"
+   ],
+   "ant": [
+    "same"
+   ]
+  },
+  {
+   "text": "proportion",
+   "sent": 2,
+   "ko": "비율",
+   "gloss": "비율",
+   "syn": [
+    "share"
+   ],
+   "ant": []
+  },
+  {
+   "text": "respondents",
+   "sent": 2,
+   "ko": "응답자",
+   "gloss": "응답자",
+   "syn": [
+    "participant"
+   ],
+   "ant": []
+  },
+  {
+   "text": "highest",
+   "sent": 2,
+   "ko": "가장 높은",
+   "gloss": "가장 높은",
+   "syn": [
+    "greatest"
+   ],
+   "ant": [
+    "lowest"
+   ]
+  },
+  {
+   "text": "lowest",
+   "sent": 2,
+   "ko": "가장 낮은",
+   "gloss": "가장 낮은",
+   "syn": [
+    "smallest"
+   ],
+   "ant": [
+    "highest"
+   ]
+  },
+  {
+   "text": "percentage",
+   "sent": 3,
+   "ko": "비율, 백분율",
+   "gloss": "비율",
+   "syn": [
+    "rate"
+   ],
+   "ant": []
+  },
+  {
+   "text": "same",
+   "sent": 4,
+   "ko": "같은",
+   "gloss": "같은",
+   "syn": [
+    "identical"
+   ],
+   "ant": [
+    "different"
+   ]
+  },
+  {
+   "text": "combined",
+   "sent": 5,
+   "ko": "합친",
+   "gloss": "합친",
+   "syn": [
+    "total"
+   ],
+   "ant": [
+    "separate"
+   ]
+  },
+  {
+   "text": "below",
+   "sent": 5,
+   "ko": "~ 미만의, ~보다 아래인",
+   "gloss": "~ 미만의",
+   "syn": [
+    "under"
+   ],
+   "ant": [
+    "above"
+   ]
+  },
+  {
+   "text": "increases",
+   "sent": 6,
+   "ko": "늘다, 증가하다",
+   "gloss": "늘다",
+   "syn": [
+    "rise"
+   ],
+   "ant": [
+    "decrease"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The graph above "
+   },
+   {
+    "t": "shows",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "willingness",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " to pay for "
+   },
+   {
+    "t": "access",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " to sports content across five "
+   },
+   {
+    "t": "different",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " age groups, ranging from 16-24 to 55-64."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "proportion",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " of "
+   },
+   {
+    "t": "respondents",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " are Willing to pay is "
+   },
+   {
+    "t": "highest",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "highest",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " in the 16-24 age group, and it is "
+   },
+   {
+    "t": "lowest",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " in the 55-64 age group."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "percentage",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " of those who are Willing to pay in the 25-34 age group is "
+   },
+   {
+    "t": "higher",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " than "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " of those who are Willing to pay in the 35-44 age group."
+   }
+  ],
+  [
+   {
+    "t": "The 45-54 age group "
+   },
+   {
+    "t": "has",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "same",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " percentage of respondents who are Very unwilling to pay and Unwilling to pay."
+   }
+  ],
+  [
+   {
+    "t": "In the 55-64 age group, the "
+   },
+   {
+    "t": "combined",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " percentage of those who are Very willing and Willing to pay "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "below",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " 25 percent."
+   }
+  ],
+  [
+   {
+    "t": "Throughout the five age groups, the percentage of those who are Very unwilling to pay "
+   },
+   {
+    "t": "increases",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "increases",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " as the age range "
+   },
+   {
+    "t": "goes",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " up."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도표 소개",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "다섯 연령대 · 스포츠 콘텐츠 지불 의향 네 가지 응답",
+    "star": false
+   },
+   {
+    "label": "순위",
+    "sents": [
+     2,
+     2
+    ],
+    "text": "Willing 최고 16~24세 · 최저 55~64세",
+    "star": false
+   },
+   {
+    "label": "수치 비교 1",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "Willing 25~34세 > 35~44세 · 45~54세 Very unwilling = Unwilling",
+    "star": false
+   },
+   {
+    "label": "수치 비교 2",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "55~64세 Very willing + Willing 의 합 · Very unwilling 나이대별 변화",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "The proportion",
+   "The percentage",
+   "In the 55-64 age"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "075f5d900403d885",
+  "original_marks.json": "a6f98f468c5b01b9",
+  "passage_src.json": "5929696ca7224149",
+  "study_portrait.json": "1e06f4bfabbcf22a",
+  "study_x.json": "7d394bf560251e6e",
+  "topic_items.json": "6f09293859ef70e5",
+  "workbook_src.json": "2f4602e117f3dd2e"
+ }
+}

@@ -1,0 +1,1283 @@
+{
+ "meta": {
+  "id": "H2_2606_43",
+  "grade": "고2",
+  "year": 2026,
+  "month": 6,
+  "item_no": 43,
+  "exam": "2026학년도 6월 전국연합학력평가 고2 영어",
+  "topic_ko": "편지를 주고받으며 Anna가 얻은 작은 관심의 힘",
+  "title_ko": "편지 한 통이 다시 피운 정원",
+  "title_en": "A Letter That Brought a Garden Back",
+  "gist_ko": "Anna가 보낸 밝은 편지가 Pike 부인에게 다시 정원을 가꿀 힘을 주었고, Anna는 사람도 식물처럼 작은 관심이 필요하다는 것을 깨달았다."
+ },
+ "kind": "long",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "As part of a kindness project, Orange High School students wrote cheerful letters to elders in a countryside village.",
+   "ko": "친절을 나누는 프로젝트의 하나로, Orange 고등학교 학생들이 어느 시골 마을의 어르신들께 힘을 북돋는 편지를 썼다."
+  },
+  {
+   "n": 2,
+   "en": "Anna wrote to Mrs. Pike.",
+   "ko": "Anna가 편지를 쓴 상대는 Pike 부인이었다."
+  },
+  {
+   "n": 3,
+   "en": "She shared about her balcony garden at home and included drawings of flowers.",
+   "ko": "Anna는 집 발코니에 가꾸는 정원 이야기를 들려주고 꽃 그림도 곁들였다."
+  },
+  {
+   "n": 4,
+   "en": "Anna mentioned that despite having limited space, she enjoyed taking care of her plants.",
+   "ko": "Anna는 공간이 넉넉하지 않은데도 식물을 돌보는 일이 즐겁다고 적었다."
+  },
+  {
+   "n": 5,
+   "en": "Her letter concluded by expressing hope that Mrs. Pike also had a nice garden.",
+   "ko": "편지 끝에는 Pike 부인에게도 멋진 정원이 있기를 바란다는 마음을 담았다."
+  },
+  {
+   "n": 6,
+   "en": "After sending the letter, Anna forgot about it until a month later when a package arrived at her home.",
+   "ko": "편지를 부친 뒤 Anna는 그 일을 까맣게 잊고 지냈고, 그러다 한 달 뒤 집으로 소포 하나가 배달되었다."
+  },
+  {
+   "n": 7,
+   "en": "Anna noticed the box in front of her door.",
+   "ko": "Anna는 현관문 앞에 놓인 상자를 보았다."
+  },
+  {
+   "n": 8,
+   "en": "She walked closer and saw it was addressed to her.",
+   "ko": "가까이 다가가 보니 받는 사람이 Anna 자신으로 적혀 있었다."
+  },
+  {
+   "n": 9,
+   "en": "When Anna opened it, she found a folded letter and a jar of homemade strawberry mint jam from Mrs. Pike.",
+   "ko": "상자를 열자 Pike 부인이 보낸 접힌 편지 한 통과 손수 만든 딸기 민트 잼 한 병이 들어 있었다."
+  },
+  {
+   "n": 10,
+   "en": "She wrote, “Your words made me smile.",
+   "ko": "Pike 부인은 이렇게 적었다. “네 편지를 읽으며 웃음이 났단다."
+  },
+  {
+   "n": 11,
+   "en": "I used to have a garden, but when my husband died, I stopped planting.",
+   "ko": "나도 예전에는 정원이 있었는데, 남편이 세상을 떠난 뒤로 심는 일을 그만두었단다."
+  },
+  {
+   "n": 12,
+   "en": "Your letter reminded me how much I missed it.",
+   "ko": "네 편지를 보고 내가 정원을 얼마나 그리워했는지 알게 되었어."
+  },
+  {
+   "n": 13,
+   "en": "So I planted some herbs.",
+   "ko": "그래서 허브를 조금 심었지."
+  },
+  {
+   "n": 14,
+   "en": "Have a taste!”",
+   "ko": "한번 먹어 보렴!”"
+  },
+  {
+   "n": 15,
+   "en": "The letter was signed, “Love, Mrs. Pike.”",
+   "ko": "편지 끝에는 “사랑하는 마음으로, Pike 부인”이라고 서명이 되어 있었다."
+  },
+  {
+   "n": 16,
+   "en": "Anna was deeply moved by Mrs. Pike’s response.",
+   "ko": "Pike 부인의 답장에 Anna는 가슴이 뭉클해졌다."
+  },
+  {
+   "n": 17,
+   "en": "When her teacher announced that her class would visit the village to meet the seniors, Anna was thrilled.",
+   "ko": "선생님이 반 전체가 어르신들을 만나러 그 마을을 찾아간다고 알리자 Anna는 몹시 들떴다."
+  },
+  {
+   "n": 18,
+   "en": "As they arrived, Mrs. Pike warmly greeted Anna with open arms.",
+   "ko": "일행이 마을에 도착하자 Pike 부인이 두 팔을 활짝 벌려 Anna를 반갑게 맞아 주었다."
+  },
+  {
+   "n": 19,
+   "en": "She pointed to a green space beside her house, saying, “Look at my herbs.”",
+   "ko": "Pike 부인은 집 옆의 초록빛 땅을 가리키며 “내 허브들 좀 보렴.” 하고 말했다."
+  },
+  {
+   "n": 20,
+   "en": "Anna smiled and commented on how wonderful they must smell.",
+   "ko": "Anna는 웃으며 허브 향이 정말 좋겠다고 말했다."
+  },
+  {
+   "n": 21,
+   "en": "Together, they spent the day planting seeds.",
+   "ko": "두 사람은 함께 씨앗을 심으며 하루를 보냈다."
+  },
+  {
+   "n": 22,
+   "en": "Mrs. Pike even gave Anna some herbs to take home.",
+   "ko": "Pike 부인은 Anna에게 집에 가져가라며 허브를 조금 나누어 주기까지 했다."
+  },
+  {
+   "n": 23,
+   "en": "Mrs. Pike thanked Anna for brightening her spirit.",
+   "ko": "Pike 부인은 Anna 덕분에 마음이 환해졌다며 고맙다고 했다."
+  },
+  {
+   "n": 24,
+   "en": "After the visit, Anna continued writing to Mrs. Pike every month.",
+   "ko": "방문을 마친 뒤에도 Anna는 다달이 Pike 부인에게 편지를 보냈다."
+  },
+  {
+   "n": 25,
+   "en": "She also started a gardening club where students planted seeds in recycled jars and cups.",
+   "ko": "Anna는 또 학생들이 다 쓴 병과 컵을 다시 써서 씨앗을 심는 원예 동아리도 만들었다."
+  },
+  {
+   "n": 26,
+   "en": "Anna used the empty jam jar to plant some rosemary, which reminded her of Mrs. Pike’s herb garden.",
+   "ko": "Anna는 비어 있는 잼 병에 로즈마리를 심었고, 그 로즈마리를 보면 Pike 부인의 허브 정원이 떠올랐다."
+  },
+  {
+   "n": 27,
+   "en": "The rosemary grew by the window.",
+   "ko": "로즈마리는 창 옆에서 자라났다."
+  },
+  {
+   "n": 28,
+   "en": "Whenever Anna looked at it, she had a warm feeling.",
+   "ko": "Anna는 그 로즈마리를 볼 때마다 마음이 따뜻해졌다."
+  },
+  {
+   "n": 29,
+   "en": "It was a daily reminder that people, like plants, sometimes just need a little sunlight.",
+   "ko": "그 로즈마리는 사람도 식물처럼 때로는 작은 햇볕 한 줌만 있으면 된다는 것을 날마다 일깨워 주었다."
+  }
+ ],
+ "topic": 29,
+ "gist": 29,
+ "hl": [
+  {
+   "sent": 29,
+   "text": "It was a daily reminder that people, like plants, sometimes just need a little sunlight."
+  }
+ ],
+ "con": [
+  {
+   "sent": 11,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 13,
+   "text": "So",
+   "rel": "결과"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "She",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "Anna",
+   "ko": "Anna"
+  },
+  {
+   "sent": 8,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "the box",
+   "ko": "현관문 앞의 상자"
+  },
+  {
+   "sent": 10,
+   "text": "She",
+   "occ": 0,
+   "to_sent": 9,
+   "to": "Mrs. Pike",
+   "ko": "Pike 부인"
+  },
+  {
+   "sent": 12,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 11,
+   "to": "a garden",
+   "ko": "정원"
+  },
+  {
+   "sent": 19,
+   "text": "She",
+   "occ": 0,
+   "to_sent": 18,
+   "to": "Mrs. Pike",
+   "ko": "Pike 부인"
+  },
+  {
+   "sent": 20,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 19,
+   "to": "my herbs",
+   "ko": "Pike 부인의 허브"
+  },
+  {
+   "sent": 28,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 27,
+   "to": "The rosemary",
+   "ko": "잼 병에 심은 로즈마리"
+  },
+  {
+   "sent": 29,
+   "text": "It",
+   "occ": 0,
+   "to_sent": 27,
+   "to": "The rosemary",
+   "ko": "잼 병에 심은 로즈마리"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 4,
+   "pos": 28,
+   "text": "having",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "having",
+   "wrong": [
+    "have"
+   ],
+   "rule": "전치사 despite 뒤에는 동명사를 쓰므로 having 이 된다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 5,
+   "pos": 24,
+   "text": "expressing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "expressing",
+   "wrong": [
+    "express"
+   ],
+   "rule": "전치사 by 뒤에는 동명사를 쓰므로 expressing 이 된다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 5,
+   "pos": 40,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "which"
+   ],
+   "rule": "that 절이 hope 의 내용을 풀어 주는 동격절이고 절 안에 빠진 성분이 없으므로 which 가 아니라 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 6,
+   "pos": 6,
+   "text": "sending",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "sending",
+   "wrong": [
+    "sent"
+   ],
+   "rule": "After 가 전치사로 쓰였으므로 뒤에 동명사 sending 이 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 8,
+   "pos": 29,
+   "text": "was addressed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was addressed",
+   "wrong": [
+    "was addressing"
+   ],
+   "rule": "상자는 받는 사람 앞으로 보내지는 대상이므로 수동태 was addressed 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 9,
+   "pos": 33,
+   "text": "folded",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "folded",
+   "wrong": [
+    "folding"
+   ],
+   "rule": "편지는 접힌 대상이므로 과거분사 folded 가 뒤의 명사 letter 를 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 10,
+   "pos": 31,
+   "text": "smile",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "smile",
+   "wrong": [
+    "to smile"
+   ],
+   "rule": "사역동사 made 는 목적격보어로 동사원형을 받으므로 smile 이 된다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 11,
+   "pos": 2,
+   "text": "used to have",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "used to have",
+   "wrong": [
+    "used to having"
+   ],
+   "rule": "'예전에 ~했다'는 used to 뒤에 동사원형을 써서 used to have 가 된다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 11,
+   "pos": 61,
+   "text": "planting",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "planting",
+   "wrong": [
+    "to plant"
+   ],
+   "rule": "'~하던 일을 그만두다'는 stop 뒤에 동명사를 쓰므로 planting 이 된다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 12,
+   "pos": 24,
+   "text": "how much",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "how much",
+   "wrong": [
+    "how much did I"
+   ],
+   "rule": "reminded me 뒤에서 목적어 구실을 하는 간접의문문이라 how much 다음에 주어 I 와 동사 missed 가 차례로 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 16,
+   "pos": 16,
+   "text": "moved",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "moved",
+   "wrong": [
+    "moving"
+   ],
+   "rule": "Anna가 감동을 받는 쪽이므로 과거분사 moved 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 17,
+   "pos": 66,
+   "text": "to meet",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to meet",
+   "wrong": [
+    "meeting"
+   ],
+   "rule": "'어르신들을 만나러'처럼 목적을 밝히는 말이라 to meet 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 17,
+   "pos": 96,
+   "text": "thrilled",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "thrilled",
+   "wrong": [
+    "thrilling"
+   ],
+   "rule": "Anna가 신이 나는 감정을 느끼는 쪽이므로 과거분사 thrilled 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 19,
+   "pos": 47,
+   "text": "saying",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "saying",
+   "wrong": [
+    "said"
+   ],
+   "rule": "Pike 부인이 말하는 능동 관계이고 주절에 덧붙는 분사구문이라 현재분사 saying 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g15",
+   "sent": 20,
+   "pos": 29,
+   "text": "how wonderful",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "how wonderful",
+   "wrong": [
+    "how wonderfully"
+   ],
+   "rule": "smell 은 감각동사라 보어로 형용사를 받으므로 how 뒤에 wonderful 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g16",
+   "sent": 21,
+   "pos": 29,
+   "text": "planting",
+   "cat": "관용 구문(too~to · so~that 등)",
+   "chip": "관용 구문(too~to · so~that 등)",
+   "right": "planting",
+   "wrong": [
+    "to plant"
+   ],
+   "rule": "'spend + 시간 + -ing'는 '~하며 시간을 보내다'라는 뜻이라 planting 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g17",
+   "sent": 22,
+   "pos": 36,
+   "text": "to take",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to take",
+   "wrong": [
+    "taking"
+   ],
+   "rule": "'집에 가져갈 허브'처럼 앞의 명사 herbs 를 뒤에서 꾸미는 말이라 to take 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g18",
+   "sent": 23,
+   "pos": 27,
+   "text": "brightening",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "brightening",
+   "wrong": [
+    "brighten"
+   ],
+   "rule": "전치사 for 뒤에는 동명사를 쓰므로 brightening 이 된다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g19",
+   "sent": 25,
+   "pos": 34,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤 절이 주어와 목적어를 다 갖춘 완전한 절이고 선행사 club 이 장소 구실을 하므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g20",
+   "sent": 25,
+   "pos": 66,
+   "text": "recycled",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "recycled",
+   "wrong": [
+    "recycling"
+   ],
+   "rule": "병과 컵은 다시 쓰이는 대상이므로 과거분사 recycled 가 명사를 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g21",
+   "sent": 26,
+   "pos": 28,
+   "text": "to plant",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to plant",
+   "wrong": [
+    "planting"
+   ],
+   "rule": "'로즈마리를 심으려고'처럼 목적을 밝히는 말이라 to plant 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g22",
+   "sent": 26,
+   "pos": 52,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "that"
+   ],
+   "rule": "콤마 뒤 계속적 용법에는 that 을 쓸 수 없으므로 which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g23",
+   "sent": 29,
+   "pos": 24,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "which"
+   ],
+   "rule": "that 절이 reminder 의 내용을 풀어 주는 동격절이고 절 안에 빠진 성분이 없으므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g24",
+   "sent": 29,
+   "pos": 65,
+   "text": "need",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "need",
+   "wrong": [
+    "needs"
+   ],
+   "rule": "that 절의 주어 people 이 복수이므로 need 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "cheerful",
+   "sent": 1,
+   "ko": "기운을 북돋는, 쾌활한",
+   "gloss": "기운을 북돋는",
+   "syn": [
+    "bright"
+   ],
+   "ant": [
+    "gloomy"
+   ]
+  },
+  {
+   "text": "elders",
+   "sent": 1,
+   "ko": "어르신, 연장자",
+   "gloss": "어르신",
+   "syn": [
+    "senior"
+   ],
+   "ant": [
+    "junior"
+   ]
+  },
+  {
+   "text": "despite",
+   "sent": 4,
+   "ko": "~에도 불구하고",
+   "gloss": "~에도 불구하고",
+   "syn": [
+    "in spite of"
+   ],
+   "ant": []
+  },
+  {
+   "text": "limited",
+   "sent": 4,
+   "ko": "제한된, 넉넉하지 않은",
+   "gloss": "제한된",
+   "syn": [
+    "restricted"
+   ],
+   "ant": [
+    "unlimited"
+   ]
+  },
+  {
+   "text": "concluded",
+   "sent": 5,
+   "ko": "끝맺다, 마치다",
+   "gloss": "끝맺다",
+   "syn": [
+    "finish"
+   ],
+   "ant": [
+    "begin"
+   ]
+  },
+  {
+   "text": "expressing",
+   "sent": 5,
+   "ko": "표현하다, 나타내다",
+   "gloss": "표현하다",
+   "syn": [
+    "show"
+   ],
+   "ant": [
+    "hide"
+   ]
+  },
+  {
+   "text": "moved",
+   "sent": 16,
+   "ko": "감동한",
+   "gloss": "감동한",
+   "syn": [
+    "touched"
+   ],
+   "ant": [
+    "unmoved"
+   ]
+  },
+  {
+   "text": "response",
+   "sent": 16,
+   "ko": "답장, 반응",
+   "gloss": "답장",
+   "syn": [
+    "reply"
+   ],
+   "ant": []
+  },
+  {
+   "text": "thrilled",
+   "sent": 17,
+   "ko": "몹시 신이 난, 들뜬",
+   "gloss": "몹시 신이 난",
+   "syn": [
+    "excited"
+   ],
+   "ant": [
+    "disappointed"
+   ]
+  },
+  {
+   "text": "greeted",
+   "sent": 18,
+   "ko": "맞이하다, 인사하다",
+   "gloss": "맞이하다",
+   "syn": [
+    "welcome"
+   ],
+   "ant": [
+    "ignore"
+   ]
+  },
+  {
+   "text": "brightening",
+   "sent": 23,
+   "ko": "밝게 하다, 기운을 북돋다",
+   "gloss": "밝게 하다",
+   "syn": [
+    "cheer"
+   ],
+   "ant": [
+    "darken"
+   ]
+  },
+  {
+   "text": "spirit",
+   "sent": 23,
+   "ko": "마음, 기분",
+   "gloss": "마음",
+   "syn": [
+    "mood"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "As part of a kindness project, Orange High School students wrote "
+   },
+   {
+    "t": "cheerful",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " letters to "
+   },
+   {
+    "t": "elders",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " in a countryside village."
+   }
+  ],
+  [
+   {
+    "t": "Anna wrote to Mrs. Pike."
+   }
+  ],
+  [
+   {
+    "t": "She shared about her balcony garden at home and included drawings of flowers."
+   }
+  ],
+  [
+   {
+    "t": "Anna mentioned that "
+   },
+   {
+    "t": "despite",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "having",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "limited",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " space, she enjoyed taking care of her plants."
+   }
+  ],
+  [
+   {
+    "t": "Her letter "
+   },
+   {
+    "t": "concluded",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " by "
+   },
+   {
+    "t": "expressing",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "expressing",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " hope "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " Mrs. Pike also had a nice garden."
+   }
+  ],
+  [
+   {
+    "t": "After "
+   },
+   {
+    "t": "sending",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " the letter, Anna forgot about it until a month later when a package arrived at her home."
+   }
+  ],
+  [
+   {
+    "t": "Anna noticed the box in front of her door."
+   }
+  ],
+  [
+   {
+    "t": "She walked closer and saw it "
+   },
+   {
+    "t": "was addressed",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " to her."
+   }
+  ],
+  [
+   {
+    "t": "When Anna opened it, she found a "
+   },
+   {
+    "t": "folded",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " letter and a jar of homemade strawberry mint jam from Mrs. Pike."
+   }
+  ],
+  [
+   {
+    "t": "She wrote, “Your words made me "
+   },
+   {
+    "t": "smile",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "I "
+   },
+   {
+    "t": "used to have",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " a garden, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " when my husband died, I stopped "
+   },
+   {
+    "t": "planting",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Your letter reminded me "
+   },
+   {
+    "t": "how much",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " I missed it."
+   }
+  ],
+  [
+   {
+    "t": "So",
+    "c": "c",
+    "id": "c1",
+    "lab": "결과"
+   },
+   {
+    "t": " I planted some herbs."
+   }
+  ],
+  [
+   {
+    "t": "Have a taste!”"
+   }
+  ],
+  [
+   {
+    "t": "The letter was signed, “Love, Mrs. Pike.”"
+   }
+  ],
+  [
+   {
+    "t": "Anna was deeply "
+   },
+   {
+    "t": "moved",
+    "c": "g",
+    "id": "g11",
+    "kids": [
+     {
+      "t": "moved",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " by Mrs. Pike’s "
+   },
+   {
+    "t": "response",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "When her teacher announced that her class would visit the village "
+   },
+   {
+    "t": "to meet",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " the seniors, Anna was "
+   },
+   {
+    "t": "thrilled",
+    "c": "g",
+    "id": "g12",
+    "kids": [
+     {
+      "t": "thrilled",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "As they arrived, Mrs. Pike warmly "
+   },
+   {
+    "t": "greeted",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " Anna with open arms."
+   }
+  ],
+  [
+   {
+    "t": "She pointed to a green space beside her house, "
+   },
+   {
+    "t": "saying",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": ", “Look at my herbs.”"
+   }
+  ],
+  [
+   {
+    "t": "Anna smiled and commented on "
+   },
+   {
+    "t": "how wonderful",
+    "c": "g",
+    "id": "g15"
+   },
+   {
+    "t": " they must smell."
+   }
+  ],
+  [
+   {
+    "t": "Together, they spent the day "
+   },
+   {
+    "t": "planting",
+    "c": "g",
+    "id": "g16"
+   },
+   {
+    "t": " seeds."
+   }
+  ],
+  [
+   {
+    "t": "Mrs. Pike even gave Anna some herbs "
+   },
+   {
+    "t": "to take",
+    "c": "g",
+    "id": "g17"
+   },
+   {
+    "t": " home."
+   }
+  ],
+  [
+   {
+    "t": "Mrs. Pike thanked Anna for "
+   },
+   {
+    "t": "brightening",
+    "c": "g",
+    "id": "g18",
+    "kids": [
+     {
+      "t": "brightening",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " her "
+   },
+   {
+    "t": "spirit",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "After the visit, Anna continued writing to Mrs. Pike every month."
+   }
+  ],
+  [
+   {
+    "t": "She also started a gardening club "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g19"
+   },
+   {
+    "t": " students planted seeds in "
+   },
+   {
+    "t": "recycled",
+    "c": "g",
+    "id": "g20"
+   },
+   {
+    "t": " jars and cups."
+   }
+  ],
+  [
+   {
+    "t": "Anna used the empty jam jar "
+   },
+   {
+    "t": "to plant",
+    "c": "g",
+    "id": "g21"
+   },
+   {
+    "t": " some rosemary, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g22"
+   },
+   {
+    "t": " reminded her of Mrs. Pike’s herb garden."
+   }
+  ],
+  [
+   {
+    "t": "The rosemary grew by the window."
+   }
+  ],
+  [
+   {
+    "t": "Whenever Anna looked at it, she had a warm feeling."
+   }
+  ],
+  [
+   {
+    "t": "It was a daily reminder "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g23"
+   },
+   {
+    "t": " people, like plants, sometimes just "
+   },
+   {
+    "t": "need",
+    "c": "g",
+    "id": "g24"
+   },
+   {
+    "t": " a little sunlight."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "발단",
+    "sents": [
+     1,
+     6
+    ],
+    "text": "친절 프로젝트 · Anna가 Pike 부인에게 정원 이야기를 담은 편지를 보냄",
+    "star": false
+   },
+   {
+    "label": "전개 1",
+    "sents": [
+     7,
+     15
+    ],
+    "text": "잼과 답장이 도착 · Anna의 편지를 읽고 Pike 부인이 허브를 새로 심음",
+    "star": false
+   },
+   {
+    "label": "전개 2",
+    "sents": [
+     16,
+     20
+    ],
+    "text": "감동한 Anna가 반 친구들과 마을을 찾아감 · Pike 부인이 반갑게 맞음",
+    "star": false
+   },
+   {
+    "label": "절정",
+    "sents": [
+     21,
+     23
+    ],
+    "text": "함께 씨앗을 심은 하루 · Pike 부인이 마음을 밝혀 준 Anna에게 고마워함",
+    "star": false
+   },
+   {
+    "label": "깨달음",
+    "sents": [
+     24,
+     29
+    ],
+    "text": "잼 병에 키운 로즈마리 · 사람도 작은 관심이 필요하다는 깨달음",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "Anna noticed",
+   "Anna was deeply moved",
+   "Together,",
+   "After the visit,"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "0469a68bc17c5eb2",
+  "check_conf.json": "cd2a3970ab0fa4ad",
+  "original_marks.json": "a984efb237b255c9",
+  "passage_src.json": "1e9aff668b468cc8",
+  "source_restored.json": "02f8c92662e8a284",
+  "study_portrait.json": "e9ef463a9a4b866d",
+  "study_x.json": "37daaa54055ec399",
+  "topic_items.json": "eb4f190acfcd5e0b",
+  "workbook_src.json": "2ca1a64af0c161f6"
+ }
+}

@@ -1,0 +1,766 @@
+{
+ "meta": {
+  "id": "H2_2606_38",
+  "grade": "고2",
+  "year": 2026,
+  "month": 6,
+  "item_no": 38,
+  "exam": "2026학년도 6월 전국연합학력평가 고2 영어",
+  "topic_ko": "폭력적인 비디오 게임이 공감에 끼치는 영향",
+  "title_ko": "폭력적인 게임과 줄어드는 공감",
+  "title_en": "Violent Games and the Dulling of Empathy",
+  "gist_ko": "폭력적인 비디오 게임을 많이 하면 폭력에 둔감해져 다른 사람에게 공감하는 능력이 줄어들 수 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Video gaming is one of the most studied technologies with regard to empathy.",
+   "ko": "비디오 게임은 공감과 관련해 가장 많이 연구된 기술 가운데 하나이다."
+  },
+  {
+   "n": 2,
+   "en": "Because there have been longstanding concerns about the impact of violent video games on youth, much research has been conducted over the last couple of decades on the topic.",
+   "ko": "폭력적인 비디오 게임이 청소년에게 끼치는 영향을 두고 오래전부터 걱정이 이어져 왔기에, 지난 수십 년 동안 이 주제로 많은 연구가 이루어졌다."
+  },
+  {
+   "n": 3,
+   "en": "While measuring and documenting the impact of video game violence, scientists have formulated credible explanations of how video gaming could affect empathy.",
+   "ko": "과학자들은 비디오 게임 속 폭력이 미치는 영향을 측정하고 기록해 오면서, 게임이 공감에 어떤 식으로 작용할 수 있는지 믿을 만한 설명을 세웠다."
+  },
+  {
+   "n": 4,
+   "en": "Part of a normal, healthy reaction to witnessing violent events is to feel negative emotions, and to experience physiological arousal that is connected to fear or disgust.",
+   "ko": "폭력적인 사건을 볼 때 나타나는 정상적이고 건강한 반응에는 부정적인 감정을 느끼고, 두려움이나 혐오감과 이어진 생리적 흥분을 겪는 일이 들어 있다."
+  },
+  {
+   "n": 5,
+   "en": "With repeated exposure to violent events — such as what might happen when a person plays violent video games — this normal reaction might become blunted, a phenomenon known as desensitization.",
+   "ko": "폭력적인 사건을 거듭 접하면, 이를테면 폭력적인 비디오 게임을 할 때처럼, 이런 정상적인 반응이 무뎌질 수 있는데, 이를 둔감화라고 부른다."
+  },
+  {
+   "n": 6,
+   "en": "The next step in this problematic process would be having diminished emotional responses to violence, which could also interfere with the ability to recognize and/or to sympathize with others, leading to reduced empathy.",
+   "ko": "이 문제 많은 과정에서 그다음으로 나타나는 일은 폭력 앞에서 감정 반응이 줄어드는 것인데, 이는 다른 사람을 알아보거나 그 마음에 공감하는 능력까지 방해해 결국 공감을 떨어뜨릴 수 있다."
+  },
+  {
+   "n": 7,
+   "en": "A significant body of work shows an association between extensive violent video gaming and reduced empathy in people.",
+   "ko": "상당히 많은 연구가 폭력적인 비디오 게임을 오래 하는 것과 사람들의 공감 저하 사이에 관련이 있음을 보여 준다."
+  }
+ ],
+ "topic": 7,
+ "gist": 7,
+ "hl": [
+  {
+   "sent": 7,
+   "text": "A significant body of work shows an association between extensive violent video gaming and reduced empathy in people."
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "Because",
+   "rel": "원인"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "the topic",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "the impact of violent video games on youth",
+   "ko": "폭력적인 비디오 게임이 청소년에게 끼치는 영향"
+  },
+  {
+   "sent": 5,
+   "text": "this normal reaction",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "a normal, healthy reaction to witnessing violent events",
+   "ko": "폭력적인 사건을 볼 때의 정상적이고 건강한 반응"
+  },
+  {
+   "sent": 6,
+   "text": "this problematic process",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "desensitization",
+   "ko": "둔감화"
+  },
+  {
+   "sent": 6,
+   "text": "which",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "having diminished emotional responses to violence",
+   "ko": "폭력에 대한 감정 반응이 줄어드는 일"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 32,
+   "text": "studied",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "studied",
+   "wrong": [
+    "studying"
+   ],
+   "rule": "기술이 연구되는 쪽이라 과거분사 studied 가 technologies 를 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 110,
+   "text": "has been conducted",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "has been conducted",
+   "wrong": [
+    "has conducted"
+   ],
+   "rule": "연구는 사람이 하는 일의 대상이라 수동태 has been conducted 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 6,
+   "text": "measuring",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "measuring",
+   "wrong": [
+    "measured"
+   ],
+   "rule": "주절의 주어 scientists 가 직접 재는 쪽이라 접속사 While 뒤에 현재분사 measuring 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 119,
+   "text": "how",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "how",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤의 절이 빠진 성분 없이 갖추어져 있고 '어떻게'라는 뜻이므로 how 가 이끄는 명사절이 전치사 of 의 목적어가 된다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 67,
+   "text": "to feel",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to feel",
+   "wrong": [
+    "feel"
+   ],
+   "rule": "be동사 뒤에서 주어 Part 가 무엇인지 밝히는 보어라 to부정사 to feel 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 142,
+   "text": "connected",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "connected",
+   "wrong": [
+    "connecting"
+   ],
+   "rule": "생리적 흥분이 두려움과 이어지는 대상이라 is connected 수동태를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 51,
+   "text": "what",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what",
+   "wrong": [
+    "that"
+   ],
+   "rule": "such as 뒤에 꾸밀 명사가 없고 절 안에 주어가 빠져 있으므로 관계대명사 what 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 145,
+   "text": "blunted",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "blunted",
+   "wrong": [
+    "blunting"
+   ],
+   "rule": "반응이 무뎌지는 쪽이라 과거분사 blunted 가 become 의 보어가 된다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 167,
+   "text": "known",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "known",
+   "wrong": [
+    "knowing"
+   ],
+   "rule": "현상이 그렇게 불리는 쪽이라 과거분사 known 이 a phenomenon 을 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 51,
+   "text": "having",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "having",
+   "wrong": [
+    "have"
+   ],
+   "rule": "be 뒤에서 보어 구실을 하는 말이라 동명사 having 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 6,
+   "pos": 102,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "that"
+   ],
+   "rule": "쉼표 뒤 계속적 용법에는 that 을 쓰지 않으므로 앞 내용을 받는 which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 6,
+   "pos": 193,
+   "text": "leading",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "leading",
+   "wrong": [
+    "led"
+   ],
+   "rule": "앞 내용이 공감 저하로 이어지는 결과를 덧붙이는 분사구문이라 현재분사 leading 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 7,
+   "pos": 27,
+   "text": "shows",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "shows",
+   "wrong": [
+    "show"
+   ],
+   "rule": "주어의 중심 명사가 A significant body 라 단수 동사 shows 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "empathy",
+   "sent": 1,
+   "ko": "공감",
+   "gloss": "공감",
+   "syn": [
+    "sympathy"
+   ],
+   "ant": [
+    "indifference"
+   ]
+  },
+  {
+   "text": "longstanding",
+   "sent": 2,
+   "ko": "오래된, 오랫동안 이어진",
+   "gloss": "오래된",
+   "syn": [
+    "lasting"
+   ],
+   "ant": [
+    "recent"
+   ]
+  },
+  {
+   "text": "concerns",
+   "sent": 2,
+   "ko": "걱정, 우려",
+   "gloss": "걱정",
+   "syn": [
+    "worry"
+   ],
+   "ant": [
+    "relief"
+   ]
+  },
+  {
+   "text": "conducted",
+   "sent": 2,
+   "ko": "(연구 등을) 하다, 수행하다",
+   "gloss": "(연구 등을) 하다",
+   "syn": [
+    "perform"
+   ],
+   "ant": [
+    "abandon"
+   ]
+  },
+  {
+   "text": "credible",
+   "sent": 3,
+   "ko": "믿을 만한",
+   "gloss": "믿을 만한",
+   "syn": [
+    "believable"
+   ],
+   "ant": [
+    "doubtful"
+   ]
+  },
+  {
+   "text": "witnessing",
+   "sent": 4,
+   "ko": "목격하다",
+   "gloss": "목격하다",
+   "syn": [
+    "observe"
+   ],
+   "ant": [
+    "miss"
+   ]
+  },
+  {
+   "text": "physiological",
+   "sent": 4,
+   "ko": "생리적인",
+   "gloss": "생리적인",
+   "syn": [
+    "bodily"
+   ],
+   "ant": [
+    "mental"
+   ]
+  },
+  {
+   "text": "exposure",
+   "sent": 5,
+   "ko": "노출, 접함",
+   "gloss": "노출",
+   "syn": [
+    "contact"
+   ],
+   "ant": [
+    "protection"
+   ]
+  },
+  {
+   "text": "diminished",
+   "sent": 6,
+   "ko": "줄어들다, 약해지다",
+   "gloss": "줄어들다",
+   "syn": [
+    "decrease"
+   ],
+   "ant": [
+    "increase"
+   ]
+  },
+  {
+   "text": "interfere",
+   "sent": 6,
+   "ko": "방해하다",
+   "gloss": "방해하다",
+   "syn": [
+    "disturb"
+   ],
+   "ant": [
+    "assist"
+   ]
+  },
+  {
+   "text": "significant",
+   "sent": 7,
+   "ko": "상당한, 중요한",
+   "gloss": "상당한",
+   "syn": [
+    "considerable"
+   ],
+   "ant": [
+    "minor"
+   ]
+  },
+  {
+   "text": "association",
+   "sent": 7,
+   "ko": "관련성, 연관",
+   "gloss": "관련성",
+   "syn": [
+    "connection"
+   ],
+   "ant": [
+    "separation"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Video gaming is one of the most "
+   },
+   {
+    "t": "studied",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " technologies with regard to "
+   },
+   {
+    "t": "empathy",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Because",
+    "c": "c",
+    "id": "c0",
+    "lab": "원인"
+   },
+   {
+    "t": " there have been "
+   },
+   {
+    "t": "longstanding",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "concerns",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " about the impact of violent video games on youth, much research "
+   },
+   {
+    "t": "has been conducted",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "has been "
+     },
+     {
+      "t": "conducted",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " over the last couple of decades on the topic."
+   }
+  ],
+  [
+   {
+    "t": "While "
+   },
+   {
+    "t": "measuring",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " and documenting the impact of video game violence, scientists have formulated "
+   },
+   {
+    "t": "credible",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " explanations of "
+   },
+   {
+    "t": "how",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " video gaming could affect empathy."
+   }
+  ],
+  [
+   {
+    "t": "Part of a normal, healthy reaction to "
+   },
+   {
+    "t": "witnessing",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " violent events is "
+   },
+   {
+    "t": "to feel",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " negative emotions, and to experience "
+   },
+   {
+    "t": "physiological",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " arousal that is "
+   },
+   {
+    "t": "connected",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " to fear or disgust."
+   }
+  ],
+  [
+   {
+    "t": "With repeated "
+   },
+   {
+    "t": "exposure",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " to violent events — such as "
+   },
+   {
+    "t": "what",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " might happen when a person plays violent video games — this normal reaction might become "
+   },
+   {
+    "t": "blunted",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": ", a phenomenon "
+   },
+   {
+    "t": "known",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " as desensitization."
+   }
+  ],
+  [
+   {
+    "t": "The next step in this problematic process would be "
+   },
+   {
+    "t": "having",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "diminished",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " emotional responses to violence, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " could also "
+   },
+   {
+    "t": "interfere",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " with the ability to recognize and/or to sympathize with others, "
+   },
+   {
+    "t": "leading",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " to reduced empathy."
+   }
+  ],
+  [
+   {
+    "t": "A "
+   },
+   {
+    "t": "significant",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " body of work "
+   },
+   {
+    "t": "shows",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " an "
+   },
+   {
+    "t": "association",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " between extensive violent video gaming and reduced empathy in people."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     3
+    ],
+    "text": "비디오 게임은 공감과 관련해 많이 연구되었고 과학자들이 그 영향을 설명해 왔다",
+    "star": false
+   },
+   {
+    "label": "원인",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "폭력 장면에 거듭 노출되면 정상적인 감정 반응이 무뎌진다",
+    "star": false
+   },
+   {
+    "label": "결과",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "감정 반응이 줄어 남을 알아보고 공감하는 능력이 떨어진다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "여러 연구가 폭력적인 게임과 공감 저하의 관련을 보여 준다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "Part of a normal, healthy reaction",
+   "this normal reaction",
+   "The next step in this problematic process"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "b0f50a6bb8e77404",
+  "check_conf.json": "29fb7433e353490c",
+  "original_marks.json": "b9d8fbe626ea7ec9",
+  "passage_src.json": "127ae349fb444a40",
+  "source_restored.json": "f8560e9256c01a97",
+  "study_portrait.json": "bf3cafbc76c7030f",
+  "study_x.json": "bee79bc9fcbe05d2",
+  "topic_items.json": "1e16d3e3cead8762",
+  "workbook_src.json": "444228d6d4c7cc34"
+ }
+}
