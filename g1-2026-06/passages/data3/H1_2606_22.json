@@ -1,0 +1,713 @@
+{
+ "meta": {
+  "id": "H1_2606_22",
+  "grade": "고1",
+  "year": 2026,
+  "month": 6,
+  "item_no": 22,
+  "orig_type": "요지",
+  "words": 149,
+  "exam": "2026학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "창의성을 높이는 데 필요한 폭넓은 경험",
+  "title_ko": "창의성을 키우는 폭넓은 경험",
+  "title_en": "Wide Experience Feeds Creativity",
+  "gist_ko": "창의성을 높이려면 관심을 한 주제로 좁히지 말고 폭넓은 경험을 쌓아야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Suppose you have been working on the solution to a challenging technological problem for many years.",
+   "ko": "여러분이 여러 해 동안 어려운 기술 문제의 해결책을 찾으려고 애써 왔다고 하자."
+  },
+  {
+   "n": 2,
+   "en": "Let’s also suppose that you have been paying attention to whatever else you have encountered that might be related to the problem.",
+   "ko": "아울러 그 밖에 마주친 것 가운데 그 문제와 이어질 법한 것이라면 무엇에든 눈길을 주어 왔다고 하자."
+  },
+  {
+   "n": 3,
+   "en": "In that case, chances are that creative solutions to the problem could suddenly pop up in your mind when you are relaxed.",
+   "ko": "그렇다면 마음을 놓고 쉴 때 그 문제의 창의적인 해결책이 머릿속에 불쑥 떠오를 가능성이 크다."
+  },
+  {
+   "n": 4,
+   "en": "Such “eureka moments” (when great insights lead to discovery or invention) often take place at unexpected times.",
+   "ko": "이러한 유레카의 순간(뛰어난 통찰이 발견이나 발명으로 이어지는 때)은 흔히 뜻밖의 때에 찾아온다."
+  },
+  {
+   "n": 5,
+   "en": "To enhance spontaneous creativity, therefore, one must pay attention to the things that could potentially lead to valuable outcomes.",
+   "ko": "따라서 저절로 생기는 창의성을 높이려면 값진 성과로 이어질지도 모르는 대상에 마음을 써야 한다."
+  },
+  {
+   "n": 6,
+   "en": "This does not mean that you must narrow down your interest to one specific topic.",
+   "ko": "이것이 관심을 하나의 특정한 주제로 좁혀야 한다는 뜻은 아니다."
+  },
+  {
+   "n": 7,
+   "en": "On the contrary, breadth of experience is the key to creativity.",
+   "ko": "오히려 경험의 폭이 창의성의 열쇠이다."
+  },
+  {
+   "n": 8,
+   "en": "If your experience is limited to a narrow range of topics, then the scope of your imagination will likewise be narrow, which would be harmful to creativity.",
+   "ko": "경험이 좁은 범위의 주제에 한정되면 상상의 폭도 마찬가지로 좁아지고, 이는 창의성에 해가 될 것이다."
+  }
+ ],
+ "topic": 7,
+ "gist": 7,
+ "hl": [
+  {
+   "sent": 7,
+   "text": "breadth of experience is the key to creativity"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "In that case",
+   "rel": "조건"
+  },
+  {
+   "sent": 5,
+   "text": "therefore",
+   "rel": "결과"
+  },
+  {
+   "sent": 7,
+   "text": "On the contrary",
+   "rel": "역접"
+  },
+  {
+   "sent": 8,
+   "text": "likewise",
+   "rel": "비교"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "Such",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "pop up in your mind",
+   "ko": "쉴 때 해결책이 불쑥 떠오르는 일"
+  },
+  {
+   "sent": 6,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "pay attention to the things",
+   "ko": "성과를 낼 만한 대상에 마음을 쓰는 일"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 12,
+   "text": "have been working",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "have been working",
+   "wrong": [
+    "are working"
+   ],
+   "rule": "여러 해 전부터 지금까지 이어지는 일이므로 현재완료 진행 have been working 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 58,
+   "text": "whatever",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "whatever",
+   "wrong": [
+    "however"
+   ],
+   "rule": "복합관계대명사 whatever 는 그 밖에 마주친 모든 것을 가리키며, 이 절 전체가 to 뒤에 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 104,
+   "text": "be related",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "be related",
+   "wrong": [
+    "relate"
+   ],
+   "rule": "관련되는 쪽이므로 might 뒤에 be related 로 수동태를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 71,
+   "text": "suddenly",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "suddenly",
+   "wrong": [
+    "sudden"
+   ],
+   "rule": "동사구 pop up 을 꾸미므로 부사 suddenly 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 95,
+   "text": "unexpected",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "unexpected",
+   "wrong": [
+    "unexpectedly"
+   ],
+   "rule": "명사 times 를 꾸미므로 형용사 unexpected 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 0,
+   "text": "To enhance",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "To enhance",
+   "wrong": [
+    "To enhancing"
+   ],
+   "rule": "「~하려면」이라는 목적을 나타내는 to부정사 To enhance 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 83,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 the things 를 꾸미는 주격 관계대명사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 7,
+   "pos": 39,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어의 핵심이 단수 명사 breadth 이므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 8,
+   "pos": 22,
+   "text": "limited",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "limited",
+   "wrong": [
+    "limiting"
+   ],
+   "rule": "경험이 좁은 범위로 한정되는 쪽이므로 be 뒤에 과거분사 limited 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 8,
+   "pos": 119,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "that"
+   ],
+   "rule": "쉼표 뒤에서 앞 절의 내용을 받는 계속적 용법에는 that 을 쓰지 않으므로 which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "solution",
+   "sent": 1,
+   "ko": "해결책",
+   "gloss": "해결책",
+   "syn": [
+    "answer"
+   ],
+   "ant": [
+    "problem"
+   ]
+  },
+  {
+   "text": "challenging",
+   "sent": 1,
+   "ko": "어려운, 힘든",
+   "gloss": "어려운",
+   "syn": [
+    "difficult"
+   ],
+   "ant": [
+    "easy"
+   ]
+  },
+  {
+   "text": "creative",
+   "sent": 3,
+   "ko": "창의적인",
+   "gloss": "창의적인",
+   "syn": [
+    "inventive"
+   ],
+   "ant": [
+    "unimaginative"
+   ]
+  },
+  {
+   "text": "suddenly",
+   "sent": 3,
+   "ko": "갑자기, 불쑥",
+   "gloss": "갑자기",
+   "syn": [
+    "abruptly"
+   ],
+   "ant": [
+    "gradually"
+   ]
+  },
+  {
+   "text": "insights",
+   "sent": 4,
+   "ko": "통찰, 깨달음",
+   "gloss": "통찰",
+   "syn": [
+    "understanding"
+   ],
+   "ant": []
+  },
+  {
+   "text": "unexpected",
+   "sent": 4,
+   "ko": "뜻밖의, 예상하지 못한",
+   "gloss": "뜻밖의",
+   "syn": [
+    "unforeseen"
+   ],
+   "ant": [
+    "expected"
+   ]
+  },
+  {
+   "text": "enhance",
+   "sent": 5,
+   "ko": "높이다, 향상시키다",
+   "gloss": "높이다",
+   "syn": [
+    "improve"
+   ],
+   "ant": [
+    "reduce"
+   ]
+  },
+  {
+   "text": "spontaneous",
+   "sent": 5,
+   "ko": "저절로 생기는, 즉흥적인",
+   "gloss": "저절로 생기는",
+   "syn": [
+    "unplanned"
+   ],
+   "ant": [
+    "planned"
+   ]
+  },
+  {
+   "text": "valuable",
+   "sent": 5,
+   "ko": "값진, 가치 있는",
+   "gloss": "값진",
+   "syn": [
+    "worthwhile"
+   ],
+   "ant": [
+    "worthless"
+   ]
+  },
+  {
+   "text": "specific",
+   "sent": 6,
+   "ko": "특정한",
+   "gloss": "특정한",
+   "syn": [
+    "particular"
+   ],
+   "ant": [
+    "general"
+   ]
+  },
+  {
+   "text": "breadth",
+   "sent": 7,
+   "ko": "폭, 넓이",
+   "gloss": "폭",
+   "syn": [
+    "range"
+   ],
+   "ant": [
+    "narrowness"
+   ]
+  },
+  {
+   "text": "harmful",
+   "sent": 8,
+   "ko": "해로운",
+   "gloss": "해로운",
+   "syn": [
+    "damaging"
+   ],
+   "ant": [
+    "beneficial"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Suppose you "
+   },
+   {
+    "t": "have been working",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " on the "
+   },
+   {
+    "t": "solution",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " to a "
+   },
+   {
+    "t": "challenging",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " technological problem for many years."
+   }
+  ],
+  [
+   {
+    "t": "Let’s also suppose that you have been paying attention to "
+   },
+   {
+    "t": "whatever",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " else you have encountered that might "
+   },
+   {
+    "t": "be related",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " to the problem."
+   }
+  ],
+  [
+   {
+    "t": "In that case",
+    "c": "c",
+    "id": "c0",
+    "lab": "조건"
+   },
+   {
+    "t": ", chances are that "
+   },
+   {
+    "t": "creative",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " solutions to the problem could "
+   },
+   {
+    "t": "suddenly",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "suddenly",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " pop up in your mind when you are relaxed."
+   }
+  ],
+  [
+   {
+    "t": "Such “eureka moments” (when great "
+   },
+   {
+    "t": "insights",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " lead to discovery or invention) often take place at "
+   },
+   {
+    "t": "unexpected",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "unexpected",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " times."
+   }
+  ],
+  [
+   {
+    "t": "To enhance",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "To "
+     },
+     {
+      "t": "enhance",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "spontaneous",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " creativity, "
+   },
+   {
+    "t": "therefore",
+    "c": "c",
+    "id": "c1",
+    "lab": "결과"
+   },
+   {
+    "t": ", one must pay attention to the things "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " could potentially lead to "
+   },
+   {
+    "t": "valuable",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " outcomes."
+   }
+  ],
+  [
+   {
+    "t": "This does not mean that you must narrow down your interest to one "
+   },
+   {
+    "t": "specific",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " topic."
+   }
+  ],
+  [
+   {
+    "t": "On the contrary",
+    "c": "c",
+    "id": "c2",
+    "lab": "역접"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "breadth",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " of experience "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " the key to creativity."
+   }
+  ],
+  [
+   {
+    "t": "If your experience is "
+   },
+   {
+    "t": "limited",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " to a narrow range of topics, then the scope of your imagination will "
+   },
+   {
+    "t": "likewise",
+    "c": "c",
+    "id": "c3",
+    "lab": "비교"
+   },
+   {
+    "t": " be narrow, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " would be "
+   },
+   {
+    "t": "harmful",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " to creativity."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "어려운 문제를 오래 붙들고 관련된 것에 두루 주의를 기울여 왔다고 가정한다",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "쉴 때 해결책이 불쑥 떠오르는 유레카의 순간이 찾아온다",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     5,
+     8
+    ],
+    "text": "관심을 좁히지 말고 폭넓은 경험을 쌓아야 창의성이 커진다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "In that case",
+   "therefore"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "e1c432b3567453a9",
+  "original_marks.json": "952f06a2293962d4",
+  "passage_src.json": "16bb3ce64fe7403c",
+  "study_portrait.json": "8c271745fa5f1b2a",
+  "study_x.json": "573b97138eb09064",
+  "topic_items.json": "1988b73bf61fdf1a",
+  "workbook_src.json": "60f94da115d80396"
+ }
+}

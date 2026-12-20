@@ -1,0 +1,561 @@
+{
+ "meta": {
+  "id": "H1_2403_19",
+  "grade": "고1",
+  "year": 2024,
+  "month": 3,
+  "item_no": 19,
+  "orig_type": "심경 변화",
+  "words": 110,
+  "exam": "2024학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "무너진 모래성을 새롭게 보게 해 준 엄마의 말",
+  "title_ko": "바다에게 주는 선물",
+  "title_en": "How Sarah Learned to Smile Again",
+  "gist_ko": "파도에 모래성을 잃고 슬퍼하던 Sarah는 성을 바다에 주는 선물로 여기라는 엄마의 말을 듣고 신이 나서 다시 성을 쌓으려 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Marilyn and her three-year-old daughter, Sarah, took a trip to the beach, where Sarah built her first sandcastle.",
+   "ko": "Marilyn은 세 살배기 딸 Sarah와 함께 바닷가로 놀러 갔고, Sarah는 그곳에서 난생처음 모래성을 쌓았다."
+  },
+  {
+   "n": 2,
+   "en": "Moments later, an enormous wave destroyed Sarah’s castle.",
+   "ko": "잠시 뒤 거대한 파도가 밀려와 Sarah의 모래성을 부숴 버렸다."
+  },
+  {
+   "n": 3,
+   "en": "In response to the loss of her sandcastle, tears streamed down Sarah’s cheeks and her heart was broken.",
+   "ko": "모래성이 없어지자 Sarah의 뺨으로 눈물이 줄줄 흘러내렸고 마음은 무너져 내렸다."
+  },
+  {
+   "n": 4,
+   "en": "She ran to Marilyn, saying she would never build a sandcastle again.",
+   "ko": "Sarah는 다시는 모래성을 안 만들겠다고 외치며 Marilyn 쪽으로 뛰어갔다."
+  },
+  {
+   "n": 5,
+   "en": "Marilyn said, “Part of the joy of building a sandcastle is that, in the end, we give it as a gift to the ocean.”",
+   "ko": "“모래성을 쌓을 때 누리는 기쁨 하나는 마지막에 그 성을 바다에게 선물로 건넨다는 거야.” 하고 Marilyn이 말했다."
+  },
+  {
+   "n": 6,
+   "en": "Sarah loved this idea and responded with enthusiasm to the idea of building another castle —this time, even closer to the water so the ocean would get its gift sooner!",
+   "ko": "Sarah는 이 말이 아주 마음에 들어, 이번에는 바다가 선물을 더 일찍 받게 하려고 물에 훨씬 더 바짝 붙여 성을 하나 더 짓자는 생각에 신나게 반응했다."
+  }
+ ],
+ "topic": 6,
+ "gist": 6,
+ "hl": [
+  {
+   "sent": 6,
+   "text": "Sarah loved this idea and responded with enthusiasm"
+  }
+ ],
+ "con": [],
+ "ref": [
+  {
+   "sent": 6,
+   "text": "this idea",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "we give it as a gift to the ocean",
+   "ko": "모래성을 바다에 주는 선물로 보자는 엄마의 생각"
+  },
+  {
+   "sent": 5,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "a sandcastle",
+   "ko": "애써 쌓은 모래성"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 74,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "앞의 장소 the beach 를 받고 뒤에 빠진 것 없는 절이 오므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 3,
+   "pos": 92,
+   "text": "was broken",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was broken",
+   "wrong": [
+    "broke"
+   ],
+   "rule": "주어 her heart 가 부서지는 쪽이므로 was broken 처럼 수동태를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 4,
+   "pos": 20,
+   "text": "saying",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "saying",
+   "wrong": [
+    "said"
+   ],
+   "rule": "달려가면서 말하는 동시 동작이고 주어 She 가 말하는 쪽이므로 현재분사 saying 으로 분사구문을 만든다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 31,
+   "text": "would",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "would",
+   "wrong": [
+    "will"
+   ],
+   "rule": "지난 일을 전하는 말 속이라 will 대신 과거형 would 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 5,
+   "pos": 34,
+   "text": "building",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "building",
+   "wrong": [
+    "build"
+   ],
+   "rule": "전치사 of 뒤에는 동명사가 오므로 building 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 59,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "is 의 보어가 되는 절을 이끌고 뒤에 빠진 것 없는 절이 오므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 6,
+   "pos": 26,
+   "text": "responded",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "responded",
+   "wrong": [
+    "responding"
+   ],
+   "rule": "and 가 앞의 동사 loved 와 responded 를 나란히 이으므로 과거시제 responded 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 103,
+   "text": "even closer",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "even closer",
+   "wrong": [
+    "very closer"
+   ],
+   "rule": "비교급 closer 를 강조할 때는 very 가 아니라 even 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Moments",
+   "sent": 2,
+   "ko": "순간, 잠깐",
+   "gloss": "순간",
+   "syn": [
+    "instant"
+   ],
+   "ant": []
+  },
+  {
+   "text": "enormous",
+   "sent": 2,
+   "ko": "거대한, 엄청나게 큰",
+   "gloss": "거대한",
+   "syn": [
+    "huge"
+   ],
+   "ant": [
+    "tiny"
+   ]
+  },
+  {
+   "text": "destroyed",
+   "sent": 2,
+   "ko": "부수다, 파괴하다",
+   "gloss": "부수다",
+   "syn": [
+    "ruin"
+   ],
+   "ant": [
+    "build"
+   ]
+  },
+  {
+   "text": "response",
+   "sent": 3,
+   "ko": "반응, 대응",
+   "gloss": "반응",
+   "syn": [
+    "reaction"
+   ],
+   "ant": []
+  },
+  {
+   "text": "streamed",
+   "sent": 3,
+   "ko": "줄줄 흐르다",
+   "gloss": "줄줄 흐르다",
+   "syn": [
+    "flow"
+   ],
+   "ant": []
+  },
+  {
+   "text": "gift",
+   "sent": 5,
+   "ko": "선물",
+   "gloss": "선물",
+   "syn": [
+    "present"
+   ],
+   "ant": []
+  },
+  {
+   "text": "responded",
+   "sent": 6,
+   "ko": "반응하다, 대답하다",
+   "gloss": "반응하다",
+   "syn": [
+    "react"
+   ],
+   "ant": [
+    "ignore"
+   ]
+  },
+  {
+   "text": "enthusiasm",
+   "sent": 6,
+   "ko": "열정, 열의",
+   "gloss": "열정",
+   "syn": [
+    "eagerness"
+   ],
+   "ant": [
+    "indifference"
+   ]
+  },
+  {
+   "text": "closer",
+   "sent": 6,
+   "ko": "가까운",
+   "gloss": "가까운",
+   "syn": [
+    "near"
+   ],
+   "ant": [
+    "far"
+   ]
+  },
+  {
+   "text": "sooner",
+   "sent": 6,
+   "ko": "곧, 빨리",
+   "gloss": "곧",
+   "syn": [
+    "shortly"
+   ],
+   "ant": [
+    "later"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Marilyn and her three-year-old daughter, Sarah, took a trip to the beach, "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " Sarah built her first sandcastle."
+   }
+  ],
+  [
+   {
+    "t": "Moments",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " later, an "
+   },
+   {
+    "t": "enormous",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " wave "
+   },
+   {
+    "t": "destroyed",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " Sarah’s castle."
+   }
+  ],
+  [
+   {
+    "t": "In "
+   },
+   {
+    "t": "response",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " to the loss of her sandcastle, tears "
+   },
+   {
+    "t": "streamed",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " down Sarah’s cheeks and her heart "
+   },
+   {
+    "t": "was broken",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "She ran to Marilyn, "
+   },
+   {
+    "t": "saying",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " she "
+   },
+   {
+    "t": "would",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " never build a sandcastle again."
+   }
+  ],
+  [
+   {
+    "t": "Marilyn said, “Part of the joy of "
+   },
+   {
+    "t": "building",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " a sandcastle is "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": ", in the end, we give it as a "
+   },
+   {
+    "t": "gift",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " to the ocean.”"
+   }
+  ],
+  [
+   {
+    "t": "Sarah loved this idea and "
+   },
+   {
+    "t": "responded",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "responded",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " with "
+   },
+   {
+    "t": "enthusiasm",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " to the idea of building another castle —this time, "
+   },
+   {
+    "t": "even closer",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "even "
+     },
+     {
+      "t": "closer",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " to the water so the ocean would get its gift "
+   },
+   {
+    "t": "sooner",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": "!"
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "발단",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "엄마와 딸이 바닷가에 가고 딸이 첫 모래성을 쌓는다",
+    "star": false
+   },
+   {
+    "label": "전개",
+    "sents": [
+     2,
+     4
+    ],
+    "text": "파도가 성을 부수자 딸이 울며 다시 안 쌓겠다고 한다",
+    "star": false
+   },
+   {
+    "label": "전환",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "엄마가 모래성을 바다에 주는 선물로 보자고 한다",
+    "star": false
+   },
+   {
+    "label": "결말",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "딸이 신이 나서 물가 가까이 성을 하나 더 쌓으려 한다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "Moments later",
+   "Marilyn said",
+   "Sarah loved this idea"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "8a33030feb9851f8",
+  "original_marks.json": "c9c061965ea6c177",
+  "passage_src.json": "fc5317aa58411fdd",
+  "study_portrait.json": "aace99cb41f0db03",
+  "study_x.json": "01bc37033698efa2",
+  "topic_items.json": "6d1f61d89847cb39",
+  "workbook_src.json": "9a61d0d5a2ad6685"
+ }
+}

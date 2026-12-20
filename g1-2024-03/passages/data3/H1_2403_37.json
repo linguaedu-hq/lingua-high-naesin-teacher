@@ -1,0 +1,702 @@
+{
+ "meta": {
+  "id": "H1_2403_37",
+  "grade": "고1",
+  "year": 2024,
+  "month": 3,
+  "item_no": 37,
+  "exam": "2024학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "말 대신 달리는 전령을 쓴 잉카 제국의 소식 전달",
+  "title_ko": "잉카 제국의 달리는 전령",
+  "title_en": "Running the News Across the Inca Empire",
+  "gist_ko": "잉카 제국은 말이 없었지만, 길가 오두막에 둔 젊은 전령들이 소식을 이어 달려 전하는 방식으로 먼 곳까지 빠르게 소식을 보냈다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "With no horses available, the Inca empire excelled at delivering messages on foot.",
+   "ko": "말이 없었던 잉카 제국은 걸어서 소식을 전하는 일에 뛰어났다."
+  },
+  {
+   "n": 2,
+   "en": "The messengers were stationed on the royal roads to deliver the Inca king’s orders and reports coming from his lands.",
+   "ko": "전령들은 왕의 길에 배치되어 잉카 왕의 명령과 영토 곳곳에서 올라오는 보고를 실어 날랐다."
+  },
+  {
+   "n": 3,
+   "en": "Called Chasquis, they lived in groups of four to six in huts, placed from one to two miles apart along the roads.",
+   "ko": "차스키라 불린 이들은 네 명에서 여섯 명씩 무리를 지어 오두막에서 지냈는데, 오두막은 길을 따라 1~2마일 간격으로 세워져 있었다."
+  },
+  {
+   "n": 4,
+   "en": "They were all young men and especially good runners who watched the road in both directions.",
+   "ko": "전령은 하나같이 젊은 남자로 달리기가 유난히 뛰어났으며, 길 양쪽을 살폈다."
+  },
+  {
+   "n": 5,
+   "en": "If they caught sight of another messenger coming, they hurried out to meet them.",
+   "ko": "다른 전령이 다가오는 것이 눈에 띄면 그들은 서둘러 나가 그를 맞았다."
+  },
+  {
+   "n": 6,
+   "en": "The Inca built the huts on high ground, in sight of one another.",
+   "ko": "잉카 사람들은 오두막끼리 서로 바라보이도록 높은 지대에 지었다."
+  },
+  {
+   "n": 7,
+   "en": "When a messenger neared the next hut, he began to call out and repeated the message three or four times to the one who was running out to meet him.",
+   "ko": "전령은 다음 오두막 가까이 오면 소리쳐 부르기 시작했고, 자기를 맞으러 달려 나오는 사람에게 전갈을 서너 번 되풀이해 들려주었다."
+  },
+  {
+   "n": 8,
+   "en": "The Inca empire could relay messages 1,000 miles (1,610 km) in three or four days under good conditions.",
+   "ko": "날씨와 길 사정이 좋으면 잉카 제국은 사나흘 만에 1,000마일(1,610킬로미터) 떨어진 곳까지 소식을 이어 전할 수 있었다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "the Inca empire excelled at delivering messages on foot"
+  }
+ ],
+ "con": [],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "The messengers",
+   "ko": "전령들"
+  },
+  {
+   "sent": 4,
+   "text": "They",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "Chasquis",
+   "ko": "차스키(전령들)"
+  },
+  {
+   "sent": 5,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "another messenger",
+   "ko": "다가오는 다른 전령"
+  },
+  {
+   "sent": 7,
+   "text": "him",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "a messenger",
+   "ko": "다음 오두막으로 다가오는 전령"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 54,
+   "text": "delivering",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "delivering",
+   "wrong": [
+    "deliver"
+   ],
+   "rule": "excelled at 의 at 이 전치사라서 그 뒤 동사는 -ing 꼴 delivering 이 된다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 20,
+   "text": "stationed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "stationed",
+   "wrong": [
+    "stationing"
+   ],
+   "rule": "전령은 길에 배치되는 쪽이라 were 다음에 과거분사 stationed 가 온다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 49,
+   "text": "to deliver",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to deliver",
+   "wrong": [
+    "delivering"
+   ],
+   "rule": "길에 머문 목적, 곧 명령과 보고를 전하려는 뜻이라 to deliver 로 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 95,
+   "text": "coming",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "coming",
+   "wrong": [
+    "came"
+   ],
+   "rule": "뒤에서 reports 를 꾸미고 보고가 들어오는 쪽이라 현재분사 coming 이 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 0,
+   "text": "Called",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "Called",
+   "wrong": [
+    "Calling"
+   ],
+   "rule": "주어 they 가 Chasquis 라고 불리는 쪽이라 과거분사 Called 로 문장을 시작한다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 62,
+   "text": "placed",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "placed",
+   "wrong": [
+    "placing"
+   ],
+   "rule": "huts 는 길가에 놓이는 쪽이라 과거분사 placed 로 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 52,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "꾸밈을 받는 runners 가 사람이고 뒤 절에 주어가 없으므로 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 42,
+   "text": "coming",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "coming",
+   "wrong": [
+    "come"
+   ],
+   "rule": "caught sight of 의 목적어 another messenger 가 다가오고 있는 모습이라 -ing 꼴 coming 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 67,
+   "text": "to meet",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to meet",
+   "wrong": [
+    "meeting"
+   ],
+   "rule": "서둘러 나간 목적을 나타내므로 to meet 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 63,
+   "text": "repeated",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "repeated",
+   "wrong": [
+    "repeating"
+   ],
+   "rule": "and 로 began 과 나란히 이어진 과거 동사라 repeated 로 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 8,
+   "pos": 22,
+   "text": "relay",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "relay",
+   "wrong": [
+    "relayed"
+   ],
+   "rule": "조동사 could 다음에는 동사원형 relay 가 온다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "available",
+   "sent": 1,
+   "ko": "이용할 수 있는",
+   "gloss": "이용할 수 있는",
+   "syn": [
+    "accessible"
+   ],
+   "ant": [
+    "unavailable"
+   ]
+  },
+  {
+   "text": "excelled",
+   "sent": 1,
+   "ko": "뛰어나다",
+   "gloss": "뛰어나다",
+   "syn": [
+    "shine"
+   ],
+   "ant": [
+    "struggle"
+   ]
+  },
+  {
+   "text": "delivering",
+   "sent": 1,
+   "ko": "전달하다, 배달하다",
+   "gloss": "전달하다",
+   "syn": [
+    "convey"
+   ],
+   "ant": [
+    "receive"
+   ]
+  },
+  {
+   "text": "stationed",
+   "sent": 2,
+   "ko": "배치하다",
+   "gloss": "배치하다",
+   "syn": [
+    "post"
+   ],
+   "ant": []
+  },
+  {
+   "text": "royal",
+   "sent": 2,
+   "ko": "왕의, 왕실의",
+   "gloss": "왕의",
+   "syn": [
+    "regal"
+   ],
+   "ant": [
+    "common"
+   ]
+  },
+  {
+   "text": "reports",
+   "sent": 2,
+   "ko": "보고",
+   "gloss": "보고",
+   "syn": [
+    "account"
+   ],
+   "ant": []
+  },
+  {
+   "text": "apart",
+   "sent": 3,
+   "ko": "(거리가) 떨어져",
+   "gloss": "(거리가) 떨어져",
+   "syn": [
+    "separately"
+   ],
+   "ant": [
+    "together"
+   ]
+  },
+  {
+   "text": "especially",
+   "sent": 4,
+   "ko": "특히",
+   "gloss": "특히",
+   "syn": [
+    "particularly"
+   ],
+   "ant": [
+    "generally"
+   ]
+  },
+  {
+   "text": "directions",
+   "sent": 4,
+   "ko": "방향",
+   "gloss": "방향",
+   "syn": [
+    "way"
+   ],
+   "ant": []
+  },
+  {
+   "text": "hurried",
+   "sent": 5,
+   "ko": "서두르다",
+   "gloss": "서두르다",
+   "syn": [
+    "rush"
+   ],
+   "ant": [
+    "delay"
+   ]
+  },
+  {
+   "text": "neared",
+   "sent": 7,
+   "ko": "~에 다가가다",
+   "gloss": "~에 다가가다",
+   "syn": [
+    "approach"
+   ],
+   "ant": [
+    "leave"
+   ]
+  },
+  {
+   "text": "relay",
+   "sent": 8,
+   "ko": "(받아서) 이어 전하다",
+   "gloss": "(받아서) 이어 전하다",
+   "syn": [
+    "pass on"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "With no horses "
+   },
+   {
+    "t": "available",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": ", the Inca empire "
+   },
+   {
+    "t": "excelled",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " at "
+   },
+   {
+    "t": "delivering",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "delivering",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " messages on foot."
+   }
+  ],
+  [
+   {
+    "t": "The messengers were "
+   },
+   {
+    "t": "stationed",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "stationed",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " on the "
+   },
+   {
+    "t": "royal",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " roads "
+   },
+   {
+    "t": "to deliver",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " the Inca king’s orders and "
+   },
+   {
+    "t": "reports",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "coming",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " from his lands."
+   }
+  ],
+  [
+   {
+    "t": "Called",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " Chasquis, they lived in groups of four to six in huts, "
+   },
+   {
+    "t": "placed",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " from one to two miles "
+   },
+   {
+    "t": "apart",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " along the roads."
+   }
+  ],
+  [
+   {
+    "t": "They were all young men and "
+   },
+   {
+    "t": "especially",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " good runners "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " watched the road in both "
+   },
+   {
+    "t": "directions",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "If they caught sight of another messenger "
+   },
+   {
+    "t": "coming",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": ", they "
+   },
+   {
+    "t": "hurried",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " out "
+   },
+   {
+    "t": "to meet",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " them."
+   }
+  ],
+  [
+   {
+    "t": "The Inca built the huts on high ground, in sight of one another."
+   }
+  ],
+  [
+   {
+    "t": "When a messenger "
+   },
+   {
+    "t": "neared",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " the next hut, he began to call out and "
+   },
+   {
+    "t": "repeated",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " the message three or four times to the one who was running out to meet him."
+   }
+  ],
+  [
+   {
+    "t": "The Inca empire could "
+   },
+   {
+    "t": "relay",
+    "c": "g",
+    "id": "g11",
+    "kids": [
+     {
+      "t": "relay",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " messages 1,000 miles (1,610 km) in three or four days under good conditions."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "말이 없던 잉카 제국은 걸어서 소식을 전하는 일에 뛰어났다",
+    "star": true
+   },
+   {
+    "label": "단계 1",
+    "sents": [
+     2,
+     4
+    ],
+    "text": "젊은 전령들이 길가 오두막에 무리 지어 머물며 길 양쪽을 지켜보았다",
+    "star": false
+   },
+   {
+    "label": "단계 2",
+    "sents": [
+     5,
+     7
+    ],
+    "text": "다가오는 전령을 마중 나가 되풀이해 들은 전갈을 넘겨받았다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     8,
+     8
+    ],
+    "text": "좋은 조건에서 사나흘 만에 1,000마일까지 소식이 전해졌다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "The messengers",
+   "If they caught sight of",
+   "The Inca empire"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "efcbc80bdaa02e36",
+  "check_conf.json": "60e6432b68da9cf9",
+  "original_marks.json": "f0e78106263bf8cb",
+  "passage_src.json": "3c63325b92265938",
+  "source_restored.json": "63ef07bca9d2c09d",
+  "study_portrait.json": "3e7eb632ac7da5cd",
+  "study_x.json": "513ab14dc88b6278",
+  "topic_items.json": "a7e91a90d2a6da2a",
+  "workbook_src.json": "3f7e7ab63b8bea71"
+ }
+}

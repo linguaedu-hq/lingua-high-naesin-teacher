@@ -1,0 +1,801 @@
+{
+ "meta": {
+  "id": "H1_2603_24",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 24,
+  "orig_type": "제목",
+  "words": 153,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "습관을 활용하는 유혹 묶기의 효과",
+  "title_ko": "습관은 끊지 말고 묶어라",
+  "title_en": "Pair a Treat with a Chore to Build Habits",
+  "gist_ko": "습관을 억지로 끊으려 하기보다 끌리는 습관을 기르고 싶은 습관에 묶으면 좋은 습관을 더 쉽게 기를 수 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Habits aren’t bad.",
+   "ko": "습관은 나쁜 것이 아니다."
+  },
+  {
+   "n": 2,
+   "en": "We need them to survive.",
+   "ko": "우리는 살아남기 위해 습관이 필요하다."
+  },
+  {
+   "n": 3,
+   "en": "Understanding how the brain uses habits, and how you can work with them, is essential for business.",
+   "ko": "뇌가 습관을 어떻게 쓰는지, 그리고 습관을 어떻게 활용할 수 있는지 이해하는 일은 사업에 꼭 필요하다."
+  },
+  {
+   "n": 4,
+   "en": "One question to ask is, are you really trying to break a habit, or would you do better by attaching to another one (known as temptation bundling)?",
+   "ko": "던져 볼 질문 하나는, 정말로 습관을 끊으려고 애쓰고 있는지, 아니면 그 습관을 다른 습관에 붙이는 편(유혹 묶기라고 부른다)이 더 나은지이다."
+  },
+  {
+   "n": 5,
+   "en": "Wharton professor Katy Milkman led a research project called Holding the Hunger Games Hostage at the Gym, where participants could only have access to their audio devices while at the gym.",
+   "ko": "와튼 스쿨의 케이티 밀크먼 교수가 맡은 '헝거 게임을 헬스장에 인질로 잡아 두기'라는 연구에서, 참가자들은 헬스장에 머무는 동안에만 자기 오디오 기기를 쓸 수 있었다."
+  },
+  {
+   "n": 6,
+   "en": "This uses a tempting habit — listening to that awesome audiobook — and combines it with a habit people would like to build, but may otherwise feel forced to put off, like exercising.",
+   "ko": "이 방법은 그 멋진 오디오북 듣기처럼 끌리는 습관을 이용해, 운동처럼 사람들이 기르고 싶지만 자칫 미루게 되는 습관과 묶는다."
+  },
+  {
+   "n": 7,
+   "en": "The participants whose devices were “held hostage” were 51 percent more likely to visit the gym.",
+   "ko": "기기를 '인질로 잡혔던' 참가자들은 헬스장에 갈 가능성이 51퍼센트 더 높았다."
+  },
+  {
+   "n": 8,
+   "en": "And the really amazing thing is what happened after it was over: nearly two-thirds opted to pay to have gym-only access for their devices!",
+   "ko": "그리고 정말 놀라운 일은 연구가 끝난 뒤에 일어났는데, 참가자의 거의 3분의 2가 돈을 내고 자기 기기를 헬스장에서만 쓰기로 했다."
+  }
+ ],
+ "topic": 3,
+ "gist": 4,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "how you can work with them"
+  },
+  {
+   "sent": 4,
+   "text": "would you do better by attaching to another one"
+  },
+  {
+   "sent": 6,
+   "text": "combines it with a habit people would like to build"
+  },
+  {
+   "sent": 8,
+   "text": "nearly two-thirds opted to pay"
+  }
+ ],
+ "con": [
+  {
+   "sent": 6,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 8,
+   "text": "And",
+   "rel": "첨가"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "Habits",
+   "ko": "습관"
+  },
+  {
+   "sent": 6,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "a research project",
+   "ko": "오디오 기기를 헬스장에서만 쓰게 한 연구 방법"
+  },
+  {
+   "sent": 8,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "a research project",
+   "ko": "밀크먼 교수의 연구"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 7,
+   "text": "aren’t",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "aren’t",
+   "wrong": [
+    "isn’t"
+   ],
+   "rule": "주어 Habits 가 복수이므로 aren’t 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 13,
+   "text": "to survive",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to survive",
+   "wrong": [
+    "surviving"
+   ],
+   "rule": "습관이 왜 필요한지 그 목적을 밝히는 말이 이어지므로 to survive 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 0,
+   "text": "Understanding",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Understanding",
+   "wrong": [
+    "Understand"
+   ],
+   "rule": "문장 전체의 주어가 되어야 하므로 동명사 Understanding 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 73,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "동명사 주어는 단수로 받으므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 13,
+   "text": "to ask",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to ask",
+   "wrong": [
+    "asking"
+   ],
+   "rule": "앞의 명사 question 을 꾸며 「던져 볼 질문」이라는 뜻이 되므로 to부정사 to ask 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 90,
+   "text": "attaching",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "attaching",
+   "wrong": [
+    "attach"
+   ],
+   "rule": "전치사 by 뒤에는 동명사가 오므로 attaching 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 54,
+   "text": "called",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "called",
+   "wrong": [
+    "calling"
+   ],
+   "rule": "프로젝트가 그 이름으로 불리는 것이므로 과거분사 called 가 a research project 를 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 106,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤에 빠진 말이 없는 절이 와서 a research project 를 꾸미므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 71,
+   "text": "combines",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "combines",
+   "wrong": [
+    "combine"
+   ],
+   "rule": "and 로 앞의 uses 와 나란히 주어 This 에 이어지므로 combines 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 147,
+   "text": "forced",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "forced",
+   "wrong": [
+    "forcing"
+   ],
+   "rule": "사람이 억지로 그렇게 하게 되는 것이므로 feel 뒤에 과거분사 forced 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 17,
+   "text": "whose",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "whose",
+   "wrong": [
+    "who"
+   ],
+   "rule": "참가자들이 가진 devices 를 앞 명사와 이어 주므로 whose 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 7,
+   "pos": 31,
+   "text": "were",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "were",
+   "wrong": [
+    "was"
+   ],
+   "rule": "주어 The participants 가 복수이므로 were 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 8,
+   "pos": 32,
+   "text": "what",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what",
+   "wrong": [
+    "that"
+   ],
+   "rule": "앞에 선행사가 없고 happened 의 주어가 빠진 절을 이끌므로 what 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 8,
+   "pos": 89,
+   "text": "to pay",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to pay",
+   "wrong": [
+    "paying"
+   ],
+   "rule": "opt 는 to부정사를 이어 「~하기로 하다」라는 뜻이 되므로 to pay 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Habits",
+   "sent": 1,
+   "ko": "습관",
+   "gloss": "습관",
+   "syn": [
+    "custom"
+   ],
+   "ant": []
+  },
+  {
+   "text": "survive",
+   "sent": 2,
+   "ko": "살아남다",
+   "gloss": "살아남다",
+   "syn": [
+    "endure"
+   ],
+   "ant": [
+    "perish"
+   ]
+  },
+  {
+   "text": "essential",
+   "sent": 3,
+   "ko": "꼭 필요한, 필수적인",
+   "gloss": "꼭 필요한",
+   "syn": [
+    "necessary"
+   ],
+   "ant": [
+    "unnecessary"
+   ]
+  },
+  {
+   "text": "break",
+   "sent": 4,
+   "ko": "(습관을) 끊다",
+   "gloss": "(습관을) 끊다",
+   "syn": [
+    "quit"
+   ],
+   "ant": [
+    "keep"
+   ]
+  },
+  {
+   "text": "attaching",
+   "sent": 4,
+   "ko": "붙이다, 연결하다",
+   "gloss": "붙이다",
+   "syn": [
+    "connect"
+   ],
+   "ant": [
+    "detach"
+   ]
+  },
+  {
+   "text": "temptation",
+   "sent": 4,
+   "ko": "유혹",
+   "gloss": "유혹",
+   "syn": [
+    "lure"
+   ],
+   "ant": []
+  },
+  {
+   "text": "bundling",
+   "sent": 4,
+   "ko": "묶다",
+   "gloss": "묶다",
+   "syn": [
+    "group"
+   ],
+   "ant": [
+    "separate"
+   ]
+  },
+  {
+   "text": "participants",
+   "sent": 5,
+   "ko": "참가자",
+   "gloss": "참가자",
+   "syn": [
+    "member"
+   ],
+   "ant": [
+    "observer"
+   ]
+  },
+  {
+   "text": "access",
+   "sent": 5,
+   "ko": "이용, 접근",
+   "gloss": "이용",
+   "syn": [
+    "entry"
+   ],
+   "ant": []
+  },
+  {
+   "text": "devices",
+   "sent": 5,
+   "ko": "기기, 장치",
+   "gloss": "기기",
+   "syn": [
+    "gadget"
+   ],
+   "ant": []
+  },
+  {
+   "text": "tempting",
+   "sent": 6,
+   "ko": "끌리는, 솔깃한",
+   "gloss": "끌리는",
+   "syn": [
+    "attractive"
+   ],
+   "ant": [
+    "unappealing"
+   ]
+  },
+  {
+   "text": "combines",
+   "sent": 6,
+   "ko": "결합하다, 묶다",
+   "gloss": "결합하다",
+   "syn": [
+    "join"
+   ],
+   "ant": [
+    "divide"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Habits",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "aren’t",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " bad."
+   }
+  ],
+  [
+   {
+    "t": "We need them "
+   },
+   {
+    "t": "to survive",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "survive",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Understanding",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " how the brain uses habits, and how you can work with them, "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "essential",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " for business."
+   }
+  ],
+  [
+   {
+    "t": "One question "
+   },
+   {
+    "t": "to ask",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " is, are you really trying to "
+   },
+   {
+    "t": "break",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " a habit, or would you do better by "
+   },
+   {
+    "t": "attaching",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "attaching",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " to another one (known as "
+   },
+   {
+    "t": "temptation",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "bundling",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": ")?"
+   }
+  ],
+  [
+   {
+    "t": "Wharton professor Katy Milkman led a research project "
+   },
+   {
+    "t": "called",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " Holding the Hunger Games Hostage at the Gym, "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "participants",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " could only have "
+   },
+   {
+    "t": "access",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " to their audio "
+   },
+   {
+    "t": "devices",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " while at the gym."
+   }
+  ],
+  [
+   {
+    "t": "This uses a "
+   },
+   {
+    "t": "tempting",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " habit — listening to that awesome audiobook — and "
+   },
+   {
+    "t": "combines",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "combines",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " it with a habit people would like to build, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " may otherwise feel "
+   },
+   {
+    "t": "forced",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " to put off, like exercising."
+   }
+  ],
+  [
+   {
+    "t": "The participants "
+   },
+   {
+    "t": "whose",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " devices "
+   },
+   {
+    "t": "were",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " “held hostage” were 51 percent more likely to visit the gym."
+   }
+  ],
+  [
+   {
+    "t": "And",
+    "c": "c",
+    "id": "c1",
+    "lab": "첨가"
+   },
+   {
+    "t": " the really amazing thing is "
+   },
+   {
+    "t": "what",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " happened after it was over: nearly two-thirds opted "
+   },
+   {
+    "t": "to pay",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " to have gym-only access for their devices!"
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "습관은 나쁘지 않고 살아가는 데 필요하다",
+    "star": false
+   },
+   {
+    "label": "주제 제시",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "습관을 끊기보다 다른 습관에 붙이는 유혹 묶기",
+    "star": true
+   },
+   {
+    "label": "연구 소개",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "오디오 기기를 헬스장에서만 쓰게 해 운동과 묶음",
+    "star": false
+   },
+   {
+    "label": "연구 결과",
+    "sents": [
+     7,
+     8
+    ],
+    "text": "헬스장에 더 자주 가고 연구 뒤에도 그 방법을 고름",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Understanding how",
+   "Wharton professor Katy Milkman",
+   "The participants"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "4baaf7f24a21da0e",
+  "original_marks.json": "1556fa21f36b6702",
+  "passage_src.json": "87817c95b3c05873",
+  "study_portrait.json": "6f0326a3eba3cd3f",
+  "study_x.json": "3806044cc23858a2",
+  "topic_items.json": "ff9b943cc1c7771b",
+  "workbook_src.json": "bbdd6e7a4f051854"
+ }
+}

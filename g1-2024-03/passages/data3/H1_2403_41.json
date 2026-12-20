@@ -1,0 +1,704 @@
+{
+ "meta": {
+  "id": "H1_2403_41",
+  "grade": "고1",
+  "year": 2024,
+  "month": 3,
+  "item_no": 41,
+  "orig_type": "제목(장문)",
+  "words": 202,
+  "exam": "2024학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "다른 공동체의 규범을 아는 일의 중요성",
+  "title_ko": "말 한마디에 숨은 문화의 규범",
+  "title_en": "Why Knowing Local Norms Matters",
+  "gist_ko": "같은 말도 공동체의 규범에 따라 달리 받아들여지므로, 다른 공동체의 규범을 모르는 것이 문화 간 의사소통의 핵심 문제가 된다."
+ },
+ "kind": "long",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Norms are everywhere, defining what is “normal” and guiding our interpretations of social life at every turn.",
+   "ko": "규범은 어디에나 있어서, 무엇이 ‘정상’인지 정하고 매 순간 사회생활에 대한 우리의 해석을 이끈다."
+  },
+  {
+   "n": 2,
+   "en": "As a simple example, there is a norm in Anglo society to say Thank you to strangers who have just done something to help, such as open a door for you, point out that you’ve just dropped something, or give you directions.",
+   "ko": "간단한 예로, 영어권 사회에는 막 도움을 준 낯선 사람, 이를테면 문을 열어 주거나 방금 무언가를 떨어뜨렸다고 알려 주거나 길을 알려 준 사람에게 고맙다고 말하는 규범이 있다."
+  },
+  {
+   "n": 3,
+   "en": "There is no law that forces you to say Thank you.",
+   "ko": "여러분에게 고맙다고 말하라고 강요하는 법은 없다."
+  },
+  {
+   "n": 4,
+   "en": "But if people don’t say Thank you in these cases it is marked.",
+   "ko": "그러나 이런 경우에 사람들이 고맙다고 말하지 않으면 그 일은 눈에 띈다."
+  },
+  {
+   "n": 5,
+   "en": "People expect that you will say it.",
+   "ko": "사람들은 여러분이 그 말을 할 것이라고 기대한다."
+  },
+  {
+   "n": 6,
+   "en": "You become responsible.",
+   "ko": "여러분은 책임을 지게 된다."
+  },
+  {
+   "n": 7,
+   "en": "Failing to say it will be both surprising and worthy of criticism.",
+   "ko": "그 말을 하지 않는 것은 놀랍고도 비난받을 만한 일이 될 것이다."
+  },
+  {
+   "n": 8,
+   "en": "Not knowing the norms of another community is the central problem of cross-cultural communication.",
+   "ko": "다른 공동체의 규범을 모르는 것이 문화 간 의사소통의 핵심 문제이다."
+  },
+  {
+   "n": 9,
+   "en": "To continue the Thank you example, even though another culture may have an expression that appears translatable (many don’t), there may be different norms for its usage, for example, such that you should say Thank you only when the cost someone has caused is considerable.",
+   "ko": "감사 인사의 예를 이어 가자면, 다른 문화에 번역할 수 있어 보이는 표현이 있더라도(많은 문화에는 없다), 그 표현을 쓰는 규범은 이를테면 누군가로 인해 생긴 부담이 상당할 때만 고맙다고 말해야 하는 식으로 다를 수 있다."
+  },
+  {
+   "n": 10,
+   "en": "In such a case it would sound ridiculous (i.e., unexpected, surprising, and worthy of criticism) if you were to thank someone for something so minor as holding a door open for you.",
+   "ko": "그런 경우에, 여러분을 위해 문을 잡아 주는 일처럼 아주 사소한 일로 누군가에게 고마워한다면 그것은 우스꽝스럽게(곧 뜻밖이고 놀라우며 비난받을 만하게) 들릴 것이다."
+  }
+ ],
+ "topic": 8,
+ "gist": 8,
+ "hl": [
+  {
+   "sent": 8,
+   "text": "Not knowing the norms of another community is the central problem of cross-cultural communication."
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "As a simple example",
+   "rel": "예시"
+  },
+  {
+   "sent": 4,
+   "text": "But",
+   "rel": "역접"
+  },
+  {
+   "sent": 9,
+   "text": "even though",
+   "rel": "양보"
+  },
+  {
+   "sent": 9,
+   "text": "for example",
+   "rel": "예시"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "these cases",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "such as open a door for you",
+   "ko": "문을 열어 주거나 길을 알려 준 경우"
+  },
+  {
+   "sent": 5,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "Thank you",
+   "ko": "고맙다는 말"
+  },
+  {
+   "sent": 9,
+   "text": "its",
+   "occ": 0,
+   "to_sent": 9,
+   "to": "an expression",
+   "ko": "다른 문화에서 감사를 뜻하는 표현"
+  },
+  {
+   "sent": 10,
+   "text": "such a case",
+   "occ": 0,
+   "to_sent": 9,
+   "to": "different norms",
+   "ko": "부담이 클 때만 고맙다고 하는 규범이 있는 경우"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g0",
+   "sent": 1,
+   "pos": 22,
+   "text": "defining",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "defining",
+   "wrong": [
+    "defined"
+   ],
+   "rule": "주절 뒤에서 쉼표로 떨어져 규범이 하는 일을 덧붙이는 분사구문이고 규범이 정하는 쪽이므로 현재분사 defining 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 84,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "strangers 라는 사람 명사를 받아 뒤 절의 주어 구실을 하므로 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 98,
+   "text": "done",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "done",
+   "wrong": [
+    "did"
+   ],
+   "rule": "have just 뒤에 과거분사를 써서 현재완료를 이루므로 done 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 32,
+   "text": "to say",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to say",
+   "wrong": [
+    "saying"
+   ],
+   "rule": "force 는 목적어 뒤에 to부정사를 목적격보어로 받으므로 to say 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 55,
+   "text": "marked",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "marked",
+   "wrong": [
+    "marking"
+   ],
+   "rule": "it 은 사람들의 눈에 띄게 되는 대상이므로 is 뒤에 과거분사 marked 를 써서 수동태를 이룬다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 0,
+   "text": "Failing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Failing",
+   "wrong": [
+    "Fail"
+   ],
+   "rule": "동사 will be 가 따로 있으므로 주어로 쓰이는 동명사 Failing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 8,
+   "pos": 43,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "동명사구 Not knowing … community 가 주어이므로 단수 동사 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g14",
+   "sent": 10,
+   "pos": 109,
+   "text": "to thank",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "to thank",
+   "wrong": [
+    "thanking"
+   ],
+   "rule": "if 절의 were to 뒤에는 동사원형이 오므로 were to thank 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Norms",
+   "sent": 1,
+   "ko": "규범",
+   "gloss": "규범",
+   "syn": [
+    "standard"
+   ],
+   "ant": []
+  },
+  {
+   "text": "defining",
+   "sent": 1,
+   "ko": "규정하다, 정하다",
+   "gloss": "규정하다",
+   "syn": [
+    "determine"
+   ],
+   "ant": []
+  },
+  {
+   "text": "normal",
+   "sent": 1,
+   "ko": "정상적인, 보통의",
+   "gloss": "정상적인",
+   "syn": [
+    "ordinary"
+   ],
+   "ant": [
+    "abnormal"
+   ]
+  },
+  {
+   "text": "guiding",
+   "sent": 1,
+   "ko": "이끌다, 안내하다",
+   "gloss": "이끌다",
+   "syn": [
+    "lead"
+   ],
+   "ant": [
+    "mislead"
+   ]
+  },
+  {
+   "text": "interpretations",
+   "sent": 1,
+   "ko": "해석, 이해",
+   "gloss": "해석",
+   "syn": [
+    "understanding"
+   ],
+   "ant": [
+    "misunderstanding"
+   ]
+  },
+  {
+   "text": "strangers",
+   "sent": 2,
+   "ko": "낯선 사람",
+   "gloss": "낯선 사람",
+   "syn": [
+    "outsider"
+   ],
+   "ant": [
+    "acquaintance"
+   ]
+  },
+  {
+   "text": "forces",
+   "sent": 3,
+   "ko": "강요하다, 억지로 ~하게 하다",
+   "gloss": "강요하다",
+   "syn": [
+    "compel"
+   ],
+   "ant": []
+  },
+  {
+   "text": "responsible",
+   "sent": 6,
+   "ko": "책임이 있는",
+   "gloss": "책임이 있는",
+   "syn": [
+    "accountable"
+   ],
+   "ant": [
+    "irresponsible"
+   ]
+  },
+  {
+   "text": "Failing",
+   "sent": 7,
+   "ko": "(~을) 하지 않다, 못하다",
+   "gloss": "(~을) 하지 않다",
+   "syn": [
+    "neglect"
+   ],
+   "ant": [
+    "succeed"
+   ]
+  },
+  {
+   "text": "surprising",
+   "sent": 7,
+   "ko": "놀라운",
+   "gloss": "놀라운",
+   "syn": [
+    "astonishing"
+   ],
+   "ant": [
+    "predictable"
+   ]
+  },
+  {
+   "text": "central",
+   "sent": 8,
+   "ko": "핵심적인, 중심의",
+   "gloss": "핵심적인",
+   "syn": [
+    "main"
+   ],
+   "ant": [
+    "secondary"
+   ]
+  },
+  {
+   "text": "continue",
+   "sent": 9,
+   "ko": "계속하다, 이어 가다",
+   "gloss": "계속하다",
+   "syn": [
+    "proceed"
+   ],
+   "ant": [
+    "stop"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Norms",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " are everywhere, "
+   },
+   {
+    "t": "defining",
+    "c": "g",
+    "id": "g0",
+    "kids": [
+     {
+      "t": "defining",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " what is “"
+   },
+   {
+    "t": "normal",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": "” and "
+   },
+   {
+    "t": "guiding",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " our "
+   },
+   {
+    "t": "interpretations",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " of social life at every turn."
+   }
+  ],
+  [
+   {
+    "t": "As a simple example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", there is a norm in Anglo society to say Thank you to "
+   },
+   {
+    "t": "strangers",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " have just "
+   },
+   {
+    "t": "done",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " something to help, such as open a door for you, point out that you’ve just dropped something, or give you directions."
+   }
+  ],
+  [
+   {
+    "t": "There is no law that "
+   },
+   {
+    "t": "forces",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " you "
+   },
+   {
+    "t": "to say",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " Thank you."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": " if people don’t say Thank you in these cases it is "
+   },
+   {
+    "t": "marked",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "People expect that you will say it."
+   }
+  ],
+  [
+   {
+    "t": "You become "
+   },
+   {
+    "t": "responsible",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Failing",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "Failing",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " to say it will be both "
+   },
+   {
+    "t": "surprising",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " and worthy of criticism."
+   }
+  ],
+  [
+   {
+    "t": "Not knowing the norms of another community "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "central",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " problem of cross-cultural communication."
+   }
+  ],
+  [
+   {
+    "t": "To "
+   },
+   {
+    "t": "continue",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " the Thank you example, "
+   },
+   {
+    "t": "even though",
+    "c": "c",
+    "id": "c2",
+    "lab": "양보"
+   },
+   {
+    "t": " another culture may have an expression that appears translatable (many don’t), there may be different norms for its usage, "
+   },
+   {
+    "t": "for example",
+    "c": "c",
+    "id": "c3",
+    "lab": "예시"
+   },
+   {
+    "t": ", such that you should say Thank you only when the cost someone has caused is considerable."
+   }
+  ],
+  [
+   {
+    "t": "In such a case it would sound ridiculous (i.e., unexpected, surprising, and worthy of criticism) if you were "
+   },
+   {
+    "t": "to thank",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " someone for something so minor as holding a door open for you."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "규범은 무엇이 정상인지 정하고 우리의 해석을 이끈다",
+    "star": false
+   },
+   {
+    "label": "예시 1",
+    "sents": [
+     2,
+     7
+    ],
+    "text": "영어권에서는 도움을 준 낯선 사람에게 고맙다고 하지 않으면 눈에 띄고 비난받는다",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     8,
+     8
+    ],
+    "text": "다른 공동체의 규범을 모르는 것이 문화 간 의사소통의 핵심 문제이다",
+    "star": true
+   },
+   {
+    "label": "예시 2",
+    "sents": [
+     9,
+     10
+    ],
+    "text": "부담이 클 때만 고맙다고 하는 문화에서는 사소한 일에 하는 감사 인사가 우스꽝스럽게 들린다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "As a simple example",
+   "Not knowing",
+   "To continue the Thank you example"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "25c2493a839eb696",
+  "original_marks.json": "7b851cd585f10d93",
+  "passage_src.json": "7d6772b1ca3f1986",
+  "study_portrait.json": "355694223b798b08",
+  "study_x.json": "1735e2cd9685c7a0",
+  "topic_items.json": "55eda106586e2901",
+  "workbook_src.json": "31c50918b605c76e"
+ }
+}

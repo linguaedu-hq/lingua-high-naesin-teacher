@@ -1,0 +1,773 @@
+{
+ "meta": {
+  "id": "H1_2406_41",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 41,
+  "orig_type": "제목(장문)",
+  "words": 246,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "안전하다고 아는 고통에서 즐거움을 얻는 까닭",
+  "title_ko": "안전한 고통이 주는 즐거움",
+  "title_en": "Why Safe Pain Can Feel Good",
+  "gist_ko": "몸이 위험 신호를 보내도 실제로는 안전하다는 것을 알 때 고통은 오히려 즐거움을 낳는다."
+ },
+ "kind": "long",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "All humans, to an extent, seek activities that cause a degree of pain in order to experience pleasure, whether this is found in spicy food, strong massages, or stepping into a too-cold or too-hot bath.",
+   "ko": "모든 인간은 어느 정도 즐거움을 맛보려고 약간의 고통을 일으키는 활동을 찾으며, 매운 음식이나 강한 마사지, 너무 차갑거나 너무 뜨거운 욕조에 들어가는 일에서 그런 모습을 볼 수 있다."
+  },
+  {
+   "n": 2,
+   "en": "The key is that it is a ‘safe threat’.",
+   "ko": "핵심은 그 고통이 ‘안전한 위협’이라는 데 있다."
+  },
+  {
+   "n": 3,
+   "en": "The brain perceives the stimulus to be painful but ultimately non-threatening.",
+   "ko": "뇌는 그 자극을 아프다고 느끼지만 결국에는 위협이 되지 않는다고 받아들인다."
+  },
+  {
+   "n": 4,
+   "en": "Interestingly, this could be similar to the way humor works: a ‘safe threat’ that causes pleasure by playfully violating norms.",
+   "ko": "흥미롭게도 이는 유머가 작동하는 방식과 비슷할 수 있는데, 유머 역시 규범을 장난스럽게 어겨서 즐거움을 일으키는 ‘안전한 위협’이다."
+  },
+  {
+   "n": 5,
+   "en": "We feel uncomfortable, but safe.",
+   "ko": "우리는 불편함을 느끼면서도 한편으로는 안전하다고 여긴다."
+  },
+  {
+   "n": 6,
+   "en": "In this context, where survival is clearly not in danger, the desire for pain is actually the desire for a reward, not suffering or punishment.",
+   "ko": "생존이 위험에 처하지 않은 것이 분명한 이런 상황에서, 고통을 바라는 마음은 사실 괴로움이나 벌이 아니라 보상을 바라는 마음이다."
+  },
+  {
+   "n": 7,
+   "en": "This reward-like effect comes from the feeling of mastery over the pain.",
+   "ko": "이처럼 보상과 같은 효과는 고통을 다스린다는 느낌에서 생겨난다."
+  },
+  {
+   "n": 8,
+   "en": "The closer you look at your chilli-eating habit, the more remarkable it seems.",
+   "ko": "고추를 즐겨 먹는 습관은 자세히 들여다볼수록 더 놀랍게 보인다."
+  },
+  {
+   "n": 9,
+   "en": "When the active ingredient of chillies — capsaicin — touches the tongue, it stimulates exactly the same receptor that is activated when any of these tissues are burned.",
+   "ko": "고추의 활성 성분인 캡사이신은 혀에 닿으면, 이 조직들 가운데 어느 곳이 불에 델 때 활성화되는 수용체와 정확히 같은 수용체를 자극한다."
+  },
+  {
+   "n": 10,
+   "en": "Knowing that our body is firing off danger signals, but that we are actually completely safe, produces pleasure.",
+   "ko": "우리 몸이 위험 신호를 마구 보내고 있지만 실제로 우리는 완전히 안전하다는 것을 알면 즐거움이 생긴다."
+  },
+  {
+   "n": 11,
+   "en": "All children start off hating chilli, but many learn to derive pleasure from it through repeated exposure and knowing that they will never experience any real harm.",
+   "ko": "모든 아이는 처음에 고추를 싫어하지만, 많은 아이가 고추를 되풀이해 접하고 실제로 해를 입을 일은 전혀 없다는 것을 알게 되면서 고추에서 즐거움을 얻는 법을 배운다."
+  },
+  {
+   "n": 12,
+   "en": "Interestingly, seeking pain for the pain itself appears to be uniquely human.",
+   "ko": "흥미롭게도, 아픔 자체가 목적이 되어 아픔을 찾는 모습은 오직 인간에게서만 보이는 듯하다."
+  },
+  {
+   "n": 13,
+   "en": "The only way scientists have trained animals to have a preference for chilli or to self-harm is to have the pain always directly associated with a pleasurable reward.",
+   "ko": "과학자들이 동물에게 고추를 좋아하게 하거나 스스로를 해치도록 훈련한 방법은 오직 하나, 고통이 언제나 즐거운 보상과 곧바로 이어지게 하는 것뿐이다."
+  }
+ ],
+ "topic": 1,
+ "gist": 10,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "All humans, to an extent, seek activities that cause a degree of pain in order to experience pleasure, whether this is found in spicy food, strong massages, or stepping into a too-cold or too-hot bath."
+  },
+  {
+   "sent": 10,
+   "text": "Knowing that our body is firing off danger signals, but that we are actually completely safe, produces pleasure."
+  }
+ ],
+ "con": [
+  {
+   "sent": 5,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 10,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 11,
+   "text": "but",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "a degree of pain",
+   "ko": "약간의 고통"
+  },
+  {
+   "sent": 7,
+   "text": "This reward-like effect",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "the desire for a reward",
+   "ko": "보상을 바라는 마음"
+  },
+  {
+   "sent": 9,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 9,
+   "to": "the active ingredient of chillies",
+   "ko": "고추의 활성 성분인 캡사이신"
+  },
+  {
+   "sent": 11,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 11,
+   "to": "chilli",
+   "ko": "고추"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 26,
+   "text": "seek",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "seek",
+   "wrong": [
+    "seeks"
+   ],
+   "rule": "주어 All humans 가 복수이므로 seek 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 79,
+   "text": "to experience",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to experience",
+   "wrong": [
+    "experiencing"
+   ],
+   "rule": "in order 뒤에는 to부정사가 와서 목적을 나타내므로 to experience 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 33,
+   "text": "to be",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to be",
+   "wrong": [
+    "being"
+   ],
+   "rule": "perceive 는 목적어 뒤에 to부정사를 목적격보어로 받으므로 to be 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 77,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 a ‘safe threat’ 뒤에 오는 절에는 주어가 없어서, 그 주어 구실을 하는 관계대명사 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 111,
+   "text": "violating",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "violating",
+   "wrong": [
+    "violate"
+   ],
+   "rule": "전치사 by 뒤에는 동명사가 오므로 violating 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 6,
+   "pos": 17,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 context 뒤에 주어와 동사를 다 갖춘 절이 오므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 9,
+   "pos": 118,
+   "text": "is activated",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is activated",
+   "wrong": [
+    "activates"
+   ],
+   "rule": "수용체는 활성화되는 대상이므로 수동태 is activated 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 10,
+   "pos": 94,
+   "text": "produces",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "produces",
+   "wrong": [
+    "produce"
+   ],
+   "rule": "동명사구 Knowing … 이 주어이고 동명사 주어는 단수로 받으므로 produces 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 13,
+   "pos": 129,
+   "text": "associated",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "associated",
+   "wrong": [
+    "associating"
+   ],
+   "rule": "have 의 목적어 the pain 이 연결되는 대상이므로 목적격보어로 과거분사 associated 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "seek",
+   "sent": 1,
+   "ko": "찾다, 추구하다",
+   "gloss": "찾다",
+   "syn": [
+    "pursue"
+   ],
+   "ant": [
+    "avoid"
+   ]
+  },
+  {
+   "text": "perceives",
+   "sent": 3,
+   "ko": "인식하다, 받아들이다",
+   "gloss": "인식하다",
+   "syn": [
+    "sense"
+   ],
+   "ant": [
+    "ignore"
+   ]
+  },
+  {
+   "text": "stimulus",
+   "sent": 3,
+   "ko": "자극",
+   "gloss": "자극",
+   "syn": [
+    "trigger"
+   ],
+   "ant": [
+    "response"
+   ]
+  },
+  {
+   "text": "ultimately",
+   "sent": 3,
+   "ko": "결국, 궁극적으로",
+   "gloss": "결국",
+   "syn": [
+    "finally"
+   ],
+   "ant": [
+    "initially"
+   ]
+  },
+  {
+   "text": "violating",
+   "sent": 4,
+   "ko": "어기다, 위반하다",
+   "gloss": "어기다",
+   "syn": [
+    "break"
+   ],
+   "ant": [
+    "obey"
+   ]
+  },
+  {
+   "text": "norms",
+   "sent": 4,
+   "ko": "규범, 기준",
+   "gloss": "규범",
+   "syn": [
+    "standard"
+   ],
+   "ant": [
+    "exception"
+   ]
+  },
+  {
+   "text": "uncomfortable",
+   "sent": 5,
+   "ko": "불편한",
+   "gloss": "불편한",
+   "syn": [
+    "uneasy"
+   ],
+   "ant": [
+    "comfortable"
+   ]
+  },
+  {
+   "text": "survival",
+   "sent": 6,
+   "ko": "생존",
+   "gloss": "생존",
+   "syn": [
+    "existence"
+   ],
+   "ant": [
+    "extinction"
+   ]
+  },
+  {
+   "text": "punishment",
+   "sent": 6,
+   "ko": "벌, 처벌",
+   "gloss": "벌",
+   "syn": [
+    "penalty"
+   ],
+   "ant": [
+    "reward"
+   ]
+  },
+  {
+   "text": "remarkable",
+   "sent": 8,
+   "ko": "놀라운, 주목할 만한",
+   "gloss": "놀라운",
+   "syn": [
+    "striking"
+   ],
+   "ant": [
+    "ordinary"
+   ]
+  },
+  {
+   "text": "ingredient",
+   "sent": 9,
+   "ko": "성분, 재료",
+   "gloss": "성분",
+   "syn": [
+    "component"
+   ],
+   "ant": []
+  },
+  {
+   "text": "stimulates",
+   "sent": 9,
+   "ko": "자극하다",
+   "gloss": "자극하다",
+   "syn": [
+    "excite"
+   ],
+   "ant": [
+    "calm"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "All humans, to an extent, "
+   },
+   {
+    "t": "seek",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "seek",
+      "c": "v",
+      "id": "v0"
+     }
+    ]
+   },
+   {
+    "t": " activities that cause a degree of pain in order "
+   },
+   {
+    "t": "to experience",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " pleasure, whether this is found in spicy food, strong massages, or stepping into a too-cold or too-hot bath."
+   }
+  ],
+  [
+   {
+    "t": "The key is that it is a ‘safe threat’."
+   }
+  ],
+  [
+   {
+    "t": "The brain "
+   },
+   {
+    "t": "perceives",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "stimulus",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to be",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " painful but "
+   },
+   {
+    "t": "ultimately",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " non-threatening."
+   }
+  ],
+  [
+   {
+    "t": "Interestingly, this could be similar to the way humor works: a ‘safe threat’ "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " causes pleasure by playfully "
+   },
+   {
+    "t": "violating",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "violating",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "norms",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "We feel "
+   },
+   {
+    "t": "uncomfortable",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " safe."
+   }
+  ],
+  [
+   {
+    "t": "In this context, "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "survival",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " is clearly not in danger, the desire for pain is actually the desire for a reward, not suffering or "
+   },
+   {
+    "t": "punishment",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "This reward-like effect comes from the feeling of mastery over the pain."
+   }
+  ],
+  [
+   {
+    "t": "The closer you look at your chilli-eating habit, the more "
+   },
+   {
+    "t": "remarkable",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " it seems."
+   }
+  ],
+  [
+   {
+    "t": "When the active "
+   },
+   {
+    "t": "ingredient",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " of chillies — capsaicin — touches the tongue, it "
+   },
+   {
+    "t": "stimulates",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " exactly the same receptor that "
+   },
+   {
+    "t": "is activated",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " when any of these tissues are burned."
+   }
+  ],
+  [
+   {
+    "t": "Knowing that our body is firing off danger signals, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": " that we are actually completely safe, "
+   },
+   {
+    "t": "produces",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " pleasure."
+   }
+  ],
+  [
+   {
+    "t": "All children start off hating chilli, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c2",
+    "lab": "역접"
+   },
+   {
+    "t": " many learn to derive pleasure from it through repeated exposure and knowing that they will never experience any real harm."
+   }
+  ],
+  [
+   {
+    "t": "Interestingly, seeking pain for the pain itself appears to be uniquely human."
+   }
+  ],
+  [
+   {
+    "t": "The only way scientists have trained animals to have a preference for chilli or to self-harm is to have the pain always directly "
+   },
+   {
+    "t": "associated",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " with a pleasurable reward."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "현상",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "사람은 즐거움을 얻으려고 약간의 고통이 따르는 활동을 찾는다",
+    "star": false
+   },
+   {
+    "label": "원리",
+    "sents": [
+     2,
+     5
+    ],
+    "text": "뇌는 그 고통을 아프지만 위협은 아닌 ‘안전한 위협’으로 받아들인다 · 불편해도 안전하다고 느낌",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     6,
+     7
+    ],
+    "text": "생존이 위험하지 않으면 고통을 바라는 마음 = 보상을 바라는 마음 · 고통을 다스린다는 느낌에서 생김",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     8,
+     11
+    ],
+    "text": "고추는 화상과 같은 수용체를 자극하지만 안전하다는 것을 알기에 아이들도 차츰 즐기게 된다",
+    "star": true
+   },
+   {
+    "label": "결론",
+    "sents": [
+     12,
+     13
+    ],
+    "text": "아픔 자체를 목적으로 아픔을 찾는 일은 인간에게만 있다 · 동물은 보상과 이어질 때만 고추를 좋아함",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "The key",
+   "In this context",
+   "The closer",
+   "Interestingly"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "5aa95222909c2fde",
+  "original_marks.json": "0f1d0d06e114c5c7",
+  "passage_src.json": "c4966065fcfd4159",
+  "study_portrait.json": "857433fcc9009292",
+  "study_x.json": "7a4694ee0503088d",
+  "topic_items.json": "d984deb407b0a8cf",
+  "workbook_src.json": "893fdbc341484353"
+ }
+}

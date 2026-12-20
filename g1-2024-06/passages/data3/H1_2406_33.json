@@ -1,0 +1,726 @@
+{
+ "meta": {
+  "id": "H1_2406_33",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 33,
+  "orig_type": "빈칸",
+  "words": 132,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "부족 간 경쟁과 갈등이 이끈 인간 마음의 진화",
+  "title_ko": "부족 간 다툼이 키운 인간의 마음",
+  "title_en": "Minds Shaped by Tribal Battles",
+  "gist_ko": "다른 인간 부족과 벌인 경쟁과 갈등이 인간의 뇌를 지금처럼 진화하게 만들었을 수 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "How did the human mind evolve?",
+   "ko": "인간의 마음은 어떻게 진화했을까?"
+  },
+  {
+   "n": 2,
+   "en": "One possibility is that competition and conflicts with other human tribes caused our brains to evolve the way they did.",
+   "ko": "다른 인간 부족과 벌인 경쟁과 갈등이 우리 뇌를 지금처럼 진화하게 만들었을 가능성이 있다."
+  },
+  {
+   "n": 3,
+   "en": "A human tribe that could out-think its enemies, even slightly, possessed a vital advantage.",
+   "ko": "적보다 아주 조금이라도 한 수 앞서 생각할 수 있는 부족은 결정적인 이점을 가졌다."
+  },
+  {
+   "n": 4,
+   "en": "The ability of your tribe to imagine and predict where and when a hostile enemy tribe might strike, and plan accordingly, gives your tribe a significant military advantage.",
+   "ko": "적대적인 적 부족이 공격해 올 때와 곳을 상상하고 예측하여 그에 맞게 계획을 세우는 능력은 여러분의 부족에게 상당한 군사적 이점을 준다."
+  },
+  {
+   "n": 5,
+   "en": "The human mind became a weapon in the struggle for survival, a weapon far more decisive than any before it.",
+   "ko": "인간의 마음은 생존을 위한 싸움에서 무기가 되었고, 그 무기는 그 전의 어떤 무기보다도 훨씬 더 결정적이었다."
+  },
+  {
+   "n": 6,
+   "en": "And this mental advantage was applied, over and over, within each succeeding generation.",
+   "ko": "그리고 이 정신적 이점은 뒤를 잇는 세대마다 거듭거듭 쓰였다."
+  },
+  {
+   "n": 7,
+   "en": "The tribe that could out-think its opponents was more likely to succeed in battle and would then pass on the genes responsible for this mental advantage to its offspring.",
+   "ko": "상대보다 한 수 앞서 생각할 수 있는 부족은 싸움에서 이길 가능성이 더 컸고, 그 뒤 이 정신적 이점을 만드는 유전자를 자손에게 물려주게 되었다."
+  },
+  {
+   "n": 8,
+   "en": "You and I are the descendants of the winners.",
+   "ko": "여러분과 나는 그 승자들의 후손이다."
+  }
+ ],
+ "topic": 2,
+ "gist": 2,
+ "hl": [
+  {
+   "sent": 2,
+   "text": "competition and conflicts with other human tribes caused our brains to evolve the way they did"
+  }
+ ],
+ "con": [
+  {
+   "sent": 6,
+   "text": "And",
+   "rel": "첨가"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 5,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "The human mind",
+   "ko": "생존 싸움의 무기가 된 인간의 마음"
+  },
+  {
+   "sent": 6,
+   "text": "this mental advantage",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "a vital advantage",
+   "ko": "적보다 앞서 생각해 얻는 이점"
+  },
+  {
+   "sent": 8,
+   "text": "the winners",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "The tribe that could out-think its opponents",
+   "ko": "상대보다 앞서 생각해 싸움에서 이긴 부족"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 2,
+   "pos": 19,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "be동사 is 뒤에서 보어가 되는 완전한 절을 이끌므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 92,
+   "text": "to evolve",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to evolve",
+   "wrong": [
+    "evolve"
+   ],
+   "rule": "cause 는 「목적어 + to부정사」를 이끌므로 to evolve 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 14,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 명사 A human tribe 를 꾸미면서 뒤 절의 주어 구실을 하므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 26,
+   "text": "to imagine",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to imagine",
+   "wrong": [
+    "imagining"
+   ],
+   "rule": "명사 ability 를 뒤에서 꾸미는 to부정사이므로 to imagine 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 104,
+   "text": "plan",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "plan",
+   "wrong": [
+    "planning"
+   ],
+   "rule": "and 가 imagine · predict 와 plan 을 나란히 이으므로 동사원형 plan 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 109,
+   "text": "accordingly",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "accordingly",
+   "wrong": [
+    "according"
+   ],
+   "rule": "동사 plan 을 꾸미므로 부사 accordingly 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 122,
+   "text": "gives",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "gives",
+   "wrong": [
+    "give"
+   ],
+   "rule": "주어의 중심 명사가 단수 The ability 이므로 gives 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 70,
+   "text": "far",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "far",
+   "wrong": [
+    "very"
+   ],
+   "rule": "비교급 more decisive 를 강조할 때는 very 가 아니라 far 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 26,
+   "text": "was applied",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was applied",
+   "wrong": [
+    "applied"
+   ],
+   "rule": "이점이 쓰이는 쪽이므로 수동태 was applied 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 10,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 명사 The tribe 를 꾸미면서 뒤 절의 주어 구실을 하므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 45,
+   "text": "was",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "was",
+   "wrong": [
+    "were"
+   ],
+   "rule": "주어의 중심 명사가 단수 The tribe 이므로 was 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "evolve",
+   "sent": 1,
+   "ko": "진화하다",
+   "gloss": "진화하다",
+   "syn": [
+    "develop"
+   ],
+   "ant": []
+  },
+  {
+   "text": "possibility",
+   "sent": 2,
+   "ko": "가능성",
+   "gloss": "가능성",
+   "syn": [
+    "chance"
+   ],
+   "ant": [
+    "impossibility"
+   ]
+  },
+  {
+   "text": "conflicts",
+   "sent": 2,
+   "ko": "갈등, 충돌",
+   "gloss": "갈등",
+   "syn": [
+    "clash"
+   ],
+   "ant": [
+    "harmony"
+   ]
+  },
+  {
+   "text": "vital",
+   "sent": 3,
+   "ko": "결정적인, 매우 중요한",
+   "gloss": "결정적인",
+   "syn": [
+    "essential"
+   ],
+   "ant": [
+    "trivial"
+   ]
+  },
+  {
+   "text": "advantage",
+   "sent": 3,
+   "ko": "이점, 유리한 점",
+   "gloss": "이점",
+   "syn": [
+    "benefit"
+   ],
+   "ant": [
+    "disadvantage"
+   ]
+  },
+  {
+   "text": "predict",
+   "sent": 4,
+   "ko": "예측하다",
+   "gloss": "예측하다",
+   "syn": [
+    "forecast"
+   ],
+   "ant": []
+  },
+  {
+   "text": "hostile",
+   "sent": 4,
+   "ko": "적대적인",
+   "gloss": "적대적인",
+   "syn": [
+    "unfriendly"
+   ],
+   "ant": [
+    "friendly"
+   ]
+  },
+  {
+   "text": "significant",
+   "sent": 4,
+   "ko": "상당한, 중요한",
+   "gloss": "상당한",
+   "syn": [
+    "considerable"
+   ],
+   "ant": [
+    "minor"
+   ]
+  },
+  {
+   "text": "survival",
+   "sent": 5,
+   "ko": "생존",
+   "gloss": "생존",
+   "syn": [
+    "existence"
+   ],
+   "ant": [
+    "death"
+   ]
+  },
+  {
+   "text": "decisive",
+   "sent": 5,
+   "ko": "결정적인",
+   "gloss": "결정적인",
+   "syn": [
+    "crucial"
+   ],
+   "ant": [
+    "insignificant"
+   ]
+  },
+  {
+   "text": "opponents",
+   "sent": 7,
+   "ko": "상대, 적수",
+   "gloss": "상대",
+   "syn": [
+    "rival"
+   ],
+   "ant": [
+    "ally"
+   ]
+  },
+  {
+   "text": "descendants",
+   "sent": 8,
+   "ko": "후손",
+   "gloss": "후손",
+   "syn": [
+    "offspring"
+   ],
+   "ant": [
+    "ancestor"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "How did the human mind "
+   },
+   {
+    "t": "evolve",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": "?"
+   }
+  ],
+  [
+   {
+    "t": "One "
+   },
+   {
+    "t": "possibility",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " is "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " competition and "
+   },
+   {
+    "t": "conflicts",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " with other human tribes caused our brains "
+   },
+   {
+    "t": "to evolve",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " the way they did."
+   }
+  ],
+  [
+   {
+    "t": "A human tribe "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " could out-think its enemies, even slightly, possessed a "
+   },
+   {
+    "t": "vital",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "advantage",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "The ability of your tribe "
+   },
+   {
+    "t": "to imagine",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "predict",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " where and when a "
+   },
+   {
+    "t": "hostile",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " enemy tribe might strike, and "
+   },
+   {
+    "t": "plan",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "accordingly",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "gives",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " your tribe a "
+   },
+   {
+    "t": "significant",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " military advantage."
+   }
+  ],
+  [
+   {
+    "t": "The human mind became a weapon in the struggle for "
+   },
+   {
+    "t": "survival",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": ", a weapon "
+   },
+   {
+    "t": "far",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " more "
+   },
+   {
+    "t": "decisive",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " than any before it."
+   }
+  ],
+  [
+   {
+    "t": "And",
+    "c": "c",
+    "id": "c0",
+    "lab": "첨가"
+   },
+   {
+    "t": " this mental advantage "
+   },
+   {
+    "t": "was applied",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": ", over and over, within each succeeding generation."
+   }
+  ],
+  [
+   {
+    "t": "The tribe "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " could out-think its "
+   },
+   {
+    "t": "opponents",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "was",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " more likely to succeed in battle and would then pass on the genes responsible for this mental advantage to its offspring."
+   }
+  ],
+  [
+   {
+    "t": "You and I are the "
+   },
+   {
+    "t": "descendants",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " of the winners."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "문제 제기",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "인간의 마음은 어떻게 진화했을까",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     2,
+     2
+    ],
+    "text": "다른 부족과의 경쟁과 갈등이 뇌의 진화를 이끌었다",
+    "star": true
+   },
+   {
+    "label": "근거 1",
+    "sents": [
+     3,
+     5
+    ],
+    "text": "적보다 앞서 생각하는 부족이 이점을 가짐 · 마음이 생존의 무기가 됨",
+    "star": false
+   },
+   {
+    "label": "근거 2",
+    "sents": [
+     6,
+     7
+    ],
+    "text": "이점이 세대마다 쓰이고, 이긴 부족이 그 유전자를 자손에게 물려줌",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     8,
+     8
+    ],
+    "text": "오늘날의 우리는 그 승자들의 후손이다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "One possibility",
+   "A human tribe",
+   "And this mental advantage",
+   "You and I"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "5928288d98bb54f2",
+  "original_marks.json": "49f0de6217e431c5",
+  "passage_src.json": "46ca190160563422",
+  "study_portrait.json": "eeab18ef5c2fe507",
+  "study_x.json": "2b2a55d2d6f96600",
+  "topic_items.json": "d23ffc7b95dd0ed8",
+  "workbook_src.json": "81a718f1eab965f3"
+ }
+}

@@ -1,0 +1,709 @@
+{
+ "meta": {
+  "id": "H1_2503_29",
+  "grade": "고1",
+  "year": 2025,
+  "month": 3,
+  "item_no": 29,
+  "orig_type": "어법",
+  "words": 110,
+  "exam": "2025학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "경기 루틴이 선수의 준비와 경기력에 주는 도움",
+  "title_ko": "살피고 고치는 경기 루틴",
+  "title_en": "Routines: Check, Then Adjust",
+  "gist_ko": "경기 루틴은 선수가 경기 조건을 살피고 그에 맞게 준비를 조정해 제대로 된 경기력을 내게 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Routines enable athletes to evaluate competition conditions.",
+   "ko": "루틴은 선수들이 경기 조건을 평가할 수 있게 해 준다."
+  },
+  {
+   "n": 2,
+   "en": "For example, bouncing a ball in a volleyball service routine supplies the server with information about the ball, the floor, and the state of her muscles.",
+   "ko": "가령 배구 선수가 서브 전 루틴으로 공을 튀기면, 공과 바닥, 그리고 자기 근육이 어떤 상태인지에 관한 정보를 얻는다."
+  },
+  {
+   "n": 3,
+   "en": "This information can then be used to properly prepare for her serve.",
+   "ko": "그러면 선수는 이 정보를 활용해 서브를 제대로 준비할 수 있다."
+  },
+  {
+   "n": 4,
+   "en": "Routines also enable athletes to adjust and fine-tune their preparations based on those evaluations or in pursuit of a particular competitive goal.",
+   "ko": "루틴은 또한 선수들이 앞서 한 평가를 바탕으로, 또는 특정한 경기 목표를 이루려고 자신의 준비를 조정하고 세밀하게 다듬을 수 있게 해 준다."
+  },
+  {
+   "n": 5,
+   "en": "This adaptation can involve adjustment to the conditions, rivals, competitive situation, or internal influences that can affect performance.",
+   "ko": "이렇게 맞춰 가는 일에는 경기 조건, 상대 선수, 경기 상황, 또는 경기력에 영향을 줄 수 있는 선수 안쪽의 요인에 맞춘 조정이 들어갈 수 있다."
+  },
+  {
+   "n": 6,
+   "en": "Just like adjusting a race-car engine to the conditions of the track, air temperature, and weather, routines adjust all competitive components to achieve proper performance.",
+   "ko": "경주용 자동차 엔진을 경주로 상태와 기온, 날씨에 맞게 조정하듯이, 루틴은 제대로 된 경기력을 내려고 경기의 모든 요소를 조정한다."
+  }
+ ],
+ "topic": 1,
+ "gist": 6,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "Routines enable athletes to evaluate competition conditions"
+  },
+  {
+   "sent": 6,
+   "text": "routines adjust all competitive components to achieve proper performance"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "For example",
+   "rel": "예시"
+  },
+  {
+   "sent": 4,
+   "text": "also",
+   "rel": "첨가"
+  },
+  {
+   "sent": 6,
+   "text": "Just like",
+   "rel": "비교"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "her",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "the server",
+   "ko": "서브하는 선수"
+  },
+  {
+   "sent": 3,
+   "text": "This information",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "information about the ball, the floor, and the state of her muscles",
+   "ko": "공 · 바닥 · 근육 상태에 관한 정보"
+  },
+  {
+   "sent": 4,
+   "text": "those evaluations",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "evaluate competition conditions",
+   "ko": "경기 조건을 평가한 것"
+  },
+  {
+   "sent": 5,
+   "text": "This adaptation",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "adjust and fine-tune their preparations",
+   "ko": "준비를 조정하고 다듬는 일"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 25,
+   "text": "to evaluate",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to evaluate",
+   "wrong": [
+    "evaluating"
+   ],
+   "rule": "enable 은 「목적어 + to부정사」를 목적격보어로 쓰므로 athletes 뒤에 to evaluate 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 13,
+   "text": "bouncing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "bouncing",
+   "wrong": [
+    "bounce"
+   ],
+   "rule": "supplies 앞에서 문장의 주어가 되므로 동명사 bouncing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 61,
+   "text": "supplies",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "supplies",
+   "wrong": [
+    "supply"
+   ],
+   "rule": "동명사구 주어 bouncing a ball 은 단수로 받으므로 supplies 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 26,
+   "text": "be used",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "be used",
+   "wrong": [
+    "use"
+   ],
+   "rule": "정보는 선수가 쓰는 대상이라 can 뒤에 be used 를 써서 수동태로 나타낸다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 37,
+   "text": "properly",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "properly",
+   "wrong": [
+    "proper"
+   ],
+   "rule": "동사 prepare 를 꾸미므로 형용사 proper 가 아니라 부사 properly 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 30,
+   "text": "to adjust",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to adjust",
+   "wrong": [
+    "adjusting"
+   ],
+   "rule": "enable 은 목적어 뒤에 to부정사를 쓰므로 athletes 뒤에 to adjust 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 44,
+   "text": "fine-tune",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "fine-tune",
+   "wrong": [
+    "fine-tuning"
+   ],
+   "rule": "and 가 to 뒤의 adjust 와 fine-tune 을 이어 주므로 같은 동사원형 fine-tune 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 112,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "influences 를 꾸미는 절에 주어가 없으니 선행사를 받는 주격 관계대명사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 10,
+   "text": "adjusting",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "adjusting",
+   "wrong": [
+    "adjust"
+   ],
+   "rule": "전치사 like 뒤에는 명사 구실을 하는 동명사 adjusting 이 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 143,
+   "text": "to achieve",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to achieve",
+   "wrong": [
+    "achieve"
+   ],
+   "rule": "루틴이 모든 요소를 조정하는 까닭을 밝혀 「경기력을 내려고」의 뜻이 되므로 to achieve 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Routines",
+   "sent": 1,
+   "ko": "루틴, 늘 하는 순서",
+   "gloss": "루틴",
+   "syn": [
+    "habit"
+   ],
+   "ant": []
+  },
+  {
+   "text": "enable",
+   "sent": 1,
+   "ko": "~할 수 있게 하다",
+   "gloss": "~할 수 있게 하다",
+   "syn": [
+    "allow"
+   ],
+   "ant": [
+    "prevent"
+   ]
+  },
+  {
+   "text": "evaluate",
+   "sent": 1,
+   "ko": "평가하다, 살피다",
+   "gloss": "평가하다",
+   "syn": [
+    "assess"
+   ],
+   "ant": [
+    "overlook"
+   ]
+  },
+  {
+   "text": "competition",
+   "sent": 1,
+   "ko": "경기, 시합",
+   "gloss": "경기",
+   "syn": [
+    "contest"
+   ],
+   "ant": []
+  },
+  {
+   "text": "supplies",
+   "sent": 2,
+   "ko": "주다, 공급하다",
+   "gloss": "주다",
+   "syn": [
+    "provide"
+   ],
+   "ant": [
+    "withhold"
+   ]
+  },
+  {
+   "text": "properly",
+   "sent": 3,
+   "ko": "제대로, 적절하게",
+   "gloss": "제대로",
+   "syn": [
+    "correctly"
+   ],
+   "ant": [
+    "wrongly"
+   ]
+  },
+  {
+   "text": "particular",
+   "sent": 4,
+   "ko": "특정한",
+   "gloss": "특정한",
+   "syn": [
+    "specific"
+   ],
+   "ant": [
+    "general"
+   ]
+  },
+  {
+   "text": "rivals",
+   "sent": 5,
+   "ko": "상대, 경쟁자",
+   "gloss": "상대",
+   "syn": [
+    "competitor"
+   ],
+   "ant": [
+    "ally"
+   ]
+  },
+  {
+   "text": "internal",
+   "sent": 5,
+   "ko": "안쪽의, 내적인",
+   "gloss": "안쪽의",
+   "syn": [
+    "inner"
+   ],
+   "ant": [
+    "external"
+   ]
+  },
+  {
+   "text": "components",
+   "sent": 6,
+   "ko": "요소, 구성 요소",
+   "gloss": "요소",
+   "syn": [
+    "part"
+   ],
+   "ant": [
+    "whole"
+   ]
+  },
+  {
+   "text": "achieve",
+   "sent": 6,
+   "ko": "이루다, 해내다",
+   "gloss": "이루다",
+   "syn": [
+    "accomplish"
+   ],
+   "ant": [
+    "fail"
+   ]
+  },
+  {
+   "text": "proper",
+   "sent": 6,
+   "ko": "제대로 된, 적절한",
+   "gloss": "제대로 된",
+   "syn": [
+    "appropriate"
+   ],
+   "ant": [
+    "improper"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Routines",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "enable",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " athletes "
+   },
+   {
+    "t": "to evaluate",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "evaluate",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "competition",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " conditions."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "bouncing",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " a ball in a volleyball service routine "
+   },
+   {
+    "t": "supplies",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "supplies",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " the server with information about the ball, the floor, and the state of her muscles."
+   }
+  ],
+  [
+   {
+    "t": "This information can then "
+   },
+   {
+    "t": "be used",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " to "
+   },
+   {
+    "t": "properly",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "properly",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " prepare for her serve."
+   }
+  ],
+  [
+   {
+    "t": "Routines "
+   },
+   {
+    "t": "also",
+    "c": "c",
+    "id": "c1",
+    "lab": "첨가"
+   },
+   {
+    "t": " enable athletes "
+   },
+   {
+    "t": "to adjust",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "fine-tune",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " their preparations based on those evaluations or in pursuit of a "
+   },
+   {
+    "t": "particular",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " competitive goal."
+   }
+  ],
+  [
+   {
+    "t": "This adaptation can involve adjustment to the conditions, "
+   },
+   {
+    "t": "rivals",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": ", competitive situation, or "
+   },
+   {
+    "t": "internal",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " influences "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " can affect performance."
+   }
+  ],
+  [
+   {
+    "t": "Just like",
+    "c": "c",
+    "id": "c2",
+    "lab": "비교"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "adjusting",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " a race-car engine to the conditions of the track, air temperature, and weather, routines adjust all competitive "
+   },
+   {
+    "t": "components",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to achieve",
+    "c": "g",
+    "id": "g10",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "achieve",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "proper",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " performance."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "루틴은 경기 조건을 평가하게 해 준다",
+    "star": false
+   },
+   {
+    "label": "본론 1",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "서브 전 공 튀기기 → 공 · 바닥 · 근육 상태를 알고 서브 준비",
+    "star": false
+   },
+   {
+    "label": "본론 2",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "루틴은 평가와 목표에 따라 준비를 조정하게 해 준다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "엔진을 맞추듯 경기의 모든 요소를 조정해 경기력을 낸다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "For example",
+   "also",
+   "Just like"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "099fef8d9f4c3f38",
+  "original_marks.json": "2aace2c766437219",
+  "passage_src.json": "fbd3a0ba4d3d5e2c",
+  "study_portrait.json": "40779f21949da8e0",
+  "study_x.json": "8039f74739fc851e",
+  "topic_items.json": "d136e679e3d72370",
+  "workbook_src.json": "96d06dca34c01960"
+ }
+}

@@ -1,0 +1,723 @@
+{
+ "meta": {
+  "id": "H1_2503_36",
+  "grade": "고1",
+  "year": 2025,
+  "month": 3,
+  "item_no": 36,
+  "exam": "2025학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "동물의 생각과 개념을 가진 것의 차이",
+  "title_ko": "생각한다고 개념이 있는 것은 아니다",
+  "title_en": "Can Animals Think Without Concepts?",
+  "gist_ko": "동물이 생각할 수 있다고 해서 개념을 가진 것은 아니며, 개념이 있다고 말하려면 특정한 능력까지 보여야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Let’s assume that at least some animals are capable of thinking despite lacking a language.",
+   "ko": "적어도 일부 동물은 언어가 없어도 생각할 수 있다고 가정하자."
+  },
+  {
+   "n": 2,
+   "en": "This doesn’t necessarily mean that they possess concepts, for some forms of thought may be nonconceptual.",
+   "ko": "그렇다고 동물에게 반드시 개념이 있다는 뜻은 아니다. 어떤 생각은 개념 없이도 이루어질 수 있기 때문이다."
+  },
+  {
+   "n": 3,
+   "en": "We can imagine, for instance, a squirrel who is planning how to get from the branch she’s currently standing on to a branch from the tree in front.",
+   "ko": "예를 들어, 지금 서 있는 나뭇가지에서 앞에 있는 나무의 가지로 어떻게 건너갈지 궁리하는 다람쥐 한 마리를 떠올릴 수 있다."
+  },
+  {
+   "n": 4,
+   "en": "To do this, in principle she doesn’t need a concept of branch nor a concept of tree.",
+   "ko": "이 일을 하는 데에 다람쥐에게는 원칙적으로 나뭇가지라는 개념도, 나무라는 개념도 필요하지 않다."
+  },
+  {
+   "n": 5,
+   "en": "It might be enough for her to have, for example, the ability to think in images; to make a mental map of the tree where she can imagine and try out different routes.",
+   "ko": "다람쥐에게는 그림으로 생각하는 능력, 곧 나무를 머릿속 지도로 그려 그 위에서 여러 경로를 떠올리고 시험해 보는 능력만 있어도 충분할 수 있다."
+  },
+  {
+   "n": 6,
+   "en": "This doesn’t imply that squirrels lack concepts, simply that they don’t need them for this concrete form of thinking.",
+   "ko": "이 말은 다람쥐에게 개념이 없다는 뜻이 아니다. 이처럼 구체적인 생각을 할 때는 개념이 필요 없다는 뜻일 뿐이다."
+  },
+  {
+   "n": 7,
+   "en": "For us to be able to say that an animal has concepts, we have to show not just that she’s capable of thinking, but also that she has certain specific abilities.",
+   "ko": "어떤 동물에게 개념이 있다고 말하려면, 그 동물이 생각할 수 있다는 점뿐 아니라 어떤 특정한 능력을 지녔다는 점까지 보여 주어야 한다."
+  }
+ ],
+ "topic": 2,
+ "gist": 7,
+ "hl": [
+  {
+   "sent": 2,
+   "text": "This doesn’t necessarily mean that they possess concepts, for some forms of thought may be nonconceptual"
+  },
+  {
+   "sent": 7,
+   "text": "we have to show not just that she’s capable of thinking, but also that she has certain specific abilities"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "for instance",
+   "rel": "예시"
+  },
+  {
+   "sent": 5,
+   "text": "for example",
+   "rel": "예시"
+  },
+  {
+   "sent": 7,
+   "text": "but also",
+   "rel": "첨가"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "at least some animals are capable of thinking",
+   "ko": "일부 동물이 언어 없이도 생각할 수 있다는 것"
+  },
+  {
+   "sent": 4,
+   "text": "To do this",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "how to get from the branch",
+   "ko": "앞 나무의 가지로 건너갈 길을 궁리하는 일"
+  },
+  {
+   "sent": 6,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "she doesn’t need a concept of branch",
+   "ko": "다람쥐가 개념 없이 머릿속 그림으로 길을 찾을 수 있다는 것"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 55,
+   "text": "thinking",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "thinking",
+   "wrong": [
+    "think"
+   ],
+   "rule": "전치사 of 뒤라 동명사 thinking 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 72,
+   "text": "lacking",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "lacking",
+   "wrong": [
+    "lacked"
+   ],
+   "rule": "전치사 despite 뒤라 동명사 lacking 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 40,
+   "text": "possess",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "possess",
+   "wrong": [
+    "possesses"
+   ],
+   "rule": "that 절의 주어 they 가 복수라 possess 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 41,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 명사 a squirrel 을 꾸미며 뒤 절의 주어가 되므로 주격 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 48,
+   "text": "planning",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "planning",
+   "wrong": [
+    "plan"
+   ],
+   "rule": "be동사 is 뒤에서 지금 궁리하는 중임을 나타내는 현재진행이라 planning 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 19,
+   "text": "for her",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "for her",
+   "wrong": [
+    "of her"
+   ],
+   "rule": "to have 의 의미상 주어는 「for + 목적격」으로 나타내므로 for her 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 81,
+   "text": "to make",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "to make",
+   "wrong": [
+    "making"
+   ],
+   "rule": "앞의 to think in images 를 풀어 말하는 말이라 같은 꼴 to make 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 114,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤 절이 빠진 성분 없이 완전하고 장소인 a mental map of the tree 를 꾸미므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 140,
+   "text": "try",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "try",
+   "wrong": [
+    "trying"
+   ],
+   "rule": "조동사 can 뒤에서 imagine 과 and 로 이어지므로 동사원형 try 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 34,
+   "text": "lack",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "lack",
+   "wrong": [
+    "lacks"
+   ],
+   "rule": "that 절의 주어 squirrels 가 복수라 lack 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 7,
+   "text": "to be",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to be",
+   "wrong": [
+    "being"
+   ],
+   "rule": "For us 를 의미상 주어로 둔 to부정사가 「~하려면」이라는 목적을 나타내므로 to be 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "assume",
+   "sent": 1,
+   "ko": "가정하다",
+   "gloss": "가정하다",
+   "syn": [
+    "suppose"
+   ],
+   "ant": []
+  },
+  {
+   "text": "lacking",
+   "sent": 1,
+   "ko": "~이 없다, 부족하다",
+   "gloss": "~이 없다",
+   "syn": [
+    "be without"
+   ],
+   "ant": [
+    "possess"
+   ]
+  },
+  {
+   "text": "necessarily",
+   "sent": 2,
+   "ko": "반드시",
+   "gloss": "반드시",
+   "syn": [
+    "inevitably"
+   ],
+   "ant": []
+  },
+  {
+   "text": "possess",
+   "sent": 2,
+   "ko": "가지다, 지니다",
+   "gloss": "가지다",
+   "syn": [
+    "own"
+   ],
+   "ant": [
+    "lack"
+   ]
+  },
+  {
+   "text": "concepts",
+   "sent": 2,
+   "ko": "개념",
+   "gloss": "개념",
+   "syn": [
+    "notion"
+   ],
+   "ant": []
+  },
+  {
+   "text": "imagine",
+   "sent": 3,
+   "ko": "상상하다, 떠올리다",
+   "gloss": "상상하다",
+   "syn": [
+    "picture"
+   ],
+   "ant": []
+  },
+  {
+   "text": "currently",
+   "sent": 3,
+   "ko": "지금, 현재",
+   "gloss": "지금",
+   "syn": [
+    "presently"
+   ],
+   "ant": [
+    "previously"
+   ]
+  },
+  {
+   "text": "ability",
+   "sent": 5,
+   "ko": "능력",
+   "gloss": "능력",
+   "syn": [
+    "capacity"
+   ],
+   "ant": [
+    "inability"
+   ]
+  },
+  {
+   "text": "mental",
+   "sent": 5,
+   "ko": "마음속의, 정신의",
+   "gloss": "마음속의",
+   "syn": [
+    "psychological"
+   ],
+   "ant": [
+    "physical"
+   ]
+  },
+  {
+   "text": "routes",
+   "sent": 5,
+   "ko": "경로, 길",
+   "gloss": "경로",
+   "syn": [
+    "path"
+   ],
+   "ant": []
+  },
+  {
+   "text": "concrete",
+   "sent": 6,
+   "ko": "구체적인",
+   "gloss": "구체적인",
+   "syn": [
+    "tangible"
+   ],
+   "ant": [
+    "abstract"
+   ]
+  },
+  {
+   "text": "specific",
+   "sent": 7,
+   "ko": "특정한",
+   "gloss": "특정한",
+   "syn": [
+    "particular"
+   ],
+   "ant": [
+    "general"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Let’s "
+   },
+   {
+    "t": "assume",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " that at least some animals are capable of "
+   },
+   {
+    "t": "thinking",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " despite "
+   },
+   {
+    "t": "lacking",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "lacking",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " a language."
+   }
+  ],
+  [
+   {
+    "t": "This doesn’t "
+   },
+   {
+    "t": "necessarily",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " mean that they "
+   },
+   {
+    "t": "possess",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "possess",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "concepts",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": ", for some forms of thought may be nonconceptual."
+   }
+  ],
+  [
+   {
+    "t": "We can "
+   },
+   {
+    "t": "imagine",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "for instance",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", a squirrel "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " is "
+   },
+   {
+    "t": "planning",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " how to get from the branch she’s "
+   },
+   {
+    "t": "currently",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " standing on to a branch from the tree in front."
+   }
+  ],
+  [
+   {
+    "t": "To do this, in principle she doesn’t need a concept of branch nor a concept of tree."
+   }
+  ],
+  [
+   {
+    "t": "It might be enough "
+   },
+   {
+    "t": "for her",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " to have, "
+   },
+   {
+    "t": "for example",
+    "c": "c",
+    "id": "c1",
+    "lab": "예시"
+   },
+   {
+    "t": ", the "
+   },
+   {
+    "t": "ability",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " to think in images; "
+   },
+   {
+    "t": "to make",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "mental",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " map of the tree "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " she can imagine and "
+   },
+   {
+    "t": "try",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " out different "
+   },
+   {
+    "t": "routes",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "This doesn’t imply that squirrels "
+   },
+   {
+    "t": "lack",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " concepts, simply that they don’t need them for this "
+   },
+   {
+    "t": "concrete",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " form of thinking."
+   }
+  ],
+  [
+   {
+    "t": "For us "
+   },
+   {
+    "t": "to be",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " able to say that an animal has concepts, we have to show not just that she’s capable of thinking, "
+   },
+   {
+    "t": "but also",
+    "c": "c",
+    "id": "c2",
+    "lab": "첨가"
+   },
+   {
+    "t": " that she has certain "
+   },
+   {
+    "t": "specific",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " abilities."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주장",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "언어 없이 생각하는 동물 → 그렇다고 개념이 있는 것은 아님",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     3,
+     5
+    ],
+    "text": "다람쥐: 나뭇가지 · 나무 개념 없이 머릿속 지도로 건너갈 길을 궁리함",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     6,
+     7
+    ],
+    "text": "개념이 있다고 하려면 생각하는 능력 + 특정한 능력까지 보여야 함",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "for instance",
+   "This doesn’t imply"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "42bf5027fcfaa7b4",
+  "check_conf.json": "63ebc5cc0a1d3469",
+  "original_marks.json": "1f91676f2d961eaa",
+  "passage_src.json": "72951a6c55d78795",
+  "source_restored.json": "bcb7dad24937219d",
+  "study_portrait.json": "f775a010823e8ee7",
+  "study_x.json": "67852839714b97b1",
+  "topic_items.json": "5d52d42710ec3254",
+  "workbook_src.json": "26338ff875155fcb"
+ }
+}

@@ -1,0 +1,672 @@
+{
+ "meta": {
+  "id": "H1_2403_33",
+  "grade": "고1",
+  "year": 2024,
+  "month": 3,
+  "item_no": 33,
+  "orig_type": "빈칸",
+  "words": 135,
+  "exam": "2024학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "잠든 동물이 자극에 반응하지 않는 특성",
+  "title_ko": "자극에 반응하지 않는 잠",
+  "title_en": "Sleep and the Shut-Off Senses",
+  "gist_ko": "잠든 동물과 사람은 주변 자극에 평소처럼 반응하지 않으며, 이 지각 차단은 잠을 지켜 주는 잠의 핵심 특성이다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "One of the most striking characteristics of a sleeping animal or person is that they do not respond normally to environmental stimuli.",
+   "ko": "잠이 든 동물이나 사람에게서 가장 눈에 띄는 특성 하나는 주변의 자극에 평소처럼 반응하지 않는다는 점이다."
+  },
+  {
+   "n": 2,
+   "en": "If you open the eyelids of a sleeping mammal the eyes will not see normally — they are functionally blind.",
+   "ko": "잠든 포유동물의 눈꺼풀을 들어 올려도 눈은 제대로 보지 못하는데, 기능으로 따지면 앞을 못 보는 상태이다."
+  },
+  {
+   "n": 3,
+   "en": "Some visual information apparently gets in, but it is not normally processed as it is shortened or weakened; same with the other sensing systems.",
+   "ko": "시각 정보가 얼마간 들어오는 것처럼 보이지만, 짧아지거나 약해진 탓에 평소처럼 처리되지 않으며, 다른 감각 체계도 사정이 같다."
+  },
+  {
+   "n": 4,
+   "en": "Stimuli are registered but not processed normally and they fail to wake the individual.",
+   "ko": "자극은 감지되기는 해도 평소처럼 처리되지 않고, 잠든 개체를 깨우지도 못한다."
+  },
+  {
+   "n": 5,
+   "en": "Perceptual disengagement probably serves the function of protecting sleep, so some authors do not count it as part of the definition of sleep itself.",
+   "ko": "지각 차단은 아마 잠을 지키는 구실을 하므로, 몇몇 저자는 이를 잠 자체의 정의에는 넣지 않는다."
+  },
+  {
+   "n": 6,
+   "en": "But as sleep would be impossible without it, it seems essential to its definition.",
+   "ko": "하지만 지각 차단이 없다면 잠이 불가능할 것이므로, 지각 차단은 잠을 정의하는 데 꼭 필요한 요소로 보인다."
+  },
+  {
+   "n": 7,
+   "en": "Nevertheless, many animals (including humans) use the intermediate state of drowsiness to derive some benefits of sleep without total perceptual disengagement.",
+   "ko": "그런데도 사람을 비롯한 많은 동물은 졸음이라는 중간 상태를 이용해, 지각을 완전히 차단하지 않고도 잠의 이점을 얼마간 얻는다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "they do not respond normally to environmental stimuli"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 6,
+   "text": "But",
+   "rel": "역접"
+  },
+  {
+   "sent": 7,
+   "text": "Nevertheless",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 1,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "a sleeping animal or person",
+   "ko": "잠든 동물이나 사람"
+  },
+  {
+   "sent": 3,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "Some visual information",
+   "ko": "들어온 시각 정보"
+  },
+  {
+   "sent": 5,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "Perceptual disengagement",
+   "ko": "지각 차단"
+  },
+  {
+   "sent": 6,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "Perceptual disengagement",
+   "ko": "지각 차단"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 72,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어가 One of ~ 꼴이라 핵심 주어 One 에 맞추어 단수 동사 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 75,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤에 주어와 동사를 다 갖춘 절이 와서 보어가 되므로 명사절 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 67,
+   "text": "processed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "processed",
+   "wrong": [
+    "processing"
+   ],
+   "rule": "정보는 처리되는 쪽이라 is not 뒤에 과거분사 processed 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 86,
+   "text": "shortened",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "shortened",
+   "wrong": [
+    "shortening"
+   ],
+   "rule": "정보가 짧아지는 쪽이라 is 뒤에 과거분사 shortened 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 12,
+   "text": "registered",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "registered",
+   "wrong": [
+    "registering"
+   ],
+   "rule": "자극은 감지되는 쪽이라 are 뒤에 과거분사 registered 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 64,
+   "text": "to wake",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to wake",
+   "wrong": [
+    "waking"
+   ],
+   "rule": "fail 다음에 오는 동사는 to부정사 꼴이 되므로 to wake 로 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 57,
+   "text": "protecting",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "protecting",
+   "wrong": [
+    "protect"
+   ],
+   "rule": "전치사 of 뒤에는 동명사가 오므로 protecting 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 87,
+   "text": "to derive",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to derive",
+   "wrong": [
+    "deriving"
+   ],
+   "rule": "졸음 상태를 이용하는 까닭(이점을 얻음)을 밝히므로 to부정사 to derive 로 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "striking",
+   "sent": 1,
+   "ko": "눈에 띄는",
+   "gloss": "눈에 띄는",
+   "syn": [
+    "noticeable"
+   ],
+   "ant": [
+    "ordinary"
+   ]
+  },
+  {
+   "text": "characteristics",
+   "sent": 1,
+   "ko": "특성, 특징",
+   "gloss": "특성",
+   "syn": [
+    "feature"
+   ],
+   "ant": []
+  },
+  {
+   "text": "respond",
+   "sent": 1,
+   "ko": "반응하다",
+   "gloss": "반응하다",
+   "syn": [
+    "react"
+   ],
+   "ant": [
+    "ignore"
+   ]
+  },
+  {
+   "text": "stimuli",
+   "sent": 1,
+   "ko": "자극",
+   "gloss": "자극",
+   "syn": [
+    "trigger"
+   ],
+   "ant": []
+  },
+  {
+   "text": "weakened",
+   "sent": 3,
+   "ko": "약하게 하다",
+   "gloss": "약하게 하다",
+   "syn": [
+    "reduce"
+   ],
+   "ant": [
+    "strengthen"
+   ]
+  },
+  {
+   "text": "impossible",
+   "sent": 6,
+   "ko": "불가능한",
+   "gloss": "불가능한",
+   "syn": [
+    "unachievable"
+   ],
+   "ant": [
+    "possible"
+   ]
+  },
+  {
+   "text": "essential",
+   "sent": 6,
+   "ko": "꼭 필요한",
+   "gloss": "꼭 필요한",
+   "syn": [
+    "vital"
+   ],
+   "ant": [
+    "unnecessary"
+   ]
+  },
+  {
+   "text": "intermediate",
+   "sent": 7,
+   "ko": "중간의",
+   "gloss": "중간의",
+   "syn": [
+    "middle"
+   ],
+   "ant": [
+    "extreme"
+   ]
+  },
+  {
+   "text": "drowsiness",
+   "sent": 7,
+   "ko": "졸음",
+   "gloss": "졸음",
+   "syn": [
+    "sleepiness"
+   ],
+   "ant": [
+    "alertness"
+   ]
+  },
+  {
+   "text": "derive",
+   "sent": 7,
+   "ko": "얻다, 끌어내다",
+   "gloss": "얻다",
+   "syn": [
+    "obtain"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "benefits",
+   "sent": 7,
+   "ko": "이점, 이익",
+   "gloss": "이점",
+   "syn": [
+    "advantage"
+   ],
+   "ant": [
+    "drawback"
+   ]
+  },
+  {
+   "text": "total",
+   "sent": 7,
+   "ko": "완전한",
+   "gloss": "완전한",
+   "syn": [
+    "complete"
+   ],
+   "ant": [
+    "partial"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "One of the most "
+   },
+   {
+    "t": "striking",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "characteristics",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " of a sleeping animal or person "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " they do not "
+   },
+   {
+    "t": "respond",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " normally to environmental "
+   },
+   {
+    "t": "stimuli",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "If you open the eyelids of a sleeping mammal the eyes will not see normally — they are functionally blind."
+   }
+  ],
+  [
+   {
+    "t": "Some visual information apparently gets in, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " it is not normally "
+   },
+   {
+    "t": "processed",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " as it is "
+   },
+   {
+    "t": "shortened",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " or "
+   },
+   {
+    "t": "weakened",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "; same with the other sensing systems."
+   }
+  ],
+  [
+   {
+    "t": "Stimuli are "
+   },
+   {
+    "t": "registered",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " but not processed normally and they fail "
+   },
+   {
+    "t": "to wake",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " the individual."
+   }
+  ],
+  [
+   {
+    "t": "Perceptual disengagement probably serves the function of "
+   },
+   {
+    "t": "protecting",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " sleep, so some authors do not count it as part of the definition of sleep itself."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": " as sleep would be "
+   },
+   {
+    "t": "impossible",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " without it, it seems "
+   },
+   {
+    "t": "essential",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " to its definition."
+   }
+  ],
+  [
+   {
+    "t": "Nevertheless",
+    "c": "c",
+    "id": "c2",
+    "lab": "역접"
+   },
+   {
+    "t": ", many animals (including humans) use the "
+   },
+   {
+    "t": "intermediate",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " state of "
+   },
+   {
+    "t": "drowsiness",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to derive",
+    "c": "g",
+    "id": "g10",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "derive",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " some "
+   },
+   {
+    "t": "benefits",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " of sleep without "
+   },
+   {
+    "t": "total",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " perceptual disengagement."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "정의",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "잠든 동물과 사람은 주변 자극에 평소처럼 반응하지 않는다",
+    "star": true
+   },
+   {
+    "label": "예시",
+    "sents": [
+     2,
+     4
+    ],
+    "text": "눈을 떠도 보지 못하고, 자극은 감지되지만 처리되지 않아 깨지 않는다",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "지각 차단은 잠을 지키며, 이것이 없으면 잠도 없어 정의에 꼭 필요하다",
+    "star": false
+   },
+   {
+    "label": "시사점",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "졸음 상태에서는 완전한 차단 없이도 잠의 이점 일부를 얻는다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "If you open the eyelids",
+   "Perceptual disengagement",
+   "Nevertheless"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "429b2d40ea48afe2",
+  "original_marks.json": "8ffa30b02ed94b8f",
+  "passage_src.json": "c26e9d271f5c9243",
+  "study_portrait.json": "e65df847b20a74b9",
+  "study_x.json": "d450ec16ca0647e6",
+  "topic_items.json": "b93c41abdae62dfb",
+  "workbook_src.json": "64c743c172e1d633"
+ }
+}

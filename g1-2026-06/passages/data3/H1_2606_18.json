@@ -1,0 +1,664 @@
+{
+ "meta": {
+  "id": "H1_2606_18",
+  "grade": "고1",
+  "year": 2026,
+  "month": 6,
+  "item_no": 18,
+  "orig_type": "기타",
+  "words": 92,
+  "exam": "2026학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "주민 센터 책 기부 행사에 참여해 달라는 부탁",
+  "title_ko": "책 기부 행사 참여 안내",
+  "title_en": "Share Your Books with Young Readers",
+  "gist_ko": "주민 센터장이 아이들의 독서 프로그램을 도울 책 기부 행사에 주민들을 초대한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Dear Residents, I am Trixie Mitchell, the director of the Riverside Community Center.",
+   "ko": "주민 여러분께, 저는 Riverside 주민 센터의 센터장 Trixie Mitchell이에요."
+  },
+  {
+   "n": 2,
+   "en": "I am pleased to invite you to a book donation drive.",
+   "ko": "여러분을 저희 책 기부 행사에 모시게 되어 기뻐요."
+  },
+  {
+   "n": 3,
+   "en": "We are collecting used books to support our reading programs for children and teenagers.",
+   "ko": "저희 센터의 어린이 · 청소년 독서 프로그램에 보탬이 되도록 지금 헌책을 모으고 있어요."
+  },
+  {
+   "n": 4,
+   "en": "By donating books, you can help young readers discover the joy of reading.",
+   "ko": "책을 기부하시면 어린 독자들이 책 읽는 즐거움을 알게 되도록 도울 수 있어요."
+  },
+  {
+   "n": 5,
+   "en": "Any books in good condition are gladly accepted, including novels, poetry, and non-fiction books.",
+   "ko": "상태가 좋은 책이라면 소설, 시, 논픽션 책을 비롯해 어떤 책이든 기꺼이 받아요."
+  },
+  {
+   "n": 6,
+   "en": "You can bring your books to our community center during our operating hours.",
+   "ko": "책은 운영 시간에 저희 주민 센터로 가져오시면 돼요."
+  },
+  {
+   "n": 7,
+   "en": "We would be grateful if you could join this meaningful event.",
+   "ko": "이 뜻깊은 행사에 함께해 주신다면 무척 고맙겠어요."
+  },
+  {
+   "n": 8,
+   "en": "Sincerely, Trixie Mitchell",
+   "ko": "진심을 담아, Trixie Mitchell 드림"
+  }
+ ],
+ "topic": 2,
+ "gist": 2,
+ "hl": [
+  {
+   "sent": 2,
+   "text": "I am pleased to invite you to a book donation drive"
+  }
+ ],
+ "con": [
+  {
+   "sent": 7,
+   "text": "if",
+   "rel": "조건"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 7,
+   "text": "this meaningful event",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "a book donation drive",
+   "ko": "주민 센터가 여는 책 기부 행사"
+  },
+  {
+   "sent": 6,
+   "text": "our community center",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "the Riverside Community Center",
+   "ko": "글쓴이가 맡고 있는 Riverside 주민 센터"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 2,
+   "pos": 5,
+   "text": "pleased",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "pleased",
+   "wrong": [
+    "pleasing"
+   ],
+   "rule": "주어 I 가 기쁨을 느끼는 쪽이므로 감정 분사 가운데 과거분사 pleased 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 13,
+   "text": "to invite",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to invite",
+   "wrong": [
+    "inviting"
+   ],
+   "rule": "감정을 나타내는 pleased 뒤에 to부정사를 써서 기쁜 까닭을 밝힌다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 7,
+   "text": "collecting",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "collecting",
+   "wrong": [
+    "collected"
+   ],
+   "rule": "지금 하고 있는 일이라 are 뒤에 collecting 을 써서 현재진행형을 만든다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 29,
+   "text": "to support",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to support",
+   "wrong": [
+    "support"
+   ],
+   "rule": "책을 모으는 목적을 밝히므로 to부정사 to support 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 3,
+   "text": "donating",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "donating",
+   "wrong": [
+    "donate"
+   ],
+   "rule": "전치사 By 뒤에는 동명사가 오므로 donating 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 46,
+   "text": "discover",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "discover",
+   "wrong": [
+    "discovering"
+   ],
+   "rule": "help 의 목적어 young readers 뒤에는 동사원형 discover 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 28,
+   "text": "are",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are",
+   "wrong": [
+    "is"
+   ],
+   "rule": "주어의 중심이 복수 명사 books 이므로 복수 동사 are 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 39,
+   "text": "accepted",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "accepted",
+   "wrong": [
+    "accepting"
+   ],
+   "rule": "책은 받아들여지는 쪽이라 are 뒤에 과거분사 accepted 를 써서 수동태를 만든다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 12,
+   "text": "grateful",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "grateful",
+   "wrong": [
+    "gratefully"
+   ],
+   "rule": "be동사 뒤에서 주어를 설명하는 보어이므로 형용사 grateful 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "invite",
+   "sent": 2,
+   "ko": "초대하다",
+   "gloss": "초대하다",
+   "syn": [
+    "ask"
+   ],
+   "ant": []
+  },
+  {
+   "text": "donation",
+   "sent": 2,
+   "ko": "기부, 기증",
+   "gloss": "기부",
+   "syn": [
+    "contribution"
+   ],
+   "ant": []
+  },
+  {
+   "text": "collecting",
+   "sent": 3,
+   "ko": "모으다",
+   "gloss": "모으다",
+   "syn": [
+    "gather"
+   ],
+   "ant": [
+    "scatter"
+   ]
+  },
+  {
+   "text": "used",
+   "sent": 3,
+   "ko": "중고의, 남이 쓰던",
+   "gloss": "중고의",
+   "syn": [
+    "secondhand"
+   ],
+   "ant": [
+    "new"
+   ]
+  },
+  {
+   "text": "support",
+   "sent": 3,
+   "ko": "돕다, 지원하다",
+   "gloss": "돕다",
+   "syn": [
+    "back"
+   ],
+   "ant": [
+    "oppose"
+   ]
+  },
+  {
+   "text": "donating",
+   "sent": 4,
+   "ko": "기부하다, 기증하다",
+   "gloss": "기부하다",
+   "syn": [
+    "give"
+   ],
+   "ant": [
+    "receive"
+   ]
+  },
+  {
+   "text": "discover",
+   "sent": 4,
+   "ko": "(처음) 알게 되다, 발견하다",
+   "gloss": "(처음) 알게 되다",
+   "syn": [
+    "find"
+   ],
+   "ant": [
+    "overlook"
+   ]
+  },
+  {
+   "text": "joy",
+   "sent": 4,
+   "ko": "즐거움, 기쁨",
+   "gloss": "즐거움",
+   "syn": [
+    "delight"
+   ],
+   "ant": [
+    "sorrow"
+   ]
+  },
+  {
+   "text": "gladly",
+   "sent": 5,
+   "ko": "기꺼이",
+   "gloss": "기꺼이",
+   "syn": [
+    "willingly"
+   ],
+   "ant": [
+    "reluctantly"
+   ]
+  },
+  {
+   "text": "accepted",
+   "sent": 5,
+   "ko": "받아들이다, 받다",
+   "gloss": "받아들이다",
+   "syn": [
+    "take"
+   ],
+   "ant": [
+    "reject"
+   ]
+  },
+  {
+   "text": "grateful",
+   "sent": 7,
+   "ko": "고마워하는",
+   "gloss": "고마워하는",
+   "syn": [
+    "thankful"
+   ],
+   "ant": [
+    "ungrateful"
+   ]
+  },
+  {
+   "text": "meaningful",
+   "sent": 7,
+   "ko": "의미 있는, 뜻깊은",
+   "gloss": "의미 있는",
+   "syn": [
+    "significant"
+   ],
+   "ant": [
+    "meaningless"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Dear Residents, I am Trixie Mitchell, the director of the Riverside Community Center."
+   }
+  ],
+  [
+   {
+    "t": "I am "
+   },
+   {
+    "t": "pleased",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to invite",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "invite",
+      "c": "v",
+      "id": "v0"
+     }
+    ]
+   },
+   {
+    "t": " you to a book "
+   },
+   {
+    "t": "donation",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " drive."
+   }
+  ],
+  [
+   {
+    "t": "We are "
+   },
+   {
+    "t": "collecting",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "collecting",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "used",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " books "
+   },
+   {
+    "t": "to support",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "support",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " our reading programs for children and teenagers."
+   }
+  ],
+  [
+   {
+    "t": "By "
+   },
+   {
+    "t": "donating",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "donating",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " books, you can help young readers "
+   },
+   {
+    "t": "discover",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "discover",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "joy",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " of reading."
+   }
+  ],
+  [
+   {
+    "t": "Any books in good condition "
+   },
+   {
+    "t": "are",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "gladly",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "accepted",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "accepted",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": ", including novels, poetry, and non-fiction books."
+   }
+  ],
+  [
+   {
+    "t": "You can bring your books to our community center during our operating hours."
+   }
+  ],
+  [
+   {
+    "t": "We would be "
+   },
+   {
+    "t": "grateful",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "grateful",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "if",
+    "c": "c",
+    "id": "c0",
+    "lab": "조건"
+   },
+   {
+    "t": " you could join this "
+   },
+   {
+    "t": "meaningful",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " event."
+   }
+  ],
+  [
+   {
+    "t": "Sincerely, Trixie Mitchell"
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "인사",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "주민 센터장이 자기를 소개한다",
+    "star": false
+   },
+   {
+    "label": "알림",
+    "sents": [
+     2,
+     4
+    ],
+    "text": "책 기부 행사에 초대하고 헌책이 아이들의 독서를 돕는다고 밝힌다",
+    "star": true
+   },
+   {
+    "label": "세부 사항",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "상태가 좋은 책은 무엇이든 받고 운영 시간에 가져오면 된다",
+    "star": false
+   },
+   {
+    "label": "맺음말",
+    "sents": [
+     7,
+     8
+    ],
+    "text": "행사에 함께해 달라고 부탁하고 편지를 맺는다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "I am pleased to invite you",
+   "Any books",
+   "We would be grateful"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "9431f21ae6a3e22e",
+  "original_marks.json": "74592e2182d55852",
+  "passage_src.json": "28c0672e57e89baf",
+  "study_portrait.json": "140fa3b9904ed9d8",
+  "study_x.json": "382694f3c233f73f",
+  "topic_items.json": "f2d9304b08ffce00",
+  "workbook_src.json": "27015101b2eff429"
+ }
+}

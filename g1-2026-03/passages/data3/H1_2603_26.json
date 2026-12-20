@@ -1,0 +1,688 @@
+{
+ "meta": {
+  "id": "H1_2603_26",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 26,
+  "orig_type": "내용 불일치",
+  "words": 139,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "피아니스트 게리 그래프먼의 삶과 음악 활동",
+  "title_ko": "한 손으로 이어 간 피아노 인생",
+  "title_en": "Gary Graffman: A Pianist Who Never Gave Up",
+  "gist_ko": "게리 그래프먼은 오른손을 쓸 수 없게 된 뒤에도 왼손 곡으로 연주를 이어 가고 젊은 음악가를 길러 내며 평생 음악에 헌신했다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Gary Graffman was born in New York City in 1928 and began playing the piano at the age of three.",
+   "ko": "게리 그래프먼은 1928년 뉴욕시에서 태어나 세 살에 피아노를 치기 시작했다."
+  },
+  {
+   "n": 2,
+   "en": "When he was seven, he entered the Curtis Institute of Music, where he received training that laid the foundation for his career.",
+   "ko": "일곱 살 때 그는 커티스 음악원에 들어갔고, 그곳에서 받은 교육은 그가 음악가로 살아가는 바탕이 되었다."
+  },
+  {
+   "n": 3,
+   "en": "In 1949, he won the Leventritt Award and then played concerts worldwide.",
+   "ko": "1949년에 그는 레벤트리트 상을 받았고, 그 뒤 세계 곳곳에서 연주회를 열었다."
+  },
+  {
+   "n": 4,
+   "en": "In the late 1970s, Graffman lost control of the fingers on his right hand, but he never gave up playing the piano.",
+   "ko": "1970년대 후반에 그래프먼은 오른손 손가락을 마음대로 움직일 수 없게 되었지만, 피아노 연주를 결코 그만두지 않았다."
+  },
+  {
+   "n": 5,
+   "en": "Reconsidering the traditional piano performance convention of using both hands, he focused on works for the left hand alone, such as Ravel’s Piano Concerto for the Left Hand.",
+   "ko": "그는 두 손으로 치는 피아노 연주의 오랜 관례를 다시 생각해, 라벨의 '왼손을 위한 피아노 협주곡'처럼 왼손만으로 치는 곡에 힘을 쏟았다."
+  },
+  {
+   "n": 6,
+   "en": "Graffman returned to the Curtis Institute of Music in 1980 as a member of the piano faculty.",
+   "ko": "그래프먼은 1980년에 피아노과 교수로 커티스 음악원에 돌아왔다."
+  },
+  {
+   "n": 7,
+   "en": "There he taught many outstanding young musicians, including Lang Lang, and his lifelong commitment to music continues to inspire people today.",
+   "ko": "그는 그곳에서 랑랑을 비롯한 뛰어난 젊은 음악가를 많이 길러 냈고, 음악을 향한 그의 평생에 걸친 헌신은 오늘날에도 사람들에게 영감을 준다."
+  }
+ ],
+ "topic": 1,
+ "gist": 4,
+ "hl": [
+  {
+   "sent": 4,
+   "text": "he never gave up playing the piano"
+  },
+  {
+   "sent": 5,
+   "text": "works for the left hand alone"
+  },
+  {
+   "sent": 7,
+   "text": "his lifelong commitment to music continues to inspire people today"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "then",
+   "rel": "시간"
+  },
+  {
+   "sent": 4,
+   "text": "but",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "he",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "Gary Graffman",
+   "ko": "게리 그래프먼"
+  },
+  {
+   "sent": 7,
+   "text": "There",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "the Curtis Institute of Music",
+   "ko": "커티스 음악원"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 14,
+   "text": "was born",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was born",
+   "wrong": [
+    "born"
+   ],
+   "rule": "「태어나다」는 be born 꼴로 쓰므로 was born 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 52,
+   "text": "began",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "began",
+   "wrong": [
+    "begins"
+   ],
+   "rule": "1928년에 태어난 뒤의 지난 일이므로 과거형 began 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 61,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤에 빠진 말이 없는 절이 와서 the Curtis Institute of Music 을 꾸미므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 88,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 training 을 꾸미고 laid 의 주어가 빠진 절을 이끌므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 2,
+   "pos": 93,
+   "text": "laid",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "laid",
+   "wrong": [
+    "lay"
+   ],
+   "rule": "「기초를 놓다」의 lay 를 과거형으로 써야 하므로 laid 를 쓴다(lay 는 lie 의 과거형).",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 46,
+   "text": "played",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "played",
+   "wrong": [
+    "playing"
+   ],
+   "rule": "and then 으로 앞의 won 과 나란히 주어 he 에 이어지므로 played 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 96,
+   "text": "playing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "playing",
+   "wrong": [
+    "to play"
+   ],
+   "rule": "give up 뒤에 오는 동사는 -ing 꼴이어야 하므로 playing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 0,
+   "text": "Reconsidering",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "Reconsidering",
+   "wrong": [
+    "Reconsidered"
+   ],
+   "rule": "주어 he 가 스스로 다시 생각하는 것이므로 현재분사로 시작하는 분사구문을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 62,
+   "text": "using",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "using",
+   "wrong": [
+    "use"
+   ],
+   "rule": "전치사 of 뒤에는 동명사가 오므로 using 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 108,
+   "text": "continues",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "continues",
+   "wrong": [
+    "continue"
+   ],
+   "rule": "주어의 중심 낱말 commitment 가 단수이므로 continues 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "entered",
+   "sent": 2,
+   "ko": "들어가다, 입학하다",
+   "gloss": "들어가다",
+   "syn": [
+    "join"
+   ],
+   "ant": [
+    "leave"
+   ]
+  },
+  {
+   "text": "received",
+   "sent": 2,
+   "ko": "받다",
+   "gloss": "받다",
+   "syn": [
+    "get"
+   ],
+   "ant": [
+    "give"
+   ]
+  },
+  {
+   "text": "training",
+   "sent": 2,
+   "ko": "교육, 훈련",
+   "gloss": "교육",
+   "syn": [
+    "instruction"
+   ],
+   "ant": []
+  },
+  {
+   "text": "foundation",
+   "sent": 2,
+   "ko": "기초, 토대",
+   "gloss": "기초",
+   "syn": [
+    "basis"
+   ],
+   "ant": []
+  },
+  {
+   "text": "career",
+   "sent": 2,
+   "ko": "경력, 직업 활동",
+   "gloss": "경력",
+   "syn": [
+    "profession"
+   ],
+   "ant": []
+  },
+  {
+   "text": "Award",
+   "sent": 3,
+   "ko": "상",
+   "gloss": "상",
+   "syn": [
+    "prize"
+   ],
+   "ant": [
+    "penalty"
+   ]
+  },
+  {
+   "text": "worldwide",
+   "sent": 3,
+   "ko": "전 세계에서",
+   "gloss": "전 세계에서",
+   "syn": [
+    "globally"
+   ],
+   "ant": [
+    "locally"
+   ]
+  },
+  {
+   "text": "control",
+   "sent": 4,
+   "ko": "통제, 조절",
+   "gloss": "통제",
+   "syn": [
+    "command"
+   ],
+   "ant": []
+  },
+  {
+   "text": "Reconsidering",
+   "sent": 5,
+   "ko": "다시 생각하다",
+   "gloss": "다시 생각하다",
+   "syn": [
+    "rethink"
+   ],
+   "ant": []
+  },
+  {
+   "text": "traditional",
+   "sent": 5,
+   "ko": "전통적인",
+   "gloss": "전통적인",
+   "syn": [
+    "conventional"
+   ],
+   "ant": [
+    "modern"
+   ]
+  },
+  {
+   "text": "performance",
+   "sent": 5,
+   "ko": "연주, 공연",
+   "gloss": "연주",
+   "syn": [
+    "show"
+   ],
+   "ant": []
+  },
+  {
+   "text": "convention",
+   "sent": 5,
+   "ko": "관례, 관습",
+   "gloss": "관례",
+   "syn": [
+    "custom"
+   ],
+   "ant": [
+    "innovation"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Gary Graffman "
+   },
+   {
+    "t": "was born",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " in New York City in 1928 and "
+   },
+   {
+    "t": "began",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " playing the piano at the age of three."
+   }
+  ],
+  [
+   {
+    "t": "When he was seven, he "
+   },
+   {
+    "t": "entered",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " the Curtis Institute of Music, "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " he "
+   },
+   {
+    "t": "received",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "training",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "laid",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "foundation",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " for his "
+   },
+   {
+    "t": "career",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "In 1949, he won the Leventritt "
+   },
+   {
+    "t": "Award",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "then",
+    "c": "c",
+    "id": "c0",
+    "lab": "시간"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "played",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " concerts "
+   },
+   {
+    "t": "worldwide",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "In the late 1970s, Graffman lost "
+   },
+   {
+    "t": "control",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " of the fingers on his right hand, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": " he never gave up "
+   },
+   {
+    "t": "playing",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " the piano."
+   }
+  ],
+  [
+   {
+    "t": "Reconsidering",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "Reconsidering",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "traditional",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " piano "
+   },
+   {
+    "t": "performance",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "convention",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " of "
+   },
+   {
+    "t": "using",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " both hands, he focused on works for the left hand alone, such as Ravel’s Piano Concerto for the Left Hand."
+   }
+  ],
+  [
+   {
+    "t": "Graffman returned to the Curtis Institute of Music in 1980 as a member of the piano faculty."
+   }
+  ],
+  [
+   {
+    "t": "There he taught many outstanding young musicians, including Lang Lang, and his lifelong commitment to music "
+   },
+   {
+    "t": "continues",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " to inspire people today."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "인물 소개",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "1928년 뉴욕시 출생 · 세 살에 피아노 시작",
+    "star": false
+   },
+   {
+    "label": "성장 과정",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "일곱 살 커티스 음악원 입학 · 1949년 레벤트리트 상 · 세계 연주",
+    "star": false
+   },
+   {
+    "label": "주요 활동",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "오른손을 못 쓰게 됨 → 왼손을 위한 곡에 집중",
+    "star": true
+   },
+   {
+    "label": "업적",
+    "sents": [
+     6,
+     7
+    ],
+    "text": "1980년 모교 교수 · 젊은 음악가를 길러 냄",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "When he was seven,",
+   "In the late 1970s,",
+   "Graffman returned"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "492f9d0e6545c3bb",
+  "original_marks.json": "9642102651d6a48e",
+  "passage_src.json": "3f15fa6c049b0365",
+  "study_portrait.json": "1e003a1d9767eb07",
+  "study_x.json": "5b31282392fc9b2a",
+  "topic_items.json": "f5dec7c7c46c1d68",
+  "workbook_src.json": "e6e9669658b3f86a"
+ }
+}

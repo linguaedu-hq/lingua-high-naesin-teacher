@@ -1,0 +1,704 @@
+{
+ "meta": {
+  "id": "H1_2603_38",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 38,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "세상을 보는 방식의 수평 이동인 과학의 진보",
+  "title_ko": "옆으로 움직이는 과학",
+  "title_en": "Science Moves Sideways, Not Upward",
+  "gist_ko": "과학의 큰 진보는 더 정확한 패러다임으로 나아가는 일이 아니라 세상을 보는 방식이 옆으로 바뀌는 일이다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "As Kuhn proposed, our propositions about the world are embedded within paradigms, roughly a network of interrelated commitments to a particular theory, a conception of a subject matter, and methodological practices.",
+   "ko": "쿤이 말했듯이 세계에 관한 우리의 명제는 패러다임 속에 깊숙이 박혀 있는데, 패러다임은 특정 이론과 연구 대상을 보는 관점, 연구 방법의 관행을 함께 받아들이는 약속들이 서로 얽힌 그물에 가깝다."
+  },
+  {
+   "n": 2,
+   "en": "Thus, when scientists undertake research, they do so from within a specific paradigm.",
+   "ko": "그래서 과학자가 연구에 나설 때에도 그 작업은 어느 한 패러다임의 테두리 안에서 이루어진다."
+  },
+  {
+   "n": 3,
+   "en": "Even the most exacting measurements are only sensible from within that paradigm.",
+   "ko": "가장 정밀한 측정조차 그 패러다임 안에서만 의미가 통한다."
+  },
+  {
+   "n": 4,
+   "en": "For example, a look into a microscope tells you nothing unless you are already informed about the nature of the instrument and what you are supposed to be looking at.",
+   "ko": "이를테면 현미경을 들여다봐도, 그 도구가 어떤 성질을 지녔는지, 무엇을 보아야 하는지를 미리 알고 있지 않으면 아무것도 알 수 없다."
+  },
+  {
+   "n": 5,
+   "en": "Thus, what we call major progress in science is not a movement from a less to a more accurate paradigm.",
+   "ko": "그러므로 과학에서 이른바 큰 진보란 정확성이 낮은 패러다임을 떠나 정확성이 높은 패러다임으로 가는 움직임이 아니다."
+  },
+  {
+   "n": 6,
+   "en": "Rather, it is a horizontal shift from one ‘way of seeing the world’ to another.",
+   "ko": "오히려 큰 진보는 하나의 「세상을 보는 방식」에서 다른 방식으로 옆으로 건너가는 일이다."
+  },
+  {
+   "n": 7,
+   "en": "For Kuhn, ‘the scientist with a new paradigm sees differently from the way he had seen before.’",
+   "ko": "쿤의 말을 빌리면 「새로운 패러다임을 갖게 된 과학자는 전에 보던 방식과 다르게 세상을 본다.」"
+  }
+ ],
+ "topic": 5,
+ "gist": 5,
+ "hl": [
+  {
+   "sent": 5,
+   "text": "what we call major progress in science is not a movement from a less to a more accurate paradigm"
+  },
+  {
+   "sent": 6,
+   "text": "a horizontal shift"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "Thus",
+   "rel": "결과"
+  },
+  {
+   "sent": 4,
+   "text": "For example",
+   "rel": "예시"
+  },
+  {
+   "sent": 5,
+   "text": "Thus",
+   "rel": "결과"
+  },
+  {
+   "sent": 6,
+   "text": "Rather",
+   "rel": "대안"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "scientists",
+   "ko": "과학자들"
+  },
+  {
+   "sent": 3,
+   "text": "that paradigm",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "a specific paradigm",
+   "ko": "과학자가 연구하는 특정 패러다임"
+  },
+  {
+   "sent": 6,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "major progress in science",
+   "ko": "과학의 큰 진보"
+  },
+  {
+   "sent": 7,
+   "text": "he",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "the scientist",
+   "ko": "새 패러다임을 지닌 과학자"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 51,
+   "text": "are embedded",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "are embedded",
+   "wrong": [
+    "embed"
+   ],
+   "rule": "명제는 패러다임 속에 박히는 대상이므로 수동태 are embedded 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 22,
+   "text": "undertake",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "undertake",
+   "wrong": [
+    "undertakes"
+   ],
+   "rule": "부사절의 주어 scientists 가 복수이므로 undertake 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 36,
+   "text": "are",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are",
+   "wrong": [
+    "is"
+   ],
+   "rule": "주어의 중심 낱말 measurements 가 복수이므로 are 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 38,
+   "text": "tells",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "tells",
+   "wrong": [
+    "tell"
+   ],
+   "rule": "주어 a look 이 단수이므로 tells 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 79,
+   "text": "informed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "informed",
+   "wrong": [
+    "informing"
+   ],
+   "rule": "you 가 알게 되는 쪽이므로 are 뒤에 과거분사 informed 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 127,
+   "text": "what",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what",
+   "wrong": [
+    "that"
+   ],
+   "rule": "앞에 선행사가 없고 looking at 의 목적어가 빠진 절을 이끌므로 what 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 6,
+   "text": "what",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what",
+   "wrong": [
+    "that"
+   ],
+   "rule": "선행사 없이 call 의 목적어가 빠진 절이 문장의 주어가 되므로 what 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 45,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "what 이 이끄는 명사절 주어는 단수로 받으므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 50,
+   "text": "differently",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "differently",
+   "wrong": [
+    "different"
+   ],
+   "rule": "동사 sees 를 꾸미므로 부사 differently 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "propositions",
+   "sent": 1,
+   "ko": "명제, 주장",
+   "gloss": "명제",
+   "syn": [
+    "statement"
+   ],
+   "ant": []
+  },
+  {
+   "text": "embedded",
+   "sent": 1,
+   "ko": "깊이 박아 넣다",
+   "gloss": "깊이 박아 넣다",
+   "syn": [
+    "insert"
+   ],
+   "ant": [
+    "extract"
+   ]
+  },
+  {
+   "text": "paradigms",
+   "sent": 1,
+   "ko": "패러다임, 사고의 틀",
+   "gloss": "패러다임",
+   "syn": [
+    "framework"
+   ],
+   "ant": []
+  },
+  {
+   "text": "interrelated",
+   "sent": 1,
+   "ko": "서로 관련된",
+   "gloss": "서로 관련된",
+   "syn": [
+    "connected"
+   ],
+   "ant": [
+    "unrelated"
+   ]
+  },
+  {
+   "text": "undertake",
+   "sent": 2,
+   "ko": "착수하다, 맡아 하다",
+   "gloss": "착수하다",
+   "syn": [
+    "conduct"
+   ],
+   "ant": [
+    "abandon"
+   ]
+  },
+  {
+   "text": "specific",
+   "sent": 2,
+   "ko": "특정한",
+   "gloss": "특정한",
+   "syn": [
+    "particular"
+   ],
+   "ant": [
+    "general"
+   ]
+  },
+  {
+   "text": "exacting",
+   "sent": 3,
+   "ko": "매우 정밀한, 엄격한",
+   "gloss": "매우 정밀한",
+   "syn": [
+    "demanding"
+   ],
+   "ant": [
+    "rough"
+   ]
+  },
+  {
+   "text": "sensible",
+   "sent": 3,
+   "ko": "의미가 통하는, 이치에 맞는",
+   "gloss": "의미가 통하는",
+   "syn": [
+    "reasonable"
+   ],
+   "ant": [
+    "absurd"
+   ]
+  },
+  {
+   "text": "instrument",
+   "sent": 4,
+   "ko": "도구, 기구",
+   "gloss": "도구",
+   "syn": [
+    "tool"
+   ],
+   "ant": []
+  },
+  {
+   "text": "progress",
+   "sent": 5,
+   "ko": "진보, 발전",
+   "gloss": "진보",
+   "syn": [
+    "development"
+   ],
+   "ant": [
+    "setback"
+   ]
+  },
+  {
+   "text": "accurate",
+   "sent": 5,
+   "ko": "정확한",
+   "gloss": "정확한",
+   "syn": [
+    "precise"
+   ],
+   "ant": [
+    "inaccurate"
+   ]
+  },
+  {
+   "text": "horizontal",
+   "sent": 6,
+   "ko": "수평의, 옆으로의",
+   "gloss": "수평의",
+   "syn": [
+    "level"
+   ],
+   "ant": [
+    "vertical"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "As Kuhn proposed, our "
+   },
+   {
+    "t": "propositions",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " about the world "
+   },
+   {
+    "t": "are embedded",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "are "
+     },
+     {
+      "t": "embedded",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " within "
+   },
+   {
+    "t": "paradigms",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": ", roughly a network of "
+   },
+   {
+    "t": "interrelated",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " commitments to a particular theory, a conception of a subject matter, and methodological practices."
+   }
+  ],
+  [
+   {
+    "t": "Thus",
+    "c": "c",
+    "id": "c0",
+    "lab": "결과"
+   },
+   {
+    "t": ", when scientists "
+   },
+   {
+    "t": "undertake",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "undertake",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " research, they do so from within a "
+   },
+   {
+    "t": "specific",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " paradigm."
+   }
+  ],
+  [
+   {
+    "t": "Even the most "
+   },
+   {
+    "t": "exacting",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " measurements "
+   },
+   {
+    "t": "are",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " only "
+   },
+   {
+    "t": "sensible",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " from within that paradigm."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c1",
+    "lab": "예시"
+   },
+   {
+    "t": ", a look into a microscope "
+   },
+   {
+    "t": "tells",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " you nothing unless you are already "
+   },
+   {
+    "t": "informed",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " about the nature of the "
+   },
+   {
+    "t": "instrument",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "what",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " you are supposed to be looking at."
+   }
+  ],
+  [
+   {
+    "t": "Thus",
+    "c": "c",
+    "id": "c2",
+    "lab": "결과"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "what",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " we call major "
+   },
+   {
+    "t": "progress",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " in science "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " not a movement from a less to a more "
+   },
+   {
+    "t": "accurate",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " paradigm."
+   }
+  ],
+  [
+   {
+    "t": "Rather",
+    "c": "c",
+    "id": "c3",
+    "lab": "대안"
+   },
+   {
+    "t": ", it is a "
+   },
+   {
+    "t": "horizontal",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " shift from one ‘way of seeing the world’ to another."
+   }
+  ],
+  [
+   {
+    "t": "For Kuhn, ‘the scientist with a new paradigm sees "
+   },
+   {
+    "t": "differently",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " from the way he had seen before.’"
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주장",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "쿤은 우리의 명제가 패러다임 안에 박혀 있다고 보았다",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "과학 연구와 측정도 한 패러다임 안에서만 의미를 가진다",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "현미경도 무엇을 볼지 알아야 무언가를 보여 준다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     5,
+     7
+    ],
+    "text": "과학의 큰 진보는 세상을 보는 방식이 옆으로 바뀌는 일이다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "Thus",
+   "For example",
+   "Thus"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "e3f2a0eed55ca988",
+  "check_conf.json": "af9f1317ae3b021c",
+  "original_marks.json": "6d4fe03eb160da48",
+  "passage_src.json": "bebe791e998bd312",
+  "source_restored.json": "a0b8709d7a1774ec",
+  "study_portrait.json": "af63c5b4b80d1773",
+  "study_x.json": "a847b4ff126a806a",
+  "topic_items.json": "56a8470485dece21",
+  "workbook_src.json": "6e7e22c5d415e235"
+ }
+}

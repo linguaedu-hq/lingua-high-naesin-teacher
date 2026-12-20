@@ -1,0 +1,690 @@
+{
+ "meta": {
+  "id": "H1_2603_30",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 30,
+  "orig_type": "어휘",
+  "words": 125,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "지역에 따라 정반대인 걷기에 대한 시각",
+  "title_ko": "누군가에겐 짐, 누군가에겐 운동",
+  "title_en": "Walking: A Burden for Some, a Choice for Others",
+  "gist_ko": "개발도상국에서 걷기는 피할 수 없는 짐이지만, 북미와 서유럽에서는 효율적이고 건강한 활동으로 여겨진다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The principal transportation mode in the developing world, even in large cities, is still walking because of constraints on the resources needed to operate extensive transit systems.",
+   "ko": "넓은 대중교통 체계를 운영하는 데 드는 자원이 모자라서, 개발도상국에서는 대도시에서조차 주된 이동 수단이 여전히 걷기이다."
+  },
+  {
+   "n": 2,
+   "en": "People cover long distances on foot every day and expend human energy that they can hardly spare.",
+   "ko": "사람들은 날마다 걸어서 먼 거리를 오가며, 남겨 둘 여유가 거의 없는 체력을 써 버린다."
+  },
+  {
+   "n": 3,
+   "en": "Walking under those conditions is an unavoidable burden that consumes productive capability.",
+   "ko": "그런 형편에서 걷는 일은 생산에 쓸 힘을 갉아먹는, 피할 수 없는 짐이다."
+  },
+  {
+   "n": 4,
+   "en": "In North America and Western Europe, however, the attitude and policies are just the opposite: walking is efficient, healthful, and natural.",
+   "ko": "그러나 북미와 서유럽의 태도와 정책은 정반대여서, 걷기를 능률이 높고 몸에 이로우며 자연스러운 활동으로 본다."
+  },
+  {
+   "n": 5,
+   "en": "We should do more of it — almost everybody agrees — and some of the current trends should be reversed.",
+   "ko": "우리가 걷기를 더 많이 해야 하고 지금의 몇몇 추세는 거꾸로 돌려야 한다는 데 거의 모든 사람이 동의한다."
+  },
+  {
+   "n": 6,
+   "en": "Ironically, among the most popular exercise machines in health clubs and in homes are tread-mills that simulate walking, which could be otherwise accomplished with a transport purpose on the street.",
+   "ko": "역설적이게도 헬스클럽과 가정에서 사람들이 가장 많이 찾는 운동 기계 가운데에는 걷기를 흉내 내는 러닝머신이 있는데, 그런 걷기는 거리에서 어딘가로 이동하면서 달리 해낼 수도 있다."
+  }
+ ],
+ "topic": 4,
+ "gist": 4,
+ "hl": [
+  {
+   "sent": 4,
+   "text": "the attitude and policies are just the opposite"
+  }
+ ],
+ "con": [
+  {
+   "sent": 4,
+   "text": "however",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "People",
+   "ko": "개발도상국에서 걸어 다니는 사람들"
+  },
+  {
+   "sent": 3,
+   "text": "those conditions",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "cover long distances on foot",
+   "ko": "날마다 걸어서 먼 거리를 오가는 형편"
+  },
+  {
+   "sent": 5,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "walking",
+   "ko": "걷기"
+  },
+  {
+   "sent": 6,
+   "text": "which",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "walking",
+   "ko": "러닝머신이 흉내 내는 걷기"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 81,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "긴 주어의 중심 낱말 mode 가 단수이므로 본동사는 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 138,
+   "text": "needed",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "needed",
+   "wrong": [
+    "needing"
+   ],
+   "rule": "자원은 필요로 되는 대상이므로 resources 를 뒤에서 꾸미는 과거분사 needed 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 50,
+   "text": "expend",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "expend",
+   "wrong": [
+    "expending"
+   ],
+   "rule": "and 앞의 동사 cover 와 나란히 놓이므로 같은 꼴 expend 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 70,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 human energy 를 꾸미는 절에 spare 의 목적어가 빠져 있으므로 관계대명사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 0,
+   "text": "Walking",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Walking",
+   "wrong": [
+    "Walk"
+   ],
+   "rule": "문장의 주어 노릇을 하므로 동명사 Walking 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 61,
+   "text": "consumes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "consumes",
+   "wrong": [
+    "consume"
+   ],
+   "rule": "관계대명사 that 의 선행사 burden 이 단수이므로 consumes 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 106,
+   "text": "efficient",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "efficient",
+   "wrong": [
+    "efficiently"
+   ],
+   "rule": "is 뒤에서 주어 walking 을 설명하는 보어이므로 형용사 efficient 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 90,
+   "text": "be reversed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "be reversed",
+   "wrong": [
+    "reverse"
+   ],
+   "rule": "추세는 뒤집히는 대상이라 should 다음에 수동의 꼴 be reversed 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 82,
+   "text": "are",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are",
+   "wrong": [
+    "is"
+   ],
+   "rule": "부사구가 앞으로 나와 주어 tread-mills 가 동사 뒤에 왔고, 그 주어가 복수이므로 are 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 121,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "that"
+   ],
+   "rule": "쉼표 뒤에서 앞의 걷기를 덧붙여 설명하는 계속적 용법에는 that 을 쓰지 않으므로 which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 6,
+   "pos": 146,
+   "text": "accomplished",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "accomplished",
+   "wrong": [
+    "accomplishing"
+   ],
+   "rule": "걷기는 해내지는 대상이므로 could be 뒤에 과거분사 accomplished 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "principal",
+   "sent": 1,
+   "ko": "주된, 으뜸가는",
+   "gloss": "주된",
+   "syn": [
+    "chief"
+   ],
+   "ant": [
+    "minor"
+   ]
+  },
+  {
+   "text": "extensive",
+   "sent": 1,
+   "ko": "광범위한, 넓은",
+   "gloss": "광범위한",
+   "syn": [
+    "wide"
+   ],
+   "ant": [
+    "narrow"
+   ]
+  },
+  {
+   "text": "expend",
+   "sent": 2,
+   "ko": "쓰다, 소비하다",
+   "gloss": "쓰다",
+   "syn": [
+    "spend"
+   ],
+   "ant": [
+    "save"
+   ]
+  },
+  {
+   "text": "unavoidable",
+   "sent": 3,
+   "ko": "피할 수 없는",
+   "gloss": "피할 수 없는",
+   "syn": [
+    "inevitable"
+   ],
+   "ant": [
+    "avoidable"
+   ]
+  },
+  {
+   "text": "consumes",
+   "sent": 3,
+   "ko": "소모하다, 써 버리다",
+   "gloss": "소모하다",
+   "syn": [
+    "use"
+   ],
+   "ant": [
+    "conserve"
+   ]
+  },
+  {
+   "text": "productive",
+   "sent": 3,
+   "ko": "생산적인",
+   "gloss": "생산적인",
+   "syn": [
+    "fruitful"
+   ],
+   "ant": [
+    "unproductive"
+   ]
+  },
+  {
+   "text": "capability",
+   "sent": 3,
+   "ko": "능력",
+   "gloss": "능력",
+   "syn": [
+    "ability"
+   ],
+   "ant": [
+    "inability"
+   ]
+  },
+  {
+   "text": "attitude",
+   "sent": 4,
+   "ko": "태도, 사고방식",
+   "gloss": "태도",
+   "syn": [
+    "view"
+   ],
+   "ant": []
+  },
+  {
+   "text": "policies",
+   "sent": 4,
+   "ko": "정책",
+   "gloss": "정책",
+   "syn": [
+    "plan"
+   ],
+   "ant": []
+  },
+  {
+   "text": "efficient",
+   "sent": 4,
+   "ko": "효율적인",
+   "gloss": "효율적인",
+   "syn": [
+    "effective"
+   ],
+   "ant": [
+    "inefficient"
+   ]
+  },
+  {
+   "text": "healthful",
+   "sent": 4,
+   "ko": "건강에 좋은",
+   "gloss": "건강에 좋은",
+   "syn": [
+    "healthy"
+   ],
+   "ant": [
+    "harmful"
+   ]
+  },
+  {
+   "text": "accomplished",
+   "sent": 6,
+   "ko": "해내다, 이루다",
+   "gloss": "해내다",
+   "syn": [
+    "achieve"
+   ],
+   "ant": [
+    "fail"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "principal",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " transportation mode in the developing world, even in large cities, "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " still walking because of constraints on the resources "
+   },
+   {
+    "t": "needed",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " to operate "
+   },
+   {
+    "t": "extensive",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " transit systems."
+   }
+  ],
+  [
+   {
+    "t": "People cover long distances on foot every day and "
+   },
+   {
+    "t": "expend",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "expend",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " human energy "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " they can hardly spare."
+   }
+  ],
+  [
+   {
+    "t": "Walking",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " under those conditions is an "
+   },
+   {
+    "t": "unavoidable",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " burden that "
+   },
+   {
+    "t": "consumes",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "consumes",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "productive",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "capability",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "In North America and Western Europe, "
+   },
+   {
+    "t": "however",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": ", the "
+   },
+   {
+    "t": "attitude",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "policies",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " are just the opposite: walking is "
+   },
+   {
+    "t": "efficient",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "efficient",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "healthful",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": ", and natural."
+   }
+  ],
+  [
+   {
+    "t": "We should do more of it — almost everybody agrees — and some of the current trends should "
+   },
+   {
+    "t": "be reversed",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Ironically, among the most popular exercise machines in health clubs and in homes "
+   },
+   {
+    "t": "are",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " tread-mills that simulate walking, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " could be otherwise "
+   },
+   {
+    "t": "accomplished",
+    "c": "g",
+    "id": "g11",
+    "kids": [
+     {
+      "t": "accomplished",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " with a transport purpose on the street."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "비교 대상 1",
+    "sents": [
+     1,
+     3
+    ],
+    "text": "개발도상국에서 걷기는 자원이 모자라 어쩔 수 없이 지는 고된 짐이다",
+    "star": false
+   },
+   {
+    "label": "비교 대상 2",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "북미와 서유럽은 걷기를 좋은 활동으로 보고 더 걷자고 한다",
+    "star": true
+   },
+   {
+    "label": "부연",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "거리에서 걸을 수 있는데도 걷기를 흉내 내는 기계로 운동한다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "however",
+   "Ironically"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "a37824c1ebae206d",
+  "original_marks.json": "4159f4c1454f515a",
+  "passage_src.json": "051f0eca24db2abe",
+  "study_portrait.json": "04b2fdc33fb312fa",
+  "study_x.json": "28f1485931c95cce",
+  "topic_items.json": "37f905055392cce7",
+  "workbook_src.json": "48ffc8507cd965d4"
+ }
+}

@@ -1,0 +1,635 @@
+{
+ "meta": {
+  "id": "H1_2606_35",
+  "grade": "고1",
+  "year": 2026,
+  "month": 6,
+  "item_no": 35,
+  "orig_type": "무관한 문장",
+  "words": 130,
+  "exam": "2026학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "디지털 미니멀리즘이 정신 건강에 주는 이로움",
+  "title_ko": "기기를 덜 쓸 때 건강해지는 마음",
+  "title_en": "How Using Less Tech Helps the Mind",
+  "gist_ko": "디지털 기기 사용을 줄이는 디지털 미니멀리즘은 스트레스를 덜고 잠과 마음 상태를 좋게 하여 정신 건강을 높인다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "It is evident through various case studies that adopting digital minimalism can lead to improved mental health outcomes.",
+   "ko": "디지털 미니멀리즘을 실천하면 정신 건강이 좋아질 수 있다는 점은 여러 사례 연구로 뚜렷이 드러난다."
+  },
+  {
+   "n": 2,
+   "en": "For instance, a study conducted by researchers at Stanford University found that participants who limited their use of social media and digital devices reported lower levels of stress, anxiety, and depression.",
+   "ko": "이를테면 스탠퍼드 대학교 연구진이 진행한 한 연구에서, 소셜 미디어와 디지털 기기를 덜 쓴 참가자들은 스트레스와 불안, 우울을 덜 느꼈다고 답했다."
+  },
+  {
+   "n": 3,
+   "en": "By reducing the constant stream of information and notifications, individuals were able to focus more on meaningful interactions and activities that promoted well-being.",
+   "ko": "쉴 새 없이 밀려드는 정보와 알림을 줄이자, 사람들은 삶을 건강하고 즐겁게 해 주는 뜻깊은 만남과 활동에 마음을 더 쏟을 수 있었다."
+  },
+  {
+   "n": 4,
+   "en": "Additionally, participants reported relying on social media to get information for their purchasing decisions.",
+   "ko": "또 참가자들은 물건을 살지 정할 때 소셜 미디어에서 정보를 얻는다고 답했다."
+  },
+  {
+   "n": 5,
+   "en": "In another case, a corporate professional struggling with burnout and insomnia implemented digital minimalism techniques, such as setting boundaries for phone usage and practicing mindfulness.",
+   "ko": "또 다른 사례로, 번아웃과 불면증에 시달리던 한 회사원은 휴대폰을 쓰는 시간에 한계를 두고 마음 챙김을 연습하는 등 디지털 미니멀리즘 방법을 실천했다."
+  },
+  {
+   "n": 6,
+   "en": "As a result, he experienced improved sleep quality, reduced stress levels, and a newfound sense of calm and clarity.",
+   "ko": "그 결과 그는 잠을 더 잘 자게 되고 스트레스도 줄었으며, 처음 맛보는 차분하고 맑은 마음을 얻었다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "adopting digital minimalism can lead to improved mental health outcomes"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "For instance",
+   "rel": "예시"
+  },
+  {
+   "sent": 4,
+   "text": "Additionally",
+   "rel": "첨가"
+  },
+  {
+   "sent": 6,
+   "text": "As a result",
+   "rel": "결과"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "individuals",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "participants",
+   "ko": "기기 사용을 줄인 연구 참가자들"
+  },
+  {
+   "sent": 6,
+   "text": "he",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "a corporate professional",
+   "ko": "번아웃과 불면증에 시달리던 회사원"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 43,
+   "text": "that",
+   "cat": "가주어·가목적어",
+   "chip": "가주어·가목적어",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 It 은 형식상 주어이고, 뒤의 that 절 전체가 실제 주어로 「~라는 것」을 나타낸다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 48,
+   "text": "adopting",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "adopting",
+   "wrong": [
+    "adopt"
+   ],
+   "rule": "that 절 안에서 주어 노릇을 하는 말이라 동명사 adopting 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 22,
+   "text": "conducted",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "conducted",
+   "wrong": [
+    "conducting"
+   ],
+   "rule": "연구는 연구진에 의해 진행된 쪽이라 a study 뒤에 과거분사 conducted 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 2,
+   "pos": 94,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "꾸밈을 받는 participants 가 사람이고 관계절에서 주어 노릇을 하므로 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 3,
+   "pos": 3,
+   "text": "reducing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "reducing",
+   "wrong": [
+    "reduce"
+   ],
+   "rule": "전치사 By 뒤라 동명사 reducing 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 3,
+   "pos": 144,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞 명사 interactions and activities 를 꾸미며 관계절의 주어 노릇을 하므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 42,
+   "text": "struggling",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "struggling",
+   "wrong": [
+    "struggled"
+   ],
+   "rule": "회사원이 스스로 시달리고 있던 쪽이라 명사 뒤에서 꾸미는 현재분사 struggling 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 5,
+   "pos": 169,
+   "text": "practicing",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "practicing",
+   "wrong": [
+    "practice"
+   ],
+   "rule": "and 앞의 setting 과 나란히 such as 에 이어지므로 같은 꼴 practicing 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "evident",
+   "sent": 1,
+   "ko": "분명한",
+   "gloss": "분명한",
+   "syn": [
+    "obvious"
+   ],
+   "ant": [
+    "unclear"
+   ]
+  },
+  {
+   "text": "various",
+   "sent": 1,
+   "ko": "여러 가지의",
+   "gloss": "여러 가지의",
+   "syn": [
+    "diverse"
+   ],
+   "ant": []
+  },
+  {
+   "text": "adopting",
+   "sent": 1,
+   "ko": "받아들이다, 실천하다",
+   "gloss": "받아들이다",
+   "syn": [
+    "embrace"
+   ],
+   "ant": [
+    "reject"
+   ]
+  },
+  {
+   "text": "mental",
+   "sent": 1,
+   "ko": "정신의",
+   "gloss": "정신의",
+   "syn": [
+    "psychological"
+   ],
+   "ant": [
+    "physical"
+   ]
+  },
+  {
+   "text": "outcomes",
+   "sent": 1,
+   "ko": "결과",
+   "gloss": "결과",
+   "syn": [
+    "result"
+   ],
+   "ant": []
+  },
+  {
+   "text": "conducted",
+   "sent": 2,
+   "ko": "(조사 등을) 하다, 진행하다",
+   "gloss": "(조사 등을) 하다",
+   "syn": [
+    "carry out"
+   ],
+   "ant": []
+  },
+  {
+   "text": "anxiety",
+   "sent": 2,
+   "ko": "불안",
+   "gloss": "불안",
+   "syn": [
+    "worry"
+   ],
+   "ant": [
+    "peace"
+   ]
+  },
+  {
+   "text": "constant",
+   "sent": 3,
+   "ko": "끊임없는",
+   "gloss": "끊임없는",
+   "syn": [
+    "continuous"
+   ],
+   "ant": [
+    "occasional"
+   ]
+  },
+  {
+   "text": "meaningful",
+   "sent": 3,
+   "ko": "뜻깊은, 의미 있는",
+   "gloss": "뜻깊은",
+   "syn": [
+    "significant"
+   ],
+   "ant": [
+    "meaningless"
+   ]
+  },
+  {
+   "text": "promoted",
+   "sent": 3,
+   "ko": "북돋우다, 촉진하다",
+   "gloss": "북돋우다",
+   "syn": [
+    "encourage"
+   ],
+   "ant": [
+    "hinder"
+   ]
+  },
+  {
+   "text": "implemented",
+   "sent": 5,
+   "ko": "실행하다",
+   "gloss": "실행하다",
+   "syn": [
+    "execute"
+   ],
+   "ant": []
+  },
+  {
+   "text": "clarity",
+   "sent": 6,
+   "ko": "맑음, 명료함",
+   "gloss": "맑음",
+   "syn": [
+    "clearness"
+   ],
+   "ant": [
+    "confusion"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "It is "
+   },
+   {
+    "t": "evident",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " through "
+   },
+   {
+    "t": "various",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " case studies "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "adopting",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "adopting",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " digital minimalism can lead to improved "
+   },
+   {
+    "t": "mental",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " health "
+   },
+   {
+    "t": "outcomes",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "For instance",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", a study "
+   },
+   {
+    "t": "conducted",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "conducted",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " by researchers at Stanford University found that participants "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " limited their use of social media and digital devices reported lower levels of stress, "
+   },
+   {
+    "t": "anxiety",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": ", and depression."
+   }
+  ],
+  [
+   {
+    "t": "By "
+   },
+   {
+    "t": "reducing",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "constant",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " stream of information and notifications, individuals were able to focus more on "
+   },
+   {
+    "t": "meaningful",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " interactions and activities "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "promoted",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " well-being."
+   }
+  ],
+  [
+   {
+    "t": "Additionally",
+    "c": "c",
+    "id": "c1",
+    "lab": "첨가"
+   },
+   {
+    "t": ", participants reported relying on social media to get information for their purchasing decisions."
+   }
+  ],
+  [
+   {
+    "t": "In another case, a corporate professional "
+   },
+   {
+    "t": "struggling",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " with burnout and insomnia "
+   },
+   {
+    "t": "implemented",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " digital minimalism techniques, such as setting boundaries for phone usage and "
+   },
+   {
+    "t": "practicing",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " mindfulness."
+   }
+  ],
+  [
+   {
+    "t": "As a result",
+    "c": "c",
+    "id": "c2",
+    "lab": "결과"
+   },
+   {
+    "t": ", he experienced improved sleep quality, reduced stress levels, and a newfound sense of calm and "
+   },
+   {
+    "t": "clarity",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "디지털 미니멀리즘 → 정신 건강이 좋아짐(여러 사례 연구)",
+    "star": true
+   },
+   {
+    "label": "예시 1",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "스탠퍼드 연구: 기기 사용을 줄인 참가자 → 스트레스 · 불안 감소, 뜻깊은 활동에 집중",
+    "star": false
+   },
+   {
+    "label": "관계없는 문장",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "물건을 살 때 소셜 미디어에 기댐 — 정신 건강 이야기와 관계없음",
+    "star": false
+   },
+   {
+    "label": "예시 2",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "회사원: 휴대폰 사용에 한계 · 마음 챙김 → 잠이 좋아지고 마음이 차분해짐",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "For instance",
+   "Additionally",
+   "In another case"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "e3d053c92c477c59",
+  "original_marks.json": "8798250b55349895",
+  "passage_src.json": "f08a9293bbdcabe0",
+  "study_portrait.json": "8c991e0a00a07186",
+  "study_x.json": "a91f512c182bb291",
+  "topic_items.json": "6bd2ba5546acb83b",
+  "workbook_src.json": "86f98b594804d968"
+ }
+}

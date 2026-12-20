@@ -1,0 +1,820 @@
+{
+ "meta": {
+  "id": "H1_2603_34",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 34,
+  "orig_type": "빈칸",
+  "words": 157,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "싫은 구성원까지 따라 하게 만드는 내집단의 규칙",
+  "title_ko": "효율보다 무리의 방식을 따르는 우리",
+  "title_en": "Copying the Group, Not the Best Way",
+  "gist_ko": "우리는 효율적인 방법보다 내집단의 규칙과 관습에 맞는 방식을 배우려고 내집단 구성원을 따라 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The emphasis on learning from the ingroup takes little account of individuals.",
+   "ko": "내집단에게서 배우는 일을 중시하는 태도는 개인을 거의 고려하지 않는다."
+  },
+  {
+   "n": 2,
+   "en": "Amazingly, while we may dislike some of the people in our ingroup, we still copy them.",
+   "ko": "놀랍게도 우리는 내집단의 몇몇 사람을 싫어할 수도 있지만, 그래도 그들을 따라 한다."
+  },
+  {
+   "n": 3,
+   "en": "Wilks, Kirby, and Nielsen studied copying behavior in the context of observing how to open a puzzle box.",
+   "ko": "Wilks, Kirby, Nielsen 은 퍼즐 상자 여는 법을 지켜보는 상황에서 따라 하는 행동을 연구했다."
+  },
+  {
+   "n": 4,
+   "en": "Ingroups and outgroups were distinguished in a minimal way, using simple color coding of wristbands.",
+   "ko": "내집단과 외집단은 손목 밴드의 색을 달리하는 아주 간단한 방법으로 구별되었다."
+  },
+  {
+   "n": 5,
+   "en": "The children did not simply like all members of their ingroup; they disliked those who behaved in an antisocial fashion.",
+   "ko": "아이들은 자기 내집단의 구성원을 모두 그저 좋아하지는 않았고, 반사회적으로 행동한 이들은 싫어했다."
+  },
+  {
+   "n": 6,
+   "en": "Indeed, they liked these antisocial ingroup members less than the prosocial members of an outgroup.",
+   "ko": "실제로 아이들은 이처럼 반사회적으로 군 내집단 구성원을, 외집단에 속한 친사회적인 구성원보다도 덜 좋아했다."
+  },
+  {
+   "n": 7,
+   "en": "Still, their dislike did not affect their tendency to copy ingroup behavior more closely than outgroup behavior.",
+   "ko": "그래도 이런 싫은 마음은 외집단보다 내집단의 행동을 더 꼼꼼히 따라 하려는 경향에 영향을 주지 않았다."
+  },
+  {
+   "n": 8,
+   "en": "This overimitation reveals that we are not copying in order to learn how to open a box most efficiently.",
+   "ko": "이런 과잉 모방을 보면, 우리가 따라 하는 까닭은 상자를 가장 효율적인 방법으로 여는 법을 배우려는 데 있지 않음을 알 수 있다."
+  },
+  {
+   "n": 9,
+   "en": "We want to learn how to do it in the proper way — in other words, conforming to the rules and conventions of the ingroup.",
+   "ko": "우리는 그 일을 올바른 방식으로, 곧 내집단이 지키는 규칙과 관습을 따르며 하는 법을 배우고 싶어 한다."
+  },
+  {
+   "n": 10,
+   "en": "This will be appropriately demonstrated even by antisocial ingroup members.",
+   "ko": "이 방식은 반사회적인 내집단 구성원도 제대로 보여 줄 것이다."
+  }
+ ],
+ "topic": 1,
+ "gist": 9,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "The emphasis on learning from the ingroup takes little account of individuals"
+  },
+  {
+   "sent": 7,
+   "text": "their dislike did not affect their tendency to copy ingroup behavior more closely than outgroup behavior"
+  },
+  {
+   "sent": 9,
+   "text": "We want to learn how to do it in the proper way"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "while",
+   "rel": "양보"
+  },
+  {
+   "sent": 6,
+   "text": "Indeed",
+   "rel": "강조"
+  },
+  {
+   "sent": 7,
+   "text": "Still",
+   "rel": "역접"
+  },
+  {
+   "sent": 9,
+   "text": "in other words",
+   "rel": "환언"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "some of the people in our ingroup",
+   "ko": "내집단의 몇몇 사람"
+  },
+  {
+   "sent": 6,
+   "text": "these antisocial ingroup members",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "those who behaved in an antisocial fashion",
+   "ko": "반사회적으로 행동한 내집단 구성원"
+  },
+  {
+   "sent": 7,
+   "text": "their dislike",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "The children",
+   "ko": "실험에 참여한 아이들"
+  },
+  {
+   "sent": 8,
+   "text": "This overimitation",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "copy ingroup behavior",
+   "ko": "싫은 구성원이어도 내집단의 행동을 꼼꼼히 따라 하는 일"
+  },
+  {
+   "sent": 10,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 9,
+   "to": "the proper way",
+   "ko": "내집단의 규칙과 관습에 맞는 방식"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 42,
+   "text": "takes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "takes",
+   "wrong": [
+    "take"
+   ],
+   "rule": "긴 주어의 중심 낱말 The emphasis 가 단수이므로 takes 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 3,
+   "pos": 69,
+   "text": "observing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "observing",
+   "wrong": [
+    "observe"
+   ],
+   "rule": "전치사 of 뒤에는 동명사 observing 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 79,
+   "text": "how to open",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "how to open",
+   "wrong": [
+    "how opening"
+   ],
+   "rule": "「의문사 how + to부정사」로 「~하는 법」을 나타내므로 how to open 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 23,
+   "text": "were distinguished",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "were distinguished",
+   "wrong": [
+    "distinguished"
+   ],
+   "rule": "내집단과 외집단은 구별되는 쪽이므로 수동태 were distinguished 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 60,
+   "text": "using",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "using",
+   "wrong": [
+    "used"
+   ],
+   "rule": "실험하는 사람이 색 구분을 쓰는 쪽이므로 현재분사로 시작하는 분사구문 using 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 83,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "those 는 사람을 뜻하므로 관계대명사로 who 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 6,
+   "pos": 52,
+   "text": "less",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "less",
+   "wrong": [
+    "little"
+   ],
+   "rule": "뒤에 than 이 오므로 비교급 less 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 7,
+   "pos": 76,
+   "text": "more closely",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "more closely",
+   "wrong": [
+    "most closely"
+   ],
+   "rule": "뒤에 than 이 오므로 비교급 more closely 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 8,
+   "pos": 19,
+   "text": "reveals",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "reveals",
+   "wrong": [
+    "reveal"
+   ],
+   "rule": "주어 This overimitation 이 단수이므로 reveals 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 8,
+   "pos": 27,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤에 빠진 말이 없는 절이 reveals 의 목적어가 되므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 10,
+   "pos": 13,
+   "text": "appropriately",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "appropriately",
+   "wrong": [
+    "appropriate"
+   ],
+   "rule": "동사 demonstrated 를 꾸미므로 부사 appropriately 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 10,
+   "pos": 27,
+   "text": "demonstrated",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "demonstrated",
+   "wrong": [
+    "demonstrating"
+   ],
+   "rule": "이 방식은 구성원이 보여 주는 대상이므로 will be 뒤에 과거분사 demonstrated 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "emphasis",
+   "sent": 1,
+   "ko": "강조, 중시",
+   "gloss": "강조",
+   "syn": [
+    "stress"
+   ],
+   "ant": []
+  },
+  {
+   "text": "individuals",
+   "sent": 1,
+   "ko": "개인",
+   "gloss": "개인",
+   "syn": [
+    "person"
+   ],
+   "ant": [
+    "group"
+   ]
+  },
+  {
+   "text": "dislike",
+   "sent": 2,
+   "ko": "싫어하다",
+   "gloss": "싫어하다",
+   "syn": [
+    "hate"
+   ],
+   "ant": [
+    "like"
+   ]
+  },
+  {
+   "text": "context",
+   "sent": 3,
+   "ko": "상황, 맥락",
+   "gloss": "상황",
+   "syn": [
+    "situation"
+   ],
+   "ant": []
+  },
+  {
+   "text": "observing",
+   "sent": 3,
+   "ko": "지켜보다, 관찰하다",
+   "gloss": "지켜보다",
+   "syn": [
+    "watch"
+   ],
+   "ant": [
+    "ignore"
+   ]
+  },
+  {
+   "text": "distinguished",
+   "sent": 4,
+   "ko": "구별하다",
+   "gloss": "구별하다",
+   "syn": [
+    "differentiate"
+   ],
+   "ant": [
+    "confuse"
+   ]
+  },
+  {
+   "text": "minimal",
+   "sent": 4,
+   "ko": "아주 적은, 최소한의",
+   "gloss": "아주 적은",
+   "syn": [
+    "slight"
+   ],
+   "ant": [
+    "maximal"
+   ]
+  },
+  {
+   "text": "antisocial",
+   "sent": 5,
+   "ko": "반사회적인",
+   "gloss": "반사회적인",
+   "syn": [
+    "hostile"
+   ],
+   "ant": [
+    "prosocial"
+   ]
+  },
+  {
+   "text": "tendency",
+   "sent": 7,
+   "ko": "경향",
+   "gloss": "경향",
+   "syn": [
+    "inclination"
+   ],
+   "ant": []
+  },
+  {
+   "text": "reveals",
+   "sent": 8,
+   "ko": "드러내다",
+   "gloss": "드러내다",
+   "syn": [
+    "show"
+   ],
+   "ant": [
+    "hide"
+   ]
+  },
+  {
+   "text": "efficiently",
+   "sent": 8,
+   "ko": "효율적으로",
+   "gloss": "효율적으로",
+   "syn": [
+    "effectively"
+   ],
+   "ant": [
+    "wastefully"
+   ]
+  },
+  {
+   "text": "conforming",
+   "sent": 9,
+   "ko": "(규칙 등을) 따르다",
+   "gloss": "(규칙 등을) 따르다",
+   "syn": [
+    "follow"
+   ],
+   "ant": [
+    "defy"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "emphasis",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " on learning from the ingroup "
+   },
+   {
+    "t": "takes",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " little account of "
+   },
+   {
+    "t": "individuals",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Amazingly, "
+   },
+   {
+    "t": "while",
+    "c": "c",
+    "id": "c0",
+    "lab": "양보"
+   },
+   {
+    "t": " we may "
+   },
+   {
+    "t": "dislike",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " some of the people in our ingroup, we still copy them."
+   }
+  ],
+  [
+   {
+    "t": "Wilks, Kirby, and Nielsen studied copying behavior in the "
+   },
+   {
+    "t": "context",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " of "
+   },
+   {
+    "t": "observing",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "observing",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "how to open",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " a puzzle box."
+   }
+  ],
+  [
+   {
+    "t": "Ingroups and outgroups "
+   },
+   {
+    "t": "were distinguished",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "were "
+     },
+     {
+      "t": "distinguished",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " in a "
+   },
+   {
+    "t": "minimal",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " way, "
+   },
+   {
+    "t": "using",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " simple color coding of wristbands."
+   }
+  ],
+  [
+   {
+    "t": "The children did not simply like all members of their ingroup; they disliked those "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " behaved in an "
+   },
+   {
+    "t": "antisocial",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " fashion."
+   }
+  ],
+  [
+   {
+    "t": "Indeed",
+    "c": "c",
+    "id": "c1",
+    "lab": "강조"
+   },
+   {
+    "t": ", they liked these antisocial ingroup members "
+   },
+   {
+    "t": "less",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " than the prosocial members of an outgroup."
+   }
+  ],
+  [
+   {
+    "t": "Still",
+    "c": "c",
+    "id": "c2",
+    "lab": "역접"
+   },
+   {
+    "t": ", their dislike did not affect their "
+   },
+   {
+    "t": "tendency",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " to copy ingroup behavior "
+   },
+   {
+    "t": "more closely",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " than outgroup behavior."
+   }
+  ],
+  [
+   {
+    "t": "This overimitation "
+   },
+   {
+    "t": "reveals",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "reveals",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " we are not copying in order to learn how to open a box most "
+   },
+   {
+    "t": "efficiently",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "We want to learn how to do it in the proper way — "
+   },
+   {
+    "t": "in other words",
+    "c": "c",
+    "id": "c3",
+    "lab": "환언"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "conforming",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " to the rules and conventions of the ingroup."
+   }
+  ],
+  [
+   {
+    "t": "This will be "
+   },
+   {
+    "t": "appropriately",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "demonstrated",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " even by antisocial ingroup members."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "내집단에게서 배울 때 개인은 따지지 않음 → 싫은 사람도 따라 함",
+    "star": false
+   },
+   {
+    "label": "연구 소개",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "퍼즐 상자 여는 법 지켜보기 · 손목 밴드 색으로 무리 나누기",
+    "star": false
+   },
+   {
+    "label": "실험 결과",
+    "sents": [
+     5,
+     7
+    ],
+    "text": "반사회적인 내집단 구성원을 싫어함 ↔ 그래도 내집단 행동을 더 꼼꼼히 따라 함",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     8,
+     10
+    ],
+    "text": "효율이 아니라 내집단의 규칙 · 관습에 맞는 방식을 배우려고 따라 함",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "Wilks, Kirby, and",
+   "The children",
+   "This overimitation"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "798b9a2c21343aca",
+  "original_marks.json": "fb1b53c209b8db44",
+  "passage_src.json": "64d4e10bae63d776",
+  "study_portrait.json": "73d33356493ea2fd",
+  "study_x.json": "5b0a3baf61ee6676",
+  "topic_items.json": "211611e1f735e16a",
+  "workbook_src.json": "e340c667f19e2918"
+ }
+}

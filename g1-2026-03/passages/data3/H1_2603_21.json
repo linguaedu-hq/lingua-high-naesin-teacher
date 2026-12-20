@@ -1,0 +1,734 @@
+{
+ "meta": {
+  "id": "H1_2603_21",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 21,
+  "orig_type": "함축 의미",
+  "words": 154,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "미래 세대를 생각하는 좋은 조상이 될 책임",
+  "title_ko": "좋은 조상이 될 책임",
+  "title_en": "Become Good Ancestors for Tomorrow",
+  "gist_ko": "오늘 우리가 내리는 결정은 먼 미래까지 영향을 미치므로 우리는 후손의 삶을 생각하는 좋은 조상이 되어야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "We are now at a point of unprecedented genetic, cultural, and environmental power as a species, and we are linked to nearly every other person on Earth.",
+   "ko": "인류는 지금 유례없이 큰 유전적, 문화적, 환경적 힘을 지닌 단계에 이르렀으며, 지구상의 거의 모든 사람과 연결되어 있다."
+  },
+  {
+   "n": 2,
+   "en": "We are embodied individuals trapped within limited time, but we are also networked data streams, memories, and influencers, and part of a grander humanity.",
+   "ko": "우리는 제한된 시간 안에 갇힌, 몸을 지닌 개인이지만, 동시에 서로 연결된 데이터 흐름이자 기억이자 영향을 주는 존재이며, 더 큰 인류의 일부이기도 하다."
+  },
+  {
+   "n": 3,
+   "en": "Our decisions today have far-reaching impacts that place a responsibility on us to become good ancestors, to take the long view and time travel forward to imagine the well-being of billions of people whose lives will be lived in the world we are currently making.",
+   "ko": "오늘 우리가 내리는 결정은 멀리까지 미치는 영향을 낳고, 이 영향은 우리에게 좋은 조상이 될 책임, 곧 멀리 내다보며 미래로 시간 여행을 떠나 우리가 지금 만들고 있는 세상에서 삶을 살아갈 수십억 사람들의 행복을 상상할 책임을 지운다."
+  },
+  {
+   "n": 4,
+   "en": "Centuries ago, leaders of the native North American Iroquois people created “seven generation stewardship,” instructing people to consider the impact of every decision on their children, seven generations into the future.",
+   "ko": "수 세기 전 북미 원주민 이로쿼이족의 지도자들은 ‘7세대 책임 관리’라는 원칙을 만들어, 모든 결정이 7세대 뒤 미래의 자손에게 미칠 영향을 생각하라고 사람들에게 당부했다."
+  },
+  {
+   "n": 5,
+   "en": "In the precious few decades that Earth is ours, while we enjoy the gardens planted by our ancestors, we must not steal the shade from our descendants.",
+   "ko": "지구가 우리 몫인 귀한 몇십 년 동안, 조상이 심어 놓은 정원을 누리면서 우리가 후손의 그늘을 빼앗아서는 안 된다."
+  }
+ ],
+ "topic": 3,
+ "gist": 3,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "a responsibility on us to become good ancestors"
+  },
+  {
+   "sent": 5,
+   "text": "steal the shade from our descendants"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "but",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "us",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "We",
+   "ko": "지금 지구에 사는 우리 인류"
+  },
+  {
+   "sent": 4,
+   "text": "their",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "people",
+   "ko": "이로쿼이족 사람들"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 103,
+   "text": "are linked",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "are linked",
+   "wrong": [
+    "are linking"
+   ],
+   "rule": "우리가 다른 사람과 연결되는 것이므로 수동태 are linked 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 28,
+   "text": "trapped",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "trapped",
+   "wrong": [
+    "trapping"
+   ],
+   "rule": "개인이 시간 안에 갇힌 것이므로 명사 individuals 를 뒤에서 꾸미는 과거분사 trapped 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 46,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 impacts 뒤에서 주어가 빠진 절을 이끌어야 하므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 80,
+   "text": "to become",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to become",
+   "wrong": [
+    "becoming"
+   ],
+   "rule": "명사 responsibility 를 뒤에서 꾸며 「~할 책임」을 나타내므로 to부정사 to become 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 106,
+   "text": "to take",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to take",
+   "wrong": [
+    "taking"
+   ],
+   "rule": "to become 과 같은 꼴로 책임의 내용을 이어 말하므로 to부정사 to take 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 132,
+   "text": "time travel",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "time travel",
+   "wrong": [
+    "time traveling"
+   ],
+   "rule": "and 로 take 와 나란히 to 에 이어지므로 동사원형 time travel 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 3,
+   "pos": 200,
+   "text": "whose",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "whose",
+   "wrong": [
+    "who"
+   ],
+   "rule": "뒤의 lives 가 앞의 people 의 삶을 뜻해 두 명사를 이어 주어야 하므로 whose 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 3,
+   "pos": 217,
+   "text": "be lived",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "be lived",
+   "wrong": [
+    "live"
+   ],
+   "rule": "주어 lives 가 살아지는 대상이므로 수동태 be lived 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 4,
+   "pos": 68,
+   "text": "created",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "created",
+   "wrong": [
+    "create"
+   ],
+   "rule": "Centuries ago 로 지난 일을 말하므로 과거시제 created 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g10",
+   "sent": 4,
+   "pos": 108,
+   "text": "instructing",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "instructing",
+   "wrong": [
+    "instructed"
+   ],
+   "rule": "주절에 이어 지도자들이 당부하는 능동이므로 분사구문 instructing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 4,
+   "pos": 127,
+   "text": "to consider",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to consider",
+   "wrong": [
+    "considering"
+   ],
+   "rule": "instruct + 목적어 뒤에는 목적격보어로 to부정사가 오므로 to consider 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 5,
+   "pos": 28,
+   "text": "that",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 decades 뒤에 완전한 절이 오므로 when 대신 쓰는 관계부사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 5,
+   "pos": 75,
+   "text": "planted",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "planted",
+   "wrong": [
+    "planting"
+   ],
+   "rule": "정원이 심어진 것이므로 명사 gardens 를 뒤에서 꾸미는 과거분사 planted 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "unprecedented",
+   "sent": 1,
+   "ko": "전례 없는",
+   "gloss": "전례 없는",
+   "syn": [
+    "unparalleled"
+   ],
+   "ant": [
+    "ordinary"
+   ]
+  },
+  {
+   "text": "linked",
+   "sent": 1,
+   "ko": "연결하다",
+   "gloss": "연결하다",
+   "syn": [
+    "connect"
+   ],
+   "ant": [
+    "separate"
+   ]
+  },
+  {
+   "text": "trapped",
+   "sent": 2,
+   "ko": "가두다",
+   "gloss": "가두다",
+   "syn": [
+    "confine"
+   ],
+   "ant": [
+    "release"
+   ]
+  },
+  {
+   "text": "limited",
+   "sent": 2,
+   "ko": "제한된",
+   "gloss": "제한된",
+   "syn": [
+    "restricted"
+   ],
+   "ant": [
+    "unlimited"
+   ]
+  },
+  {
+   "text": "far-reaching",
+   "sent": 3,
+   "ko": "멀리까지 미치는, 광범위한",
+   "gloss": "멀리까지 미치는",
+   "syn": [
+    "extensive"
+   ],
+   "ant": [
+    "limited"
+   ]
+  },
+  {
+   "text": "impacts",
+   "sent": 3,
+   "ko": "영향",
+   "gloss": "영향",
+   "syn": [
+    "effect"
+   ],
+   "ant": []
+  },
+  {
+   "text": "responsibility",
+   "sent": 3,
+   "ko": "책임",
+   "gloss": "책임",
+   "syn": [
+    "duty"
+   ],
+   "ant": []
+  },
+  {
+   "text": "ancestors",
+   "sent": 3,
+   "ko": "조상",
+   "gloss": "조상",
+   "syn": [
+    "forefather"
+   ],
+   "ant": [
+    "descendant"
+   ]
+  },
+  {
+   "text": "stewardship",
+   "sent": 4,
+   "ko": "(책임 있는) 관리",
+   "gloss": "(책임 있는) 관리",
+   "syn": [
+    "care"
+   ],
+   "ant": [
+    "neglect"
+   ]
+  },
+  {
+   "text": "consider",
+   "sent": 4,
+   "ko": "고려하다, 생각하다",
+   "gloss": "고려하다",
+   "syn": [
+    "weigh"
+   ],
+   "ant": [
+    "ignore"
+   ]
+  },
+  {
+   "text": "precious",
+   "sent": 5,
+   "ko": "소중한",
+   "gloss": "소중한",
+   "syn": [
+    "valuable"
+   ],
+   "ant": [
+    "worthless"
+   ]
+  },
+  {
+   "text": "descendants",
+   "sent": 5,
+   "ko": "후손",
+   "gloss": "후손",
+   "syn": [
+    "offspring"
+   ],
+   "ant": [
+    "ancestor"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "We are now at a point of "
+   },
+   {
+    "t": "unprecedented",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " genetic, cultural, and environmental power as a species, and we "
+   },
+   {
+    "t": "are linked",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "are "
+     },
+     {
+      "t": "linked",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " to nearly every other person on Earth."
+   }
+  ],
+  [
+   {
+    "t": "We are embodied individuals "
+   },
+   {
+    "t": "trapped",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "trapped",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " within "
+   },
+   {
+    "t": "limited",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " time, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " we are also networked data streams, memories, and influencers, and part of a grander humanity."
+   }
+  ],
+  [
+   {
+    "t": "Our decisions today have "
+   },
+   {
+    "t": "far-reaching",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "impacts",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " place a "
+   },
+   {
+    "t": "responsibility",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " on us "
+   },
+   {
+    "t": "to become",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " good "
+   },
+   {
+    "t": "ancestors",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "to take",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " the long view and "
+   },
+   {
+    "t": "time travel",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " forward to imagine the well-being of billions of people "
+   },
+   {
+    "t": "whose",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " lives will "
+   },
+   {
+    "t": "be lived",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " in the world we are currently making."
+   }
+  ],
+  [
+   {
+    "t": "Centuries ago, leaders of the native North American Iroquois people "
+   },
+   {
+    "t": "created",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " “seven generation "
+   },
+   {
+    "t": "stewardship",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": ",” "
+   },
+   {
+    "t": "instructing",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " people "
+   },
+   {
+    "t": "to consider",
+    "c": "g",
+    "id": "g11",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "consider",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " the impact of every decision on their children, seven generations into the future."
+   }
+  ],
+  [
+   {
+    "t": "In the "
+   },
+   {
+    "t": "precious",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " few decades "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " Earth is ours, while we enjoy the gardens "
+   },
+   {
+    "t": "planted",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " by our ancestors, we must not steal the shade from our "
+   },
+   {
+    "t": "descendants",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "인류는 큰 힘을 지니고 서로 연결된 존재가 되었다",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "오늘의 결정이 멀리 미치므로 좋은 조상이 될 책임이 있다",
+    "star": true
+   },
+   {
+    "label": "예시",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "이로쿼이족은 7세대 뒤 자손까지 생각하라는 원칙을 만들었다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "조상의 혜택을 누리는 우리는 후손의 몫을 빼앗으면 안 된다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Our decisions today",
+   "Centuries ago",
+   "In the precious few decades"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "30321790c80ae41c",
+  "original_marks.json": "8aaad6f7e4ccd1e2",
+  "passage_src.json": "9ce1fb92c6bb120d",
+  "study_portrait.json": "c7a54f9001d23128",
+  "study_x.json": "1deb87fd531c4f71",
+  "topic_items.json": "734fbae955127518",
+  "workbook_src.json": "dc458cad4c3092a8"
+ }
+}

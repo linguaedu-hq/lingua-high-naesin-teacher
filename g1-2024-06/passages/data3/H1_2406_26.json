@@ -1,0 +1,649 @@
+{
+ "meta": {
+  "id": "H1_2406_26",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 26,
+  "orig_type": "내용 불일치",
+  "words": 122,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "천체 물리학자 프리츠 츠비키의 삶과 업적",
+  "title_ko": "천체 물리학자 프리츠 츠비키의 삶",
+  "title_en": "Fritz Zwicky: From Swiss Classrooms to Jet Engines",
+  "gist_ko": "프리츠 츠비키는 스위스에서 수학과 물리학을 배운 뒤 미국 칼텍에서 우주 이론과 제트 엔진 연구로 큰 업적을 남긴 천체 물리학자이다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Fritz Zwicky, a memorable astrophysicist who coined the term ‘supernova’, was born in Varna, Bulgaria to a Swiss father and a Czech mother.",
+   "ko": "‘초신성(supernova)’이라는 용어를 만든, 기억할 만한 천체 물리학자 프리츠 츠비키는 불가리아 바르나에서 태어났으며 아버지는 스위스 사람, 어머니는 체코 사람이었다."
+  },
+  {
+   "n": 2,
+   "en": "At the age of six, he was sent to his grandparents who looked after him for most of his childhood in Switzerland.",
+   "ko": "여섯 살 때 그는 조부모에게 보내졌고, 조부모는 스위스에서 그의 어린 시절 대부분 동안 그를 돌보아 주었다."
+  },
+  {
+   "n": 3,
+   "en": "There, he received an advanced education in mathematics and physics.",
+   "ko": "그곳에서 그는 수학과 물리학 분야의 수준 높은 교육을 받았다."
+  },
+  {
+   "n": 4,
+   "en": "In 1925, he emigrated to the United States and continued his physics research at California Institute of Technology (Caltech).",
+   "ko": "1925년에 그는 미국으로 건너가 살면서 캘리포니아 공과대학(칼텍)에서 물리학 연구를 이어 갔다."
+  },
+  {
+   "n": 5,
+   "en": "He developed numerous theories that have had a profound influence on the understanding of our universe in the early 21st century.",
+   "ko": "그는 21세기 초 우리 우주에 대한 이해에 깊은 영향을 끼쳐 온 수많은 이론을 발전시켰다."
+  },
+  {
+   "n": 6,
+   "en": "After being appointed as a professor of astronomy at Caltech in 1942, he developed some of the earliest jet engines and holds more than 50 patents, many in jet propulsion.",
+   "ko": "1942년 칼텍의 천문학 교수로 임명된 뒤 그는 가장 초기의 제트 엔진 몇 가지를 개발했고, 50개가 넘는 특허를 가지고 있는데 그 가운데 다수가 제트 추진 분야이다."
+  }
+ ],
+ "topic": 1,
+ "gist": null,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "Fritz Zwicky, a memorable astrophysicist"
+  }
+ ],
+ "con": [],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "he",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "Fritz Zwicky",
+   "ko": "천체 물리학자 프리츠 츠비키"
+  },
+  {
+   "sent": 3,
+   "text": "There",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "Switzerland",
+   "ko": "츠비키가 조부모와 어린 시절을 보낸 스위스"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 41,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "사람을 뜻하는 astrophysicist 뒤에서 주어가 빠진 절을 이끌므로 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 74,
+   "text": "was born",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was born",
+   "wrong": [
+    "bore"
+   ],
+   "rule": "「태어나다」는 수동 꼴 be born 으로 나타내므로 was born 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 22,
+   "text": "was sent",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was sent",
+   "wrong": [
+    "sent"
+   ],
+   "rule": "그가 조부모에게 보내진 쪽이므로 수동태 was sent 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 51,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "사람을 뜻하는 grandparents 뒤에서 주어가 빠진 절을 이끌므로 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 47,
+   "text": "continued",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "continued",
+   "wrong": [
+    "continuing"
+   ],
+   "rule": "and 가 emigrated 와 나란히 이으므로 같은 과거 동사 continued 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 31,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 명사 theories 를 꾸미고 뒤에 주어가 빠진 절이 오므로 관계대명사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 36,
+   "text": "have had",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "have had",
+   "wrong": [
+    "has had"
+   ],
+   "rule": "관계대명사 that 이 가리키는 theories 가 복수라 have had 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 6,
+   "text": "being appointed",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "being appointed",
+   "wrong": [
+    "appointing"
+   ],
+   "rule": "전치사 After 뒤에는 동명사가 오고, 그가 교수로 임명된 쪽이라 수동 꼴 being appointed 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 95,
+   "text": "earliest",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "earliest",
+   "wrong": [
+    "earlier"
+   ],
+   "rule": "some of the 뒤에서 여럿 가운데 가장 이른 것을 말하므로 최상급 earliest 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 120,
+   "text": "holds",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "holds",
+   "wrong": [
+    "hold"
+   ],
+   "rule": "주어 he 가 단수라 holds 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "memorable",
+   "sent": 1,
+   "ko": "기억할 만한",
+   "gloss": "기억할 만한",
+   "syn": [
+    "unforgettable"
+   ],
+   "ant": [
+    "forgettable"
+   ]
+  },
+  {
+   "text": "astrophysicist",
+   "sent": 1,
+   "ko": "천체 물리학자",
+   "gloss": "천체 물리학자",
+   "syn": [
+    "astronomer"
+   ],
+   "ant": []
+  },
+  {
+   "text": "coined",
+   "sent": 1,
+   "ko": "(새 낱말을) 만들어 내다",
+   "gloss": "(새 낱말을) 만들어 내다",
+   "syn": [
+    "invent"
+   ],
+   "ant": []
+  },
+  {
+   "text": "childhood",
+   "sent": 2,
+   "ko": "어린 시절",
+   "gloss": "어린 시절",
+   "syn": [
+    "youth"
+   ],
+   "ant": [
+    "adulthood"
+   ]
+  },
+  {
+   "text": "advanced",
+   "sent": 3,
+   "ko": "수준 높은, 고급의",
+   "gloss": "수준 높은",
+   "syn": [
+    "high-level"
+   ],
+   "ant": [
+    "basic"
+   ]
+  },
+  {
+   "text": "emigrated",
+   "sent": 4,
+   "ko": "(다른 나라로) 이주하다",
+   "gloss": "(다른 나라로) 이주하다",
+   "syn": [
+    "move abroad"
+   ],
+   "ant": []
+  },
+  {
+   "text": "continued",
+   "sent": 4,
+   "ko": "계속하다, 이어 가다",
+   "gloss": "계속하다",
+   "syn": [
+    "carry on"
+   ],
+   "ant": [
+    "stop"
+   ]
+  },
+  {
+   "text": "numerous",
+   "sent": 5,
+   "ko": "수많은",
+   "gloss": "수많은",
+   "syn": [
+    "many"
+   ],
+   "ant": [
+    "few"
+   ]
+  },
+  {
+   "text": "profound",
+   "sent": 5,
+   "ko": "깊은, 엄청난",
+   "gloss": "깊은",
+   "syn": [
+    "deep"
+   ],
+   "ant": [
+    "shallow"
+   ]
+  },
+  {
+   "text": "influence",
+   "sent": 5,
+   "ko": "영향",
+   "gloss": "영향",
+   "syn": [
+    "effect"
+   ],
+   "ant": []
+  },
+  {
+   "text": "appointed",
+   "sent": 6,
+   "ko": "임명하다",
+   "gloss": "임명하다",
+   "syn": [
+    "name"
+   ],
+   "ant": [
+    "dismiss"
+   ]
+  },
+  {
+   "text": "earliest",
+   "sent": 6,
+   "ko": "초기의, 이른",
+   "gloss": "초기의",
+   "syn": [
+    "first"
+   ],
+   "ant": [
+    "late"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Fritz Zwicky, a "
+   },
+   {
+    "t": "memorable",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "astrophysicist",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "coined",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " the term ‘supernova’, "
+   },
+   {
+    "t": "was born",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " in Varna, Bulgaria to a Swiss father and a Czech mother."
+   }
+  ],
+  [
+   {
+    "t": "At the age of six, he "
+   },
+   {
+    "t": "was sent",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " to his grandparents "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " looked after him for most of his "
+   },
+   {
+    "t": "childhood",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " in Switzerland."
+   }
+  ],
+  [
+   {
+    "t": "There, he received an "
+   },
+   {
+    "t": "advanced",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " education in mathematics and physics."
+   }
+  ],
+  [
+   {
+    "t": "In 1925, he "
+   },
+   {
+    "t": "emigrated",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " to the United States and "
+   },
+   {
+    "t": "continued",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "continued",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " his physics research at California Institute of Technology (Caltech)."
+   }
+  ],
+  [
+   {
+    "t": "He developed "
+   },
+   {
+    "t": "numerous",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " theories "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "have had",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "profound",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "influence",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " on the understanding of our universe in the early 21st century."
+   }
+  ],
+  [
+   {
+    "t": "After "
+   },
+   {
+    "t": "being appointed",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "being "
+     },
+     {
+      "t": "appointed",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " as a professor of astronomy at Caltech in 1942, he developed some of the "
+   },
+   {
+    "t": "earliest",
+    "c": "g",
+    "id": "g10",
+    "kids": [
+     {
+      "t": "earliest",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " jet engines and "
+   },
+   {
+    "t": "holds",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " more than 50 patents, many in jet propulsion."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "인물 소개",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "‘초신성’이라는 용어를 만든 천체 물리학자 츠비키",
+    "star": false
+   },
+   {
+    "label": "성장 과정",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "스위스의 조부모 곁에서 수학 · 물리학을 깊이 배움",
+    "star": false
+   },
+   {
+    "label": "주요 활동",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "1925년 미국으로 건너가 칼텍에서 물리학 연구",
+    "star": false
+   },
+   {
+    "label": "업적",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "우주 이해에 영향을 준 이론 · 초기 제트 엔진 · 특허 50개 넘게",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "At the age of six",
+   "In 1925",
+   "He developed"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "45a8250940f31de4",
+  "original_marks.json": "bc2cf65e7adce3f5",
+  "passage_src.json": "4053e69f2d86e5a3",
+  "study_portrait.json": "5b13de286f37ae78",
+  "study_x.json": "29f9c4eaf5720648",
+  "topic_items.json": "bf9e585742e403f9",
+  "workbook_src.json": "61d7ee0f5139a9f9"
+ }
+}

@@ -1,0 +1,711 @@
+{
+ "meta": {
+  "id": "H1_2503_18",
+  "grade": "고1",
+  "year": 2025,
+  "month": 3,
+  "item_no": 18,
+  "orig_type": "기타",
+  "words": 91,
+  "exam": "2025학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "공예 박람회에서 작품을 전시할 테이블 안내",
+  "title_ko": "박람회 작품 전시 테이블 안내",
+  "title_en": "Your Baskets Will Be on Display",
+  "gist_ko": "박람회 측이 올해의 작가로 뽑힌 Miranda에게 작품이 입구 근처 7번 테이블에 전시된다고 알린다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Dear Miranda, Thank you for participating in our Crafts Art Fair.",
+   "ko": "Miranda 씨께, 저희 공예 미술 박람회에 참가해 주셔서 고마워요."
+  },
+  {
+   "n": 2,
+   "en": "Since we’ve chosen you as one of the ‘Artists of This Year’, we are looking forward to introducing your unique handmade baskets to our community.",
+   "ko": "Miranda 씨를 ‘올해의 작가’ 가운데 한 명으로 뽑았기 때문에, 저희는 독특한 수제 바구니를 지역 사회에 소개할 날을 기대하고 있어요."
+  },
+  {
+   "n": 3,
+   "en": "As part of organizing the exhibition plan, we are happy to inform you that your artworks will be exhibited at the assigned table, number seven.",
+   "ko": "전시 계획을 짜는 일의 하나로, Miranda 씨의 작품이 배정된 테이블인 7번 테이블에 전시된다는 것을 알려 드리게 되어 기뻐요."
+  },
+  {
+   "n": 4,
+   "en": "Visitors can easily find your artworks located near the entrance.",
+   "ko": "방문객들은 입구 근처에 놓인 작품을 쉽게 찾을 수 있을 거예요."
+  },
+  {
+   "n": 5,
+   "en": "If you have any special requirements or need further assistance, feel free to contact us in advance.",
+   "ko": "특별히 필요한 것이 있거나 도움이 더 필요하면, 언제든 미리 연락해 주세요."
+  },
+  {
+   "n": 6,
+   "en": "Sincerely, Helen Dwyer",
+   "ko": "진심을 담아, Helen Dwyer 드림"
+  }
+ ],
+ "topic": 3,
+ "gist": 3,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "your artworks will be exhibited at the assigned table, number seven"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "Since",
+   "rel": "원인"
+  },
+  {
+   "sent": 5,
+   "text": "If",
+   "rel": "조건"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "your artworks",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "your unique handmade baskets",
+   "ko": "Miranda가 만든 독특한 수제 바구니"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 28,
+   "text": "participating",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "participating",
+   "wrong": [
+    "participate"
+   ],
+   "rule": "전치사 for 뒤에는 동명사가 오므로 participating 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 12,
+   "text": "chosen",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "chosen",
+   "wrong": [
+    "chose"
+   ],
+   "rule": "뽑은 일이 지금까지 이어지는 현재완료라 have(’ve) 뒤에 과거분사 chosen 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 87,
+   "text": "introducing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "introducing",
+   "wrong": [
+    "introduce"
+   ],
+   "rule": "look forward to 의 to 는 전치사라 뒤에 동명사 introducing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 11,
+   "text": "organizing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "organizing",
+   "wrong": [
+    "organize"
+   ],
+   "rule": "전치사 of 뒤에는 동명사가 오므로 organizing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 56,
+   "text": "to inform",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to inform",
+   "wrong": [
+    "informing"
+   ],
+   "rule": "happy 뒤에 to부정사가 와서 기쁜 까닭을 나타내므로 to inform 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 70,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "inform you 뒤에서 알리는 내용 절을 이끌고 뒤에 빠진 것 없는 절이 오므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 3,
+   "pos": 94,
+   "text": "be exhibited",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "be exhibited",
+   "wrong": [
+    "exhibit"
+   ],
+   "rule": "작품은 전시되는 쪽이므로 will 뒤에 수동태 be exhibited 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 3,
+   "pos": 114,
+   "text": "assigned",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "assigned",
+   "wrong": [
+    "assigning"
+   ],
+   "rule": "테이블은 배정되는 쪽이므로 table 을 꾸미는 과거분사 assigned 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 4,
+   "pos": 13,
+   "text": "easily",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "easily",
+   "wrong": [
+    "easy"
+   ],
+   "rule": "동사 find 를 꾸미므로 부사 easily 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 4,
+   "pos": 39,
+   "text": "located",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "located",
+   "wrong": [
+    "locating"
+   ],
+   "rule": "find 의 목적어 your artworks 가 놓이는 쪽이므로 목적격보어로 과거분사 located 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 5,
+   "pos": 40,
+   "text": "need",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "need",
+   "wrong": [
+    "needing"
+   ],
+   "rule": "or 가 앞의 have 와 need 를 나란히 이으므로 동사원형 need 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 5,
+   "pos": 75,
+   "text": "to contact",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to contact",
+   "wrong": [
+    "contacting"
+   ],
+   "rule": "feel free 뒤에는 to부정사가 와서 「마음 편히 ~하다」는 뜻을 만든다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "participating",
+   "sent": 1,
+   "ko": "참가하다, 참여하다",
+   "gloss": "참가하다",
+   "syn": [
+    "join"
+   ],
+   "ant": [
+    "withdraw"
+   ]
+  },
+  {
+   "text": "unique",
+   "sent": 2,
+   "ko": "독특한, 하나뿐인",
+   "gloss": "독특한",
+   "syn": [
+    "distinctive"
+   ],
+   "ant": [
+    "common"
+   ]
+  },
+  {
+   "text": "handmade",
+   "sent": 2,
+   "ko": "손으로 만든, 수제의",
+   "gloss": "손으로 만든",
+   "syn": [
+    "handcrafted"
+   ],
+   "ant": [
+    "machine-made"
+   ]
+  },
+  {
+   "text": "community",
+   "sent": 2,
+   "ko": "지역 사회, 공동체",
+   "gloss": "지역 사회",
+   "syn": [
+    "society"
+   ],
+   "ant": []
+  },
+  {
+   "text": "organizing",
+   "sent": 3,
+   "ko": "짜다, 준비하다",
+   "gloss": "짜다",
+   "syn": [
+    "arrange"
+   ],
+   "ant": []
+  },
+  {
+   "text": "exhibition",
+   "sent": 3,
+   "ko": "전시(회)",
+   "gloss": "전시(회)",
+   "syn": [
+    "display"
+   ],
+   "ant": []
+  },
+  {
+   "text": "inform",
+   "sent": 3,
+   "ko": "알리다, 통지하다",
+   "gloss": "알리다",
+   "syn": [
+    "notify"
+   ],
+   "ant": [
+    "conceal"
+   ]
+  },
+  {
+   "text": "exhibited",
+   "sent": 3,
+   "ko": "전시하다",
+   "gloss": "전시하다",
+   "syn": [
+    "display"
+   ],
+   "ant": [
+    "hide"
+   ]
+  },
+  {
+   "text": "assigned",
+   "sent": 3,
+   "ko": "배정하다, 맡기다",
+   "gloss": "배정하다",
+   "syn": [
+    "allocate"
+   ],
+   "ant": []
+  },
+  {
+   "text": "entrance",
+   "sent": 4,
+   "ko": "입구",
+   "gloss": "입구",
+   "syn": [
+    "entry"
+   ],
+   "ant": [
+    "exit"
+   ]
+  },
+  {
+   "text": "special",
+   "sent": 5,
+   "ko": "특별한",
+   "gloss": "특별한",
+   "syn": [
+    "particular"
+   ],
+   "ant": [
+    "ordinary"
+   ]
+  },
+  {
+   "text": "assistance",
+   "sent": 5,
+   "ko": "도움, 지원",
+   "gloss": "도움",
+   "syn": [
+    "help"
+   ],
+   "ant": [
+    "hindrance"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Dear Miranda, Thank you for "
+   },
+   {
+    "t": "participating",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "participating",
+      "c": "v",
+      "id": "v0"
+     }
+    ]
+   },
+   {
+    "t": " in our Crafts Art Fair."
+   }
+  ],
+  [
+   {
+    "t": "Since",
+    "c": "c",
+    "id": "c0",
+    "lab": "원인"
+   },
+   {
+    "t": " we’ve "
+   },
+   {
+    "t": "chosen",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " you as one of the ‘Artists of This Year’, we are looking forward to "
+   },
+   {
+    "t": "introducing",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " your "
+   },
+   {
+    "t": "unique",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "handmade",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " baskets to our "
+   },
+   {
+    "t": "community",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "As part of "
+   },
+   {
+    "t": "organizing",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "organizing",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "exhibition",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " plan, we are happy "
+   },
+   {
+    "t": "to inform",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "inform",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " you "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " your artworks will "
+   },
+   {
+    "t": "be exhibited",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "be "
+     },
+     {
+      "t": "exhibited",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": " at the "
+   },
+   {
+    "t": "assigned",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "assigned",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " table, number seven."
+   }
+  ],
+  [
+   {
+    "t": "Visitors can "
+   },
+   {
+    "t": "easily",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " find your artworks "
+   },
+   {
+    "t": "located",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " near the "
+   },
+   {
+    "t": "entrance",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "If",
+    "c": "c",
+    "id": "c1",
+    "lab": "조건"
+   },
+   {
+    "t": " you have any "
+   },
+   {
+    "t": "special",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " requirements or "
+   },
+   {
+    "t": "need",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " further "
+   },
+   {
+    "t": "assistance",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": ", feel free "
+   },
+   {
+    "t": "to contact",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " us in advance."
+   }
+  ],
+  [
+   {
+    "t": "Sincerely, Helen Dwyer"
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "인사",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "참가에 고마움을 전하고 올해의 작가로 뽑힌 Miranda의 바구니 소개를 기대한다",
+    "star": false
+   },
+   {
+    "label": "알림",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "작품이 배정된 7번 테이블에 전시된다",
+    "star": true
+   },
+   {
+    "label": "세부 사항",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "테이블이 입구 근처라 방문객이 작품을 쉽게 찾는다",
+    "star": false
+   },
+   {
+    "label": "맺음말",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "필요한 것이 있으면 미리 연락하라고 하고 이름으로 맺는다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Since",
+   "As part of",
+   "If"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "5d50908c60194f01",
+  "original_marks.json": "0dd0e79113e86a1e",
+  "passage_src.json": "fe89f60dce6c4c2f",
+  "study_portrait.json": "6353a6aa3c081f07",
+  "study_x.json": "dcdcc1215a9185cf",
+  "topic_items.json": "28ed1459e5e3d813",
+  "workbook_src.json": "0e876961c8d1bbb1"
+ }
+}

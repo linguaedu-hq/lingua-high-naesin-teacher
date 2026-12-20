@@ -1,0 +1,583 @@
+{
+ "meta": {
+  "id": "H1_2406_25",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 25,
+  "orig_type": "도표",
+  "words": 104,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "2016년과 2019년 지역별 전자 폐기물 수거 · 재활용률",
+  "title_ko": "지역별 전자 폐기물 재활용률",
+  "title_en": "Where Electronic Waste Gets Recycled",
+  "gist_ko": "2016년과 2019년 모두 전자 폐기물 수거 · 재활용률은 유럽이 가장 높고 아프리카가 가장 낮았다."
+ },
+ "kind": "chart",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The above graph shows the electronic waste collection and recycling rate by region in 2016 and 2019.",
+   "ko": "위 그래프는 2016년과 2019년에 지역마다 전자 폐기물을 거두어 재활용한 비율을 나타낸다."
+  },
+  {
+   "n": 2,
+   "en": "In both years, Europe showed the highest electronic waste collection and recycling rates.",
+   "ko": "유럽은 2016년에도 2019년에도 전자 폐기물 수거 · 재활용률이 가장 높았다."
+  },
+  {
+   "n": 3,
+   "en": "The electronic waste collection and recycling rate of Asia in 2019 was lower than in 2016.",
+   "ko": "아시아의 전자 폐기물 수거 · 재활용률은 2019년이 2016년보다 낮았다."
+  },
+  {
+   "n": 4,
+   "en": "The Americas ranked third both in 2016 and in 2019, with 17 percent and 9 percent respectively.",
+   "ko": "아메리카는 2016년과 2019년 두 해 모두 3위였고, 비율은 차례로 17퍼센트와 9퍼센트였다(도표와 다름: 2016년에는 17로 아시아 15보다 높아 2위)."
+  },
+  {
+   "n": 5,
+   "en": "In both years, the electronic waste collection and recycling rates in Oceania remained under 10 percent.",
+   "ko": "오세아니아의 전자 폐기물 수거 · 재활용률은 두 해 모두 10퍼센트에 못 미쳤다."
+  },
+  {
+   "n": 6,
+   "en": "Africa had the lowest electronic waste collection and recycling rates in both 2016 and 2019, showing the smallest gap between 2016 and 2019.",
+   "ko": "아프리카는 2016년과 2019년 모두 전자 폐기물 수거 · 재활용률이 가장 낮았고, 두 해 사이의 차이도 가장 작았다."
+  }
+ ],
+ "topic": 1,
+ "gist": null,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "the electronic waste collection and recycling rate"
+  },
+  {
+   "sent": 4,
+   "text": "The Americas ranked third"
+  },
+  {
+   "sent": 6,
+   "text": "showing the smallest gap"
+  }
+ ],
+ "con": [],
+ "ref": [],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 16,
+   "text": "shows",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "shows",
+   "wrong": [
+    "show"
+   ],
+   "rule": "주어 The above graph 가 단수이므로 shows 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 33,
+   "text": "highest",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "highest",
+   "wrong": [
+    "higher"
+   ],
+   "rule": "다섯 지역 가운데 가장 높다는 뜻이므로 최상급 highest 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 67,
+   "text": "was",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "was",
+   "wrong": [
+    "were"
+   ],
+   "rule": "주어의 중심 낱말 The ... rate 가 단수이므로 was 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 71,
+   "text": "lower",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "lower",
+   "wrong": [
+    "lowest"
+   ],
+   "rule": "2019년과 2016년 두 해를 than 으로 견주므로 비교급 lower 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 13,
+   "text": "ranked",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "ranked",
+   "wrong": [
+    "ranks"
+   ],
+   "rule": "2016년과 2019년의 지난 결과이므로 과거형 ranked 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 82,
+   "text": "respectively",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "respectively",
+   "wrong": [
+    "respective"
+   ],
+   "rule": "두 값을 앞에 나온 두 해와 차례로 짝짓는 부사이므로 respectively 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 15,
+   "text": "lowest",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "lowest",
+   "wrong": [
+    "lower"
+   ],
+   "rule": "다섯 지역 가운데 가장 낮다는 뜻이므로 최상급 lowest 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 6,
+   "pos": 93,
+   "text": "showing",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "showing",
+   "wrong": [
+    "showed"
+   ],
+   "rule": "접속사 없이 앞 절에 이어지고 아프리카가 차이를 보이는 능동 관계이므로 분사구문 showing 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "shows",
+   "sent": 1,
+   "ko": "보여 주다",
+   "gloss": "보여 주다",
+   "syn": [
+    "display"
+   ],
+   "ant": [
+    "hide"
+   ]
+  },
+  {
+   "text": "electronic",
+   "sent": 1,
+   "ko": "전자의",
+   "gloss": "전자의",
+   "syn": [
+    "digital"
+   ],
+   "ant": []
+  },
+  {
+   "text": "waste",
+   "sent": 1,
+   "ko": "폐기물, 쓰레기",
+   "gloss": "폐기물",
+   "syn": [
+    "garbage"
+   ],
+   "ant": []
+  },
+  {
+   "text": "collection",
+   "sent": 1,
+   "ko": "수거, 모으기",
+   "gloss": "수거",
+   "syn": [
+    "gathering"
+   ],
+   "ant": [
+    "distribution"
+   ]
+  },
+  {
+   "text": "recycling",
+   "sent": 1,
+   "ko": "재활용",
+   "gloss": "재활용",
+   "syn": [
+    "reuse"
+   ],
+   "ant": []
+  },
+  {
+   "text": "rate",
+   "sent": 1,
+   "ko": "비율",
+   "gloss": "비율",
+   "syn": [
+    "ratio"
+   ],
+   "ant": []
+  },
+  {
+   "text": "region",
+   "sent": 1,
+   "ko": "지역",
+   "gloss": "지역",
+   "syn": [
+    "area"
+   ],
+   "ant": []
+  },
+  {
+   "text": "highest",
+   "sent": 2,
+   "ko": "높은",
+   "gloss": "높은",
+   "syn": [
+    "large"
+   ],
+   "ant": [
+    "low"
+   ]
+  },
+  {
+   "text": "lower",
+   "sent": 3,
+   "ko": "낮은",
+   "gloss": "낮은",
+   "syn": [
+    "small"
+   ],
+   "ant": [
+    "high"
+   ]
+  },
+  {
+   "text": "ranked",
+   "sent": 4,
+   "ko": "(순위를) 차지하다",
+   "gloss": "(순위를) 차지하다",
+   "syn": [
+    "place"
+   ],
+   "ant": []
+  },
+  {
+   "text": "respectively",
+   "sent": 4,
+   "ko": "각각, 차례로",
+   "gloss": "각각",
+   "syn": [
+    "in that order"
+   ],
+   "ant": []
+  },
+  {
+   "text": "remained",
+   "sent": 5,
+   "ko": "(어떤 상태로) 머물다",
+   "gloss": "(어떤 상태로) 머물다",
+   "syn": [
+    "stay"
+   ],
+   "ant": [
+    "change"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The above graph "
+   },
+   {
+    "t": "shows",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "shows",
+      "c": "v",
+      "id": "v0"
+     }
+    ]
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "electronic",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "waste",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "collection",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "recycling",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "rate",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " by "
+   },
+   {
+    "t": "region",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " in 2016 and 2019."
+   }
+  ],
+  [
+   {
+    "t": "In both years, Europe showed the "
+   },
+   {
+    "t": "highest",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "highest",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": " electronic waste collection and recycling rates."
+   }
+  ],
+  [
+   {
+    "t": "The electronic waste collection and recycling rate of Asia in 2019 "
+   },
+   {
+    "t": "was",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "lower",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "lower",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " than in 2016."
+   }
+  ],
+  [
+   {
+    "t": "The Americas "
+   },
+   {
+    "t": "ranked",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "ranked",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " third both in 2016 and in 2019, with 17 percent and 9 percent "
+   },
+   {
+    "t": "respectively",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "respectively",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "In both years, the electronic waste collection and recycling rates in Oceania "
+   },
+   {
+    "t": "remained",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " under 10 percent."
+   }
+  ],
+  [
+   {
+    "t": "Africa had the "
+   },
+   {
+    "t": "lowest",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " electronic waste collection and recycling rates in both 2016 and 2019, "
+   },
+   {
+    "t": "showing",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " the smallest gap between 2016 and 2019."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도표 소개",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "2016년 · 2019년 지역별 전자 폐기물 수거 · 재활용률",
+    "star": false
+   },
+   {
+    "label": "순위",
+    "sents": [
+     2,
+     2
+    ],
+    "text": "두 해 모두 유럽 1위",
+    "star": false
+   },
+   {
+    "label": "증감 1",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "아시아 낮아짐 · 아메리카 17에서 9로",
+    "star": false
+   },
+   {
+    "label": "증감 2",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "오세아니아 10 미만 · 아프리카 가장 낮고 차이 가장 작음",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "In both years,",
+   "of Asia in 2019",
+   "in Oceania"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "6509a6fbe8d87988",
+  "original_marks.json": "9b00394908b32d61",
+  "passage_src.json": "93881fbbe5ba1c04",
+  "study_portrait.json": "666a62742ac48e3c",
+  "study_x.json": "71f4ff501bf9b198",
+  "topic_items.json": "03ba9d4df1f74d99",
+  "workbook_src.json": "3c455271a1d15a1e"
+ }
+}

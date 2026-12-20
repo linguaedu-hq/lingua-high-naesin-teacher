@@ -1,0 +1,804 @@
+{
+ "meta": {
+  "id": "H1_2603_29",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 29,
+  "orig_type": "어법",
+  "words": 160,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "실제와 다를 수 있는 컴퓨터의 개념 모형",
+  "title_ko": "실제와 다른 개념 모형",
+  "title_en": "The Folders That Are Not Really There",
+  "gist_ko": "개념 모형은 하나로 이어진 그림처럼 보이지만 실제로는 여러 기계에 흩어진 부분들로 이루어져 있을 수 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "A conceptual model is an explanation, usually highly simplified, of how something works.",
+   "ko": "개념 모형은 어떤 것이 작동하는 방식을 대개 아주 단순하게 줄여서 보여 주는 설명이다."
+  },
+  {
+   "n": 2,
+   "en": "It doesn’t have to be complete or even accurate as long as it is useful.",
+   "ko": "개념 모형은 쓸모만 있다면 완전하거나 정확하지 않아도 된다."
+  },
+  {
+   "n": 3,
+   "en": "The files, folders, and icons you see displayed on a computer screen help people create the conceptual model of documents and folders inside the computer, or of apps or applications on the screen.",
+   "ko": "컴퓨터 화면에 보이는 파일, 폴더, 아이콘은 사람들이 컴퓨터 안의 문서와 폴더, 또는 화면 위의 앱이나 응용 프로그램을 머릿속에 그려 보도록 돕는다."
+  },
+  {
+   "n": 4,
+   "en": "In fact, there are no folders inside the computer — those are effective conceptualizations designed to make them easier to use.",
+   "ko": "사실 컴퓨터 안에는 폴더가 없으며, 화면의 폴더는 컴퓨터를 더 쉽게 쓰게 하려고 고안한 효과적인 개념화일 뿐이다."
+  },
+  {
+   "n": 5,
+   "en": "Sometimes these depictions can add to the confusion, however.",
+   "ko": "하지만 이러한 묘사가 때로는 혼란을 더하기도 한다."
+  },
+  {
+   "n": 6,
+   "en": "When reading e-mail or visiting a website, the material appears to be on the device, for that is where it is displayed and used.",
+   "ko": "이메일을 읽거나 웹사이트를 둘러볼 때 자료는 기기 안에 있는 것처럼 보이는데, 자료가 표시되고 쓰이는 곳이 바로 그 기기이기 때문이다."
+  },
+  {
+   "n": 7,
+   "en": "But in fact, in many cases the actual material is “in the cloud,” located on some distant machine.",
+   "ko": "그러나 실제로는 많은 경우 그 자료가 멀리 떨어진 어떤 기계, 곧 ‘클라우드’에 있다."
+  },
+  {
+   "n": 8,
+   "en": "The conceptual model is of one, coherent image, whereas it may actually consist of parts, each located on different machines that could be almost anywhere in the world.",
+   "ko": "개념 모형은 하나로 이어진 그림이지만, 실제로는 세계 거의 어느 곳에든 둘 수 있는 각기 다른 기계에 하나씩 흩어진 부분들로 이루어져 있을 수 있다."
+  }
+ ],
+ "topic": 1,
+ "gist": 8,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "A conceptual model is an explanation"
+  },
+  {
+   "sent": 2,
+   "text": "as long as it is useful"
+  },
+  {
+   "sent": 4,
+   "text": "there are no folders inside the computer"
+  },
+  {
+   "sent": 5,
+   "text": "Sometimes these depictions can add to the confusion"
+  },
+  {
+   "sent": 7,
+   "text": "the actual material is “in the cloud,” located on some distant machine"
+  },
+  {
+   "sent": 8,
+   "text": "The conceptual model is of one, coherent image"
+  }
+ ],
+ "con": [
+  {
+   "sent": 4,
+   "text": "In fact",
+   "rel": "강조"
+  },
+  {
+   "sent": 5,
+   "text": "however",
+   "rel": "역접"
+  },
+  {
+   "sent": 6,
+   "text": "for",
+   "rel": "원인"
+  },
+  {
+   "sent": 7,
+   "text": "But",
+   "rel": "역접"
+  },
+  {
+   "sent": 8,
+   "text": "whereas",
+   "rel": "대조"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "It",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "A conceptual model",
+   "ko": "개념 모형"
+  },
+  {
+   "sent": 4,
+   "text": "those",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "The files, folders, and icons",
+   "ko": "화면의 파일, 폴더, 아이콘"
+  },
+  {
+   "sent": 5,
+   "text": "these depictions",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "effective conceptualizations",
+   "ko": "화면의 폴더 같은 효과적인 개념화"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 53,
+   "text": "simplified",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "simplified",
+   "wrong": [
+    "simplifying"
+   ],
+   "rule": "설명은 단순하게 줄여지는 대상이므로 과거분사 simplified 가 explanation 을 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 68,
+   "text": "how",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "how",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤에 주어와 동사를 다 갖춘 완전한 절이 오고 '~하는 방식'이라는 뜻이므로 how 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 39,
+   "text": "accurate",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "accurate",
+   "wrong": [
+    "accurately"
+   ],
+   "rule": "be 뒤에서 complete 와 나란히 보어로 쓰이므로 형용사 accurate 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 38,
+   "text": "displayed",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "displayed",
+   "wrong": [
+    "displaying"
+   ],
+   "rule": "see 의 목적어인 파일과 아이콘은 화면에 표시되는 대상이므로 과거분사 displayed 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 69,
+   "text": "help",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "help",
+   "wrong": [
+    "helps"
+   ],
+   "rule": "주어가 The files, folders, and icons 로 복수이므로 help 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 91,
+   "text": "designed",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "designed",
+   "wrong": [
+    "designing"
+   ],
+   "rule": "개념화는 고안된 대상이므로 과거분사 designed 가 conceptualizations 를 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 113,
+   "text": "easier",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "easier",
+   "wrong": [
+    "easily"
+   ],
+   "rule": "make 의 목적격보어이므로 부사가 아니라 형용사 easier 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 5,
+   "text": "reading",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "reading",
+   "wrong": [
+    "read"
+   ],
+   "rule": "접속사 When 을 남긴 분사구문이고 이메일을 읽는 쪽은 능동이므로 현재분사 reading 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 97,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤에 it is displayed and used 처럼 빠진 것 없는 완전한 절이 오므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 66,
+   "text": "located",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "located",
+   "wrong": [
+    "locating"
+   ],
+   "rule": "자료가 먼 기계에 놓여 있는 쪽이므로 과거분사 located 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 8,
+   "pos": 72,
+   "text": "consist of",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "consist of",
+   "wrong": [
+    "be consisted of"
+   ],
+   "rule": "consist of 는 수동태로 쓰지 않는 자동사이므로 consist of 를 그대로 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g13",
+   "sent": 8,
+   "pos": 125,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 different machines 뒤에서 주어가 빠진 절을 이끌므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "conceptual",
+   "sent": 1,
+   "ko": "개념의, 개념적인",
+   "gloss": "개념의",
+   "syn": [
+    "abstract"
+   ],
+   "ant": [
+    "concrete"
+   ]
+  },
+  {
+   "text": "explanation",
+   "sent": 1,
+   "ko": "설명",
+   "gloss": "설명",
+   "syn": [
+    "description"
+   ],
+   "ant": []
+  },
+  {
+   "text": "simplified",
+   "sent": 1,
+   "ko": "단순화하다",
+   "gloss": "단순화하다",
+   "syn": [
+    "reduce"
+   ],
+   "ant": [
+    "complicate"
+   ]
+  },
+  {
+   "text": "complete",
+   "sent": 2,
+   "ko": "완전한",
+   "gloss": "완전한",
+   "syn": [
+    "whole"
+   ],
+   "ant": [
+    "incomplete"
+   ]
+  },
+  {
+   "text": "accurate",
+   "sent": 2,
+   "ko": "정확한",
+   "gloss": "정확한",
+   "syn": [
+    "exact"
+   ],
+   "ant": [
+    "inaccurate"
+   ]
+  },
+  {
+   "text": "useful",
+   "sent": 2,
+   "ko": "쓸모 있는, 유용한",
+   "gloss": "쓸모 있는",
+   "syn": [
+    "helpful"
+   ],
+   "ant": [
+    "useless"
+   ]
+  },
+  {
+   "text": "displayed",
+   "sent": 3,
+   "ko": "보여 주다, 표시하다",
+   "gloss": "보여 주다",
+   "syn": [
+    "show"
+   ],
+   "ant": [
+    "hide"
+   ]
+  },
+  {
+   "text": "effective",
+   "sent": 4,
+   "ko": "효과적인",
+   "gloss": "효과적인",
+   "syn": [
+    "successful"
+   ],
+   "ant": [
+    "ineffective"
+   ]
+  },
+  {
+   "text": "designed",
+   "sent": 4,
+   "ko": "고안하다, 설계하다",
+   "gloss": "고안하다",
+   "syn": [
+    "plan"
+   ],
+   "ant": []
+  },
+  {
+   "text": "depictions",
+   "sent": 5,
+   "ko": "묘사, 그림",
+   "gloss": "묘사",
+   "syn": [
+    "portrayal"
+   ],
+   "ant": []
+  },
+  {
+   "text": "confusion",
+   "sent": 5,
+   "ko": "혼란",
+   "gloss": "혼란",
+   "syn": [
+    "disorder"
+   ],
+   "ant": [
+    "clarity"
+   ]
+  },
+  {
+   "text": "appears",
+   "sent": 6,
+   "ko": "~처럼 보이다",
+   "gloss": "~처럼 보이다",
+   "syn": [
+    "seem"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "A "
+   },
+   {
+    "t": "conceptual",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " model is an "
+   },
+   {
+    "t": "explanation",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": ", usually highly "
+   },
+   {
+    "t": "simplified",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "simplified",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": ", of "
+   },
+   {
+    "t": "how",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " something works."
+   }
+  ],
+  [
+   {
+    "t": "It doesn’t have to be "
+   },
+   {
+    "t": "complete",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " or even "
+   },
+   {
+    "t": "accurate",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "accurate",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " as long as it is "
+   },
+   {
+    "t": "useful",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "The files, folders, and icons you see "
+   },
+   {
+    "t": "displayed",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "displayed",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " on a computer screen "
+   },
+   {
+    "t": "help",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " people create the conceptual model of documents and folders inside the computer, or of apps or applications on the screen."
+   }
+  ],
+  [
+   {
+    "t": "In fact",
+    "c": "c",
+    "id": "c0",
+    "lab": "강조"
+   },
+   {
+    "t": ", there are no folders inside the computer — those are "
+   },
+   {
+    "t": "effective",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " conceptualizations "
+   },
+   {
+    "t": "designed",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "designed",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " to make them "
+   },
+   {
+    "t": "easier",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " to use."
+   }
+  ],
+  [
+   {
+    "t": "Sometimes these "
+   },
+   {
+    "t": "depictions",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " can add to the "
+   },
+   {
+    "t": "confusion",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "however",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "When "
+   },
+   {
+    "t": "reading",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " e-mail or visiting a website, the material "
+   },
+   {
+    "t": "appears",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " to be on the device, "
+   },
+   {
+    "t": "for",
+    "c": "c",
+    "id": "c2",
+    "lab": "원인"
+   },
+   {
+    "t": " that is "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " it is displayed and used."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c3",
+    "lab": "역접"
+   },
+   {
+    "t": " in fact, in many cases the actual material is “in the cloud,” "
+   },
+   {
+    "t": "located",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " on some distant machine."
+   }
+  ],
+  [
+   {
+    "t": "The conceptual model is of one, coherent image, "
+   },
+   {
+    "t": "whereas",
+    "c": "c",
+    "id": "c4",
+    "lab": "대조"
+   },
+   {
+    "t": " it may actually "
+   },
+   {
+    "t": "consist of",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " parts, each located on different machines "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " could be almost anywhere in the world."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "정의",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "개념 모형 = 작동 방식을 단순하게 줄인 설명 · 쓸모 있으면 정확하지 않아도 됨",
+    "star": false
+   },
+   {
+    "label": "특징",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "화면의 파일 · 폴더 · 아이콘이 개념 모형을 만들도록 도움 · 실제 폴더는 없음",
+    "star": false
+   },
+   {
+    "label": "한계",
+    "sents": [
+     5,
+     7
+    ],
+    "text": "묘사가 혼란을 더함 · 기기에 있는 듯 보이는 자료가 실제로는 먼 기계(클라우드)에",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     8,
+     8
+    ],
+    "text": "하나로 이어진 그림 vs 세계 곳곳 기계에 흩어진 부분",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "The files",
+   "however",
+   "whereas"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "a4d48f1d1796d656",
+  "original_marks.json": "f9aa31296ccaf061",
+  "passage_src.json": "4f7d53abdcb69124",
+  "study_portrait.json": "3e243869e284ac4c",
+  "study_x.json": "995df9882a4a2b71",
+  "topic_items.json": "1986ca28803a5457",
+  "workbook_src.json": "da06a0bea98a51bf"
+ }
+}

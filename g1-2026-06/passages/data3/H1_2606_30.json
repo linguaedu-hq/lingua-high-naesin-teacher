@@ -1,0 +1,668 @@
+{
+ "meta": {
+  "id": "H1_2606_30",
+  "grade": "고1",
+  "year": 2026,
+  "month": 6,
+  "item_no": 30,
+  "orig_type": "어휘",
+  "words": 169,
+  "exam": "2026학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "아이들의 관찰과 그리기를 돕는 뷰파인더의 쓰임",
+  "title_ko": "아이의 관찰을 돕는 뷰파인더",
+  "title_en": "A Small Window That Helps Children Focus",
+  "gist_ko": "뷰파인더는 한 부분만 보게 해 아이들이 관찰하고 그리는 일에 집중하도록 돕는 쓸모 있는 도구이다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "A viewfinder is a piece of card with a hole cut through it in the middle, which can be used to isolate a part of a picture or object.",
+   "ko": "뷰파인더는 가운데에 구멍을 뚫은 판지 한 장으로, 그림이나 물체의 한 부분만 따로 떼어 보는 데 쓸 수 있다."
+  },
+  {
+   "n": 2,
+   "en": "It allows us to concentrate on one small part or area without being distracted by the whole of what can be seen.",
+   "ko": "뷰파인더를 쓰면 보이는 것 전체에 정신이 흐트러지지 않고 작은 한 부분이나 영역에 집중할 수 있다."
+  },
+  {
+   "n": 3,
+   "en": "It is a useful tool that can help children focus or organise their observation and drawing.",
+   "ko": "뷰파인더는 아이들이 관찰하고 그리는 일에 집중하거나 그 일을 짜임새 있게 하도록 돕는 쓸모 있는 도구이다."
+  },
+  {
+   "n": 4,
+   "en": "It can support hesitant children by giving a boundary to what they are looking at and it can help children who find it hard to keep track of where and what they are looking at, by bringing them back to the same area each time they look and look back.",
+   "ko": "뷰파인더는 망설이는 아이들에게 지금 보는 대상의 경계를 정해 주어 도움을 줄 수 있고, 어디를 무엇을 보고 있는지 놓치지 않고 따라가기를 어려워하는 아이들도 볼 때마다 같은 영역으로 다시 데려와 도울 수 있다."
+  },
+  {
+   "n": 5,
+   "en": "When you are making viewfinders for use with the children you are supporting, take into consideration the size of the card.",
+   "ko": "여러분이 돕고 있는 아이들과 함께 쓸 뷰파인더를 만들 때에는 판지의 크기를 고려하라."
+  },
+  {
+   "n": 6,
+   "en": "You need enough card around the hole to block out the rest of the visual information from the child’s field of vision, but it should not be too big and unwieldy.",
+   "ko": "아이의 시야에서 나머지 시각 정보를 가릴 만큼 구멍 둘레에 판지가 넉넉해야 하지만, 지나치게 커서 다루기 번거로우면 곤란하다."
+  }
+ ],
+ "topic": 3,
+ "gist": 3,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "help children focus or organise their observation and drawing"
+  }
+ ],
+ "con": [
+  {
+   "sent": 6,
+   "text": "but",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "It",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "A viewfinder",
+   "ko": "뷰파인더"
+  },
+  {
+   "sent": 3,
+   "text": "It",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "A viewfinder",
+   "ko": "뷰파인더"
+  },
+  {
+   "sent": 4,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "children",
+   "ko": "보는 곳을 놓치기 쉬운 아이들"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 44,
+   "text": "cut",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "cut",
+   "wrong": [
+    "cutting"
+   ],
+   "rule": "구멍은 뚫리는 쪽이므로 a hole 을 뒤에서 꾸미는 과거분사 cut 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 74,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "that"
+   ],
+   "rule": "쉼표 뒤에서 앞의 a piece of card 를 받는 계속적 용법에는 that 을 쓸 수 없으므로 which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 84,
+   "text": "be used",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "be used",
+   "wrong": [
+    "use"
+   ],
+   "rule": "뷰파인더는 쓰이는 쪽이므로 조동사 can 다음에 수동태 be used 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 13,
+   "text": "to concentrate",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to concentrate",
+   "wrong": [
+    "concentrate"
+   ],
+   "rule": "allow 는 목적어 다음에 to부정사를 쓰므로 us 다음에 to concentrate 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 2,
+   "pos": 62,
+   "text": "being distracted",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "being distracted",
+   "wrong": [
+    "distracting"
+   ],
+   "rule": "전치사 without 다음에는 동명사가 오고, 우리가 정신이 흐트러지는 쪽이라 수동형 being distracted 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 3,
+   "pos": 20,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "a useful tool 을 뒤에서 꾸미는 절에 주어가 빠졌으므로 that 이 그 절을 이끈다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g10",
+   "sent": 4,
+   "pos": 107,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 children 이 사람이고 뒤 절에 주어가 빠져 있으므로 주격 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 4,
+   "pos": 111,
+   "text": "find it hard",
+   "cat": "가주어·가목적어",
+   "chip": "가주어·가목적어",
+   "right": "find it hard",
+   "wrong": [
+    "find hard"
+   ],
+   "rule": "find 의 목적어로 가목적어 it 을 먼저 쓰고, 진짜 목적어 to keep track of … 는 형용사 hard 뒤로 보낸다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 5,
+   "pos": 66,
+   "text": "supporting",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "supporting",
+   "wrong": [
+    "supported"
+   ],
+   "rule": "be동사 are 다음에서 지금 돕고 있는 일을 나타내는 현재진행이므로 supporting 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g14",
+   "sent": 6,
+   "pos": 37,
+   "text": "to block",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to block",
+   "wrong": [
+    "blocking"
+   ],
+   "rule": "명사 card 앞의 enough 와 짝을 이루어 얼마나 넉넉해야 하는지 밝히므로 to block 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "isolate",
+   "sent": 1,
+   "ko": "떼어 내다, 분리하다",
+   "gloss": "떼어 내다",
+   "syn": [
+    "separate"
+   ],
+   "ant": [
+    "combine"
+   ]
+  },
+  {
+   "text": "concentrate",
+   "sent": 2,
+   "ko": "집중하다",
+   "gloss": "집중하다",
+   "syn": [
+    "focus"
+   ],
+   "ant": [
+    "wander"
+   ]
+  },
+  {
+   "text": "distracted",
+   "sent": 2,
+   "ko": "주의를 흩뜨리다",
+   "gloss": "주의를 흩뜨리다",
+   "syn": [
+    "divert"
+   ],
+   "ant": [
+    "focus"
+   ]
+  },
+  {
+   "text": "whole",
+   "sent": 2,
+   "ko": "전체",
+   "gloss": "전체",
+   "syn": [
+    "entirety"
+   ],
+   "ant": [
+    "part"
+   ]
+  },
+  {
+   "text": "useful",
+   "sent": 3,
+   "ko": "쓸모 있는, 유용한",
+   "gloss": "쓸모 있는",
+   "syn": [
+    "helpful"
+   ],
+   "ant": [
+    "useless"
+   ]
+  },
+  {
+   "text": "organise",
+   "sent": 3,
+   "ko": "짜임새 있게 하다, 정리하다",
+   "gloss": "짜임새 있게 하다",
+   "syn": [
+    "arrange"
+   ],
+   "ant": [
+    "disorganise"
+   ]
+  },
+  {
+   "text": "observation",
+   "sent": 3,
+   "ko": "관찰",
+   "gloss": "관찰",
+   "syn": [
+    "examination"
+   ],
+   "ant": []
+  },
+  {
+   "text": "support",
+   "sent": 4,
+   "ko": "돕다, 지원하다",
+   "gloss": "돕다",
+   "syn": [
+    "help"
+   ],
+   "ant": [
+    "hinder"
+   ]
+  },
+  {
+   "text": "hesitant",
+   "sent": 4,
+   "ko": "망설이는, 주저하는",
+   "gloss": "망설이는",
+   "syn": [
+    "reluctant"
+   ],
+   "ant": [
+    "confident"
+   ]
+  },
+  {
+   "text": "boundary",
+   "sent": 4,
+   "ko": "경계",
+   "gloss": "경계",
+   "syn": [
+    "limit"
+   ],
+   "ant": []
+  },
+  {
+   "text": "enough",
+   "sent": 6,
+   "ko": "충분한, 넉넉한",
+   "gloss": "충분한",
+   "syn": [
+    "sufficient"
+   ],
+   "ant": [
+    "insufficient"
+   ]
+  },
+  {
+   "text": "visual",
+   "sent": 6,
+   "ko": "시각의, 눈으로 보는",
+   "gloss": "시각의",
+   "syn": [
+    "optical"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "A viewfinder is a piece of card with a hole "
+   },
+   {
+    "t": "cut",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " through it in the middle, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " can "
+   },
+   {
+    "t": "be used",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " to "
+   },
+   {
+    "t": "isolate",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " a part of a picture or object."
+   }
+  ],
+  [
+   {
+    "t": "It allows us "
+   },
+   {
+    "t": "to concentrate",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "concentrate",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " on one small part or area without "
+   },
+   {
+    "t": "being distracted",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "being "
+     },
+     {
+      "t": "distracted",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " by the "
+   },
+   {
+    "t": "whole",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " of what can be seen."
+   }
+  ],
+  [
+   {
+    "t": "It is a "
+   },
+   {
+    "t": "useful",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " tool "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " can help children focus or "
+   },
+   {
+    "t": "organise",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " their "
+   },
+   {
+    "t": "observation",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " and drawing."
+   }
+  ],
+  [
+   {
+    "t": "It can "
+   },
+   {
+    "t": "support",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "hesitant",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " children by giving a "
+   },
+   {
+    "t": "boundary",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " to what they are looking at and it can help children "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "find it hard",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " to keep track of where and what they are looking at, by bringing them back to the same area each time they look and look back."
+   }
+  ],
+  [
+   {
+    "t": "When you are making viewfinders for use with the children you are "
+   },
+   {
+    "t": "supporting",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": ", take into consideration the size of the card."
+   }
+  ],
+  [
+   {
+    "t": "You need "
+   },
+   {
+    "t": "enough",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " card around the hole "
+   },
+   {
+    "t": "to block",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " out the rest of the "
+   },
+   {
+    "t": "visual",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " information from the child’s field of vision, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " it should not be too big and unwieldy."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "정의",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "구멍 뚫린 판지로 한 부분만 떼어 보게 해 집중을 돕는다",
+    "star": false
+   },
+   {
+    "label": "장점",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "아이들의 관찰과 그리기를 돕고 망설이는 아이를 이끈다",
+    "star": true
+   },
+   {
+    "label": "제안",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "만들 때 판지 크기를 넉넉하되 너무 크지 않게 정한다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "It is a useful tool",
+   "When you are making viewfinders"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "b9e359da1b4bc81f",
+  "original_marks.json": "0676ff06d9690049",
+  "passage_src.json": "84ab5f91427c0e79",
+  "study_portrait.json": "39b5fc3fd6c027cf",
+  "study_x.json": "42a2ae5170d82f90",
+  "topic_items.json": "8742883d1bb505f6",
+  "workbook_src.json": "bf02f5213e359df9"
+ }
+}

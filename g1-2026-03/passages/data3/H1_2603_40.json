@@ -1,0 +1,710 @@
+{
+ "meta": {
+  "id": "H1_2603_40",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 40,
+  "orig_type": "빈칸",
+  "words": 168,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "아이의 독립을 돕는 도시 구조와 문화의 변화",
+  "title_ko": "아이를 품는 도시",
+  "title_en": "Cities Should Make Room for Kids",
+  "gist_ko": "아이가 혼자서도 다닐 수 있도록 도시는 공공장소에서 아이를 너그럽게 받아들이고 안전한 환경을 만들어야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Parenting experts say children need to learn independence and resilience.",
+   "ko": "양육 전문가들은 아이들이 독립심과 회복력을 길러야 한다고 말한다."
+  },
+  {
+   "n": 2,
+   "en": "But cities and suburbs don’t offer safe walk and bike routes to school, malls kick teenagers out on the weekends, and free time disappears under a spreadsheet of activities.",
+   "ko": "하지만 도시와 교외에는 학교까지 안전하게 걸어가거나 자전거로 갈 길이 없고, 쇼핑몰은 주말이면 십 대들을 내쫓으며, 자유 시간은 빽빽한 활동 일정표에 밀려 사라진다."
+  },
+  {
+   "n": 3,
+   "en": "All of those “musts” take more of the parents’ time or money to navigate, because the child can’t do it on their own.",
+   "ko": "아이가 혼자서는 해낼 수 없으니, 이렇게 「꼭 해야 하는 일」을 모두 처리하려면 부모의 시간이나 돈이 더 든다."
+  },
+  {
+   "n": 4,
+   "en": "As Darby Saxbe, a clinical psychologist, recently wrote in the New York Times, “underparenting requires structural change.”",
+   "ko": "임상 심리학자 다비 색스비가 최근 『뉴욕 타임스』에 쓴 대로 「아이를 덜 챙기는 양육에는 구조의 변화가 필요하다.」"
+  },
+  {
+   "n": 5,
+   "en": "Unlike most political experts, she’s not just talking about economic policies like family leave and government-supported childcare.",
+   "ko": "색스비는 대부분의 정치 전문가와 달리 육아 휴직이나 정부 지원 보육 같은 경제 정책만을 말하는 것이 아니다."
+  },
+  {
+   "n": 6,
+   "en": "She’s talking about actual physical structures, and the cultural change required to populate them.",
+   "ko": "색스비가 말하는 대상은 실제 물리적 구조물, 그리고 그곳을 사람들로 채우는 데 필요한 문화의 변화이다."
+  },
+  {
+   "n": 7,
+   "en": "We need to “build back our tolerance for children in public spaces,” she writes, “and create safe environments where lightly supervised kids can move around freely.”",
+   "ko": "색스비는 「공공장소에 아이들이 있는 것을 너그럽게 받아들이는 마음을 되살리고, 어른이 가볍게만 지켜봐도 아이들이 마음껏 다닐 만큼 안전한 환경을 만들어야 한다」고 쓴다."
+  }
+ ],
+ "topic": 4,
+ "gist": 7,
+ "hl": [
+  {
+   "sent": 4,
+   "text": "As Darby Saxbe, a clinical psychologist, recently wrote in the New York Times, “underparenting requires structural change.”"
+  },
+  {
+   "sent": 7,
+   "text": "We need to “build back our tolerance for children in public spaces,” she writes, “and create safe environments where lightly supervised kids can move around freely.”"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "But",
+   "rel": "역접"
+  },
+  {
+   "sent": 3,
+   "text": "because",
+   "rel": "원인"
+  },
+  {
+   "sent": 5,
+   "text": "Unlike",
+   "rel": "대조"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 5,
+   "text": "she’s",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "Darby Saxbe",
+   "ko": "다비 색스비"
+  },
+  {
+   "sent": 6,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "actual physical structures",
+   "ko": "실제 물리적 구조물"
+  },
+  {
+   "sent": 7,
+   "text": "she",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "Darby Saxbe",
+   "ko": "다비 색스비"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 36,
+   "text": "to learn",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to learn",
+   "wrong": [
+    "learning"
+   ],
+   "rule": "동사 need 뒤에서 「~할 필요가 있다」는 뜻이 되도록 to learn 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 128,
+   "text": "disappears",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "disappears",
+   "wrong": [
+    "disappear"
+   ],
+   "rule": "주어 free time 이 단수이므로 disappears 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 21,
+   "text": "take",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "take",
+   "wrong": [
+    "takes"
+   ],
+   "rule": "주어 All of those “musts” 가 복수이므로 take 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 61,
+   "text": "to navigate",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to navigate",
+   "wrong": [
+    "navigating"
+   ],
+   "rule": "시간이나 돈이 드는 목적을 나타내므로 to부정사 to navigate 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 95,
+   "text": "requires",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "requires",
+   "wrong": [
+    "require"
+   ],
+   "rule": "인용문의 주어 underparenting 이 단수이므로 requires 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 46,
+   "text": "talking",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "talking",
+   "wrong": [
+    "talk"
+   ],
+   "rule": "she’s 뒤에서 지금 하고 있는 말을 나타내는 현재진행이므로 talking 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 6,
+   "pos": 72,
+   "text": "required",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "required",
+   "wrong": [
+    "requiring"
+   ],
+   "rule": "문화의 변화는 필요로 되는 쪽이므로 과거분사 required 가 change 를 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 7,
+   "pos": 111,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 environments 뒤의 절이 빠진 성분 없이 완전하므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 125,
+   "text": "supervised",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "supervised",
+   "wrong": [
+    "supervising"
+   ],
+   "rule": "아이들은 지켜봄을 받는 쪽이므로 과거분사 supervised 가 kids 를 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 157,
+   "text": "freely",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "freely",
+   "wrong": [
+    "free"
+   ],
+   "rule": "동사구 move around 를 꾸미므로 부사 freely 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "independence",
+   "sent": 1,
+   "ko": "독립, 자립",
+   "gloss": "독립",
+   "syn": [
+    "autonomy"
+   ],
+   "ant": [
+    "dependence"
+   ]
+  },
+  {
+   "text": "resilience",
+   "sent": 1,
+   "ko": "회복력",
+   "gloss": "회복력",
+   "syn": [
+    "toughness"
+   ],
+   "ant": [
+    "fragility"
+   ]
+  },
+  {
+   "text": "offer",
+   "sent": 2,
+   "ko": "제공하다, 내주다",
+   "gloss": "제공하다",
+   "syn": [
+    "provide"
+   ],
+   "ant": [
+    "withhold"
+   ]
+  },
+  {
+   "text": "safe",
+   "sent": 2,
+   "ko": "안전한",
+   "gloss": "안전한",
+   "syn": [
+    "secure"
+   ],
+   "ant": [
+    "dangerous"
+   ]
+  },
+  {
+   "text": "disappears",
+   "sent": 2,
+   "ko": "사라지다",
+   "gloss": "사라지다",
+   "syn": [
+    "vanish"
+   ],
+   "ant": [
+    "appear"
+   ]
+  },
+  {
+   "text": "navigate",
+   "sent": 3,
+   "ko": "헤쳐 나가다, 처리하다",
+   "gloss": "헤쳐 나가다",
+   "syn": [
+    "manage"
+   ],
+   "ant": []
+  },
+  {
+   "text": "structural",
+   "sent": 4,
+   "ko": "구조적인, 구조의",
+   "gloss": "구조적인",
+   "syn": [
+    "organizational"
+   ],
+   "ant": []
+  },
+  {
+   "text": "policies",
+   "sent": 5,
+   "ko": "정책",
+   "gloss": "정책",
+   "syn": [
+    "plan"
+   ],
+   "ant": []
+  },
+  {
+   "text": "physical",
+   "sent": 6,
+   "ko": "물리적인, 실제의",
+   "gloss": "물리적인",
+   "syn": [
+    "material"
+   ],
+   "ant": [
+    "mental"
+   ]
+  },
+  {
+   "text": "populate",
+   "sent": 6,
+   "ko": "사람들로 채우다",
+   "gloss": "사람들로 채우다",
+   "syn": [
+    "fill"
+   ],
+   "ant": [
+    "empty"
+   ]
+  },
+  {
+   "text": "tolerance",
+   "sent": 7,
+   "ko": "관용, 너그럽게 받아들임",
+   "gloss": "관용",
+   "syn": [
+    "acceptance"
+   ],
+   "ant": [
+    "intolerance"
+   ]
+  },
+  {
+   "text": "supervised",
+   "sent": 7,
+   "ko": "감독하다, 지켜보다",
+   "gloss": "감독하다",
+   "syn": [
+    "oversee"
+   ],
+   "ant": [
+    "neglect"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Parenting experts say children need "
+   },
+   {
+    "t": "to learn",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "independence",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "resilience",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " cities and suburbs don’t "
+   },
+   {
+    "t": "offer",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "safe",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " walk and bike routes to school, malls kick teenagers out on the weekends, and free time "
+   },
+   {
+    "t": "disappears",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "disappears",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " under a spreadsheet of activities."
+   }
+  ],
+  [
+   {
+    "t": "All of those “musts” "
+   },
+   {
+    "t": "take",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " more of the parents’ time or money "
+   },
+   {
+    "t": "to navigate",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "navigate",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "because",
+    "c": "c",
+    "id": "c1",
+    "lab": "원인"
+   },
+   {
+    "t": " the child can’t do it on their own."
+   }
+  ],
+  [
+   {
+    "t": "As Darby Saxbe, a clinical psychologist, recently wrote in the New York Times, “underparenting "
+   },
+   {
+    "t": "requires",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "structural",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " change.”"
+   }
+  ],
+  [
+   {
+    "t": "Unlike",
+    "c": "c",
+    "id": "c2",
+    "lab": "대조"
+   },
+   {
+    "t": " most political experts, she’s not just "
+   },
+   {
+    "t": "talking",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " about economic "
+   },
+   {
+    "t": "policies",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " like family leave and government-supported childcare."
+   }
+  ],
+  [
+   {
+    "t": "She’s talking about actual "
+   },
+   {
+    "t": "physical",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " structures, and the cultural change "
+   },
+   {
+    "t": "required",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " to "
+   },
+   {
+    "t": "populate",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " them."
+   }
+  ],
+  [
+   {
+    "t": "We need to “build back our "
+   },
+   {
+    "t": "tolerance",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " for children in public spaces,” she writes, “and create safe environments "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " lightly "
+   },
+   {
+    "t": "supervised",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "supervised",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " kids can move around "
+   },
+   {
+    "t": "freely",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": ".”"
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "문제 제기",
+    "sents": [
+     1,
+     3
+    ],
+    "text": "아이에게 독립심이 필요하지만 지금의 도시는 아이가 혼자 다니기 어렵게 만들어 부모의 부담이 커진다",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "아이를 덜 챙기는 양육에는 사회 구조의 변화가 필요하다",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "그 변화는 경제 정책만이 아니라 실제 시설과 그곳을 채우는 문화의 변화이다",
+    "star": false
+   },
+   {
+    "label": "제안",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "공공장소에서 아이를 너그럽게 받아들이고 아이가 자유롭게 다닐 안전한 환경을 만들어야 한다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "As Darby Saxbe",
+   "Unlike",
+   "We need to"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "efd03abf202bc656",
+  "original_marks.json": "69750eb0edaf5bc9",
+  "passage_src.json": "6531b7fe2158ce70",
+  "study_portrait.json": "ff8b9f0d54872116",
+  "study_x.json": "5a8ea21d6fd198e6",
+  "topic_items.json": "c7cb89a83f67f52b",
+  "workbook_src.json": "7205bd252b2c20bf"
+ }
+}

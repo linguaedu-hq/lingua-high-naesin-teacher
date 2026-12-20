@@ -1,0 +1,590 @@
+{
+ "meta": {
+  "id": "H1_2403_23",
+  "grade": "고1",
+  "year": 2024,
+  "month": 3,
+  "item_no": 23,
+  "orig_type": "주제",
+  "words": 112,
+  "exam": "2024학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "흙을 건강하게 지키는 돌려짓기 농법",
+  "title_ko": "밭을 살리는 돌려짓기",
+  "title_en": "Moving Crops to Keep the Soil Alive",
+  "gist_ko": "작물을 정해진 차례에 따라 해마다 바꾸어 기르는 돌려짓기는 흙을 건강하게 지켜 주므로 오래 이어 갈 수 있는 농사 방식이다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Crop rotation is the process in which farmers change the crops they grow in their fields in a special order.",
+   "ko": "돌려짓기는 농부가 자기 밭에서 기르는 작물을 특별한 차례에 따라 바꾸어 가는 과정이다."
+  },
+  {
+   "n": 2,
+   "en": "For example, if a farmer has three fields, he or she may grow carrots in the first field, green beans in the second, and tomatoes in the third.",
+   "ko": "예를 들어 밭이 세 개인 농부라면 당근은 첫째 밭, 깍지콩은 둘째 밭, 토마토는 셋째 밭에 기를 수 있다."
+  },
+  {
+   "n": 3,
+   "en": "The next year, green beans will be in the first field, tomatoes in the second field, and carrots will be in the third.",
+   "ko": "그다음 해에는 첫 번째 밭에 깍지콩, 두 번째 밭에 토마토, 세 번째 밭에 당근이 들어선다."
+  },
+  {
+   "n": 4,
+   "en": "In year three, the crops will rotate again.",
+   "ko": "3년째에는 작물이 다시 한 번 돌아간다."
+  },
+  {
+   "n": 5,
+   "en": "By the fourth year, the crops will go back to their original order.",
+   "ko": "4년째가 되면 작물은 원래의 차례로 돌아온다."
+  },
+  {
+   "n": 6,
+   "en": "Each crop enriches the soil for the next crop.",
+   "ko": "각 작물은 다음 작물을 위해 흙을 기름지게 한다."
+  },
+  {
+   "n": 7,
+   "en": "This type of farming is sustainable because the soil stays healthy.",
+   "ko": "이런 방식의 농사는 흙이 건강하게 유지되므로 지속 가능하다."
+  }
+ ],
+ "topic": 7,
+ "gist": 7,
+ "hl": [
+  {
+   "sent": 7,
+   "text": "sustainable because the soil stays healthy"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "For example",
+   "rel": "예시"
+  },
+  {
+   "sent": 7,
+   "text": "because",
+   "rel": "원인"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 7,
+   "text": "This type of farming",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "Crop rotation",
+   "ko": "작물을 차례로 바꾸어 기르는 돌려짓기"
+  },
+  {
+   "sent": 2,
+   "text": "he or she",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "a farmer",
+   "ko": "밭이 세 개인 농부"
+  },
+  {
+   "sent": 5,
+   "text": "their",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "the crops",
+   "ko": "세 밭의 작물"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 14,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어 Crop rotation 이 단수이므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 29,
+   "text": "in which",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "in which",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 process 를 받는 which 앞에 전치사 in 이 붙어야 뒤의 절이 빠진 말 없이 끝나므로 in which 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 63,
+   "text": "they grow",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "they grow",
+   "wrong": [
+    "what they grow"
+   ],
+   "rule": "the crops 뒤에 목적격 관계대명사가 생략된 절이 이어지므로 what 을 쓰지 않는다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 25,
+   "text": "has",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "has",
+   "wrong": [
+    "have"
+   ],
+   "rule": "if 절의 주어 a farmer 가 단수이므로 has 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 2,
+   "pos": 53,
+   "text": "may grow",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "may grow",
+   "wrong": [
+    "may grows"
+   ],
+   "rule": "조동사 may 뒤에는 동사원형이 오므로 grow 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 36,
+   "text": "because",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "because",
+   "wrong": [
+    "because of"
+   ],
+   "rule": "because 는 주어 · 동사를 갖춘 절을 이끌고 because of 는 명사(구)를 이끄므로, 절 앞에는 because 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "rotation",
+   "sent": 1,
+   "ko": "돌려짓기, 순환",
+   "gloss": "돌려짓기",
+   "syn": [
+    "cycle"
+   ],
+   "ant": []
+  },
+  {
+   "text": "process",
+   "sent": 1,
+   "ko": "과정",
+   "gloss": "과정",
+   "syn": [
+    "procedure"
+   ],
+   "ant": []
+  },
+  {
+   "text": "change",
+   "sent": 1,
+   "ko": "바꾸다",
+   "gloss": "바꾸다",
+   "syn": [
+    "switch"
+   ],
+   "ant": [
+    "keep"
+   ]
+  },
+  {
+   "text": "crops",
+   "sent": 1,
+   "ko": "작물",
+   "gloss": "작물",
+   "syn": [
+    "harvest"
+   ],
+   "ant": []
+  },
+  {
+   "text": "special",
+   "sent": 1,
+   "ko": "특별한, 정해진",
+   "gloss": "특별한",
+   "syn": [
+    "particular"
+   ],
+   "ant": [
+    "ordinary"
+   ]
+  },
+  {
+   "text": "first",
+   "sent": 2,
+   "ko": "첫 번째의",
+   "gloss": "첫 번째의",
+   "syn": [
+    "initial"
+   ],
+   "ant": [
+    "last"
+   ]
+  },
+  {
+   "text": "rotate",
+   "sent": 4,
+   "ko": "돌아가다, 순환하다",
+   "gloss": "돌아가다",
+   "syn": [
+    "alternate"
+   ],
+   "ant": []
+  },
+  {
+   "text": "original",
+   "sent": 5,
+   "ko": "원래의",
+   "gloss": "원래의",
+   "syn": [
+    "earlier"
+   ],
+   "ant": [
+    "new"
+   ]
+  },
+  {
+   "text": "enriches",
+   "sent": 6,
+   "ko": "기름지게 하다, 풍부하게 하다",
+   "gloss": "기름지게 하다",
+   "syn": [
+    "fertilize"
+   ],
+   "ant": [
+    "weaken"
+   ]
+  },
+  {
+   "text": "soil",
+   "sent": 6,
+   "ko": "흙, 토양",
+   "gloss": "흙",
+   "syn": [
+    "earth"
+   ],
+   "ant": []
+  },
+  {
+   "text": "sustainable",
+   "sent": 7,
+   "ko": "지속 가능한",
+   "gloss": "지속 가능한",
+   "syn": [
+    "lasting"
+   ],
+   "ant": [
+    "unsustainable"
+   ]
+  },
+  {
+   "text": "healthy",
+   "sent": 7,
+   "ko": "건강한",
+   "gloss": "건강한",
+   "syn": [
+    "sound"
+   ],
+   "ant": [
+    "unhealthy"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Crop "
+   },
+   {
+    "t": "rotation",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "process",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "in which",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " farmers "
+   },
+   {
+    "t": "change",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "crops",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "they grow",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " in their fields in a "
+   },
+   {
+    "t": "special",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " order."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", if a farmer "
+   },
+   {
+    "t": "has",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " three fields, he or she "
+   },
+   {
+    "t": "may grow",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " carrots in the "
+   },
+   {
+    "t": "first",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " field, green beans in the second, and tomatoes in the third."
+   }
+  ],
+  [
+   {
+    "t": "The next year, green beans will be in the first field, tomatoes in the second field, and carrots will be in the third."
+   }
+  ],
+  [
+   {
+    "t": "In year three, the crops will "
+   },
+   {
+    "t": "rotate",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " again."
+   }
+  ],
+  [
+   {
+    "t": "By the fourth year, the crops will go back to their "
+   },
+   {
+    "t": "original",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " order."
+   }
+  ],
+  [
+   {
+    "t": "Each crop "
+   },
+   {
+    "t": "enriches",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "soil",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " for the next crop."
+   }
+  ],
+  [
+   {
+    "t": "This type of farming is "
+   },
+   {
+    "t": "sustainable",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "because",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " the soil stays "
+   },
+   {
+    "t": "healthy",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "정의",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "돌려짓기는 작물을 정해진 차례로 바꾸어 기르는 과정이다",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     2,
+     5
+    ],
+    "text": "세 밭의 작물을 해마다 옮겨 기르고 4년째에 처음 차례로 돌아온다",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "각 작물이 다음 작물을 위해 흙을 기름지게 한다",
+    "star": false
+   },
+   {
+    "label": "시사점",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "흙이 건강하게 유지되어 오래 이어 갈 수 있는 농사가 된다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "For example",
+   "Each crop",
+   "This type of farming"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "70d83c83d77c954c",
+  "original_marks.json": "392f66713cbff62b",
+  "passage_src.json": "dee6db1b3a224546",
+  "study_portrait.json": "d3de379157b3319c",
+  "study_x.json": "ec70b9b1af00ff6b",
+  "topic_items.json": "aa3f058ea085a86f",
+  "workbook_src.json": "55ae5572536de65e"
+ }
+}

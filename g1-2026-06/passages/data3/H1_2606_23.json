@@ -1,0 +1,709 @@
+{
+ "meta": {
+  "id": "H1_2606_23",
+  "grade": "고1",
+  "year": 2026,
+  "month": 6,
+  "item_no": 23,
+  "orig_type": "주제",
+  "words": 132,
+  "exam": "2026학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "수치심과 달리 죄책감이 주는 긍정적인 효과",
+  "title_ko": "죄책감과 수치심의 다른 힘",
+  "title_en": "Guilt Helps, Shame Hurts",
+  "gist_ko": "죄책감은 잘못된 행동을 바로잡게 하는 긍정적인 힘이 있지만, 수치심은 바뀔 수 있다는 믿음을 무너뜨린다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Shame is about who we are, and guilt is about our behaviors.",
+   "ko": "수치심은 우리가 어떤 사람인가를 두고 생기고, 죄책감은 우리가 한 행동을 두고 생긴다."
+  },
+  {
+   "n": 2,
+   "en": "We feel guilty when we hold up something we’ve done or failed to do against the kind of person we want to be.",
+   "ko": "우리는 자신이 한 일이나 하지 못한 일을 스스로 되고 싶은 사람의 모습에 비추어 볼 때 죄책감을 느낀다."
+  },
+  {
+   "n": 3,
+   "en": "It’s an uncomfortable feeling, but one that’s helpful.",
+   "ko": "죄책감은 마음을 불편하게 하지만 쓸모 있는 감정이다."
+  },
+  {
+   "n": 4,
+   "en": "When we apologize for something we’ve done, make amends to others, or change a behavior that we don’t feel good about, guilt is most often the motivator.",
+   "ko": "자신이 한 일을 사과하거나, 남에게 잘못을 갚거나, 떳떳하게 여기지 못하는 행동을 바꿀 때 그 동기는 대개 죄책감이다."
+  },
+  {
+   "n": 5,
+   "en": "Guilt is just as powerful as shame, but its effect is often positive while shame often is destructive.",
+   "ko": "죄책감은 수치심만큼이나 강하지만, 죄책감의 효과는 흔히 긍정적인 반면 수치심은 흔히 파괴적이다."
+  },
+  {
+   "n": 6,
+   "en": "When we see people apologize, make amends, or replace negative behaviors with more positive ones, guilt is often the motivator, not shame.",
+   "ko": "사람들이 사과하거나, 잘못을 갚거나, 부정적인 행동 대신 더 긍정적인 쪽을 택하는 모습을 볼 때, 그 동기는 대개 수치심이 아니라 죄책감이다."
+  },
+  {
+   "n": 7,
+   "en": "In fact, in my research, I found that shame corrodes the part of us that believes we can change and do better.",
+   "ko": "실제로 나는 연구하면서, 수치심이 우리가 바뀌고 더 잘할 수 있다고 믿는 우리 안의 부분을 갉아먹는다는 것을 알게 되었다."
+  }
+ ],
+ "topic": 5,
+ "gist": 5,
+ "hl": [
+  {
+   "sent": 5,
+   "text": "its effect is often positive while shame often is destructive"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 5,
+   "text": "while",
+   "rel": "대조"
+  },
+  {
+   "sent": 7,
+   "text": "In fact",
+   "rel": "강조"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "It’s",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "feel guilty",
+   "ko": "죄책감이라는 감정"
+  },
+  {
+   "sent": 5,
+   "text": "its",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "Guilt",
+   "ko": "죄책감"
+  },
+  {
+   "sent": 6,
+   "text": "ones",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "behaviors",
+   "ko": "행동"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 2,
+   "pos": 8,
+   "text": "guilty",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "guilty",
+   "wrong": [
+    "guiltily"
+   ],
+   "rule": "감각동사 feel 뒤에서 보어로 쓰이므로 형용사 guilty 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 55,
+   "text": "failed to do",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "failed to do",
+   "wrong": [
+    "failed doing"
+   ],
+   "rule": "fail 뒤에는 to부정사가 와서 「~하지 못하다」를 뜻하므로 failed to do 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 4,
+   "pos": 88,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 a behavior 뒤에서 관계절을 이끌고, 그 관계절 끝 about 의 목적어 구실을 하므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 125,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주절의 주어가 단수 명사 guilt 이므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 5,
+   "pos": 14,
+   "text": "as powerful as",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "as powerful as",
+   "wrong": [
+    "as more powerful as"
+   ],
+   "rule": "「~만큼 …한」이라는 원급 비교는 as 와 as 사이에 형용사 원급 powerful 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 40,
+   "text": "its",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "its",
+   "wrong": [
+    "their"
+   ],
+   "rule": "앞의 단수 명사 Guilt 를 받으므로 소유격 its 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 6,
+   "pos": 19,
+   "text": "apologize",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "apologize",
+   "wrong": [
+    "to apologize"
+   ],
+   "rule": "지각동사 see 의 목적어 people 뒤에는 동사원형 apologize 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 92,
+   "text": "ones",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "ones",
+   "wrong": [
+    "one"
+   ],
+   "rule": "앞의 복수 명사 behaviors 를 대신하므로 ones 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 44,
+   "text": "corrodes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "corrodes",
+   "wrong": [
+    "corrode"
+   ],
+   "rule": "that 절의 주어가 단수 명사 shame 이므로 corrodes 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 73,
+   "text": "believes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "believes",
+   "wrong": [
+    "believe"
+   ],
+   "rule": "관계절이 꾸미는 the part 가 단수이므로 동사 believes 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Shame",
+   "sent": 1,
+   "ko": "수치심",
+   "gloss": "수치심",
+   "syn": [
+    "humiliation"
+   ],
+   "ant": [
+    "pride"
+   ]
+  },
+  {
+   "text": "guilt",
+   "sent": 1,
+   "ko": "죄책감",
+   "gloss": "죄책감",
+   "syn": [
+    "remorse"
+   ],
+   "ant": [
+    "innocence"
+   ]
+  },
+  {
+   "text": "guilty",
+   "sent": 2,
+   "ko": "죄책감을 느끼는",
+   "gloss": "죄책감을 느끼는",
+   "syn": [
+    "remorseful"
+   ],
+   "ant": [
+    "innocent"
+   ]
+  },
+  {
+   "text": "uncomfortable",
+   "sent": 3,
+   "ko": "불편한",
+   "gloss": "불편한",
+   "syn": [
+    "uneasy"
+   ],
+   "ant": [
+    "comfortable"
+   ]
+  },
+  {
+   "text": "helpful",
+   "sent": 3,
+   "ko": "도움이 되는",
+   "gloss": "도움이 되는",
+   "syn": [
+    "useful"
+   ],
+   "ant": [
+    "useless"
+   ]
+  },
+  {
+   "text": "apologize",
+   "sent": 4,
+   "ko": "사과하다",
+   "gloss": "사과하다",
+   "syn": [
+    "express regret"
+   ],
+   "ant": []
+  },
+  {
+   "text": "motivator",
+   "sent": 4,
+   "ko": "동기, 동기를 주는 것",
+   "gloss": "동기",
+   "syn": [
+    "incentive"
+   ],
+   "ant": []
+  },
+  {
+   "text": "powerful",
+   "sent": 5,
+   "ko": "강력한",
+   "gloss": "강력한",
+   "syn": [
+    "strong"
+   ],
+   "ant": [
+    "weak"
+   ]
+  },
+  {
+   "text": "effect",
+   "sent": 5,
+   "ko": "효과, 영향",
+   "gloss": "효과",
+   "syn": [
+    "impact"
+   ],
+   "ant": []
+  },
+  {
+   "text": "positive",
+   "sent": 5,
+   "ko": "긍정적인",
+   "gloss": "긍정적인",
+   "syn": [
+    "constructive"
+   ],
+   "ant": [
+    "negative"
+   ]
+  },
+  {
+   "text": "destructive",
+   "sent": 5,
+   "ko": "파괴적인",
+   "gloss": "파괴적인",
+   "syn": [
+    "damaging"
+   ],
+   "ant": [
+    "beneficial"
+   ]
+  },
+  {
+   "text": "corrodes",
+   "sent": 7,
+   "ko": "갉아먹다, 서서히 망가뜨리다",
+   "gloss": "갉아먹다",
+   "syn": [
+    "erode"
+   ],
+   "ant": [
+    "strengthen"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Shame",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " is about who we are, and "
+   },
+   {
+    "t": "guilt",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " is about our behaviors."
+   }
+  ],
+  [
+   {
+    "t": "We feel "
+   },
+   {
+    "t": "guilty",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "guilty",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " when we hold up something we’ve done or "
+   },
+   {
+    "t": "failed to do",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " against the kind of person we want to be."
+   }
+  ],
+  [
+   {
+    "t": "It’s an "
+   },
+   {
+    "t": "uncomfortable",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " feeling, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " one that’s "
+   },
+   {
+    "t": "helpful",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "When we "
+   },
+   {
+    "t": "apologize",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " for something we’ve done, make amends to others, or change a behavior "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " we don’t feel good about, guilt "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " most often the "
+   },
+   {
+    "t": "motivator",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Guilt is just "
+   },
+   {
+    "t": "as powerful as",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "as "
+     },
+     {
+      "t": "powerful",
+      "c": "v",
+      "id": "v7"
+     },
+     {
+      "t": " as"
+     }
+    ]
+   },
+   {
+    "t": " shame, but "
+   },
+   {
+    "t": "its",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "effect",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " is often "
+   },
+   {
+    "t": "positive",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "while",
+    "c": "c",
+    "id": "c1",
+    "lab": "대조"
+   },
+   {
+    "t": " shame often is "
+   },
+   {
+    "t": "destructive",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "When we see people "
+   },
+   {
+    "t": "apologize",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": ", make amends, or replace negative behaviors with more positive "
+   },
+   {
+    "t": "ones",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": ", guilt is often the motivator, not shame."
+   }
+  ],
+  [
+   {
+    "t": "In fact",
+    "c": "c",
+    "id": "c2",
+    "lab": "강조"
+   },
+   {
+    "t": ", in my research, I found that shame "
+   },
+   {
+    "t": "corrodes",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "corrodes",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " the part of us that "
+   },
+   {
+    "t": "believes",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " we can change and do better."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "정의",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "수치심은 나라는 사람에, 죄책감은 내 행동에 관한 것이다",
+    "star": false
+   },
+   {
+    "label": "대조",
+    "sents": [
+     3,
+     5
+    ],
+    "text": "죄책감은 불편하지만 긍정적이고 수치심은 파괴적이다",
+    "star": true
+   },
+   {
+    "label": "부연",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "사과하고 행동을 바꾸게 하는 동기는 죄책감이다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "수치심은 바뀔 수 있다는 믿음을 갉아먹는다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "but one",
+   "When we see people",
+   "In fact"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "16b715943ba22998",
+  "original_marks.json": "8be8c4753fceaff5",
+  "passage_src.json": "055a6eada6bf987f",
+  "study_portrait.json": "a7f10fbd22c44757",
+  "study_x.json": "76f474231bcab497",
+  "topic_items.json": "dfa17f90ad3233d1",
+  "workbook_src.json": "18bbae673c8930b5"
+ }
+}

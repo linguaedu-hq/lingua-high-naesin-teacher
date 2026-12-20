@@ -1,0 +1,618 @@
+{
+ "meta": {
+  "id": "H1_2606_24",
+  "grade": "고1",
+  "year": 2026,
+  "month": 6,
+  "item_no": 24,
+  "orig_type": "제목",
+  "words": 143,
+  "exam": "2026학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "소셜 미디어 스크롤로 생기는 도파민 변화와 기분",
+  "title_ko": "스크롤 뒤에 찾아오는 기분 저하",
+  "title_en": "Why Scrolling Leaves You Feeling Worse",
+  "gist_ko": "스크롤로 도파민이 빨리 오르면 뇌가 균형을 맞추려고 도파민을 기준보다 낮추어 기분이 전보다 나빠진다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Let’s look at what is occurring in your brain when scrolling on social media, a quick dopamine activity.",
+   "ko": "소셜 미디어를 스크롤할 때 여러분의 뇌에서 일어나고 있는 일, 곧 빠른 도파민 활동을 살펴보자."
+  },
+  {
+   "n": 2,
+   "en": "You open your social media apps and immediately you notice you feel really good, your dopamine levels increase incredibly fast and pleasure is experienced in your brain.",
+   "ko": "소셜 미디어 앱을 열면 여러분은 곧바로 기분이 아주 좋다는 것을 알아차리는데, 도파민 수치가 엄청나게 빨리 올라가고 뇌에서는 즐거움이 느껴진다."
+  },
+  {
+   "n": 3,
+   "en": "The challenge this creates is as with everything in our universe: as the laws of physics explain, ‘what goes up, must come down’.",
+   "ko": "이것이 일으키는 문제는 우리 우주의 모든 것과 마찬가지여서, 물리 법칙이 설명하듯 ‘올라간 것은 반드시 내려온다’."
+  },
+  {
+   "n": 4,
+   "en": "Your brain and body are always seeking something called ‘homeostasis’, which simply means balance.",
+   "ko": "여러분의 뇌와 몸은 늘 ‘항상성’이라고 불리는 것을 찾고 있는데, 이는 그저 균형을 뜻한다."
+  },
+  {
+   "n": 5,
+   "en": "With this in mind, when dopamine levels increase incredibly fast when scrolling social media, the brain then thinks, ‘Wow, how are my dopamine levels so high?’",
+   "ko": "이 점을 생각하면, 소셜 미디어를 스크롤하다가 도파민 수치가 엄청나게 빨리 오를 때 뇌는 ‘우와, 도파민이 왜 이렇게나 높아졌지?’ 하고 의아해한다."
+  },
+  {
+   "n": 6,
+   "en": "In order to achieve homeostasis, or balance, the dopamine then has to quickly drop an equal amount below your baseline level in order to rebalance, making you feel even worse than before you started scrolling.",
+   "ko": "항상성, 곧 균형에 이르려면 도파민은 균형을 되찾고자 기준 수준보다 같은 양만큼 아래로 빠르게 떨어져야 하며, 그 결과 여러분은 스크롤을 시작하기 전보다 기분이 훨씬 더 나빠진다."
+  }
+ ],
+ "topic": 6,
+ "gist": 6,
+ "hl": [
+  {
+   "sent": 6,
+   "text": "drop an equal amount below your baseline level"
+  }
+ ],
+ "con": [],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "this",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "your dopamine levels increase incredibly fast",
+   "ko": "스크롤할 때 도파민 수치가 엄청나게 빨리 올라가는 일"
+  },
+  {
+   "sent": 5,
+   "text": "this",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "are always seeking something",
+   "ko": "뇌와 몸이 늘 균형(항상성)을 찾는다는 사실"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 14,
+   "text": "what",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what",
+   "wrong": [
+    "that"
+   ],
+   "rule": "선행사 없이 「~하는 것」을 뜻하며 전치사 at 의 목적어가 되는 명사절을 이끌므로 what 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 51,
+   "text": "scrolling",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "scrolling",
+   "wrong": [
+    "scrolled"
+   ],
+   "rule": "접속사 when 뒤에서 스크롤하는 쪽이 you 이므로 능동의 현재분사 scrolling 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 102,
+   "text": "increase",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "increase",
+   "wrong": [
+    "increases"
+   ],
+   "rule": "주어 your dopamine levels 가 복수라 increase 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 140,
+   "text": "is experienced",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is experienced",
+   "wrong": [
+    "experiences"
+   ],
+   "rule": "즐거움이 느껴지는 쪽이라 수동태 is experienced 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 49,
+   "text": "called",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "called",
+   "wrong": [
+    "calling"
+   ],
+   "rule": "꾸밈을 받는 명사가 이름이 붙여지는 쪽이므로 과거분사 called 가 그 명사를 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 71,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "that"
+   ],
+   "rule": "쉼표 뒤에서 앞의 ‘homeostasis’ 를 받는 계속적 용법에는 that 을 쓸 수 없으므로 which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 6,
+   "pos": 9,
+   "text": "to achieve",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to achieve",
+   "wrong": [
+    "achieving"
+   ],
+   "rule": "In order 와 함께 쓰여 무엇을 하려는지(목적)를 밝히는 to부정사이므로 동사원형 앞에 to 를 붙인 to achieve 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 148,
+   "text": "making",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "making",
+   "wrong": [
+    "made"
+   ],
+   "rule": "앞 절에 이어 그 결과를 덧붙이는 분사구문이고, 도파민이 떨어지는 일이 기분을 나쁘게 만드는 쪽이라 현재분사 making 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 164,
+   "text": "even worse",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "even worse",
+   "wrong": [
+    "very worse"
+   ],
+   "rule": "비교급 worse 를 강조할 때는 very 가 아니라 even 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "occurring",
+   "sent": 1,
+   "ko": "일어나다, 생기다",
+   "gloss": "일어나다",
+   "syn": [
+    "happen"
+   ],
+   "ant": []
+  },
+  {
+   "text": "immediately",
+   "sent": 2,
+   "ko": "곧바로, 즉시",
+   "gloss": "곧바로",
+   "syn": [
+    "instantly"
+   ],
+   "ant": [
+    "later"
+   ]
+  },
+  {
+   "text": "notice",
+   "sent": 2,
+   "ko": "알아차리다",
+   "gloss": "알아차리다",
+   "syn": [
+    "realize"
+   ],
+   "ant": [
+    "ignore"
+   ]
+  },
+  {
+   "text": "incredibly",
+   "sent": 2,
+   "ko": "엄청나게, 믿기 어려울 만큼",
+   "gloss": "엄청나게",
+   "syn": [
+    "extremely"
+   ],
+   "ant": [
+    "slightly"
+   ]
+  },
+  {
+   "text": "pleasure",
+   "sent": 2,
+   "ko": "즐거움, 기쁨",
+   "gloss": "즐거움",
+   "syn": [
+    "joy"
+   ],
+   "ant": [
+    "pain"
+   ]
+  },
+  {
+   "text": "challenge",
+   "sent": 3,
+   "ko": "문제, 어려움",
+   "gloss": "문제",
+   "syn": [
+    "difficulty"
+   ],
+   "ant": []
+  },
+  {
+   "text": "universe",
+   "sent": 3,
+   "ko": "우주",
+   "gloss": "우주",
+   "syn": [
+    "cosmos"
+   ],
+   "ant": []
+  },
+  {
+   "text": "seeking",
+   "sent": 4,
+   "ko": "찾다, 구하다",
+   "gloss": "찾다",
+   "syn": [
+    "look for"
+   ],
+   "ant": [
+    "avoid"
+   ]
+  },
+  {
+   "text": "balance",
+   "sent": 4,
+   "ko": "균형",
+   "gloss": "균형",
+   "syn": [
+    "stability"
+   ],
+   "ant": [
+    "imbalance"
+   ]
+  },
+  {
+   "text": "achieve",
+   "sent": 6,
+   "ko": "이루다, 얻다",
+   "gloss": "이루다",
+   "syn": [
+    "reach"
+   ],
+   "ant": [
+    "fail"
+   ]
+  },
+  {
+   "text": "equal",
+   "sent": 6,
+   "ko": "같은, 동일한",
+   "gloss": "같은",
+   "syn": [
+    "same"
+   ],
+   "ant": [
+    "different"
+   ]
+  },
+  {
+   "text": "baseline",
+   "sent": 6,
+   "ko": "기준(선)",
+   "gloss": "기준(선)",
+   "syn": [
+    "standard"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Let’s look at "
+   },
+   {
+    "t": "what",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " is "
+   },
+   {
+    "t": "occurring",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " in your brain when "
+   },
+   {
+    "t": "scrolling",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " on social media, a quick dopamine activity."
+   }
+  ],
+  [
+   {
+    "t": "You open your social media apps and "
+   },
+   {
+    "t": "immediately",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " you "
+   },
+   {
+    "t": "notice",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " you feel really good, your dopamine levels "
+   },
+   {
+    "t": "increase",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "incredibly",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " fast and "
+   },
+   {
+    "t": "pleasure",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "is experienced",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " in your brain."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "challenge",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " this creates is as with everything in our "
+   },
+   {
+    "t": "universe",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": ": as the laws of physics explain, ‘what goes up, must come down’."
+   }
+  ],
+  [
+   {
+    "t": "Your brain and body are always "
+   },
+   {
+    "t": "seeking",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " something "
+   },
+   {
+    "t": "called",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " ‘homeostasis’, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " simply means "
+   },
+   {
+    "t": "balance",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "With this in mind, when dopamine levels increase incredibly fast when scrolling social media, the brain then thinks, ‘Wow, how are my dopamine levels so high?’"
+   }
+  ],
+  [
+   {
+    "t": "In order "
+   },
+   {
+    "t": "to achieve",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "achieve",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " homeostasis, or balance, the dopamine then has to quickly drop an "
+   },
+   {
+    "t": "equal",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " amount below your "
+   },
+   {
+    "t": "baseline",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " level in order to rebalance, "
+   },
+   {
+    "t": "making",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " you feel "
+   },
+   {
+    "t": "even worse",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " than before you started scrolling."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "현상",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "스크롤하면 도파민이 아주 빨리 올라가 곧바로 기분이 좋아진다",
+    "star": false
+   },
+   {
+    "label": "원인",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "올라간 것은 내려오고, 뇌와 몸은 늘 균형을 찾는다",
+    "star": false
+   },
+   {
+    "label": "결과",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "도파민이 기준보다 같은 양만큼 떨어져 기분이 전보다 나빠진다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "The challenge this creates",
+   "With this in mind"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "1a5c814aa40793f3",
+  "original_marks.json": "f64518e49afb08e9",
+  "passage_src.json": "d2a68e5ab96abfc0",
+  "study_portrait.json": "d616d040df39eba6",
+  "study_x.json": "216cdffc0971a5ae",
+  "topic_items.json": "e7738cd55a332d85",
+  "workbook_src.json": "306d201a8c7f46e0"
+ }
+}

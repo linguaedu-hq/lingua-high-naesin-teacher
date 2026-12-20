@@ -1,0 +1,682 @@
+{
+ "meta": {
+  "id": "H1_2603_18",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 18,
+  "orig_type": "기타",
+  "words": 111,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "전기 문제에 따른 탁구장 재개장 연기 알림",
+  "title_ko": "한 달 늦춰진 탁구장 재개장",
+  "title_en": "The Table Tennis Center Opens a Month Late",
+  "gist_ko": "탁구장 관리자가 회원들에게 수리 중 전기 문제가 드러나 재개장을 4월 1일에서 5월 1일로 미룬다고 알린다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Dear Connexa Point Table Tennis Center members, I am the manager of the Connexa Point Table Tennis Center.",
+   "ko": "Connexa Point 탁구장 회원 여러분께, 저는 Connexa Point 탁구장 관리자예요."
+  },
+  {
+   "n": 2,
+   "en": "Thank you for your interest in the upcoming reopening of the center.",
+   "ko": "곧 있을 탁구장 재개장에 관심을 가져 주셔서 고마워요."
+  },
+  {
+   "n": 3,
+   "en": "Unfortunately, during the repair process, unexpected electrical issues were discovered, causing the work to take longer than we planned.",
+   "ko": "안타깝게도 수리하는 과정에서 생각지 못한 전기 문제가 발견되어, 공사가 계획보다 오래 걸리게 되었어요."
+  },
+  {
+   "n": 4,
+   "en": "We regret to inform you that the center’s reopening must be delayed.",
+   "ko": "유감스럽지만 탁구장 재개장을 미룰 수밖에 없다는 소식을 전해 드려요."
+  },
+  {
+   "n": 5,
+   "en": "The center was originally scheduled to reopen on April 1st.",
+   "ko": "탁구장은 원래 4월 1일에 다시 문을 열 예정이었어요."
+  },
+  {
+   "n": 6,
+   "en": "However, it will now reopen on May 1st to ensure the safety of all members.",
+   "ko": "하지만 모든 회원의 안전을 지키기 위해 이제 5월 1일에 다시 문을 열 거예요."
+  },
+  {
+   "n": 7,
+   "en": "We look forward to seeing you back on the court soon.",
+   "ko": "곧 탁구장에서 여러분을 다시 만나기를 기대하고 있어요."
+  },
+  {
+   "n": 8,
+   "en": "Thank you for your patience and understanding.",
+   "ko": "기다려 주시고 이해해 주셔서 고마워요."
+  },
+  {
+   "n": 9,
+   "en": "Sincerely, Manager of the Table Tennis Center",
+   "ko": "진심을 담아, 탁구장 관리자 드림"
+  }
+ ],
+ "topic": 4,
+ "gist": 4,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "unexpected electrical issues were discovered"
+  },
+  {
+   "sent": 4,
+   "text": "the center’s reopening must be delayed"
+  },
+  {
+   "sent": 6,
+   "text": "it will now reopen on May 1st"
+  }
+ ],
+ "con": [
+  {
+   "sent": 6,
+   "text": "However",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "the work",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "the repair process",
+   "ko": "탁구장을 고치는 공사"
+  },
+  {
+   "sent": 4,
+   "text": "the center’s reopening",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "the upcoming reopening",
+   "ko": "곧 있을 탁구장 재개장"
+  },
+  {
+   "sent": 6,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "The center",
+   "ko": "Connexa Point 탁구장"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 3,
+   "pos": 0,
+   "text": "Unfortunately",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "Unfortunately",
+   "wrong": [
+    "Unfortunate"
+   ],
+   "rule": "문장 전체를 꾸미므로 부사 Unfortunately 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 3,
+   "pos": 76,
+   "text": "discovered",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "discovered",
+   "wrong": [
+    "discovering"
+   ],
+   "rule": "전기 문제는 발견되는 대상이라 were 뒤에 과거분사 discovered 를 써서 수동태를 만든다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 88,
+   "text": "causing",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "causing",
+   "wrong": [
+    "caused"
+   ],
+   "rule": "앞 절의 일이 공사를 늦추는 결과로 이어지므로 능동의 분사구문 causing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 105,
+   "text": "to take",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to take",
+   "wrong": [
+    "take",
+    "taking"
+   ],
+   "rule": "cause 는 목적어 뒤에 to부정사를 써서 「~가 …하게 하다」를 나타내므로 to take 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 10,
+   "text": "to inform",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to inform",
+   "wrong": [
+    "informing"
+   ],
+   "rule": "regret 뒤의 to부정사는 「~하게 되어 유감이다」라는 뜻으로 지금 전하는 소식을 나타낸다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 60,
+   "text": "delayed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "delayed",
+   "wrong": [
+    "delay"
+   ],
+   "rule": "재개장은 미뤄지는 대상이라 조동사 must 뒤에 수동태 be delayed 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 26,
+   "text": "scheduled",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "scheduled",
+   "wrong": [
+    "scheduling"
+   ],
+   "rule": "탁구장의 일정은 정해지는 것이라 was 뒤에 과거분사 scheduled 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 39,
+   "text": "to ensure",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to ensure",
+   "wrong": [
+    "ensuring"
+   ],
+   "rule": "회원의 안전을 지키려는 목적을 밝히는 말이므로 to부정사 to ensure 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 19,
+   "text": "seeing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "seeing",
+   "wrong": [
+    "see"
+   ],
+   "rule": "look forward to 의 to 는 전치사라 뒤에 동명사 seeing 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "manager",
+   "sent": 1,
+   "ko": "관리자, 책임자",
+   "gloss": "관리자",
+   "syn": [
+    "supervisor"
+   ],
+   "ant": []
+  },
+  {
+   "text": "interest",
+   "sent": 2,
+   "ko": "관심, 흥미",
+   "gloss": "관심",
+   "syn": [
+    "attention"
+   ],
+   "ant": [
+    "indifference"
+   ]
+  },
+  {
+   "text": "upcoming",
+   "sent": 2,
+   "ko": "곧 있을, 다가오는",
+   "gloss": "곧 있을",
+   "syn": [
+    "forthcoming"
+   ],
+   "ant": [
+    "previous"
+   ]
+  },
+  {
+   "text": "Unfortunately",
+   "sent": 3,
+   "ko": "안타깝게도, 불행히도",
+   "gloss": "안타깝게도",
+   "syn": [
+    "sadly"
+   ],
+   "ant": [
+    "fortunately"
+   ]
+  },
+  {
+   "text": "unexpected",
+   "sent": 3,
+   "ko": "예상하지 못한",
+   "gloss": "예상하지 못한",
+   "syn": [
+    "unforeseen"
+   ],
+   "ant": [
+    "expected"
+   ]
+  },
+  {
+   "text": "issues",
+   "sent": 3,
+   "ko": "문제, 사안",
+   "gloss": "문제",
+   "syn": [
+    "problem"
+   ],
+   "ant": []
+  },
+  {
+   "text": "discovered",
+   "sent": 3,
+   "ko": "발견하다, 알게 되다",
+   "gloss": "발견하다",
+   "syn": [
+    "find"
+   ],
+   "ant": [
+    "overlook"
+   ]
+  },
+  {
+   "text": "inform",
+   "sent": 4,
+   "ko": "알리다",
+   "gloss": "알리다",
+   "syn": [
+    "notify"
+   ],
+   "ant": []
+  },
+  {
+   "text": "delayed",
+   "sent": 4,
+   "ko": "미루다, 연기하다",
+   "gloss": "미루다",
+   "syn": [
+    "postpone"
+   ],
+   "ant": [
+    "advance"
+   ]
+  },
+  {
+   "text": "scheduled",
+   "sent": 5,
+   "ko": "일정을 잡다, 예정하다",
+   "gloss": "일정을 잡다",
+   "syn": [
+    "plan"
+   ],
+   "ant": [
+    "cancel"
+   ]
+  },
+  {
+   "text": "patience",
+   "sent": 8,
+   "ko": "인내, 참을성",
+   "gloss": "인내",
+   "syn": [
+    "tolerance"
+   ],
+   "ant": [
+    "impatience"
+   ]
+  },
+  {
+   "text": "understanding",
+   "sent": 8,
+   "ko": "이해, 양해",
+   "gloss": "이해",
+   "syn": [
+    "comprehension"
+   ],
+   "ant": [
+    "misunderstanding"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Dear Connexa Point Table Tennis Center members, I am the "
+   },
+   {
+    "t": "manager",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " of the Connexa Point Table Tennis Center."
+   }
+  ],
+  [
+   {
+    "t": "Thank you for your "
+   },
+   {
+    "t": "interest",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " in the "
+   },
+   {
+    "t": "upcoming",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " reopening of the center."
+   }
+  ],
+  [
+   {
+    "t": "Unfortunately",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "Unfortunately",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": ", during the repair process, "
+   },
+   {
+    "t": "unexpected",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " electrical "
+   },
+   {
+    "t": "issues",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " were "
+   },
+   {
+    "t": "discovered",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "discovered",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "causing",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " the work "
+   },
+   {
+    "t": "to take",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " longer than we planned."
+   }
+  ],
+  [
+   {
+    "t": "We regret "
+   },
+   {
+    "t": "to inform",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "inform",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": " you that the center’s reopening must be "
+   },
+   {
+    "t": "delayed",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "delayed",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "The center was originally "
+   },
+   {
+    "t": "scheduled",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "scheduled",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " to reopen on April 1st."
+   }
+  ],
+  [
+   {
+    "t": "However",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": ", it will now reopen on May 1st "
+   },
+   {
+    "t": "to ensure",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " the safety of all members."
+   }
+  ],
+  [
+   {
+    "t": "We look forward to "
+   },
+   {
+    "t": "seeing",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " you back on the court soon."
+   }
+  ],
+  [
+   {
+    "t": "Thank you for your "
+   },
+   {
+    "t": "patience",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "understanding",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Sincerely, Manager of the Table Tennis Center"
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "인사",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "관리자가 재개장에 관심을 보인 회원들에게 감사한다",
+    "star": false
+   },
+   {
+    "label": "알림",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "수리 중 문제가 드러나 재개장을 미룰 수밖에 없다",
+    "star": true
+   },
+   {
+    "label": "세부 사항",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "4월 1일이던 재개장을 회원들을 위해 5월 1일로 바꾼다",
+    "star": false
+   },
+   {
+    "label": "맺음말",
+    "sents": [
+     7,
+     9
+    ],
+    "text": "곧 다시 만나기를 바라며 기다려 주는 데 감사한다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Unfortunately",
+   "The center was originally scheduled",
+   "We look forward"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "972b781e091c084f",
+  "original_marks.json": "43da34ba3f2d638e",
+  "passage_src.json": "6f65330e7e927573",
+  "study_portrait.json": "72476952a94a9de9",
+  "study_x.json": "8ceae17139b83127",
+  "topic_items.json": "9c85cc52bb0b9f07",
+  "workbook_src.json": "aa0a45edc47ca8e5"
+ }
+}

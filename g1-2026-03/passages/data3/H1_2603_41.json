@@ -1,0 +1,767 @@
+{
+ "meta": {
+  "id": "H1_2603_41",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 41,
+  "orig_type": "제목(장문)",
+  "words": 217,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "빨라진 사회에서 달라진 인내의 가치",
+  "title_ko": "기다림이 힘이 되는 시대",
+  "title_en": "When Waiting Turns into Strength",
+  "gist_ko": "서두름을 부추기는 세상에서 인내는 체념이 아니라 가치 있는 일을 해내고 일 자체에서 만족을 얻게 하는 힘이 된다."
+ },
+ "kind": "long",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "It’s fair to say that patience has a terrible name.",
+   "ko": "인내는 평판이 아주 나쁘다고 말해도 무리가 없다."
+  },
+  {
+   "n": 2,
+   "en": "For one thing, the prospect of doing anything that you’ve been told will require patience simply seems unattractive.",
+   "ko": "우선, 인내가 필요하다고 들어 온 일이라면 무엇이든 그 일을 할 생각만 해도 그저 매력 없어 보인다."
+  },
+  {
+   "n": 3,
+   "en": "More specifically, though, it’s disturbingly passive.",
+   "ko": "하지만 더 구체적으로 말하면, 인내는 불안할 정도로 수동적이다."
+  },
+  {
+   "n": 4,
+   "en": "It is the virtue that has traditionally been urged upon housewives, while their husbands led more exciting lives outside the home; or on racial minorities, told to wait just a few more decades for their full civil rights.",
+   "ko": "인내는 남편들이 바깥에서 한층 흥미로운 생활을 누린 반면 주부들에게, 또는 온전한 시민권을 얻으려면 몇십 년만 더 기다리라는 말을 들은 인종적 소수 집단에게 전통적으로 강요되어 온 미덕이다."
+  },
+  {
+   "n": 5,
+   "en": "The talented but self-effacing employee who “waits patiently” for a promotion, we tend to feel, will be waiting a long time: she ought to be trumpeting her achievements instead.",
+   "ko": "승진을 ‘참을성 있게 기다리는’ 재능 있지만 나서지 않는 직원은 우리가 보기에 오래도록 기다리기만 할 듯하며, 그 직원은 오히려 자기 업적을 널리 알리고 있어야 한다."
+  },
+  {
+   "n": 6,
+   "en": "In all such cases, patience is a way of psychologically accommodating yourself to a lack of power, an attitude intended to help you to resign yourself to your lowly position, in theoretical hopes of better days to come.",
+   "ko": "이 모든 경우에서 인내는 힘이 없는 처지에 자신을 심리적으로 맞추는 방법, 즉 앞으로 더 나은 날이 오리라는 이론상의 희망을 품고 자신의 낮은 처지를 체념하고 받아들이도록 돕기 위한 태도이다."
+  },
+  {
+   "n": 7,
+   "en": "But as society accelerates, something shifts.",
+   "ko": "그러나 사회가 빨라짐에 따라 무언가가 바뀐다."
+  },
+  {
+   "n": 8,
+   "en": "In more and more contexts, patience becomes a form of power.",
+   "ko": "점점 더 많은 상황에서 인내는 일종의 힘이 된다."
+  },
+  {
+   "n": 9,
+   "en": "In a world geared for hurry, the capacity to resist the urge to hurry — to allow things to take the time they take — is a way to gain purchase on the world, to do the work that counts, and to derive satisfaction from the doing itself, instead of putting off all your fulfillment to the future.",
+   "ko": "모든 것이 서두름에 맞춰 돌아가는 세상에서는 서두르고 싶은 충동을 누르는 능력, 즉 일마다 필요한 만큼 시간을 들이도록 두는 능력이 세상에서 발판을 얻고, 가치 있는 일을 하며, 모든 성취감을 미래로 미루는 대신 하는 일 자체에서 만족을 얻는 방법이다."
+  }
+ ],
+ "topic": 8,
+ "gist": 9,
+ "hl": [
+  {
+   "sent": 8,
+   "text": "In more and more contexts, patience becomes a form of power."
+  },
+  {
+   "sent": 9,
+   "text": "In a world geared for hurry, the capacity to resist the urge to hurry — to allow things to take the time they take — is a way to gain purchase on the world, to do the work that counts, and to derive satisfaction from the doing itself, instead of putting off all your fulfillment to the future."
+  }
+ ],
+ "con": [
+  {
+   "sent": 4,
+   "text": "while",
+   "rel": "대조"
+  },
+  {
+   "sent": 7,
+   "text": "But",
+   "rel": "역접"
+  },
+  {
+   "sent": 9,
+   "text": "instead of",
+   "rel": "대안"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "it’s",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "patience",
+   "ko": "인내"
+  },
+  {
+   "sent": 4,
+   "text": "It",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "patience",
+   "ko": "인내"
+  },
+  {
+   "sent": 5,
+   "text": "she",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "The talented but self-effacing employee",
+   "ko": "재능 있지만 나서지 않는 직원"
+  },
+  {
+   "sent": 9,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 9,
+   "to": "things",
+   "ko": "일들"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g0",
+   "sent": 1,
+   "pos": 10,
+   "text": "to say",
+   "cat": "가주어·가목적어",
+   "chip": "가주어·가목적어",
+   "right": "to say",
+   "wrong": [
+    "said"
+   ],
+   "rule": "가주어 It 의 진짜 주어가 뒤에 오므로 to부정사 to say 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 17,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤에 주어와 동사를 다 갖춘 절이 와서 say 의 목적어가 되므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 46,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 anything 뒤에 오는 절에서 will require 의 주어가 빠져 있으므로 관계대명사 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 32,
+   "text": "disturbingly",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "disturbingly",
+   "wrong": [
+    "disturbing"
+   ],
+   "rule": "뒤의 형용사 passive 를 꾸미므로 부사 disturbingly 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 98,
+   "text": "exciting",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "exciting",
+   "wrong": [
+    "excited"
+   ],
+   "rule": "삶이 신나는 감정을 일으키는 쪽이므로 현재분사 exciting 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 5,
+   "pos": 40,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 employee 가 사람이고 뒤 절에 주어가 빠져 있으므로 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 6,
+   "pos": 56,
+   "text": "accommodating",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "accommodating",
+   "wrong": [
+    "accommodate"
+   ],
+   "rule": "전치사 of 뒤에는 동명사가 오므로 accommodating 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 6,
+   "pos": 120,
+   "text": "to help",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to help",
+   "wrong": [
+    "helping"
+   ],
+   "rule": "intend 는 「intend + 목적어 + to부정사」로 쓰므로, 수동의 뜻으로 명사를 꾸미는 intended 뒤에도 to부정사 to help 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 8,
+   "pos": 36,
+   "text": "becomes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "becomes",
+   "wrong": [
+    "become"
+   ],
+   "rule": "주어 patience 가 셀 수 없는 단수 명사이므로 becomes 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 9,
+   "pos": 88,
+   "text": "to take",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to take",
+   "wrong": [
+    "taking"
+   ],
+   "rule": "allow 는 목적어 뒤에 to부정사를 목적격보어로 받으므로 to take 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 9,
+   "pos": 177,
+   "text": "counts",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "counts",
+   "wrong": [
+    "count"
+   ],
+   "rule": "관계대명사 that 의 선행사 the work 가 단수이므로 counts 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "patience",
+   "sent": 1,
+   "ko": "인내, 참을성",
+   "gloss": "인내",
+   "syn": [
+    "endurance"
+   ],
+   "ant": [
+    "impatience"
+   ]
+  },
+  {
+   "text": "prospect",
+   "sent": 2,
+   "ko": "예상, 전망",
+   "gloss": "예상",
+   "syn": [
+    "outlook"
+   ],
+   "ant": []
+  },
+  {
+   "text": "unattractive",
+   "sent": 2,
+   "ko": "매력 없는",
+   "gloss": "매력 없는",
+   "syn": [
+    "unappealing"
+   ],
+   "ant": [
+    "attractive"
+   ]
+  },
+  {
+   "text": "specifically",
+   "sent": 3,
+   "ko": "구체적으로",
+   "gloss": "구체적으로",
+   "syn": [
+    "particularly"
+   ],
+   "ant": [
+    "generally"
+   ]
+  },
+  {
+   "text": "virtue",
+   "sent": 4,
+   "ko": "미덕",
+   "gloss": "미덕",
+   "syn": [
+    "merit"
+   ],
+   "ant": [
+    "vice"
+   ]
+  },
+  {
+   "text": "talented",
+   "sent": 5,
+   "ko": "재능 있는",
+   "gloss": "재능 있는",
+   "syn": [
+    "gifted"
+   ],
+   "ant": [
+    "untalented"
+   ]
+  },
+  {
+   "text": "self-effacing",
+   "sent": 5,
+   "ko": "자기를 내세우지 않는",
+   "gloss": "자기를 내세우지 않는",
+   "syn": [
+    "modest"
+   ],
+   "ant": [
+    "boastful"
+   ]
+  },
+  {
+   "text": "promotion",
+   "sent": 5,
+   "ko": "승진",
+   "gloss": "승진",
+   "syn": [
+    "advancement"
+   ],
+   "ant": [
+    "demotion"
+   ]
+  },
+  {
+   "text": "achievements",
+   "sent": 5,
+   "ko": "업적, 성취",
+   "gloss": "업적",
+   "syn": [
+    "accomplishment"
+   ],
+   "ant": [
+    "failure"
+   ]
+  },
+  {
+   "text": "accommodating",
+   "sent": 6,
+   "ko": "(처지에) 맞추다, 적응시키다",
+   "gloss": "(처지에) 맞추다",
+   "syn": [
+    "adjust"
+   ],
+   "ant": [
+    "oppose"
+   ]
+  },
+  {
+   "text": "lack",
+   "sent": 6,
+   "ko": "부족, 결핍",
+   "gloss": "부족",
+   "syn": [
+    "shortage"
+   ],
+   "ant": [
+    "abundance"
+   ]
+  },
+  {
+   "text": "resign",
+   "sent": 6,
+   "ko": "(체념하고) 받아들이다, 단념하다",
+   "gloss": "(체념하고) 받아들이다",
+   "syn": [
+    "accept"
+   ],
+   "ant": [
+    "resist"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "It’s fair "
+   },
+   {
+    "t": "to say",
+    "c": "g",
+    "id": "g0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "patience",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " has a terrible name."
+   }
+  ],
+  [
+   {
+    "t": "For one thing, the "
+   },
+   {
+    "t": "prospect",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " of doing anything "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " you’ve been told will require patience simply seems "
+   },
+   {
+    "t": "unattractive",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "More "
+   },
+   {
+    "t": "specifically",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": ", though, it’s "
+   },
+   {
+    "t": "disturbingly",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " passive."
+   }
+  ],
+  [
+   {
+    "t": "It is the "
+   },
+   {
+    "t": "virtue",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " that has traditionally been urged upon housewives, "
+   },
+   {
+    "t": "while",
+    "c": "c",
+    "id": "c0",
+    "lab": "대조"
+   },
+   {
+    "t": " their husbands led more "
+   },
+   {
+    "t": "exciting",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " lives outside the home; or on racial minorities, told to wait just a few more decades for their full civil rights."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "talented",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " but "
+   },
+   {
+    "t": "self-effacing",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " employee "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " “waits patiently” for a "
+   },
+   {
+    "t": "promotion",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": ", we tend to feel, will be waiting a long time: she ought to be trumpeting her "
+   },
+   {
+    "t": "achievements",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " instead."
+   }
+  ],
+  [
+   {
+    "t": "In all such cases, patience is a way of psychologically "
+   },
+   {
+    "t": "accommodating",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "accommodating",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " yourself to a "
+   },
+   {
+    "t": "lack",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " of power, an attitude intended "
+   },
+   {
+    "t": "to help",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " you to "
+   },
+   {
+    "t": "resign",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " yourself to your lowly position, in theoretical hopes of better days to come."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": " as society accelerates, something shifts."
+   }
+  ],
+  [
+   {
+    "t": "In more and more contexts, patience "
+   },
+   {
+    "t": "becomes",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " a form of power."
+   }
+  ],
+  [
+   {
+    "t": "In a world geared for hurry, the capacity to resist the urge to hurry — to allow things "
+   },
+   {
+    "t": "to take",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " the time they take — is a way to gain purchase on the world, to do the work that "
+   },
+   {
+    "t": "counts",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": ", and to derive satisfaction from the doing itself, "
+   },
+   {
+    "t": "instead of",
+    "c": "c",
+    "id": "c2",
+    "lab": "대안"
+   },
+   {
+    "t": " putting off all your fulfillment to the future."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "통념",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "인내는 평판이 나쁘고, 해야 할 일로 들으면 그저 매력 없어 보인다",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     3,
+     6
+    ],
+    "text": "인내는 주부 · 소수 집단 · 나서지 않는 직원처럼 힘없는 사람에게 강요된 수동적인 태도였다",
+    "star": false
+   },
+   {
+    "label": "반박",
+    "sents": [
+     7,
+     8
+    ],
+    "text": "사회가 빨라지면서 인내는 점점 더 많은 상황에서 일종의 힘이 된다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     9,
+     9
+    ],
+    "text": "서두르고 싶은 충동을 참는 능력 = 가치 있는 일을 하고 일 자체에서 만족을 얻는 방법",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "More specifically",
+   "But",
+   "In a world geared for hurry"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "2c5c47c9fa397f58",
+  "original_marks.json": "262fa1e1b4044589",
+  "passage_src.json": "10cb7c1cd44efff9",
+  "study_portrait.json": "c93b491312c31f06",
+  "study_x.json": "c685ec4f2d5cd7ce",
+  "topic_items.json": "d52ad38c37c468be",
+  "workbook_src.json": "f8cf796c786b4d8b"
+ }
+}

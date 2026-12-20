@@ -1,0 +1,640 @@
+{
+ "meta": {
+  "id": "H1_2403_34",
+  "grade": "고1",
+  "year": 2024,
+  "month": 3,
+  "item_no": 34,
+  "orig_type": "빈칸",
+  "words": 152,
+  "exam": "2024학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "학생의 눈으로 배움의 과정을 볼 필요성",
+  "title_ko": "전문가가 잊는 배움의 어려움",
+  "title_en": "The Curse of Knowledge in Teaching",
+  "gist_ko": "전문가는 배울 때의 어려움을 잊기 쉬우므로, 학생이 어떻게 배워야 하는지 짐작하기보다 학생의 눈으로 배움의 과정을 보아야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "A number of research studies have shown how experts in a field often experience difficulties when introducing newcomers to that field.",
+   "ko": "여러 연구에 따르면, 한 분야의 전문가는 그 분야에 처음 들어온 사람을 이끌어 줄 때 어려움을 겪는 일이 많다."
+  },
+  {
+   "n": 2,
+   "en": "For example, in a genuine training situation, Dr Pamela Hinds found that people expert in using mobile phones were remarkably less accurate than novice phone users in judging how long it takes people to learn to use the phones.",
+   "ko": "예를 들어 Pamela Hinds 박사는 실제 교육 현장에서, 휴대 전화를 능숙하게 다루는 사람이 휴대 전화를 처음 쓰는 사람보다 남들이 휴대 전화 사용법을 익히는 데 걸리는 시간을 훨씬 부정확하게 어림한다는 것을 알아냈다."
+  },
+  {
+   "n": 3,
+   "en": "Experts can become insensitive to how hard a task is for the beginner, an effect referred to as the ‘curse of knowledge’.",
+   "ko": "전문가는 어떤 일이 초보자에게 얼마나 힘든지를 잘 느끼지 못하게 될 수 있는데, 이런 현상을 ‘지식의 저주’라고 부른다."
+  },
+  {
+   "n": 4,
+   "en": "Dr Hinds was able to show that as people acquired the skill, they then began to underestimate the level of difficulty of that skill.",
+   "ko": "Hinds 박사는 사람들이 기술을 익혀 가면서 그 기술이 얼마나 어려운지를 실제보다 낮게 보기 시작한다는 것을 보여 주었다."
+  },
+  {
+   "n": 5,
+   "en": "Her participants even underestimated how long it had taken themselves to acquire that skill in an earlier session.",
+   "ko": "그 연구의 참가자들은 앞선 시간에 자기가 그 기술을 익히는 데 걸린 시간마저 실제보다 짧게 어림했다."
+  },
+  {
+   "n": 6,
+   "en": "Knowing that experts forget how hard it was for them to learn, we can understand the need to look at the learning process through students’ eyes, rather than making assumptions about how students ‘should be’ learning.",
+   "ko": "전문가가 자기가 배울 때 얼마나 힘들었는지 잊어버린다는 것을 알기에, 우리는 학생이 어떻게 ‘배워야 하는지’를 미리 짐작하기보다 학생의 눈으로 배움의 과정을 들여다볼 필요가 있음을 이해할 수 있다."
+  }
+ ],
+ "topic": 6,
+ "gist": 6,
+ "hl": [
+  {
+   "sent": 6,
+   "text": "look at the learning process through students’ eyes"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "For example",
+   "rel": "예시"
+  },
+  {
+   "sent": 6,
+   "text": "rather than",
+   "rel": "대안"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 1,
+   "text": "that field",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "a field",
+   "ko": "전문가가 속한 분야"
+  },
+  {
+   "sent": 4,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "people",
+   "ko": "기술을 익혀 가는 사람들"
+  },
+  {
+   "sent": 5,
+   "text": "Her",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "Dr Hinds",
+   "ko": "Hinds 박사"
+  },
+  {
+   "sent": 6,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "experts",
+   "ko": "전문가들"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 29,
+   "text": "have shown",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "have shown",
+   "wrong": [
+    "has shown"
+   ],
+   "rule": "A number of 뒤의 복수 명사가 주어라 복수 동사 have 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 98,
+   "text": "introducing",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "introducing",
+   "wrong": [
+    "introduced"
+   ],
+   "rule": "전문가가 새로 온 사람을 이끄는 쪽이라 when 뒤에 현재분사 introducing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 90,
+   "text": "using",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "using",
+   "wrong": [
+    "use"
+   ],
+   "rule": "전치사 in 뒤에는 동명사가 오므로 using 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 3,
+   "pos": 81,
+   "text": "referred",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "referred",
+   "wrong": [
+    "referring"
+   ],
+   "rule": "현상이 「~라고 불리는」 쪽이라 과거분사 referred 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 77,
+   "text": "to underestimate",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to underestimate",
+   "wrong": [
+    "underestimated"
+   ],
+   "rule": "began 뒤에 오는 동사는 to부정사 꼴로 써서 「~하기 시작했다」를 나타낸다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 49,
+   "text": "had taken",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "had taken",
+   "wrong": [
+    "has taken"
+   ],
+   "rule": "앞선 시간에 걸린 일은 어림한 때보다 더 앞서므로 과거완료 had taken 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 0,
+   "text": "Knowing",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "Knowing",
+   "wrong": [
+    "Known"
+   ],
+   "rule": "우리가 아는 쪽이라 현재분사로 시작하는 분사구문 Knowing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 6,
+   "pos": 90,
+   "text": "to look",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to look",
+   "wrong": [
+    "looking"
+   ],
+   "rule": "명사 the need 를 뒤에서 꾸며 「들여다볼 필요」를 나타내므로 to look 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "experience",
+   "sent": 1,
+   "ko": "겪다",
+   "gloss": "겪다",
+   "syn": [
+    "undergo"
+   ],
+   "ant": [
+    "avoid"
+   ]
+  },
+  {
+   "text": "newcomers",
+   "sent": 1,
+   "ko": "새로 온 사람",
+   "gloss": "새로 온 사람",
+   "syn": [
+    "beginner"
+   ],
+   "ant": [
+    "veteran"
+   ]
+  },
+  {
+   "text": "genuine",
+   "sent": 2,
+   "ko": "실제의, 진짜의",
+   "gloss": "실제의",
+   "syn": [
+    "real"
+   ],
+   "ant": [
+    "fake"
+   ]
+  },
+  {
+   "text": "remarkably",
+   "sent": 2,
+   "ko": "눈에 띄게, 몹시",
+   "gloss": "눈에 띄게",
+   "syn": [
+    "notably"
+   ],
+   "ant": [
+    "slightly"
+   ]
+  },
+  {
+   "text": "accurate",
+   "sent": 2,
+   "ko": "정확한",
+   "gloss": "정확한",
+   "syn": [
+    "precise"
+   ],
+   "ant": [
+    "inaccurate"
+   ]
+  },
+  {
+   "text": "novice",
+   "sent": 2,
+   "ko": "초보자",
+   "gloss": "초보자",
+   "syn": [
+    "learner"
+   ],
+   "ant": [
+    "expert"
+   ]
+  },
+  {
+   "text": "judging",
+   "sent": 2,
+   "ko": "판단하다, 어림하다",
+   "gloss": "판단하다",
+   "syn": [
+    "estimate"
+   ],
+   "ant": []
+  },
+  {
+   "text": "insensitive",
+   "sent": 3,
+   "ko": "둔감한",
+   "gloss": "둔감한",
+   "syn": [
+    "unaware"
+   ],
+   "ant": [
+    "sensitive"
+   ]
+  },
+  {
+   "text": "acquired",
+   "sent": 4,
+   "ko": "익히다, 얻다",
+   "gloss": "익히다",
+   "syn": [
+    "gain"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "underestimate",
+   "sent": 4,
+   "ko": "과소평가하다, 낮게 보다",
+   "gloss": "과소평가하다",
+   "syn": [
+    "undervalue"
+   ],
+   "ant": [
+    "overestimate"
+   ]
+  },
+  {
+   "text": "forget",
+   "sent": 6,
+   "ko": "잊다",
+   "gloss": "잊다",
+   "syn": [
+    "overlook"
+   ],
+   "ant": [
+    "remember"
+   ]
+  },
+  {
+   "text": "assumptions",
+   "sent": 6,
+   "ko": "가정, 짐작",
+   "gloss": "가정",
+   "syn": [
+    "guess"
+   ],
+   "ant": [
+    "fact"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "A number of research studies "
+   },
+   {
+    "t": "have shown",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " how experts in a field often "
+   },
+   {
+    "t": "experience",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " difficulties when "
+   },
+   {
+    "t": "introducing",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "newcomers",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " to that field."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", in a "
+   },
+   {
+    "t": "genuine",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " training situation, Dr Pamela Hinds found that people expert in "
+   },
+   {
+    "t": "using",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " mobile phones were "
+   },
+   {
+    "t": "remarkably",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " less "
+   },
+   {
+    "t": "accurate",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " than "
+   },
+   {
+    "t": "novice",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " phone users in "
+   },
+   {
+    "t": "judging",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " how long it takes people to learn to use the phones."
+   }
+  ],
+  [
+   {
+    "t": "Experts can become "
+   },
+   {
+    "t": "insensitive",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " to how hard a task is for the beginner, an effect "
+   },
+   {
+    "t": "referred",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " to as the ‘curse of knowledge’."
+   }
+  ],
+  [
+   {
+    "t": "Dr Hinds was able to show that as people "
+   },
+   {
+    "t": "acquired",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " the skill, they then began "
+   },
+   {
+    "t": "to underestimate",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "underestimate",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " the level of difficulty of that skill."
+   }
+  ],
+  [
+   {
+    "t": "Her participants even underestimated how long it "
+   },
+   {
+    "t": "had taken",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " themselves to acquire that skill in an earlier session."
+   }
+  ],
+  [
+   {
+    "t": "Knowing",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " that experts "
+   },
+   {
+    "t": "forget",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " how hard it was for them to learn, we can understand the need "
+   },
+   {
+    "t": "to look",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " at the learning process through students’ eyes, "
+   },
+   {
+    "t": "rather than",
+    "c": "c",
+    "id": "c1",
+    "lab": "대안"
+   },
+   {
+    "t": " making "
+   },
+   {
+    "t": "assumptions",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " about how students ‘should be’ learning."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "문제 제기",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "전문가는 새로 온 사람을 이끌 때 어려움을 겪는다",
+    "star": false
+   },
+   {
+    "label": "연구 결과",
+    "sents": [
+     2,
+     5
+    ],
+    "text": "전문가는 배우는 시간을 덜 정확하게 어림하고, 기술을 익힐수록 그 어려움을 낮게 본다",
+    "star": false
+   },
+   {
+    "label": "시사점",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "짐작하지 말고 학생의 눈으로 배움의 과정을 본다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "For example",
+   "Knowing that"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "a6c14987f492ac43",
+  "original_marks.json": "c2147f7f37ace491",
+  "passage_src.json": "2572523238650e7a",
+  "study_portrait.json": "053595a5f14b2bee",
+  "study_x.json": "047b22ac02b044ae",
+  "topic_items.json": "347e4d32573889c9",
+  "workbook_src.json": "908e595ed5bb9671"
+ }
+}

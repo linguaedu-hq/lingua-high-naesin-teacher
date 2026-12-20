@@ -1,0 +1,746 @@
+{
+ "meta": {
+  "id": "H1_2406_34",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 34,
+  "orig_type": "빈칸",
+  "words": 121,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "각자 먼저 적는 브레인라이팅 회의의 장점",
+  "title_ko": "혼자 쓰고 함께 고르는 회의",
+  "title_en": "Write First, Talk Later",
+  "gist_ko": "팀의 숨은 잠재력을 끌어내려면 브레인스토밍보다 각자 먼저 아이디어를 내고 평가하는 브레인라이팅이 낫다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "To find the hidden potential in teams, instead of brainstorming, we’re better off shifting to a process called brainwriting.",
+   "ko": "팀 안에 숨어 있는 잠재력을 찾고 싶다면, 브레인스토밍을 하기보다 브레인라이팅이라는 과정으로 옮겨 가는 편이 낫다."
+  },
+  {
+   "n": 2,
+   "en": "The initial steps are solo.",
+   "ko": "처음 단계들은 혼자서 한다."
+  },
+  {
+   "n": 3,
+   "en": "You start by asking everyone to generate ideas separately.",
+   "ko": "먼저 구성원 모두에게 각자 따로 아이디어를 떠올려 보라고 부탁하며 시작한다."
+  },
+  {
+   "n": 4,
+   "en": "Next, you pool them and share them anonymously among the group.",
+   "ko": "다음으로 그 아이디어들을 한데 모아 누가 낸 것인지 밝히지 않고 집단 안에서 공유한다."
+  },
+  {
+   "n": 5,
+   "en": "To preserve independent judgment, each member evaluates them on their own.",
+   "ko": "독립적인 판단을 지키기 위해 구성원 각자가 그 아이디어들을 혼자서 평가한다."
+  },
+  {
+   "n": 6,
+   "en": "Only then does the team come together to select and refine the most promising options.",
+   "ko": "그때가 되어서야 팀이 함께 모여 가장 가능성 있는 안을 고르고 다듬는다."
+  },
+  {
+   "n": 7,
+   "en": "By developing and assessing ideas individually before choosing and elaborating them, teams can surface and advance possibilities that might not get attention otherwise.",
+   "ko": "아이디어를 고르고 구체화하기 전에 각자 발전시키고 평가해 두면, 팀은 그렇지 않았다면 주목받지 못했을 가능성들까지 찾아내어 키워 갈 수 있다."
+  },
+  {
+   "n": 8,
+   "en": "This brainwriting process makes sure that all ideas are brought to the table and all voices are brought into the conversation.",
+   "ko": "브레인라이팅을 거치면 모든 아이디어가 논의에 올라오고 모든 사람의 목소리가 대화에 담긴다."
+  },
+  {
+   "n": 9,
+   "en": "It is especially effective in groups that struggle to achieve collective intelligence.",
+   "ko": "이 과정은 집단 지성을 이루기 어려워하는 집단에서 특히 효과적이다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "we’re better off shifting to a process called brainwriting"
+  }
+ ],
+ "con": [
+  {
+   "sent": 1,
+   "text": "instead of",
+   "rel": "대안"
+  },
+  {
+   "sent": 4,
+   "text": "Next",
+   "rel": "시간"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "ideas",
+   "ko": "구성원들이 따로 낸 아이디어"
+  },
+  {
+   "sent": 7,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "ideas",
+   "ko": "개별적으로 키우고 평가한 아이디어"
+  },
+  {
+   "sent": 8,
+   "text": "This brainwriting process",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "a process called brainwriting",
+   "ko": "브레인라이팅이라고 불리는 과정"
+  },
+  {
+   "sent": 9,
+   "text": "It",
+   "occ": 0,
+   "to_sent": 8,
+   "to": "This brainwriting process",
+   "ko": "브레인라이팅 과정"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 82,
+   "text": "shifting",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "shifting",
+   "wrong": [
+    "shift"
+   ],
+   "rule": "be better off 뒤에 동명사 shifting 이 와서 「~하는 편이 낫다」의 뜻이 된다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 104,
+   "text": "called",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "called",
+   "wrong": [
+    "calling"
+   ],
+   "rule": "과정이 그렇게 불리는 쪽이므로 과거분사 called 가 a process 를 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 13,
+   "text": "asking",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "asking",
+   "wrong": [
+    "ask"
+   ],
+   "rule": "전치사 by 뒤이므로 동명사 asking 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 29,
+   "text": "to generate",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to generate",
+   "wrong": [
+    "generating"
+   ],
+   "rule": "ask 는 「목적어 + to부정사」를 이끌므로 to generate 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 35,
+   "text": "anonymously",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "anonymously",
+   "wrong": [
+    "anonymous"
+   ],
+   "rule": "동사 share 를 꾸미므로 부사 anonymously 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 46,
+   "text": "evaluates",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "evaluates",
+   "wrong": [
+    "evaluate"
+   ],
+   "rule": "주어 each member 가 단수이므로 evaluates 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 6,
+   "pos": 10,
+   "text": "does",
+   "cat": "도치·강조",
+   "chip": "도치·강조",
+   "right": "does",
+   "wrong": [
+    "is"
+   ],
+   "rule": "Only then 이 문장 맨 앞에 와서 주어 앞에 조동사 does 가 나오는 도치가 일어나고, 뒤의 동사는 원형 come 이 된다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 7,
+   "pos": 3,
+   "text": "developing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "developing",
+   "wrong": [
+    "develop"
+   ],
+   "rule": "전치사 By 뒤이므로 동명사 developing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 129,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 명사 possibilities 를 꾸미면서 뒤 절의 주어 구실을 하므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 8,
+   "pos": 26,
+   "text": "makes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "makes",
+   "wrong": [
+    "make"
+   ],
+   "rule": "주어 This brainwriting process 가 단수이므로 makes 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 8,
+   "pos": 52,
+   "text": "are brought",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "are brought",
+   "wrong": [
+    "bring"
+   ],
+   "rule": "아이디어가 논의에 올려지는 쪽이므로 수동태 are brought 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "hidden",
+   "sent": 1,
+   "ko": "숨은, 드러나지 않은",
+   "gloss": "숨은",
+   "syn": [
+    "concealed"
+   ],
+   "ant": [
+    "visible"
+   ]
+  },
+  {
+   "text": "potential",
+   "sent": 1,
+   "ko": "잠재력",
+   "gloss": "잠재력",
+   "syn": [
+    "capability"
+   ],
+   "ant": []
+  },
+  {
+   "text": "initial",
+   "sent": 2,
+   "ko": "처음의",
+   "gloss": "처음의",
+   "syn": [
+    "first"
+   ],
+   "ant": [
+    "final"
+   ]
+  },
+  {
+   "text": "generate",
+   "sent": 3,
+   "ko": "(생각을) 만들어 내다",
+   "gloss": "(생각을) 만들어 내다",
+   "syn": [
+    "produce"
+   ],
+   "ant": []
+  },
+  {
+   "text": "separately",
+   "sent": 3,
+   "ko": "따로따로",
+   "gloss": "따로따로",
+   "syn": [
+    "individually"
+   ],
+   "ant": [
+    "together"
+   ]
+  },
+  {
+   "text": "anonymously",
+   "sent": 4,
+   "ko": "이름을 밝히지 않고, 익명으로",
+   "gloss": "이름을 밝히지 않고",
+   "syn": [
+    "namelessly"
+   ],
+   "ant": [
+    "openly"
+   ]
+  },
+  {
+   "text": "preserve",
+   "sent": 5,
+   "ko": "지키다, 보존하다",
+   "gloss": "지키다",
+   "syn": [
+    "protect"
+   ],
+   "ant": [
+    "destroy"
+   ]
+  },
+  {
+   "text": "independent",
+   "sent": 5,
+   "ko": "독립적인",
+   "gloss": "독립적인",
+   "syn": [
+    "separate"
+   ],
+   "ant": [
+    "dependent"
+   ]
+  },
+  {
+   "text": "evaluates",
+   "sent": 5,
+   "ko": "평가하다",
+   "gloss": "평가하다",
+   "syn": [
+    "assess"
+   ],
+   "ant": []
+  },
+  {
+   "text": "promising",
+   "sent": 6,
+   "ko": "유망한, 가능성 있는",
+   "gloss": "유망한",
+   "syn": [
+    "hopeful"
+   ],
+   "ant": [
+    "hopeless"
+   ]
+  },
+  {
+   "text": "surface",
+   "sent": 7,
+   "ko": "드러내다, 떠오르게 하다",
+   "gloss": "드러내다",
+   "syn": [
+    "reveal"
+   ],
+   "ant": [
+    "hide"
+   ]
+  },
+  {
+   "text": "effective",
+   "sent": 9,
+   "ko": "효과적인",
+   "gloss": "효과적인",
+   "syn": [
+    "efficient"
+   ],
+   "ant": [
+    "ineffective"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "To find the "
+   },
+   {
+    "t": "hidden",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "potential",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " in teams, "
+   },
+   {
+    "t": "instead of",
+    "c": "c",
+    "id": "c0",
+    "lab": "대안"
+   },
+   {
+    "t": " brainstorming, we’re better off "
+   },
+   {
+    "t": "shifting",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " to a process "
+   },
+   {
+    "t": "called",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " brainwriting."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "initial",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " steps are solo."
+   }
+  ],
+  [
+   {
+    "t": "You start by "
+   },
+   {
+    "t": "asking",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " everyone "
+   },
+   {
+    "t": "to generate",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "generate",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " ideas "
+   },
+   {
+    "t": "separately",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Next",
+    "c": "c",
+    "id": "c1",
+    "lab": "시간"
+   },
+   {
+    "t": ", you pool them and share them "
+   },
+   {
+    "t": "anonymously",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "anonymously",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " among the group."
+   }
+  ],
+  [
+   {
+    "t": "To "
+   },
+   {
+    "t": "preserve",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "independent",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " judgment, each member "
+   },
+   {
+    "t": "evaluates",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "evaluates",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " them on their own."
+   }
+  ],
+  [
+   {
+    "t": "Only then "
+   },
+   {
+    "t": "does",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " the team come together to select and refine the most "
+   },
+   {
+    "t": "promising",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " options."
+   }
+  ],
+  [
+   {
+    "t": "By "
+   },
+   {
+    "t": "developing",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " and assessing ideas individually before choosing and elaborating them, teams can "
+   },
+   {
+    "t": "surface",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " and advance possibilities "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " might not get attention otherwise."
+   }
+  ],
+  [
+   {
+    "t": "This brainwriting process "
+   },
+   {
+    "t": "makes",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " sure that all ideas "
+   },
+   {
+    "t": "are brought",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " to the table and all voices are brought into the conversation."
+   }
+  ],
+  [
+   {
+    "t": "It is especially "
+   },
+   {
+    "t": "effective",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " in groups that struggle to achieve collective intelligence."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "말로 모으기보다 먼저 적기 — 브레인라이팅으로 팀의 잠재력 찾기",
+    "star": true
+   },
+   {
+    "label": "단계 1",
+    "sents": [
+     2,
+     5
+    ],
+    "text": "혼자 아이디어 내기 → 이름 없이 모아 나누기 → 각자 평가하기",
+    "star": false
+   },
+   {
+    "label": "단계 2",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "그 뒤에야 함께 모여 가장 나은 안을 고르고 다듬기",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     7,
+     9
+    ],
+    "text": "묻힐 뻔한 가능성과 모든 목소리가 논의에 오름 · 집단 지성이 어려운 집단에 특히 효과적",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "The initial steps",
+   "Only then",
+   "By developing"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "d4dcba51f9db7f4f",
+  "original_marks.json": "27f3a03dbeb0f296",
+  "passage_src.json": "0c5a04f8673e5edf",
+  "study_portrait.json": "f0d950cd0bc8cd41",
+  "study_x.json": "3a4bd5a72e879d38",
+  "topic_items.json": "c57acbb85dca58e6",
+  "workbook_src.json": "21061e1ebe771a28"
+ }
+}

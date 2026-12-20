@@ -1,0 +1,826 @@
+{
+ "meta": {
+  "id": "H1_2406_32",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 32,
+  "orig_type": "빈칸",
+  "words": 122,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "주의와 연습에 따라 달라지는 뇌의 구조",
+  "title_ko": "연습이 바꾸는 뇌의 구조",
+  "title_en": "Your Brain Is Shaped by What You Practice",
+  "gist_ko": "뇌의 물리적 구조는 우리가 주의를 기울이고 꾸준히 연습하는 쪽으로 바뀐다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "There’s a lot of scientific evidence demonstrating that focused attention leads to the reshaping of the brain.",
+   "ko": "주의를 한곳에 모으면 뇌의 모양이 바뀐다는 것을 보여 주는 과학적 증거가 많이 있다."
+  },
+  {
+   "n": 2,
+   "en": "In animals rewarded for noticing sound (to hunt or to avoid being hunted for example), we find much larger auditory centers in the brain.",
+   "ko": "소리를 알아차린 덕분에 보상을 받는 동물, 이를테면 사냥을 하거나 사냥당하지 않으려는 동물의 뇌에서는 청각 중추가 훨씬 더 크게 나타난다."
+  },
+  {
+   "n": 3,
+   "en": "In animals rewarded for sharp eyesight, the visual areas are larger.",
+   "ko": "뛰어난 시력 덕분에 보상을 받는 동물은 시각을 맡은 영역이 더 크다."
+  },
+  {
+   "n": 4,
+   "en": "Brain scans of violinists provide more evidence, showing dramatic growth and expansion in regions of the cortex that represent the left hand, which has to finger the strings precisely, often at very high speed.",
+   "ko": "바이올린 연주자의 뇌를 촬영한 사진도 증거가 되는데, 사진을 보면 왼손을 맡는 대뇌 피질 영역이 눈에 띄게 자라고 넓어져 있다. 왼손은 흔히 아주 빠른 속도로 줄을 정확하게 짚어야 한다."
+  },
+  {
+   "n": 5,
+   "en": "Other studies have shown that the hippocampus, which is vital for spatial memory, is enlarged in taxi drivers.",
+   "ko": "다른 연구에서는 공간을 기억하는 데 꼭 필요한 해마가 택시 기사들에게서 더 커져 있다는 것이 밝혀졌다."
+  },
+  {
+   "n": 6,
+   "en": "The point is that the physical architecture of the brain changes according to where we direct our attention and what we practice doing.",
+   "ko": "요컨대 뇌의 물리적 구조는 우리가 어디에 주의를 두는지, 어떤 일을 반복해서 익히는지에 따라 달라진다."
+  }
+ ],
+ "topic": 1,
+ "gist": 6,
+ "hl": [
+  {
+   "sent": 6,
+   "text": "the physical architecture of the brain changes according to where we direct our attention and what we practice doing"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "for example",
+   "rel": "예시"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "which",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "the left hand",
+   "ko": "바이올린 연주자의 왼손"
+  },
+  {
+   "sent": 5,
+   "text": "which",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "the hippocampus",
+   "ko": "공간 기억을 맡는 해마"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 37,
+   "text": "demonstrating",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "demonstrating",
+   "wrong": [
+    "demonstrated"
+   ],
+   "rule": "증거가 보여 주는 쪽이므로 현재분사 demonstrating 이 명사 evidence 를 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 51,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤 절이 완전하므로 demonstrating 의 목적어 절을 이끄는 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 74,
+   "text": "leads",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "leads",
+   "wrong": [
+    "lead"
+   ],
+   "rule": "that 절의 주어 focused attention 이 단수이므로 leads 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 11,
+   "text": "rewarded",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "rewarded",
+   "wrong": [
+    "rewarding"
+   ],
+   "rule": "동물이 보상을 받는 쪽이므로 과거분사 rewarded 가 animals 를 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 2,
+   "pos": 24,
+   "text": "noticing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "noticing",
+   "wrong": [
+    "notice"
+   ],
+   "rule": "전치사 for 뒤이므로 동명사 noticing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 2,
+   "pos": 60,
+   "text": "being hunted",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "being hunted",
+   "wrong": [
+    "to be hunted"
+   ],
+   "rule": "avoid 는 동명사를 목적어로 받고, 동물이 사냥당하는 쪽이라 being hunted 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 2,
+   "pos": 95,
+   "text": "much",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "much",
+   "wrong": [
+    "very"
+   ],
+   "rule": "비교급 larger 를 꾸미므로 much 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 3,
+   "pos": 57,
+   "text": "are",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are",
+   "wrong": [
+    "is"
+   ],
+   "rule": "주어 the visual areas 가 복수이므로 are 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 4,
+   "pos": 49,
+   "text": "showing",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "showing",
+   "wrong": [
+    "shown"
+   ],
+   "rule": "주절에 이어 사진이 보여 주는 내용을 덧붙이는 분사구문이며, 사진이 보여 주는 쪽이라 현재분사 showing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 4,
+   "pos": 112,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 regions of the cortex 뒤에서 주어가 빠진 절을 이끄므로 관계대명사 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g11",
+   "sent": 4,
+   "pos": 117,
+   "text": "represent",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "represent",
+   "wrong": [
+    "represents"
+   ],
+   "rule": "관계절의 선행사 regions 가 복수이므로 represent 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 4,
+   "pos": 142,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "that"
+   ],
+   "rule": "쉼표 뒤에서 the left hand 를 덧붙여 설명하는 계속적 용법이라 that 이 아니라 which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 5,
+   "pos": 47,
+   "text": "which",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "which",
+   "wrong": [
+    "that"
+   ],
+   "rule": "쉼표 사이에서 the hippocampus 를 덧붙여 설명하는 계속적 용법이라 which 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 5,
+   "pos": 82,
+   "text": "is enlarged",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is enlarged",
+   "wrong": [
+    "enlarges"
+   ],
+   "rule": "해마가 커지게 된 상태를 나타내므로 수동태 is enlarged 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g17",
+   "sent": 6,
+   "pos": 13,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤 절이 완전하므로 The point is 의 보어 절을 이끄는 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g15",
+   "sent": 6,
+   "pos": 57,
+   "text": "changes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "changes",
+   "wrong": [
+    "change"
+   ],
+   "rule": "that 절의 긴 주어 중심 낱말 architecture 가 단수이므로 changes 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g16",
+   "sent": 6,
+   "pos": 112,
+   "text": "what",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what",
+   "wrong": [
+    "that"
+   ],
+   "rule": "선행사 없이 「~하는 것」의 뜻으로 practice doing 의 목적어가 빠진 절을 이끄므로 what 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "evidence",
+   "sent": 1,
+   "ko": "증거",
+   "gloss": "증거",
+   "syn": [
+    "proof"
+   ],
+   "ant": []
+  },
+  {
+   "text": "demonstrating",
+   "sent": 1,
+   "ko": "보여 주다, 입증하다",
+   "gloss": "보여 주다",
+   "syn": [
+    "prove"
+   ],
+   "ant": [
+    "disprove"
+   ]
+  },
+  {
+   "text": "focused",
+   "sent": 1,
+   "ko": "집중된",
+   "gloss": "집중된",
+   "syn": [
+    "concentrated"
+   ],
+   "ant": [
+    "distracted"
+   ]
+  },
+  {
+   "text": "rewarded",
+   "sent": 2,
+   "ko": "보상하다",
+   "gloss": "보상하다",
+   "syn": [
+    "award"
+   ],
+   "ant": [
+    "punish"
+   ]
+  },
+  {
+   "text": "noticing",
+   "sent": 2,
+   "ko": "알아차리다",
+   "gloss": "알아차리다",
+   "syn": [
+    "detect"
+   ],
+   "ant": [
+    "ignore"
+   ]
+  },
+  {
+   "text": "auditory",
+   "sent": 2,
+   "ko": "청각의",
+   "gloss": "청각의",
+   "syn": [
+    "aural"
+   ],
+   "ant": []
+  },
+  {
+   "text": "sharp",
+   "sent": 3,
+   "ko": "예리한, 뛰어난",
+   "gloss": "예리한",
+   "syn": [
+    "keen"
+   ],
+   "ant": [
+    "dull"
+   ]
+  },
+  {
+   "text": "dramatic",
+   "sent": 4,
+   "ko": "극적인, 눈에 띄는",
+   "gloss": "극적인",
+   "syn": [
+    "striking"
+   ],
+   "ant": [
+    "slight"
+   ]
+  },
+  {
+   "text": "expansion",
+   "sent": 4,
+   "ko": "확장, 커짐",
+   "gloss": "확장",
+   "syn": [
+    "growth"
+   ],
+   "ant": [
+    "reduction"
+   ]
+  },
+  {
+   "text": "precisely",
+   "sent": 4,
+   "ko": "정확하게",
+   "gloss": "정확하게",
+   "syn": [
+    "exactly"
+   ],
+   "ant": [
+    "roughly"
+   ]
+  },
+  {
+   "text": "vital",
+   "sent": 5,
+   "ko": "꼭 필요한, 필수적인",
+   "gloss": "꼭 필요한",
+   "syn": [
+    "essential"
+   ],
+   "ant": [
+    "unimportant"
+   ]
+  },
+  {
+   "text": "physical",
+   "sent": 6,
+   "ko": "물리적인, 신체의",
+   "gloss": "물리적인",
+   "syn": [
+    "material"
+   ],
+   "ant": [
+    "mental"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "There’s a lot of scientific "
+   },
+   {
+    "t": "evidence",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "demonstrating",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "demonstrating",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "focused",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " attention "
+   },
+   {
+    "t": "leads",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " to the reshaping of the brain."
+   }
+  ],
+  [
+   {
+    "t": "In animals "
+   },
+   {
+    "t": "rewarded",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "rewarded",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " for "
+   },
+   {
+    "t": "noticing",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "noticing",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " sound (to hunt or to avoid "
+   },
+   {
+    "t": "being hunted",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "for example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": "), we find "
+   },
+   {
+    "t": "much",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " larger "
+   },
+   {
+    "t": "auditory",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " centers in the brain."
+   }
+  ],
+  [
+   {
+    "t": "In animals rewarded for "
+   },
+   {
+    "t": "sharp",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " eyesight, the visual areas "
+   },
+   {
+    "t": "are",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " larger."
+   }
+  ],
+  [
+   {
+    "t": "Brain scans of violinists provide more evidence, "
+   },
+   {
+    "t": "showing",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "dramatic",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " growth and "
+   },
+   {
+    "t": "expansion",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " in regions of the cortex "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "represent",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " the left hand, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " has to finger the strings "
+   },
+   {
+    "t": "precisely",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": ", often at very high speed."
+   }
+  ],
+  [
+   {
+    "t": "Other studies have shown that the hippocampus, "
+   },
+   {
+    "t": "which",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " is "
+   },
+   {
+    "t": "vital",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " for spatial memory, "
+   },
+   {
+    "t": "is enlarged",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " in taxi drivers."
+   }
+  ],
+  [
+   {
+    "t": "The point is "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g17"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "physical",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " architecture of the brain "
+   },
+   {
+    "t": "changes",
+    "c": "g",
+    "id": "g15"
+   },
+   {
+    "t": " according to where we direct our attention and "
+   },
+   {
+    "t": "what",
+    "c": "g",
+    "id": "g16"
+   },
+   {
+    "t": " we practice doing."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "주의를 모으면 뇌의 모양이 바뀐다는 증거가 많다",
+    "star": false
+   },
+   {
+    "label": "예시 1",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "청각 · 시각으로 보상받는 동물은 그 뇌 영역이 크다",
+    "star": false
+   },
+   {
+    "label": "예시 2",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "바이올린 연주자의 왼손 영역 · 택시 기사의 해마가 커짐",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "뇌의 구조는 주의와 연습에 따라 달라진다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "In animals rewarded",
+   "Brain scans of violinists",
+   "The point is"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "c7bac8bcb7e97545",
+  "original_marks.json": "344214592d921bac",
+  "passage_src.json": "8d96bc3c3fbd0f98",
+  "study_portrait.json": "3829fb1730db0e4f",
+  "study_x.json": "9525681cf9f11949",
+  "topic_items.json": "22dbff141d8041d4",
+  "workbook_src.json": "653a0f773932fee7"
+ }
+}

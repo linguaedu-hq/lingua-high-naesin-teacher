@@ -1,0 +1,814 @@
+{
+ "meta": {
+  "id": "H1_2406_24",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 24,
+  "orig_type": "제목",
+  "words": 138,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "행동을 이끄는 정체성의 역할",
+  "title_ko": "행동을 이끄는 정체성의 힘",
+  "title_en": "Act Like the Person You Believe You Are",
+  "gist_ko": "사람은 스스로 믿는 정체성대로 행동하므로, 바라는 행동을 정체성의 일부로 받아들이면 그 행동이 쉬워진다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Your behaviors are usually a reflection of your identity.",
+   "ko": "여러분의 행동은 대개 여러분의 정체성을 비추어 보여 준다."
+  },
+  {
+   "n": 2,
+   "en": "What you do is an indication of the type of person you believe that you are ― either consciously or nonconsciously.",
+   "ko": "여러분이 하는 행동은 의식하든 의식하지 못하든 여러분이 스스로 어떤 사람이라고 믿는지를 드러낸다."
+  },
+  {
+   "n": 3,
+   "en": "Research has shown that once a person believes in a particular aspect of their identity, they are more likely to act according to that belief.",
+   "ko": "연구에 따르면, 사람은 자기 정체성의 어느 한 면을 일단 믿게 되면 그 믿음에 맞게 행동할 가능성이 더 커진다."
+  },
+  {
+   "n": 4,
+   "en": "For example, people who identified as “being a voter” were more likely to vote than those who simply claimed “voting” was an action they wanted to perform.",
+   "ko": "예를 들어, 스스로를 「투표하는 사람」으로 여긴 사람들은 「투표하기」가 그저 하고 싶은 일이라고만 말한 사람들보다 투표할 가능성이 더 컸다."
+  },
+  {
+   "n": 5,
+   "en": "Similarly, the person who accepts exercise as the part of their identity doesn’t have to convince themselves to train.",
+   "ko": "마찬가지로, 운동을 정체성의 한 부분으로 받아들인 사람은 운동하려고 스스로를 애써 설득할 필요가 없다."
+  },
+  {
+   "n": 6,
+   "en": "Doing the right thing is easy.",
+   "ko": "옳은 일을 하기가 쉽다."
+  },
+  {
+   "n": 7,
+   "en": "After all, when your behavior and your identity perfectly match, you are no longer pursuing behavior change.",
+   "ko": "따지고 보면, 행동과 정체성이 꼭 맞아떨어질 때 여러분은 더는 행동을 바꾸려고 애쓰는 것이 아니다."
+  },
+  {
+   "n": 8,
+   "en": "You are simply acting like the type of person you already believe yourself to be.",
+   "ko": "여러분은 그저 스스로 이미 그렇다고 믿는 유형의 사람답게 행동하고 있을 뿐이다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "Your behaviors are usually a reflection of your identity"
+  }
+ ],
+ "con": [
+  {
+   "sent": 4,
+   "text": "For example",
+   "rel": "예시"
+  },
+  {
+   "sent": 5,
+   "text": "Similarly",
+   "rel": "비교"
+  },
+  {
+   "sent": 7,
+   "text": "After all",
+   "rel": "원인"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "a person",
+   "ko": "자기 정체성의 한 면을 믿게 된 사람"
+  },
+  {
+   "sent": 4,
+   "text": "those",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "people",
+   "ko": "투표하기가 하고 싶은 일이라고만 말한 사람들"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 15,
+   "text": "are",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are",
+   "wrong": [
+    "is"
+   ],
+   "rule": "주어 Your behaviors 가 복수라 are 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 0,
+   "text": "What",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "What",
+   "wrong": [
+    "That"
+   ],
+   "rule": "앞에 꾸밀 명사가 없고 「~하는 것」이라는 뜻의 주어 절을 이끌므로 관계대명사 What 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 12,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어 What you do 는 절 하나라 단수로 받아 is 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 19,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "has shown 의 목적어 절을 이끌고 뒤에 빠진 것 없는 절이 오므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 110,
+   "text": "to act",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to act",
+   "wrong": [
+    "acting"
+   ],
+   "rule": "be likely to 뒤에는 동사원형이 오므로 to act 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 20,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "사람을 뜻하는 people 뒤에서 주어가 빠진 절을 이끌므로 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 54,
+   "text": "were",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "were",
+   "wrong": [
+    "was"
+   ],
+   "rule": "주어 people 이 복수이고 지난 연구 결과를 말하므로 were 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 4,
+   "pos": 79,
+   "text": "than",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "than",
+   "wrong": [
+    "as"
+   ],
+   "rule": "앞의 비교급 more likely 와 짝을 이루므로 than 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 22,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "사람을 뜻하는 the person 뒤에서 주어가 빠진 절을 이끌므로 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 73,
+   "text": "doesn’t",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "doesn’t",
+   "wrong": [
+    "don’t"
+   ],
+   "rule": "주어의 중심이 단수 the person 이라 doesn’t 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 5,
+   "pos": 98,
+   "text": "themselves",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "themselves",
+   "wrong": [
+    "them"
+   ],
+   "rule": "convince 의 목적어가 주어 the person 과 같은 사람이라 재귀대명사 themselves 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 6,
+   "pos": 0,
+   "text": "Doing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Doing",
+   "wrong": [
+    "Do"
+   ],
+   "rule": "동사 is 앞에서 주어로 쓰이므로 동명사 Doing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 6,
+   "pos": 22,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "동명사 주어는 단수로 받아 is 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 8,
+   "pos": 66,
+   "text": "yourself",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "yourself",
+   "wrong": [
+    "you"
+   ],
+   "rule": "believe 의 목적어가 주어 You 와 같은 사람이라 재귀대명사 yourself 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g15",
+   "sent": 8,
+   "pos": 75,
+   "text": "to be",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to be",
+   "wrong": [
+    "being"
+   ],
+   "rule": "believe + 목적어 뒤 목적격보어로 to be 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "reflection",
+   "sent": 1,
+   "ko": "반영, 비추어 보여 주는 것",
+   "gloss": "반영",
+   "syn": [
+    "mirror"
+   ],
+   "ant": []
+  },
+  {
+   "text": "identity",
+   "sent": 1,
+   "ko": "정체성",
+   "gloss": "정체성",
+   "syn": [
+    "self-image"
+   ],
+   "ant": []
+  },
+  {
+   "text": "indication",
+   "sent": 2,
+   "ko": "표시, 징후",
+   "gloss": "표시",
+   "syn": [
+    "sign"
+   ],
+   "ant": []
+  },
+  {
+   "text": "consciously",
+   "sent": 2,
+   "ko": "의식적으로",
+   "gloss": "의식적으로",
+   "syn": [
+    "knowingly"
+   ],
+   "ant": [
+    "unconsciously"
+   ]
+  },
+  {
+   "text": "particular",
+   "sent": 3,
+   "ko": "특정한, 어느 한",
+   "gloss": "특정한",
+   "syn": [
+    "specific"
+   ],
+   "ant": [
+    "general"
+   ]
+  },
+  {
+   "text": "likely",
+   "sent": 3,
+   "ko": "~할 것 같은",
+   "gloss": "~할 것 같은",
+   "syn": [
+    "probable"
+   ],
+   "ant": [
+    "unlikely"
+   ]
+  },
+  {
+   "text": "claimed",
+   "sent": 4,
+   "ko": "주장하다, 말하다",
+   "gloss": "주장하다",
+   "syn": [
+    "state"
+   ],
+   "ant": [
+    "deny"
+   ]
+  },
+  {
+   "text": "accepts",
+   "sent": 5,
+   "ko": "받아들이다",
+   "gloss": "받아들이다",
+   "syn": [
+    "embrace"
+   ],
+   "ant": [
+    "reject"
+   ]
+  },
+  {
+   "text": "convince",
+   "sent": 5,
+   "ko": "설득하다, 확신시키다",
+   "gloss": "설득하다",
+   "syn": [
+    "persuade"
+   ],
+   "ant": [
+    "discourage"
+   ]
+  },
+  {
+   "text": "perfectly",
+   "sent": 7,
+   "ko": "완벽하게, 꼭",
+   "gloss": "완벽하게",
+   "syn": [
+    "completely"
+   ],
+   "ant": [
+    "partly"
+   ]
+  },
+  {
+   "text": "match",
+   "sent": 7,
+   "ko": "일치하다, 맞아떨어지다",
+   "gloss": "일치하다",
+   "syn": [
+    "fit"
+   ],
+   "ant": [
+    "differ"
+   ]
+  },
+  {
+   "text": "pursuing",
+   "sent": 7,
+   "ko": "추구하다, 좇다",
+   "gloss": "추구하다",
+   "syn": [
+    "seek"
+   ],
+   "ant": [
+    "abandon"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Your behaviors "
+   },
+   {
+    "t": "are",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " usually a "
+   },
+   {
+    "t": "reflection",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " of your "
+   },
+   {
+    "t": "identity",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "What",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " you do "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " an "
+   },
+   {
+    "t": "indication",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " of the type of person you believe that you are ― either "
+   },
+   {
+    "t": "consciously",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " or nonconsciously."
+   }
+  ],
+  [
+   {
+    "t": "Research has shown "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " once a person believes in a "
+   },
+   {
+    "t": "particular",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " aspect of their identity, they are more "
+   },
+   {
+    "t": "likely",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to act",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " according to that belief."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", people "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " identified as “being a voter” "
+   },
+   {
+    "t": "were",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " more likely to vote "
+   },
+   {
+    "t": "than",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " those who simply "
+   },
+   {
+    "t": "claimed",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " “voting” was an action they wanted to perform."
+   }
+  ],
+  [
+   {
+    "t": "Similarly",
+    "c": "c",
+    "id": "c1",
+    "lab": "비교"
+   },
+   {
+    "t": ", the person "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "accepts",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " exercise as the part of their identity "
+   },
+   {
+    "t": "doesn’t",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " have to "
+   },
+   {
+    "t": "convince",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "themselves",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " to train."
+   }
+  ],
+  [
+   {
+    "t": "Doing",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " the right thing "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " easy."
+   }
+  ],
+  [
+   {
+    "t": "After all",
+    "c": "c",
+    "id": "c2",
+    "lab": "원인"
+   },
+   {
+    "t": ", when your behavior and your identity "
+   },
+   {
+    "t": "perfectly",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "match",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": ", you are no longer "
+   },
+   {
+    "t": "pursuing",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " behavior change."
+   }
+  ],
+  [
+   {
+    "t": "You are simply acting like the type of person you already believe "
+   },
+   {
+    "t": "yourself",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to be",
+    "c": "g",
+    "id": "g15"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "행동은 스스로 믿는 정체성을 비추어 보여 준다",
+    "star": true
+   },
+   {
+    "label": "부연",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "정체성의 한 면을 믿으면 그 믿음대로 행동하기 쉽다",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "투표하는 사람이라 여긴 사람 · 운동을 정체성으로 받아들인 사람",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     6,
+     8
+    ],
+    "text": "행동과 정체성이 맞으면 옳은 행동이 쉬워진다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Research has shown",
+   "For example",
+   "Doing the right thing"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "0dfef695bca8bd7e",
+  "original_marks.json": "888df15450d31b6a",
+  "passage_src.json": "92ce3274ca017cfd",
+  "study_portrait.json": "c354cf3b78f334c3",
+  "study_x.json": "714f8c63a63cd497",
+  "topic_items.json": "c09d6fe78a63f019",
+  "workbook_src.json": "105bee51e1d38d10"
+ }
+}

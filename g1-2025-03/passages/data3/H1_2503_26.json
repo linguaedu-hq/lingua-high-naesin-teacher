@@ -1,0 +1,667 @@
+{
+ "meta": {
+  "id": "H1_2503_26",
+  "grade": "고1",
+  "year": 2025,
+  "month": 3,
+  "item_no": 26,
+  "orig_type": "내용 불일치",
+  "words": 105,
+  "exam": "2025학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "경제학자 로버트 루커스의 삶과 업적",
+  "title_ko": "역사 전공생에서 노벨상 경제학자로",
+  "title_en": "Robert Lucas: From History Student to Nobel Economist",
+  "gist_ko": "로버트 루커스는 역사를 전공하다 경제학에 관심을 갖게 되었고, 영향력 있는 경제학자로 인정받아 1995년 노벨 경제학상을 받았다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Robert E. Lucas, Jr. was born on September 15, 1937, in Yakima, Washington.",
+   "ko": "로버트 E. 루커스 주니어는 1937년 9월 15일에 워싱턴주 야키마에서 태어났다."
+  },
+  {
+   "n": 2,
+   "en": "During World War II, his family moved to Seattle, where he graduated from Roosevelt High School.",
+   "ko": "제2차 세계 대전 때 가족이 시애틀로 옮겨 갔고, 그는 그곳의 루스벨트 고등학교를 마쳤다."
+  },
+  {
+   "n": 3,
+   "en": "At the University of Chicago, he majored in history.",
+   "ko": "시카고 대학교에서 그가 전공한 것은 역사였다."
+  },
+  {
+   "n": 4,
+   "en": "After taking economic history courses at University of California, Berkeley, he developed an interest in economics.",
+   "ko": "캘리포니아 대학교 버클리에서 경제사 수업을 듣고 나서 그는 경제학에 흥미를 느끼기 시작했다."
+  },
+  {
+   "n": 5,
+   "en": "He earned a doctoral degree in economics from the University of Chicago in 1964.",
+   "ko": "1964년에 그는 시카고 대학교에서 경제학 박사 학위를 땄다."
+  },
+  {
+   "n": 6,
+   "en": "He taught at Carnegie Mellon University from 1963 to 1974 before returning to the University of Chicago to become a professor of economics.",
+   "ko": "1963년부터 1974년까지 카네기 멜런 대학교에서 강의하다가, 시카고 대학교로 돌아와 경제학 교수가 되었다."
+  },
+  {
+   "n": 7,
+   "en": "He was known as a very influential economist and, in 1995, he was awarded the Nobel Prize in Economic Sciences.",
+   "ko": "그는 큰 영향력을 지닌 경제학자로 이름이 났고, 1995년에는 노벨 경제학상을 받았다."
+  }
+ ],
+ "topic": 7,
+ "gist": 7,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "he majored in history"
+  },
+  {
+   "sent": 4,
+   "text": "he developed an interest in economics"
+  },
+  {
+   "sent": 7,
+   "text": "He was known as a very influential economist"
+  }
+ ],
+ "con": [
+  {
+   "sent": 4,
+   "text": "After",
+   "rel": "시간"
+  },
+  {
+   "sent": 6,
+   "text": "before",
+   "rel": "시간"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "where",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "Seattle",
+   "ko": "시애틀"
+  },
+  {
+   "sent": 3,
+   "text": "he",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "Robert E. Lucas, Jr.",
+   "ko": "로버트 E. 루커스 주니어"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 21,
+   "text": "was born",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was born",
+   "wrong": [
+    "born"
+   ],
+   "rule": "「태어나다」는 be born 꼴로 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 0,
+   "text": "During",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "During",
+   "wrong": [
+    "While"
+   ],
+   "rule": "뒤에 절이 아닌 명사구 World War II 가 오므로 전치사 During 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 50,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "장소 Seattle 을 받고 뒤에 빠진 성분이 없는 완전한 절이 오므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 6,
+   "text": "taking",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "taking",
+   "wrong": [
+    "take"
+   ],
+   "rule": "전치사 After 뒤에는 동명사 taking 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 5,
+   "pos": 3,
+   "text": "earned",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "earned",
+   "wrong": [
+    "has earned"
+   ],
+   "rule": "1964년이라는 지난 때를 밝힌 일이라 과거형 earned 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 6,
+   "pos": 65,
+   "text": "returning",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "returning",
+   "wrong": [
+    "return"
+   ],
+   "rule": "전치사 before 뒤에는 동명사 returning 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 6,
+   "pos": 104,
+   "text": "to become",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to become",
+   "wrong": [
+    "becoming"
+   ],
+   "rule": "시카고 대학교로 돌아간 목적을 나타내므로 to부정사 to become 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 7,
+   "pos": 7,
+   "text": "known",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "known",
+   "wrong": [
+    "knowing"
+   ],
+   "rule": "그가 영향력 있는 경제학자로 알려진 쪽이라 was 뒤에 과거분사 known 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 62,
+   "text": "was awarded",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was awarded",
+   "wrong": [
+    "awarded"
+   ],
+   "rule": "그가 상을 받는 쪽이라 수동태 was awarded 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "moved",
+   "sent": 2,
+   "ko": "이사하다, 옮겨 가다",
+   "gloss": "이사하다",
+   "syn": [
+    "relocate"
+   ],
+   "ant": [
+    "stay"
+   ]
+  },
+  {
+   "text": "graduated",
+   "sent": 2,
+   "ko": "졸업하다",
+   "gloss": "졸업하다",
+   "syn": [
+    "complete"
+   ],
+   "ant": [
+    "drop out"
+   ]
+  },
+  {
+   "text": "majored",
+   "sent": 3,
+   "ko": "전공하다",
+   "gloss": "전공하다",
+   "syn": [
+    "specialize"
+   ],
+   "ant": []
+  },
+  {
+   "text": "courses",
+   "sent": 4,
+   "ko": "강좌, 수업",
+   "gloss": "강좌",
+   "syn": [
+    "class"
+   ],
+   "ant": []
+  },
+  {
+   "text": "developed",
+   "sent": 4,
+   "ko": "(관심 등을) 키우다",
+   "gloss": "(관심 등을) 키우다",
+   "syn": [
+    "build"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "interest",
+   "sent": 4,
+   "ko": "관심, 흥미",
+   "gloss": "관심",
+   "syn": [
+    "curiosity"
+   ],
+   "ant": [
+    "indifference"
+   ]
+  },
+  {
+   "text": "earned",
+   "sent": 5,
+   "ko": "(학위 등을) 받다, 얻다",
+   "gloss": "(학위 등을) 받다",
+   "syn": [
+    "obtain"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "degree",
+   "sent": 5,
+   "ko": "학위",
+   "gloss": "학위",
+   "syn": [
+    "qualification"
+   ],
+   "ant": []
+  },
+  {
+   "text": "taught",
+   "sent": 6,
+   "ko": "강의하다, 지도하다",
+   "gloss": "강의하다",
+   "syn": [
+    "instruct"
+   ],
+   "ant": [
+    "learn"
+   ]
+  },
+  {
+   "text": "returning",
+   "sent": 6,
+   "ko": "돌아가다, 돌아오다",
+   "gloss": "돌아가다",
+   "syn": [
+    "go back"
+   ],
+   "ant": [
+    "leave"
+   ]
+  },
+  {
+   "text": "influential",
+   "sent": 7,
+   "ko": "영향력 있는",
+   "gloss": "영향력 있는",
+   "syn": [
+    "powerful"
+   ],
+   "ant": [
+    "unimportant"
+   ]
+  },
+  {
+   "text": "awarded",
+   "sent": 7,
+   "ko": "(상을) 주다",
+   "gloss": "(상을) 주다",
+   "syn": [
+    "give"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Robert E. Lucas, Jr. "
+   },
+   {
+    "t": "was born",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " on September 15, 1937, in Yakima, Washington."
+   }
+  ],
+  [
+   {
+    "t": "During",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " World War II, his family "
+   },
+   {
+    "t": "moved",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " to Seattle, "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " he "
+   },
+   {
+    "t": "graduated",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " from Roosevelt High School."
+   }
+  ],
+  [
+   {
+    "t": "At the University of Chicago, he "
+   },
+   {
+    "t": "majored",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " in history."
+   }
+  ],
+  [
+   {
+    "t": "After",
+    "c": "c",
+    "id": "c0",
+    "lab": "시간"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "taking",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " economic history "
+   },
+   {
+    "t": "courses",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " at University of California, Berkeley, he "
+   },
+   {
+    "t": "developed",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " an "
+   },
+   {
+    "t": "interest",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " in economics."
+   }
+  ],
+  [
+   {
+    "t": "He "
+   },
+   {
+    "t": "earned",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "earned",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " a doctoral "
+   },
+   {
+    "t": "degree",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " in economics from the University of Chicago in 1964."
+   }
+  ],
+  [
+   {
+    "t": "He "
+   },
+   {
+    "t": "taught",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " at Carnegie Mellon University from 1963 to 1974 "
+   },
+   {
+    "t": "before",
+    "c": "c",
+    "id": "c1",
+    "lab": "시간"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "returning",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "returning",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": " to the University of Chicago "
+   },
+   {
+    "t": "to become",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " a professor of economics."
+   }
+  ],
+  [
+   {
+    "t": "He was "
+   },
+   {
+    "t": "known",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " as a very "
+   },
+   {
+    "t": "influential",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " economist and, in 1995, he "
+   },
+   {
+    "t": "was awarded",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "was "
+     },
+     {
+      "t": "awarded",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " the Nobel Prize in Economic Sciences."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "인물 소개",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "1937년 워싱턴주 야키마 출생",
+    "star": false
+   },
+   {
+    "label": "성장 과정",
+    "sents": [
+     2,
+     4
+    ],
+    "text": "시애틀에서 고교 졸업 · 시카고대 역사 전공 · 버클리 경제사 수업으로 경제학에 관심",
+    "star": false
+   },
+   {
+    "label": "주요 활동",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "1964년 경제학 박사 · 카네기 멜런에서 강의한 뒤 시카고대 경제학 교수",
+    "star": false
+   },
+   {
+    "label": "업적",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "영향력 있는 경제학자 · 1995년 노벨 경제학상",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "During World War II",
+   "He earned",
+   "He was known"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "5441ff01ef01da1f",
+  "original_marks.json": "2385580809316c18",
+  "passage_src.json": "ce708217c42cbda0",
+  "study_portrait.json": "fb63a177e8398d39",
+  "study_x.json": "fe1bd7732b9116c4",
+  "topic_items.json": "4d0135c3b08f753c",
+  "workbook_src.json": "c06a7b28b441d5e4"
+ }
+}

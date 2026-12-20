@@ -1,0 +1,642 @@
+{
+ "meta": {
+  "id": "H1_2406_39",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 39,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "변하는 환경에서 어린 시절이 주는 유연성",
+  "title_ko": "어린 시절이 주는 유연함",
+  "title_en": "Why a Long Childhood Makes Animals Flexible",
+  "gist_ko": "어린 시절에 부모에게서 배우며 자란 동물은 변하는 세상에 맞춰 유연하게 살아갈 수 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Spending time as children allows animals to learn about their environment.",
+   "ko": "동물은 어린 새끼로 지내는 동안 자기가 사는 환경에 관해 배운다."
+  },
+  {
+   "n": 2,
+   "en": "Without childhood, animals must rely more fully on hardware, and therefore be less flexible.",
+   "ko": "어린 시절이 없으면 동물은 타고난 하드웨어에 더 전적으로 기대야 하고, 그래서 덜 유연해진다."
+  },
+  {
+   "n": 3,
+   "en": "Among migratory bird species, those that are born knowing how, when, and where to migrate — those that are migrating entirely with instructions they were born with — sometimes have very inefficient migration routes.",
+   "ko": "철새 종 가운데 어떻게, 언제, 어디로 이동할지를 알고 태어나는 새들, 곧 태어날 때 지닌 지시만으로 이동하는 새들은 때때로 아주 비효율적인 경로로 이동한다."
+  },
+  {
+   "n": 4,
+   "en": "These birds, born knowing how to migrate, don’t adapt easily.",
+   "ko": "이동하는 법을 알고 태어난 이 새들은 쉽게 적응하지 못한다."
+  },
+  {
+   "n": 5,
+   "en": "So when lakes dry up, forest becomes farmland, or climate change pushes breeding grounds farther north, those birds that are born knowing how to migrate keep flying by the old rules and maps.",
+   "ko": "그래서 호수가 말라 버리든, 숲이 밭으로 변하든, 기후가 바뀌어 새끼 치는 곳이 북쪽으로 더 옮겨 가든, 이동법을 지니고 태어난 그 새들은 예전 규칙과 지도를 그대로 따라 날아간다."
+  },
+  {
+   "n": 6,
+   "en": "By comparison, birds with the longest childhoods, and those that migrate with their parents, tend to have the most efficient migration routes.",
+   "ko": "그에 비해 어린 시절이 가장 긴 새와 부모를 따라 이동하는 새는 대체로 가장 효율적인 경로를 택한다."
+  },
+  {
+   "n": 7,
+   "en": "Childhood facilitates the passing on of cultural information, and culture can evolve faster than genes.",
+   "ko": "어린 시절은 문화 정보를 물려주는 일을 쉽게 해 주는데, 문화는 유전자보다 더 빨리 진화할 수 있다."
+  },
+  {
+   "n": 8,
+   "en": "Childhood gives flexibility in a changing world.",
+   "ko": "어린 시절은 변하는 세상에서 살아갈 유연성을 준다."
+  }
+ ],
+ "topic": 8,
+ "gist": 8,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "Spending time as children allows animals to learn about their environment."
+  },
+  {
+   "sent": 8,
+   "text": "Childhood gives flexibility in a changing world."
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "therefore",
+   "rel": "결과"
+  },
+  {
+   "sent": 5,
+   "text": "So",
+   "rel": "결과"
+  },
+  {
+   "sent": 6,
+   "text": "By comparison",
+   "rel": "대조"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "These birds",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "those that are born knowing how, when, and where to migrate",
+   "ko": "어떻게, 언제, 어디로 이동할지 알고 태어나는 철새"
+  },
+  {
+   "sent": 6,
+   "text": "those",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "birds",
+   "ko": "새들"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 0,
+   "text": "Spending",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Spending",
+   "wrong": [
+    "Spend"
+   ],
+   "rule": "문장의 주어가 오는 위치이므로 동명사 Spending 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 26,
+   "text": "allows animals to learn",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "allows animals to learn",
+   "wrong": [
+    "allows animals learning"
+   ],
+   "rule": "allow 는 목적어 뒤에 to부정사를 목적격보어로 받으므로 to learn 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 176,
+   "text": "have",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "have",
+   "wrong": [
+    "has"
+   ],
+   "rule": "주어의 핵심 those 가 복수이므로 have 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 13,
+   "text": "born",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "born",
+   "wrong": [
+    "bearing"
+   ],
+   "rule": "새들이 태어나는 쪽이므로 과거분사 born 을 쓰고, 이 분사구가 These birds 를 덧붙여 설명한다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 5,
+   "pos": 29,
+   "text": "becomes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "becomes",
+   "wrong": [
+    "become"
+   ],
+   "rule": "when 절 안 두 번째 주어 forest 가 단수이므로 becomes 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 116,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "those birds 가 선행사이고 뒤따르는 절에 주어가 없어서, 주격 관계대명사 that 이 온다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 158,
+   "text": "flying",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "flying",
+   "wrong": [
+    "to fly"
+   ],
+   "rule": "keep 은 목적어로 동명사를 받아 '계속 ~하다'를 나타내므로 flying 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 93,
+   "text": "tend",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "tend",
+   "wrong": [
+    "tends"
+   ],
+   "rule": "and 로 이어진 두 주어 birds 와 those 가 복수이므로 tend 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 85,
+   "text": "faster",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "faster",
+   "wrong": [
+    "fast"
+   ],
+   "rule": "뒤에 than 이 오므로 비교급 faster 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "flexible",
+   "sent": 2,
+   "ko": "유연한, 융통성 있는",
+   "gloss": "유연한",
+   "syn": [
+    "adaptable"
+   ],
+   "ant": [
+    "rigid"
+   ]
+  },
+  {
+   "text": "migratory",
+   "sent": 3,
+   "ko": "이주하는, 철새의",
+   "gloss": "이주하는",
+   "syn": [
+    "traveling"
+   ],
+   "ant": [
+    "resident"
+   ]
+  },
+  {
+   "text": "migrate",
+   "sent": 3,
+   "ko": "(철새가) 이동하다, 이주하다",
+   "gloss": "(철새가) 이동하다",
+   "syn": [
+    "move"
+   ],
+   "ant": [
+    "stay"
+   ]
+  },
+  {
+   "text": "entirely",
+   "sent": 3,
+   "ko": "전적으로, 완전히",
+   "gloss": "전적으로",
+   "syn": [
+    "completely"
+   ],
+   "ant": [
+    "partly"
+   ]
+  },
+  {
+   "text": "inefficient",
+   "sent": 3,
+   "ko": "비효율적인",
+   "gloss": "비효율적인",
+   "syn": [
+    "wasteful"
+   ],
+   "ant": [
+    "efficient"
+   ]
+  },
+  {
+   "text": "efficient",
+   "sent": 6,
+   "ko": "효율적인",
+   "gloss": "효율적인",
+   "syn": [
+    "productive"
+   ],
+   "ant": [
+    "inefficient"
+   ]
+  },
+  {
+   "text": "facilitates",
+   "sent": 7,
+   "ko": "쉽게 하다, 촉진하다",
+   "gloss": "쉽게 하다",
+   "syn": [
+    "ease"
+   ],
+   "ant": [
+    "hinder"
+   ]
+  },
+  {
+   "text": "evolve",
+   "sent": 7,
+   "ko": "진화하다, 발달하다",
+   "gloss": "진화하다",
+   "syn": [
+    "develop"
+   ],
+   "ant": [
+    "decline"
+   ]
+  },
+  {
+   "text": "flexibility",
+   "sent": 8,
+   "ko": "유연성",
+   "gloss": "유연성",
+   "syn": [
+    "adaptability"
+   ],
+   "ant": [
+    "rigidity"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Spending",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " time as children "
+   },
+   {
+    "t": "allows animals to learn",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " about their environment."
+   }
+  ],
+  [
+   {
+    "t": "Without childhood, animals must rely more fully on hardware, and "
+   },
+   {
+    "t": "therefore",
+    "c": "c",
+    "id": "c0",
+    "lab": "결과"
+   },
+   {
+    "t": " be less "
+   },
+   {
+    "t": "flexible",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Among "
+   },
+   {
+    "t": "migratory",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " bird species, those that are born knowing how, when, and where to "
+   },
+   {
+    "t": "migrate",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " — those that are migrating "
+   },
+   {
+    "t": "entirely",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " with instructions they were born with — sometimes "
+   },
+   {
+    "t": "have",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " very "
+   },
+   {
+    "t": "inefficient",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " migration routes."
+   }
+  ],
+  [
+   {
+    "t": "These birds, "
+   },
+   {
+    "t": "born",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " knowing how to migrate, don’t adapt easily."
+   }
+  ],
+  [
+   {
+    "t": "So",
+    "c": "c",
+    "id": "c1",
+    "lab": "결과"
+   },
+   {
+    "t": " when lakes dry up, forest "
+   },
+   {
+    "t": "becomes",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " farmland, or climate change pushes breeding grounds farther north, those birds "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " are born knowing how to migrate keep "
+   },
+   {
+    "t": "flying",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " by the old rules and maps."
+   }
+  ],
+  [
+   {
+    "t": "By comparison",
+    "c": "c",
+    "id": "c2",
+    "lab": "대조"
+   },
+   {
+    "t": ", birds with the longest childhoods, and those that migrate with their parents, "
+   },
+   {
+    "t": "tend",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " to have the most "
+   },
+   {
+    "t": "efficient",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " migration routes."
+   }
+  ],
+  [
+   {
+    "t": "Childhood "
+   },
+   {
+    "t": "facilitates",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " the passing on of cultural information, and culture can "
+   },
+   {
+    "t": "evolve",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "faster",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " than genes."
+   }
+  ],
+  [
+   {
+    "t": "Childhood gives "
+   },
+   {
+    "t": "flexibility",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " in a changing world."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주장",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "동물은 어린 시절 동안 자기가 사는 환경에 관해 배운다",
+    "star": false
+   },
+   {
+    "label": "근거",
+    "sents": [
+     2,
+     2
+    ],
+    "text": "어린 시절이 없으면 타고난 하드웨어에 기대야 해서 덜 유연하다",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     3,
+     5
+    ],
+    "text": "이동법을 알고 태어난 철새는 쉽게 적응하지 못해 비효율적인 경로로 날아간다",
+    "star": false
+   },
+   {
+    "label": "대조",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "어린 시절이 길거나 부모를 따라 나는 새는 가장 효율적인 경로를 고른다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     7,
+     8
+    ],
+    "text": "어린 시절은 문화 정보를 물려주어 변하는 세상에서 유연성을 준다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "Without childhood",
+   "Among migratory bird species",
+   "By comparison",
+   "Childhood facilitates"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "478c7a18924b783b",
+  "check_conf.json": "4d894054a61f8994",
+  "original_marks.json": "378746a37a5da94f",
+  "passage_src.json": "55e220fab2535f03",
+  "source_restored.json": "b4d885ee6b277a3d",
+  "study_portrait.json": "a99d9a67cdfb23ea",
+  "study_x.json": "ad63f4f50822a0f1",
+  "topic_items.json": "2691b205d3d6757c",
+  "workbook_src.json": "8cd4315338214265"
+ }
+}

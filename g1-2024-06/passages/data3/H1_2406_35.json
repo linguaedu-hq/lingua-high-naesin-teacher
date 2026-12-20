@@ -1,0 +1,668 @@
+{
+ "meta": {
+  "id": "H1_2406_35",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 35,
+  "orig_type": "무관한 문장",
+  "words": 132,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "직원의 주체성이 업무 몰입에 미치는 영향",
+  "title_ko": "결정권이 일의 힘을 키운다",
+  "title_en": "Give Workers a Say, Get More Effort",
+  "gist_ko": "직원에게 스스로 결정할 수 있다는 느낌을 주기만 해도 일에 쏟는 에너지와 집중력이 크게 늘어난다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Simply giving employees a sense of agency ― a feeling that they are in control, that they have genuine decision-making authority ― can radically increase how much energy and focus they bring to their jobs.",
+   "ko": "직원들에게 주체성, 곧 스스로 일을 다스리고 있으며 실제로 결정할 권한이 있다는 느낌을 주기만 해도 직원들이 일에 쏟는 에너지와 집중력이 크게 늘어날 수 있다."
+  },
+  {
+   "n": 2,
+   "en": "One 2010 study at a manufacturing plant in Ohio, for instance, carefully examined assembly-line workers who were empowered to make small decisions about their schedules and work environment.",
+   "ko": "예를 들어 2010년 오하이오주의 한 제조 공장에서 이루어진 연구는 자기 일정과 작업 환경에 관해 작은 결정을 내릴 권한을 받은 조립 라인 노동자들을 꼼꼼히 살폈다."
+  },
+  {
+   "n": 3,
+   "en": "They designed their own uniforms and had authority over shifts while all the manufacturing processes and pay scales stayed the same.",
+   "ko": "노동자들은 자기 작업복을 직접 디자인하고 근무 교대를 정할 권한도 가졌으며, 그동안 제조 공정과 임금 체계는 모두 그대로였다."
+  },
+  {
+   "n": 4,
+   "en": "It led to decreased efficiency because their decisions were not uniform or focused on meeting organizational goals.",
+   "ko": "이 일은 노동자들의 결정이 한결같지 않았고 조직의 목표를 이루는 데 초점을 두지 않았기 때문에 효율 저하로 이어졌다."
+  },
+  {
+   "n": 5,
+   "en": "Within two months, productivity at the plant increased by 20 percent, with workers taking shorter breaks and making fewer mistakes.",
+   "ko": "두 달 만에 공장의 생산성은 20퍼센트 올랐고, 노동자들은 쉬는 시간을 더 짧게 갖고 실수도 더 적게 했다."
+  },
+  {
+   "n": 6,
+   "en": "Giving employees a sense of control improved how much self-discipline they brought to their jobs.",
+   "ko": "직원들에게 스스로 통제한다는 느낌을 주자 직원들이 일에 쏟는 자기 절제도 커졌다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "can radically increase how much energy and focus they bring to their jobs"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "for instance",
+   "rel": "예시"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "They",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "assembly-line workers",
+   "ko": "작은 결정을 내릴 권한을 받은 조립 라인 노동자들"
+  },
+  {
+   "sent": 5,
+   "text": "the plant",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "a manufacturing plant in Ohio",
+   "ko": "연구가 이루어진 오하이오주의 제조 공장"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 7,
+   "text": "giving",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "giving",
+   "wrong": [
+    "give"
+   ],
+   "rule": "문장의 주어가 되는 말이 필요하므로 동명사 giving 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 54,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "which"
+   ],
+   "rule": "a feeling 의 내용을 풀어 주는 동격 명사절이므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 135,
+   "text": "radically",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "radically",
+   "wrong": [
+    "radical"
+   ],
+   "rule": "동사 increase 를 꾸미므로 부사 radically 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 1,
+   "pos": 145,
+   "text": "increase",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "increase",
+   "wrong": [
+    "increases"
+   ],
+   "rule": "조동사 can 뒤에는 동사원형 increase 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 2,
+   "pos": 104,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "사람인 assembly-line workers 를 꾸미면서 뒤 절의 주어 구실을 하므로 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 2,
+   "pos": 108,
+   "text": "were empowered",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "were empowered",
+   "wrong": [
+    "were empowering"
+   ],
+   "rule": "노동자들이 권한을 받는 쪽이므로 수동태 were empowered 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 83,
+   "text": "taking",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "taking",
+   "wrong": [
+    "taken"
+   ],
+   "rule": "「with + 명사 + 분사」 꼴에서 노동자들이 쉬는 시간을 갖는 쪽이므로 현재분사 taking 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 109,
+   "text": "making",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "making",
+   "wrong": [
+    "made"
+   ],
+   "rule": "and 가 taking 과 making 을 나란히 이으므로 같은 현재분사 꼴을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 116,
+   "text": "fewer",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "fewer",
+   "wrong": [
+    "less"
+   ],
+   "rule": "셀 수 있는 복수 명사 mistakes 앞이므로 fewer 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 0,
+   "text": "Giving",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Giving",
+   "wrong": [
+    "Give"
+   ],
+   "rule": "문장의 주어가 되는 말이 필요하므로 동명사 Giving 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "agency",
+   "sent": 1,
+   "ko": "주체성, 스스로 행동한다는 의식",
+   "gloss": "주체성",
+   "syn": [
+    "autonomy"
+   ],
+   "ant": [
+    "helplessness"
+   ]
+  },
+  {
+   "text": "genuine",
+   "sent": 1,
+   "ko": "진짜의, 진정한",
+   "gloss": "진짜의",
+   "syn": [
+    "real"
+   ],
+   "ant": [
+    "fake"
+   ]
+  },
+  {
+   "text": "authority",
+   "sent": 1,
+   "ko": "권한",
+   "gloss": "권한",
+   "syn": [
+    "power"
+   ],
+   "ant": []
+  },
+  {
+   "text": "radically",
+   "sent": 1,
+   "ko": "크게, 근본적으로",
+   "gloss": "크게",
+   "syn": [
+    "dramatically"
+   ],
+   "ant": [
+    "slightly"
+   ]
+  },
+  {
+   "text": "focus",
+   "sent": 1,
+   "ko": "집중, 집중력",
+   "gloss": "집중",
+   "syn": [
+    "concentration"
+   ],
+   "ant": [
+    "distraction"
+   ]
+  },
+  {
+   "text": "examined",
+   "sent": 2,
+   "ko": "살펴보다, 조사하다",
+   "gloss": "살펴보다",
+   "syn": [
+    "inspect"
+   ],
+   "ant": [
+    "ignore"
+   ]
+  },
+  {
+   "text": "empowered",
+   "sent": 2,
+   "ko": "권한을 주다",
+   "gloss": "권한을 주다",
+   "syn": [
+    "authorize"
+   ],
+   "ant": []
+  },
+  {
+   "text": "schedules",
+   "sent": 2,
+   "ko": "일정, 시간표",
+   "gloss": "일정",
+   "syn": [
+    "timetable"
+   ],
+   "ant": []
+  },
+  {
+   "text": "productivity",
+   "sent": 5,
+   "ko": "생산성",
+   "gloss": "생산성",
+   "syn": [
+    "output"
+   ],
+   "ant": []
+  },
+  {
+   "text": "mistakes",
+   "sent": 5,
+   "ko": "실수",
+   "gloss": "실수",
+   "syn": [
+    "error"
+   ],
+   "ant": []
+  },
+  {
+   "text": "improved",
+   "sent": 6,
+   "ko": "나아지게 하다, 높이다",
+   "gloss": "나아지게 하다",
+   "syn": [
+    "enhance"
+   ],
+   "ant": [
+    "worsen"
+   ]
+  },
+  {
+   "text": "self-discipline",
+   "sent": 6,
+   "ko": "자기 절제",
+   "gloss": "자기 절제",
+   "syn": [
+    "self-control"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Simply "
+   },
+   {
+    "t": "giving",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " employees a sense of "
+   },
+   {
+    "t": "agency",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " ― a feeling "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " they are in control, that they have "
+   },
+   {
+    "t": "genuine",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " decision-making "
+   },
+   {
+    "t": "authority",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " ― can "
+   },
+   {
+    "t": "radically",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "radically",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "increase",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " how much energy and "
+   },
+   {
+    "t": "focus",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " they bring to their jobs."
+   }
+  ],
+  [
+   {
+    "t": "One 2010 study at a manufacturing plant in Ohio, "
+   },
+   {
+    "t": "for instance",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", carefully "
+   },
+   {
+    "t": "examined",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " assembly-line workers "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "were empowered",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "were "
+     },
+     {
+      "t": "empowered",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " to make small decisions about their "
+   },
+   {
+    "t": "schedules",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " and work environment."
+   }
+  ],
+  [
+   {
+    "t": "They designed their own uniforms and had authority over shifts while all the manufacturing processes and pay scales stayed the same."
+   }
+  ],
+  [
+   {
+    "t": "It led to decreased efficiency because their decisions were not uniform or focused on meeting organizational goals."
+   }
+  ],
+  [
+   {
+    "t": "Within two months, "
+   },
+   {
+    "t": "productivity",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " at the plant increased by 20 percent, with workers "
+   },
+   {
+    "t": "taking",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " shorter breaks and "
+   },
+   {
+    "t": "making",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "fewer",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "mistakes",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Giving",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " employees a sense of control "
+   },
+   {
+    "t": "improved",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " how much "
+   },
+   {
+    "t": "self-discipline",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " they brought to their jobs."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "주체성을 주기만 해도 일에 쏟는 에너지와 집중력이 늘어난다",
+    "star": true
+   },
+   {
+    "label": "연구 소개",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "2010년 공장 연구 — 노동자들이 일정 · 작업복 · 근무 교대를 스스로 정함 · 임금은 그대로",
+    "star": false
+   },
+   {
+    "label": "관계없는 문장",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "결정 때문에 효율이 떨어졌다는 말 — 글의 흐름과 어긋남",
+    "star": false
+   },
+   {
+    "label": "실험 결과",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "두 달 만에 생산성 20퍼센트 상승 · 쉬는 시간과 실수가 줄어듦",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "통제한다는 느낌이 자기 절제까지 키운다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "for instance,",
+   "It led",
+   "Within two months,",
+   "Giving"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "25305de8b938b6d6",
+  "original_marks.json": "5a4290affc9c5a14",
+  "passage_src.json": "32eb1c2496f65cce",
+  "study_portrait.json": "e77cff510a3004b3",
+  "study_x.json": "1b543eb708d97dfd",
+  "topic_items.json": "86ae71e3ff79fdf4",
+  "workbook_src.json": "b9e7fcf4c316cbe0"
+ }
+}

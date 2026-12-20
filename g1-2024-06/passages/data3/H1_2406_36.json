@@ -1,0 +1,716 @@
+{
+ "meta": {
+  "id": "H1_2406_36",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 36,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "디지털 업무 활동이 환경에 끼치는 해",
+  "title_ko": "디지털 업무의 숨은 환경 비용",
+  "title_en": "The Hidden Carbon Cost of Going Digital",
+  "gist_ko": "업무를 종이에서 디지털로 옮겨도 화석 연료로 돌아가는 데이터 센터 때문에 환경은 여전히 위협받을 수 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "As businesses shift some core business activities to digital, such as sales, marketing, or archiving, it is assumed that the impact on the environment will be less negative.",
+   "ko": "기업이 판매, 마케팅, 기록 보관 같은 일부 핵심 업무 활동을 디지털로 옮기면, 환경에 미치는 영향이 덜 해로울 것이라고 흔히 여긴다."
+  },
+  {
+   "n": 2,
+   "en": "However, digital business activities can still threaten the environment.",
+   "ko": "하지만 디지털로 처리하는 업무 활동 역시 환경에 위협이 될 수 있다."
+  },
+  {
+   "n": 3,
+   "en": "In some cases, the harm of digital businesses can be even more hazardous.",
+   "ko": "어떤 경우에는 디지털 사업이 끼치는 해가 오히려 훨씬 더 위험할 수도 있다."
+  },
+  {
+   "n": 4,
+   "en": "A few decades ago, offices used to have much more paper waste since all documents were paper based.",
+   "ko": "수십 년 전에는 모든 문서가 종이로 되어 있었기 때문에 사무실마다 종이 쓰레기가 훨씬 더 많이 나왔다."
+  },
+  {
+   "n": 5,
+   "en": "When workplaces shifted from paper to digital documents, invoices, and emails, it was a promising step to save trees.",
+   "ko": "일터에서 종이 대신 디지털 문서와 송장, 이메일을 쓰게 되었을 때, 그 변화는 나무를 아낄 수 있는 전망 밝은 조치였다."
+  },
+  {
+   "n": 6,
+   "en": "However, the cost of the Internet and electricity for the environment is neglected.",
+   "ko": "그러나 인터넷과 전기가 환경에 치르게 하는 비용은 제대로 고려되지 않는다."
+  },
+  {
+   "n": 7,
+   "en": "A recent Wired report declared that most data centers’ energy source is fossil fuels.",
+   "ko": "최근 「Wired」의 한 보고서는 대부분의 데이터 센터가 화석 연료에서 에너지를 얻는다고 밝혔다."
+  },
+  {
+   "n": 8,
+   "en": "When we store bigger data on clouds, increased carbon emissions make our green clouds gray.",
+   "ko": "우리가 클라우드에 더 큰 데이터를 저장하면, 늘어난 탄소 배출이 우리의 초록 클라우드를 회색으로 바꾸어 놓는다."
+  },
+  {
+   "n": 9,
+   "en": "The carbon footprint of an email is smaller than mail sent via a post office, but still, it causes four grams of CO₂, and it can be as much as 50 grams if the attachment is big.",
+   "ko": "이메일 한 통의 탄소 발자국은 우체국을 거쳐 보내는 우편물보다 작지만, 그래도 이메일은 이산화탄소를 4그램 내보내고 첨부 파일이 크면 50그램까지 내보낼 수 있다."
+  }
+ ],
+ "topic": 2,
+ "gist": 2,
+ "hl": [
+  {
+   "sent": 2,
+   "text": "digital business activities can still threaten the environment"
+  },
+  {
+   "sent": 6,
+   "text": "the cost of the Internet and electricity for the environment is neglected"
+  },
+  {
+   "sent": 8,
+   "text": "increased carbon emissions make our green clouds gray"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "However",
+   "rel": "역접"
+  },
+  {
+   "sent": 6,
+   "text": "However",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 5,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "When workplaces shifted",
+   "ko": "일터가 종이에서 디지털로 옮겨 간 일"
+  },
+  {
+   "sent": 9,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 9,
+   "to": "an email",
+   "ko": "이메일 한 통"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 105,
+   "text": "is assumed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is assumed",
+   "wrong": [
+    "assumes"
+   ],
+   "rule": "that절의 내용은 사람들에게 여겨지는 대상이므로 수동태 is assumed 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 116,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤에 빠진 말이 없는 절이 진주어가 되므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 53,
+   "text": "even more",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "even more",
+   "wrong": [
+    "very more"
+   ],
+   "rule": "비교급을 강조할 때는 very 가 아니라 even 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 27,
+   "text": "used to have",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "used to have",
+   "wrong": [
+    "used to having"
+   ],
+   "rule": "used to 는 예전에 되풀이하던 일이나 예전 모습을 말하며, 그 뒤에는 동사원형이 온다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 6,
+   "pos": 70,
+   "text": "is neglected",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is neglected",
+   "wrong": [
+    "neglects"
+   ],
+   "rule": "비용은 무시되는 대상이고 주어 the cost 가 단수이므로 is neglected 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 7,
+   "pos": 31,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤에 빠진 말이 없는 절이 declared 의 목적어가 되므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 7,
+   "pos": 69,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "that절 주어의 중심 낱말 source 가 단수이므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 8,
+   "pos": 64,
+   "text": "make",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "make",
+   "wrong": [
+    "makes"
+   ],
+   "rule": "주어의 중심 낱말 emissions 가 복수이므로 make 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 9,
+   "pos": 36,
+   "text": "smaller",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "smaller",
+   "wrong": [
+    "more smaller"
+   ],
+   "rule": "small 의 비교급은 smaller 이고 more 를 함께 쓰지 않는다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 9,
+   "pos": 54,
+   "text": "sent",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "sent",
+   "wrong": [
+    "sending"
+   ],
+   "rule": "우편은 보내지는 대상이므로 과거분사 sent 가 mail 을 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "shift",
+   "sent": 1,
+   "ko": "옮기다, 바꾸다",
+   "gloss": "옮기다",
+   "syn": [
+    "move"
+   ],
+   "ant": [
+    "remain"
+   ]
+  },
+  {
+   "text": "core",
+   "sent": 1,
+   "ko": "핵심의, 중심의",
+   "gloss": "핵심의",
+   "syn": [
+    "central"
+   ],
+   "ant": [
+    "minor"
+   ]
+  },
+  {
+   "text": "assumed",
+   "sent": 1,
+   "ko": "(사실이라고) 여기다, 가정하다",
+   "gloss": "(사실이라고) 여기다",
+   "syn": [
+    "suppose"
+   ],
+   "ant": []
+  },
+  {
+   "text": "impact",
+   "sent": 1,
+   "ko": "영향",
+   "gloss": "영향",
+   "syn": [
+    "effect"
+   ],
+   "ant": []
+  },
+  {
+   "text": "negative",
+   "sent": 1,
+   "ko": "부정적인, 해로운",
+   "gloss": "부정적인",
+   "syn": [
+    "harmful"
+   ],
+   "ant": [
+    "positive"
+   ]
+  },
+  {
+   "text": "threaten",
+   "sent": 2,
+   "ko": "위협하다",
+   "gloss": "위협하다",
+   "syn": [
+    "endanger"
+   ],
+   "ant": [
+    "protect"
+   ]
+  },
+  {
+   "text": "harm",
+   "sent": 3,
+   "ko": "해, 피해",
+   "gloss": "해",
+   "syn": [
+    "damage"
+   ],
+   "ant": [
+    "benefit"
+   ]
+  },
+  {
+   "text": "hazardous",
+   "sent": 3,
+   "ko": "위험한",
+   "gloss": "위험한",
+   "syn": [
+    "dangerous"
+   ],
+   "ant": [
+    "safe"
+   ]
+  },
+  {
+   "text": "promising",
+   "sent": 5,
+   "ko": "전망이 밝은, 유망한",
+   "gloss": "전망이 밝은",
+   "syn": [
+    "hopeful"
+   ],
+   "ant": [
+    "hopeless"
+   ]
+  },
+  {
+   "text": "neglected",
+   "sent": 6,
+   "ko": "소홀히 하다, 무시하다",
+   "gloss": "소홀히 하다",
+   "syn": [
+    "ignore"
+   ],
+   "ant": [
+    "consider"
+   ]
+  },
+  {
+   "text": "declared",
+   "sent": 7,
+   "ko": "밝히다, 선언하다",
+   "gloss": "밝히다",
+   "syn": [
+    "announce"
+   ],
+   "ant": [
+    "conceal"
+   ]
+  },
+  {
+   "text": "source",
+   "sent": 7,
+   "ko": "원천, 근원",
+   "gloss": "원천",
+   "syn": [
+    "origin"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "As businesses "
+   },
+   {
+    "t": "shift",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " some "
+   },
+   {
+    "t": "core",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " business activities to digital, such as sales, marketing, or archiving, it "
+   },
+   {
+    "t": "is assumed",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "is "
+     },
+     {
+      "t": "assumed",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "impact",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " on the environment will be less "
+   },
+   {
+    "t": "negative",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "However",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": ", digital business activities can still "
+   },
+   {
+    "t": "threaten",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " the environment."
+   }
+  ],
+  [
+   {
+    "t": "In some cases, the "
+   },
+   {
+    "t": "harm",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " of digital businesses can be "
+   },
+   {
+    "t": "even more",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "hazardous",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "A few decades ago, offices "
+   },
+   {
+    "t": "used to have",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " much more paper waste since all documents were paper based."
+   }
+  ],
+  [
+   {
+    "t": "When workplaces shifted from paper to digital documents, invoices, and emails, it was a "
+   },
+   {
+    "t": "promising",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " step to save trees."
+   }
+  ],
+  [
+   {
+    "t": "However",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": ", the cost of the Internet and electricity for the environment "
+   },
+   {
+    "t": "is neglected",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "is "
+     },
+     {
+      "t": "neglected",
+      "c": "v",
+      "id": "v9"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "A recent Wired report "
+   },
+   {
+    "t": "declared",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " most data centers’ energy "
+   },
+   {
+    "t": "source",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " fossil fuels."
+   }
+  ],
+  [
+   {
+    "t": "When we store bigger data on clouds, increased carbon emissions "
+   },
+   {
+    "t": "make",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " our green clouds gray."
+   }
+  ],
+  [
+   {
+    "t": "The carbon footprint of an email is "
+   },
+   {
+    "t": "smaller",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " than mail "
+   },
+   {
+    "t": "sent",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " via a post office, but still, it causes four grams of CO₂, and it can be as much as 50 grams if the attachment is big."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "통념",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "업무를 디지털로 옮기면 환경에 덜 해롭다고 여긴다",
+    "star": false
+   },
+   {
+    "label": "반박",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "디지털 업무도 환경을 위협하고 그 해가 더 클 수도 있다",
+    "star": true
+   },
+   {
+    "label": "반박 근거 1",
+    "sents": [
+     4,
+     6
+    ],
+    "text": "종이를 줄인 변화는 좋아 보였지만 인터넷과 전기의 비용은 무시된다",
+    "star": false
+   },
+   {
+    "label": "반박 근거 2",
+    "sents": [
+     7,
+     9
+    ],
+    "text": "데이터 센터는 화석 연료를 쓰고 이메일 한 통도 탄소를 낸다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "However",
+   "A few decades ago",
+   "A recent Wired report"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "e4140fd84fbac6e0",
+  "check_conf.json": "55b35c53e14f977e",
+  "original_marks.json": "f59b46b9365fe2fd",
+  "passage_src.json": "cf3ec18277799b5b",
+  "source_restored.json": "e739259724cbad2b",
+  "study_portrait.json": "b48a8e8062f9b32a",
+  "study_x.json": "b1ff7478cbfac1c8",
+  "topic_items.json": "fb44fd3ed84de2eb",
+  "workbook_src.json": "3f4bae7a7a9010fe"
+ }
+}

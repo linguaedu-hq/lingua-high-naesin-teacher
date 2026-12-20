@@ -1,0 +1,736 @@
+{
+ "meta": {
+  "id": "H1_2503_21",
+  "grade": "고1",
+  "year": 2025,
+  "month": 3,
+  "item_no": 21,
+  "orig_type": "기타",
+  "words": 128,
+  "exam": "2025학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "질병 치료를 넘어 유전자 개량으로 번질 수 있는 유전자 편집의 위험",
+  "title_ko": "치료에서 개량으로 번지는 유전자 편집",
+  "title_en": "Where Does Gene Editing Stop?",
+  "gist_ko": "유전자 편집이 병을 고치는 데서 정상 유전자를 개량하는 데까지 번지면 원하지 않는 결과에 이를 수 있으니 조심해야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Assuming gene editing in humans proves to be safe and effective, it might seem logical, even preferable, to correct disease-causing mutations at the earliest possible stage of life, before harmful genes begin causing serious problems.",
+   "ko": "인간 유전자 편집이 안전하고 효과도 있다고 밝혀진다면, 해로운 유전자 탓에 심각한 문제가 생기기 전에 삶의 가장 이른 단계에서 병을 일으키는 돌연변이를 바로잡는 일은 합리적이고 오히려 더 나은 선택으로 보일 수 있다."
+  },
+  {
+   "n": 2,
+   "en": "Yet once it becomes possible to transform an embryo’s mutated genes into “normal” ones, there will certainly be temptations to upgrade normal genes to superior versions.",
+   "ko": "그러나 배아의 돌연변이 유전자를 ‘정상’ 유전자로 바꿀 수 있게 되면, 정상 유전자마저 더 뛰어난 형태로 개량하고 싶은 유혹이 분명 생길 것이다."
+  },
+  {
+   "n": 3,
+   "en": "Should we begin editing genes in unborn children to lower their lifetime risk of heart disease or cancer?",
+   "ko": "평생 심장병이나 암에 걸릴 위험을 낮추려고 태어나지 않은 아이의 유전자를 편집하기 시작해야 하는가?"
+  },
+  {
+   "n": 4,
+   "en": "What about giving unborn children beneficial features, like greater strength and increased mental abilities, or changing physical characteristics, like eye and hair color?",
+   "ko": "태어나지 않은 아이에게 더 센 힘이나 더 높은 지적 능력 같은 이로운 특성을 주거나, 눈 색깔과 머리 색깔 같은 신체 특징을 바꾸는 것은 어떤가?"
+  },
+  {
+   "n": 5,
+   "en": "The pursuit for perfection seems almost natural to human nature, but if we start down this slippery slope, we may not like where we end up.",
+   "ko": "완벽함을 좇는 마음은 사람에게 거의 타고난 것처럼 보이지만, 이 미끄러운 비탈길에 한번 들어서면 결국 우리가 다다른 곳이 바라던 곳과 다를 수도 있다."
+  }
+ ],
+ "topic": 5,
+ "gist": 5,
+ "hl": [
+  {
+   "sent": 5,
+   "text": "if we start down this slippery slope, we may not like where we end up"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "Yet",
+   "rel": "역접"
+  },
+  {
+   "sent": 5,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 5,
+   "text": "if",
+   "rel": "조건"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "ones",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "genes",
+   "ko": "유전자"
+  },
+  {
+   "sent": 3,
+   "text": "their",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "unborn children",
+   "ko": "태어나지 않은 아이들"
+  },
+  {
+   "sent": 5,
+   "text": "this slippery slope",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "upgrade normal genes to superior versions",
+   "ko": "병을 고치는 편집에서 정상 유전자를 개량하는 편집으로 넘어가는 흐름"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 0,
+   "text": "Assuming",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "Assuming",
+   "wrong": [
+    "Assumed"
+   ],
+   "rule": "주절 앞에서 「만약 ~라면」의 뜻을 더하는 비인칭 독립분사구문으로 Assuming 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 32,
+   "text": "proves",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "proves",
+   "wrong": [
+    "prove"
+   ],
+   "rule": "주어의 중심 낱말이 단수 editing 이므로 동사는 proves 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 105,
+   "text": "to correct",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to correct",
+   "wrong": [
+    "correcting"
+   ],
+   "rule": "가주어 it 의 진주어로 to부정사 to correct 가 뒤에 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 1,
+   "pos": 124,
+   "text": "causing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "causing",
+   "wrong": [
+    "caused"
+   ],
+   "rule": "begin 의 목적어로 동명사 causing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 2,
+   "pos": 29,
+   "text": "to transform",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to transform",
+   "wrong": [
+    "transforming"
+   ],
+   "rule": "가주어 it 의 진주어로 to부정사 to transform 이 온다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 2,
+   "pos": 124,
+   "text": "to upgrade",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to upgrade",
+   "wrong": [
+    "upgrading"
+   ],
+   "rule": "temptations 를 뒤에서 꾸며 「~하려는 유혹」을 나타내므로 to부정사 to upgrade 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 3,
+   "pos": 16,
+   "text": "editing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "editing",
+   "wrong": [
+    "edited"
+   ],
+   "rule": "begin 의 목적어로 동명사 editing 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 3,
+   "pos": 49,
+   "text": "to lower",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to lower",
+   "wrong": [
+    "lower"
+   ],
+   "rule": "유전자를 편집하는 목적을 나타내므로 to부정사 to lower 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 4,
+   "pos": 11,
+   "text": "giving",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "giving",
+   "wrong": [
+    "give"
+   ],
+   "rule": "전치사 about 뒤에는 동명사가 오므로 giving 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 4,
+   "pos": 112,
+   "text": "changing",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "changing",
+   "wrong": [
+    "change"
+   ],
+   "rule": "or 앞의 giving 과 나란히 about 의 목적어가 되므로 동명사 changing 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g11",
+   "sent": 5,
+   "pos": 27,
+   "text": "seems",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "seems",
+   "wrong": [
+    "seem"
+   ],
+   "rule": "주어의 중심 낱말이 단수 pursuit 이므로 동사는 seems 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 5,
+   "pos": 123,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤에 빠진 성분이 없는 완전한 절이 오고 「~하는 곳」을 뜻하므로 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "effective",
+   "sent": 1,
+   "ko": "효과가 있는, 효과적인",
+   "gloss": "효과가 있는",
+   "syn": [
+    "successful"
+   ],
+   "ant": [
+    "ineffective"
+   ]
+  },
+  {
+   "text": "logical",
+   "sent": 1,
+   "ko": "합리적인, 논리적인",
+   "gloss": "합리적인",
+   "syn": [
+    "reasonable"
+   ],
+   "ant": [
+    "illogical"
+   ]
+  },
+  {
+   "text": "preferable",
+   "sent": 1,
+   "ko": "더 바람직한, 더 나은",
+   "gloss": "더 바람직한",
+   "syn": [
+    "desirable"
+   ],
+   "ant": [
+    "undesirable"
+   ]
+  },
+  {
+   "text": "mutations",
+   "sent": 1,
+   "ko": "돌연변이",
+   "gloss": "돌연변이",
+   "syn": [
+    "alteration"
+   ],
+   "ant": []
+  },
+  {
+   "text": "harmful",
+   "sent": 1,
+   "ko": "해로운",
+   "gloss": "해로운",
+   "syn": [
+    "damaging"
+   ],
+   "ant": [
+    "harmless"
+   ]
+  },
+  {
+   "text": "transform",
+   "sent": 2,
+   "ko": "바꾸다, 변형시키다",
+   "gloss": "바꾸다",
+   "syn": [
+    "convert"
+   ],
+   "ant": [
+    "preserve"
+   ]
+  },
+  {
+   "text": "temptations",
+   "sent": 2,
+   "ko": "유혹",
+   "gloss": "유혹",
+   "syn": [
+    "urge"
+   ],
+   "ant": []
+  },
+  {
+   "text": "upgrade",
+   "sent": 2,
+   "ko": "개량하다, 수준을 높이다",
+   "gloss": "개량하다",
+   "syn": [
+    "improve"
+   ],
+   "ant": [
+    "downgrade"
+   ]
+  },
+  {
+   "text": "superior",
+   "sent": 2,
+   "ko": "더 뛰어난, 우수한",
+   "gloss": "더 뛰어난",
+   "syn": [
+    "better"
+   ],
+   "ant": [
+    "inferior"
+   ]
+  },
+  {
+   "text": "beneficial",
+   "sent": 4,
+   "ko": "이로운, 도움이 되는",
+   "gloss": "이로운",
+   "syn": [
+    "helpful"
+   ],
+   "ant": [
+    "harmful"
+   ]
+  },
+  {
+   "text": "pursuit",
+   "sent": 5,
+   "ko": "추구, 좇음",
+   "gloss": "추구",
+   "syn": [
+    "quest"
+   ],
+   "ant": []
+  },
+  {
+   "text": "perfection",
+   "sent": 5,
+   "ko": "완벽함",
+   "gloss": "완벽함",
+   "syn": [
+    "flawlessness"
+   ],
+   "ant": [
+    "imperfection"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Assuming",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " gene editing in humans "
+   },
+   {
+    "t": "proves",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " to be safe and "
+   },
+   {
+    "t": "effective",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": ", it might seem "
+   },
+   {
+    "t": "logical",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": ", even "
+   },
+   {
+    "t": "preferable",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "to correct",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " disease-"
+   },
+   {
+    "t": "causing",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "mutations",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " at the earliest possible stage of life, before "
+   },
+   {
+    "t": "harmful",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " genes begin causing serious problems."
+   }
+  ],
+  [
+   {
+    "t": "Yet",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " once it becomes possible "
+   },
+   {
+    "t": "to transform",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "transform",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " an embryo’s mutated genes into “normal” ones, there will certainly be "
+   },
+   {
+    "t": "temptations",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to upgrade",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "upgrade",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": " normal genes to "
+   },
+   {
+    "t": "superior",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " versions."
+   }
+  ],
+  [
+   {
+    "t": "Should we begin "
+   },
+   {
+    "t": "editing",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " genes in unborn children "
+   },
+   {
+    "t": "to lower",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " their lifetime risk of heart disease or cancer?"
+   }
+  ],
+  [
+   {
+    "t": "What about "
+   },
+   {
+    "t": "giving",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " unborn children "
+   },
+   {
+    "t": "beneficial",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " features, like greater strength and increased mental abilities, or "
+   },
+   {
+    "t": "changing",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " physical characteristics, like eye and hair color?"
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "pursuit",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " for "
+   },
+   {
+    "t": "perfection",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "seems",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " almost natural to human nature, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "if",
+    "c": "c",
+    "id": "c2",
+    "lab": "조건"
+   },
+   {
+    "t": " we start down this slippery slope, we may not like "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " we end up."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "양보",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "안전하다면 병을 일으키는 돌연변이를 일찍 고치는 일은 합리적이다",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     2,
+     2
+    ],
+    "text": "유전자를 바꿀 수 있게 되면 정상 유전자를 개량하려는 유혹이 생긴다",
+    "star": false
+   },
+   {
+    "label": "근거",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "병의 예방에서 힘 · 지적 능력 · 눈 색깔 바꾸기로 질문이 번진다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "완벽함을 좇는 비탈길에 들어서면 원하지 않는 곳에 이른다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "Yet",
+   "Should we",
+   "but if"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "8c9bf4123b4f50ff",
+  "original_marks.json": "25084a9884f1a77d",
+  "passage_src.json": "1fc8c79ebbff0eee",
+  "study_portrait.json": "e82bf7339bb7ec60",
+  "study_x.json": "e11ea5caab71704a",
+  "topic_items.json": "714457717d47c0eb",
+  "workbook_src.json": "a204aa79c4914436"
+ }
+}

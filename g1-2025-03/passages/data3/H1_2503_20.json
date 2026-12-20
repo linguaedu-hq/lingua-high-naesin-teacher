@@ -1,0 +1,870 @@
+{
+ "meta": {
+  "id": "H1_2503_20",
+  "grade": "고1",
+  "year": 2025,
+  "month": 3,
+  "item_no": 20,
+  "orig_type": "기타",
+  "words": 126,
+  "exam": "2025학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "말을 돋보이게 하는 몸짓의 균형 있는 사용",
+  "title_ko": "말을 살리는 몸짓의 균형",
+  "title_en": "Let Your Hands Support Your Words",
+  "gist_ko": "몸짓은 말을 보완해 돋보이게 하는 만큼만 써야 하며 지나쳐서 말을 가려서는 안 된다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Improving your gestural communication involves more than just knowing when to nod or shake hands.",
+   "ko": "몸짓 소통을 잘하려면 언제 고개를 끄덕이고 언제 악수할지 아는 것만으로는 부족하다."
+  },
+  {
+   "n": 2,
+   "en": "It’s about using gestures to complement your spoken messages, adding layers of meaning to your words.",
+   "ko": "핵심은 몸짓을 써서 입으로 전하는 말을 보완하고, 말에 의미를 여러 겹 더하는 데 있다."
+  },
+  {
+   "n": 3,
+   "en": "Open-handed gestures, for example, can indicate honesty, creating an atmosphere of trust.",
+   "ko": "예를 들어 손바닥을 펴 보이는 몸짓은 정직함을 나타내어 믿음이 생기는 분위기를 만들 수 있다."
+  },
+  {
+   "n": 4,
+   "en": "You invite openness and collaboration when you speak with your palms facing up.",
+   "ko": "손바닥을 위로 향한 채 말하면 상대의 열린 태도와 협력을 끌어낼 수 있다."
+  },
+  {
+   "n": 5,
+   "en": "This simple yet powerful gesture can make others feel more comfortable and willing to engage in conversation.",
+   "ko": "이렇게 단순하면서도 힘 있는 몸짓 하나로 다른 사람은 더 편안해지고 기꺼이 대화에 참여하게 된다."
+  },
+  {
+   "n": 6,
+   "en": "But be careful of the trap of over-gesturing.",
+   "ko": "하지만 몸짓을 지나치게 많이 쓰는 함정은 조심해야 한다."
+  },
+  {
+   "n": 7,
+   "en": "Too many hand movements can distract from your message, drawing attention away from your words.",
+   "ko": "손을 너무 많이 움직이면 메시지에서 주의가 흩어져 듣는 사람의 관심이 말에서 멀어진다."
+  },
+  {
+   "n": 8,
+   "en": "Imagine a speaker whose hands move quickly like birds, their message lost in the chaos of their gestures.",
+   "ko": "손이 새처럼 빠르게 움직여 메시지가 어지러운 몸짓 속에 묻혀 버린 연사를 떠올려 보라."
+  },
+  {
+   "n": 9,
+   "en": "Balance is key.",
+   "ko": "균형이 핵심이다."
+  },
+  {
+   "n": 10,
+   "en": "Your gestures should highlight your words, not overshadow them.",
+   "ko": "몸짓은 말을 돋보이게 해야지, 말을 가려서는 안 된다."
+  }
+ ],
+ "topic": 10,
+ "gist": 10,
+ "hl": [
+  {
+   "sent": 10,
+   "text": "Your gestures should highlight your words, not overshadow them"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "for example",
+   "rel": "예시"
+  },
+  {
+   "sent": 4,
+   "text": "when",
+   "rel": "시간"
+  },
+  {
+   "sent": 6,
+   "text": "But",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 5,
+   "text": "This simple yet powerful gesture",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "your palms facing up",
+   "ko": "손바닥을 위로 향한 채 말하는 몸짓"
+  },
+  {
+   "sent": 10,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 10,
+   "to": "your words",
+   "ko": "입으로 하는 말"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 0,
+   "text": "Improving",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Improving",
+   "wrong": [
+    "Improve"
+   ],
+   "rule": "동사는 주어가 될 수 없으므로 동명사 Improving 이 이끄는 구를 주어로 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 38,
+   "text": "involves",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "involves",
+   "wrong": [
+    "involve"
+   ],
+   "rule": "동명사구 주어는 단수로 받으므로 involves 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 75,
+   "text": "to nod",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to nod",
+   "wrong": [
+    "nodding"
+   ],
+   "rule": "의문사 when 뒤에 to부정사를 써서 「언제 ~할지」를 나타낸다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 11,
+   "text": "using",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "using",
+   "wrong": [
+    "use"
+   ],
+   "rule": "전치사 about 뒤에는 동명사가 오므로 using 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 2,
+   "pos": 26,
+   "text": "to complement",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to complement",
+   "wrong": [
+    "complementing"
+   ],
+   "rule": "몸짓을 쓰는 목적을 나타내므로 to부정사 to complement 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 2,
+   "pos": 45,
+   "text": "spoken",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "spoken",
+   "wrong": [
+    "speaking"
+   ],
+   "rule": "말은 입으로 하는 쪽이 아니라 전해지는 쪽이므로 messages 를 꾸미는 과거분사 spoken 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 2,
+   "pos": 62,
+   "text": "adding",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "adding",
+   "wrong": [
+    "added"
+   ],
+   "rule": "몸짓을 쓰면서 의미를 더하는 동작을 덧붙이므로 분사구문 adding 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 3,
+   "pos": 57,
+   "text": "creating",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "creating",
+   "wrong": [
+    "created"
+   ],
+   "rule": "몸짓이 분위기를 만드는 쪽이고 앞 내용의 결과를 덧붙이므로 분사구문 creating 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 4,
+   "pos": 69,
+   "text": "facing",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "facing",
+   "wrong": [
+    "faced"
+   ],
+   "rule": "with 뒤 your palms 가 위를 향하는 쪽이므로 현재분사 facing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 49,
+   "text": "feel",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "feel",
+   "wrong": [
+    "to feel"
+   ],
+   "rule": "사역동사 make 뒤 목적격보어는 동사원형이므로 feel 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g11",
+   "sent": 5,
+   "pos": 75,
+   "text": "willing",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "willing",
+   "wrong": [
+    "willingly"
+   ],
+   "rule": "feel 뒤에서 comfortable 과 나란히 보어로 쓰이므로 형용사 willing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 6,
+   "pos": 7,
+   "text": "careful",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "careful",
+   "wrong": [
+    "carefully"
+   ],
+   "rule": "be 뒤에서 보어로 쓰이므로 형용사 careful 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 7,
+   "pos": 56,
+   "text": "drawing",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "drawing",
+   "wrong": [
+    "drawn"
+   ],
+   "rule": "손동작이 관심을 끌어가는 쪽이고 앞 내용에 이어지는 결과이므로 분사구문 drawing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g14",
+   "sent": 8,
+   "pos": 18,
+   "text": "whose",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "whose",
+   "wrong": [
+    "who"
+   ],
+   "rule": "hands 의 주인이 앞의 a speaker 라서 관계사도 소유를 나타내는 whose 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g15",
+   "sent": 8,
+   "pos": 69,
+   "text": "lost",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "lost",
+   "wrong": [
+    "losing"
+   ],
+   "rule": "their message 가 묻히는 쪽이라 독립분사구문의 분사로 과거분사 lost 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g16",
+   "sent": 10,
+   "pos": 47,
+   "text": "overshadow",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "overshadow",
+   "wrong": [
+    "overshadowing"
+   ],
+   "rule": "should 뒤 highlight 와 not 으로 이어진 overshadow 가 나란히 동사원형이다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "gestural",
+   "sent": 1,
+   "ko": "몸짓의, 몸짓으로 하는",
+   "gloss": "몸짓의",
+   "syn": [
+    "nonverbal"
+   ],
+   "ant": [
+    "verbal"
+   ]
+  },
+  {
+   "text": "involves",
+   "sent": 1,
+   "ko": "필요로 하다, 포함하다",
+   "gloss": "필요로 하다",
+   "syn": [
+    "require"
+   ],
+   "ant": [
+    "exclude"
+   ]
+  },
+  {
+   "text": "complement",
+   "sent": 2,
+   "ko": "보완하다, 더 낫게 하다",
+   "gloss": "보완하다",
+   "syn": [
+    "supplement"
+   ],
+   "ant": [
+    "undermine"
+   ]
+  },
+  {
+   "text": "indicate",
+   "sent": 3,
+   "ko": "나타내다, 보여 주다",
+   "gloss": "나타내다",
+   "syn": [
+    "show"
+   ],
+   "ant": [
+    "conceal"
+   ]
+  },
+  {
+   "text": "honesty",
+   "sent": 3,
+   "ko": "정직, 솔직함",
+   "gloss": "정직",
+   "syn": [
+    "sincerity"
+   ],
+   "ant": [
+    "dishonesty"
+   ]
+  },
+  {
+   "text": "atmosphere",
+   "sent": 3,
+   "ko": "분위기",
+   "gloss": "분위기",
+   "syn": [
+    "mood"
+   ],
+   "ant": []
+  },
+  {
+   "text": "invite",
+   "sent": 4,
+   "ko": "끌어내다, 불러일으키다",
+   "gloss": "끌어내다",
+   "syn": [
+    "encourage"
+   ],
+   "ant": [
+    "discourage"
+   ]
+  },
+  {
+   "text": "collaboration",
+   "sent": 4,
+   "ko": "협력, 함께 일함",
+   "gloss": "협력",
+   "syn": [
+    "cooperation"
+   ],
+   "ant": [
+    "competition"
+   ]
+  },
+  {
+   "text": "willing",
+   "sent": 5,
+   "ko": "기꺼이 하는",
+   "gloss": "기꺼이 하는",
+   "syn": [
+    "eager"
+   ],
+   "ant": [
+    "reluctant"
+   ]
+  },
+  {
+   "text": "distract",
+   "sent": 7,
+   "ko": "주의를 흩뜨리다, 딴 데로 돌리다",
+   "gloss": "주의를 흩뜨리다",
+   "syn": [
+    "divert"
+   ],
+   "ant": [
+    "focus"
+   ]
+  },
+  {
+   "text": "chaos",
+   "sent": 8,
+   "ko": "혼란, 무질서",
+   "gloss": "혼란",
+   "syn": [
+    "confusion"
+   ],
+   "ant": [
+    "order"
+   ]
+  },
+  {
+   "text": "highlight",
+   "sent": 10,
+   "ko": "돋보이게 하다, 강조하다",
+   "gloss": "돋보이게 하다",
+   "syn": [
+    "emphasize"
+   ],
+   "ant": [
+    "downplay"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Improving",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " your "
+   },
+   {
+    "t": "gestural",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " communication "
+   },
+   {
+    "t": "involves",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "involves",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " more than just knowing when "
+   },
+   {
+    "t": "to nod",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " or shake hands."
+   }
+  ],
+  [
+   {
+    "t": "It’s about "
+   },
+   {
+    "t": "using",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " gestures "
+   },
+   {
+    "t": "to complement",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "complement",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " your "
+   },
+   {
+    "t": "spoken",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " messages, "
+   },
+   {
+    "t": "adding",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " layers of meaning to your words."
+   }
+  ],
+  [
+   {
+    "t": "Open-handed gestures, "
+   },
+   {
+    "t": "for example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": ", can "
+   },
+   {
+    "t": "indicate",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "honesty",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "creating",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " an "
+   },
+   {
+    "t": "atmosphere",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " of trust."
+   }
+  ],
+  [
+   {
+    "t": "You "
+   },
+   {
+    "t": "invite",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " openness and "
+   },
+   {
+    "t": "collaboration",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "when",
+    "c": "c",
+    "id": "c1",
+    "lab": "시간"
+   },
+   {
+    "t": " you speak with your palms "
+   },
+   {
+    "t": "facing",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " up."
+   }
+  ],
+  [
+   {
+    "t": "This simple yet powerful gesture can make others "
+   },
+   {
+    "t": "feel",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " more comfortable and "
+   },
+   {
+    "t": "willing",
+    "c": "g",
+    "id": "g11",
+    "kids": [
+     {
+      "t": "willing",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " to engage in conversation."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c2",
+    "lab": "역접"
+   },
+   {
+    "t": " be "
+   },
+   {
+    "t": "careful",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " of the trap of over-gesturing."
+   }
+  ],
+  [
+   {
+    "t": "Too many hand movements can "
+   },
+   {
+    "t": "distract",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " from your message, "
+   },
+   {
+    "t": "drawing",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " attention away from your words."
+   }
+  ],
+  [
+   {
+    "t": "Imagine a speaker "
+   },
+   {
+    "t": "whose",
+    "c": "g",
+    "id": "g14"
+   },
+   {
+    "t": " hands move quickly like birds, their message "
+   },
+   {
+    "t": "lost",
+    "c": "g",
+    "id": "g15"
+   },
+   {
+    "t": " in the "
+   },
+   {
+    "t": "chaos",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " of their gestures."
+   }
+  ],
+  [
+   {
+    "t": "Balance is key."
+   }
+  ],
+  [
+   {
+    "t": "Your gestures should "
+   },
+   {
+    "t": "highlight",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " your words, not "
+   },
+   {
+    "t": "overshadow",
+    "c": "g",
+    "id": "g16"
+   },
+   {
+    "t": " them."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주장",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "몸짓 소통은 몸짓으로 말을 보완하는 일이다",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     3,
+     5
+    ],
+    "text": "손바닥을 편 몸짓은 믿음을 주어 상대가 편하게 대화에 참여한다",
+    "star": false
+   },
+   {
+    "label": "대조",
+    "sents": [
+     6,
+     8
+    ],
+    "text": "손동작이 지나치면 관심이 흩어지고 메시지가 묻힌다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     9,
+     10
+    ],
+    "text": "균형이 핵심이며 몸짓은 말을 돋보이게 해야 한다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "for example",
+   "But",
+   "Balance is key"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "6ecc12434a4cb407",
+  "original_marks.json": "5e55152622026391",
+  "passage_src.json": "6ab47577127e7ae7",
+  "study_portrait.json": "29297cdd77b3d69c",
+  "study_x.json": "f8bf38bb93e91260",
+  "topic_items.json": "2d7ce76ccfa9f738",
+  "workbook_src.json": "63b37ea673cab187"
+ }
+}

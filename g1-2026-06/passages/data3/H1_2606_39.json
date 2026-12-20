@@ -1,0 +1,712 @@
+{
+ "meta": {
+  "id": "H1_2606_39",
+  "grade": "고1",
+  "year": 2026,
+  "month": 6,
+  "item_no": 39,
+  "exam": "2026학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "삼림 파괴가 지구 온난화에 미치는 영향",
+  "title_ko": "숲이 사라지면 더워지는 지구",
+  "title_en": "Why Losing Forests Heats the Planet",
+  "gist_ko": "숲이 사라지면 나무가 줄여 주던 이산화탄소가 늘어나 지구의 기온이 오르므로, 삼림 파괴는 지구 온난화의 중대한 문제이다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Approximately 15-20% of global greenhouse gas emissions are caused by degradation and deforestation.",
+   "ko": "전 세계 온실가스 배출량의 약 15~20퍼센트는 환경 악화와 삼림 파괴 때문에 생긴다."
+  },
+  {
+   "n": 2,
+   "en": "Trees play a huge role in the carbon cycle.",
+   "ko": "나무는 탄소 순환에서 큰 역할을 한다."
+  },
+  {
+   "n": 3,
+   "en": "They convert the CO2 in the air to oxygen through the process of photosynthesis, and consequently, they are viewed as a natural regulator of carbon dioxide.",
+   "ko": "나무는 광합성 과정을 거쳐 공기 속 이산화탄소를 산소로 바꾸며, 그래서 이산화탄소를 조절하는 자연의 장치로 여겨진다."
+  },
+  {
+   "n": 4,
+   "en": "The existence of a larger amount of trees will no doubt lead to the reduced presence of carbon dioxide in the atmosphere and the increased existence of oxygen.",
+   "ko": "나무가 더 많으면 대기 속 이산화탄소는 틀림없이 줄고 산소는 늘어난다."
+  },
+  {
+   "n": 5,
+   "en": "Unfortunately, deforestation is preventing this process from being fully accomplished.",
+   "ko": "안타깝게도 삼림 파괴 때문에 이 과정이 온전히 이루어지지 못하고 있다."
+  },
+  {
+   "n": 6,
+   "en": "And with half of the Earth’s forests gone, the amount of carbon dioxide is progressively rising.",
+   "ko": "그리고 지구의 숲이 절반이나 사라진 지금, 이산화탄소의 양은 점점 늘고 있다."
+  },
+  {
+   "n": 7,
+   "en": "With more carbon dioxide in the atmosphere, more of the sun’s radiation is being reflected back to Earth instead of being released into space, and this is causing the planet’s average temperature to rise.",
+   "ko": "대기 속 이산화탄소가 많아지면 태양 복사 에너지가 우주로 빠져나가는 대신 지구로 더 많이 되돌아오는데, 이 때문에 지구의 평균 기온이 오르고 있다."
+  },
+  {
+   "n": 8,
+   "en": "Accordingly, deforestation is a major issue when it comes to global warming.",
+   "ko": "따라서 지구 온난화를 이야기할 때 삼림 파괴는 중대한 문제이다."
+  }
+ ],
+ "topic": 8,
+ "gist": 8,
+ "hl": [
+  {
+   "sent": 8,
+   "text": "Accordingly, deforestation is a major issue when it comes to global warming."
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "consequently",
+   "rel": "결과"
+  },
+  {
+   "sent": 6,
+   "text": "And",
+   "rel": "첨가"
+  },
+  {
+   "sent": 7,
+   "text": "instead of",
+   "rel": "대안"
+  },
+  {
+   "sent": 8,
+   "text": "Accordingly",
+   "rel": "결과"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "They",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "Trees",
+   "ko": "나무"
+  },
+  {
+   "sent": 5,
+   "text": "this process",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "the process of photosynthesis",
+   "ko": "나무가 광합성으로 이산화탄소를 산소로 바꾸는 과정"
+  },
+  {
+   "sent": 7,
+   "text": "this",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "more of the sun’s radiation",
+   "ko": "태양 복사 에너지가 우주로 빠져나가지 못하고 지구로 되돌아오는 일"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 56,
+   "text": "are caused",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "are caused",
+   "wrong": [
+    "cause"
+   ],
+   "rule": "배출량은 생겨나는 쪽이므로 be동사 뒤에 과거분사 caused 를 써서 수동태로 만든다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 6,
+   "text": "play",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "play",
+   "wrong": [
+    "plays"
+   ],
+   "rule": "주어 Trees 가 복수이므로 play 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 108,
+   "text": "viewed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "viewed",
+   "wrong": [
+    "viewing"
+   ],
+   "rule": "나무는 조절 장치로 여겨지는 쪽이므로 are 뒤에 과거분사 viewed 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 68,
+   "text": "reduced",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "reduced",
+   "wrong": [
+    "reducing"
+   ],
+   "rule": "이산화탄소의 양은 줄어든 쪽이므로 과거분사 reduced 가 presence 를 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 73,
+   "text": "accomplished",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "accomplished",
+   "wrong": [
+    "accomplishing"
+   ],
+   "rule": "과정은 이루어지는 쪽이므로 being 뒤에 과거분사 accomplished 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 6,
+   "pos": 37,
+   "text": "gone",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "gone",
+   "wrong": [
+    "going"
+   ],
+   "rule": "「with + 명사 + 분사」 꼴에서 숲은 이미 사라진 상태이므로 과거분사 gone 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 72,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어 the amount 가 단수이므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 122,
+   "text": "released",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "released",
+   "wrong": [
+    "releasing"
+   ],
+   "rule": "복사 에너지는 내보내지는 쪽이므로 being 뒤에 과거분사 released 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 196,
+   "text": "to rise",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to rise",
+   "wrong": [
+    "rise"
+   ],
+   "rule": "동사 cause 는 목적어 뒤에 to부정사를 쓰므로 to rise 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Approximately",
+   "sent": 1,
+   "ko": "대략, 약",
+   "gloss": "대략",
+   "syn": [
+    "roughly"
+   ],
+   "ant": [
+    "exactly"
+   ]
+  },
+  {
+   "text": "emissions",
+   "sent": 1,
+   "ko": "배출, 배출량",
+   "gloss": "배출",
+   "syn": [
+    "discharge"
+   ],
+   "ant": []
+  },
+  {
+   "text": "degradation",
+   "sent": 1,
+   "ko": "(환경) 악화",
+   "gloss": "(환경) 악화",
+   "syn": [
+    "deterioration"
+   ],
+   "ant": [
+    "improvement"
+   ]
+  },
+  {
+   "text": "deforestation",
+   "sent": 1,
+   "ko": "삼림 파괴",
+   "gloss": "삼림 파괴",
+   "syn": [
+    "logging"
+   ],
+   "ant": []
+  },
+  {
+   "text": "convert",
+   "sent": 3,
+   "ko": "바꾸다, 전환하다",
+   "gloss": "바꾸다",
+   "syn": [
+    "transform"
+   ],
+   "ant": []
+  },
+  {
+   "text": "existence",
+   "sent": 4,
+   "ko": "존재, 있음",
+   "gloss": "존재",
+   "syn": [
+    "presence"
+   ],
+   "ant": [
+    "absence"
+   ]
+  },
+  {
+   "text": "preventing",
+   "sent": 5,
+   "ko": "막다, 방해하다",
+   "gloss": "막다",
+   "syn": [
+    "stop"
+   ],
+   "ant": [
+    "allow"
+   ]
+  },
+  {
+   "text": "accomplished",
+   "sent": 5,
+   "ko": "이루다, 달성하다",
+   "gloss": "이루다",
+   "syn": [
+    "achieve"
+   ],
+   "ant": [
+    "fail"
+   ]
+  },
+  {
+   "text": "progressively",
+   "sent": 6,
+   "ko": "점점, 계속해서",
+   "gloss": "점점",
+   "syn": [
+    "gradually"
+   ],
+   "ant": [
+    "suddenly"
+   ]
+  },
+  {
+   "text": "reflected",
+   "sent": 7,
+   "ko": "반사하다, 되돌려 보내다",
+   "gloss": "반사하다",
+   "syn": [
+    "bounce"
+   ],
+   "ant": [
+    "absorb"
+   ]
+  },
+  {
+   "text": "released",
+   "sent": 7,
+   "ko": "내보내다, 방출하다",
+   "gloss": "내보내다",
+   "syn": [
+    "emit"
+   ],
+   "ant": [
+    "trap"
+   ]
+  },
+  {
+   "text": "major",
+   "sent": 8,
+   "ko": "중대한, 주요한",
+   "gloss": "중대한",
+   "syn": [
+    "significant"
+   ],
+   "ant": [
+    "minor"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Approximately",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " 15-20% of global greenhouse gas "
+   },
+   {
+    "t": "emissions",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "are caused",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " by "
+   },
+   {
+    "t": "degradation",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "deforestation",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Trees "
+   },
+   {
+    "t": "play",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " a huge role in the carbon cycle."
+   }
+  ],
+  [
+   {
+    "t": "They "
+   },
+   {
+    "t": "convert",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " the CO2 in the air to oxygen through the process of photosynthesis, and "
+   },
+   {
+    "t": "consequently",
+    "c": "c",
+    "id": "c0",
+    "lab": "결과"
+   },
+   {
+    "t": ", they are "
+   },
+   {
+    "t": "viewed",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " as a natural regulator of carbon dioxide."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "existence",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " of a larger amount of trees will no doubt lead to the "
+   },
+   {
+    "t": "reduced",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " presence of carbon dioxide in the atmosphere and the increased existence of oxygen."
+   }
+  ],
+  [
+   {
+    "t": "Unfortunately, deforestation is "
+   },
+   {
+    "t": "preventing",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " this process from being fully "
+   },
+   {
+    "t": "accomplished",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "accomplished",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "And",
+    "c": "c",
+    "id": "c1",
+    "lab": "첨가"
+   },
+   {
+    "t": " with half of the Earth’s forests "
+   },
+   {
+    "t": "gone",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": ", the amount of carbon dioxide "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "progressively",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " rising."
+   }
+  ],
+  [
+   {
+    "t": "With more carbon dioxide in the atmosphere, more of the sun’s radiation is being "
+   },
+   {
+    "t": "reflected",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " back to Earth "
+   },
+   {
+    "t": "instead of",
+    "c": "c",
+    "id": "c2",
+    "lab": "대안"
+   },
+   {
+    "t": " being "
+   },
+   {
+    "t": "released",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "released",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " into space, and this is causing the planet’s average temperature "
+   },
+   {
+    "t": "to rise",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Accordingly",
+    "c": "c",
+    "id": "c3",
+    "lab": "결과"
+   },
+   {
+    "t": ", deforestation is a "
+   },
+   {
+    "t": "major",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " issue when it comes to global warming."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     4
+    ],
+    "text": "온실가스 배출의 15~20%가 삼림 파괴 등에서 나옴 → 나무는 이산화탄소를 산소로 바꾸는 조절 장치",
+    "star": false
+   },
+   {
+    "label": "원인",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "삼림 파괴가 나무의 조절 과정을 막음",
+    "star": false
+   },
+   {
+    "label": "결과 1",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "숲이 절반 사라짐 → 이산화탄소가 점점 늘어남",
+    "star": false
+   },
+   {
+    "label": "결과 2",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "태양 복사 에너지가 지구로 되돌아옴 → 평균 기온이 오름",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     8,
+     8
+    ],
+    "text": "삼림 파괴는 지구 온난화의 중대한 문제",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "Unfortunately",
+   "And",
+   "With more carbon dioxide",
+   "Accordingly"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "08dd3eb05fd2c7db",
+  "check_conf.json": "c00c8ce67822968f",
+  "original_marks.json": "ca1194c170b7cece",
+  "passage_src.json": "16653126e0dc5018",
+  "source_restored.json": "e7c4864e268b8ad4",
+  "study_portrait.json": "487bdb6d1cbfb0ee",
+  "study_x.json": "c371bc4a2b6028c6",
+  "topic_items.json": "2afbf5de9ea5d87e",
+  "workbook_src.json": "37ca9faebcb775fb"
+ }
+}

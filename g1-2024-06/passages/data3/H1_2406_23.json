@@ -1,0 +1,743 @@
+{
+ "meta": {
+  "id": "H1_2406_23",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 23,
+  "orig_type": "주제",
+  "words": 141,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "고난을 피하지 말고 마주해야 하는 까닭",
+  "title_ko": "고난이 길러 주는 힘",
+  "title_en": "Grow Stronger Through Hardship",
+  "gist_ko": "진짜 힘과 실력을 기르려면 쉬운 길을 피하고 고난에 맞서야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "We often try to make cuts in our challenges and take the easy route.",
+   "ko": "우리는 흔히 도전 앞에서 지름길을 찾아 쉬운 길로 가려 한다."
+  },
+  {
+   "n": 2,
+   "en": "When taking the quick exit, we fail to acquire the strength to compete.",
+   "ko": "빠져나갈 길을 서둘러 택하면 남과 겨룰 힘을 얻지 못한다."
+  },
+  {
+   "n": 3,
+   "en": "We often take the easy route to improve our skills.",
+   "ko": "실력을 키울 때도 우리는 흔히 쉬운 길을 택한다."
+  },
+  {
+   "n": 4,
+   "en": "Many of us never really work to achieve mastery in the key areas of life.",
+   "ko": "우리 가운데 많은 사람은 삶의 중요한 분야에서 높은 수준에 이르려고 제대로 애써 본 적이 없다."
+  },
+  {
+   "n": 5,
+   "en": "These skills are key tools that can be useful to our career, health, and prosperity.",
+   "ko": "이런 능력은 직업과 건강과 번영에 도움이 되는 중요한 도구이다."
+  },
+  {
+   "n": 6,
+   "en": "Highly successful athletes don’t win because of better equipment; they win by facing hardship to gain strength and skill.",
+   "ko": "최고 수준의 선수들이 이기는 까닭은 장비가 남보다 나아서가 아니라, 고난에 맞서 힘과 기술을 얻기 때문이다."
+  },
+  {
+   "n": 7,
+   "en": "They win through preparation.",
+   "ko": "그들은 준비로 승리한다."
+  },
+  {
+   "n": 8,
+   "en": "It’s the mental preparation, winning mindset, strategy, and skill that set them apart.",
+   "ko": "그들을 남다르게 만드는 것은 바로 정신적 준비, 이기려는 마음가짐, 전략, 그리고 기술이다."
+  },
+  {
+   "n": 9,
+   "en": "Strength comes from struggle, not from taking the path of least resistance.",
+   "ko": "힘은 가장 쉬운 길을 택하는 데서가 아니라 애쓰며 버티는 데서 나온다."
+  },
+  {
+   "n": 10,
+   "en": "Hardship is not just a lesson for the next time in front of us.",
+   "ko": "고난은 그저 우리 앞에 놓인 다음번을 위한 교훈에 그치지 않는다."
+  },
+  {
+   "n": 11,
+   "en": "Hardship will be the greatest teacher we will ever have in life.",
+   "ko": "고난은 우리가 살면서 만날 가장 훌륭한 스승이 될 것이다."
+  }
+ ],
+ "topic": 9,
+ "gist": 9,
+ "hl": [
+  {
+   "sent": 9,
+   "text": "Strength comes from struggle, not from taking the path of least resistance"
+  }
+ ],
+ "con": [],
+ "ref": [
+  {
+   "sent": 5,
+   "text": "These skills",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "mastery in the key areas of life",
+   "ko": "삶의 중요한 분야에서 쌓는 능력"
+  },
+  {
+   "sent": 7,
+   "text": "They",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "Highly successful athletes",
+   "ko": "크게 성공한 운동선수들"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 48,
+   "text": "take",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "take",
+   "wrong": [
+    "taking"
+   ],
+   "rule": "and 가 to 뒤의 make 와 take 를 나란히 이으므로 동사원형 take 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 0,
+   "text": "When taking",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "When taking",
+   "wrong": [
+    "When taken"
+   ],
+   "rule": "주어 we 가 빠른 출구를 택하는 쪽이라 접속사 When 뒤에 현재분사 taking 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 36,
+   "text": "to acquire",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to acquire",
+   "wrong": [
+    "acquiring"
+   ],
+   "rule": "동사 fail 뒤에 to부정사가 와야 「~하지 못하다」라는 뜻이 되므로 to acquire 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 29,
+   "text": "to improve",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to improve",
+   "wrong": [
+    "improving"
+   ],
+   "rule": "실력을 키우려는 목적을 나타내므로 to부정사 to improve 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 24,
+   "text": "work",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "work",
+   "wrong": [
+    "works"
+   ],
+   "rule": "주어 Many of us 가 복수이므로 work 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 27,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 key tools 뒤에서 주어가 빠진 절을 이끄므로 관계대명사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 39,
+   "text": "useful",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "useful",
+   "wrong": [
+    "usefully"
+   ],
+   "rule": "be 뒤에서 주어를 설명하는 보어이므로 형용사 useful 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 78,
+   "text": "facing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "facing",
+   "wrong": [
+    "face"
+   ],
+   "rule": "전치사 by 뒤이므로 동명사 facing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 8,
+   "pos": 66,
+   "text": "that",
+   "cat": "도치·강조",
+   "chip": "도치·강조",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "It is 와 that 사이에 강조할 말을 넣는 강조 구문이므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 8,
+   "pos": 71,
+   "text": "set",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "set",
+   "wrong": [
+    "sets"
+   ],
+   "rule": "강조된 말이 여러 개를 and 로 묶은 복수이므로 set 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 9,
+   "pos": 39,
+   "text": "taking",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "taking",
+   "wrong": [
+    "take"
+   ],
+   "rule": "전치사 from 뒤이므로 동명사 taking 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 11,
+   "pos": 21,
+   "text": "greatest",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "greatest",
+   "wrong": [
+    "greater"
+   ],
+   "rule": "the 와 ever 가 함께 쓰여 가장 높은 정도를 나타내므로 최상급 greatest 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "acquire",
+   "sent": 2,
+   "ko": "얻다, 습득하다",
+   "gloss": "얻다",
+   "syn": [
+    "obtain"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "improve",
+   "sent": 3,
+   "ko": "향상시키다, 나아지게 하다",
+   "gloss": "향상시키다",
+   "syn": [
+    "enhance"
+   ],
+   "ant": [
+    "worsen"
+   ]
+  },
+  {
+   "text": "mastery",
+   "sent": 4,
+   "ko": "숙달, 통달",
+   "gloss": "숙달",
+   "syn": [
+    "expertise"
+   ],
+   "ant": []
+  },
+  {
+   "text": "useful",
+   "sent": 5,
+   "ko": "쓸모 있는, 유용한",
+   "gloss": "쓸모 있는",
+   "syn": [
+    "helpful"
+   ],
+   "ant": [
+    "useless"
+   ]
+  },
+  {
+   "text": "prosperity",
+   "sent": 5,
+   "ko": "번영, 부유함",
+   "gloss": "번영",
+   "syn": [
+    "wealth"
+   ],
+   "ant": [
+    "poverty"
+   ]
+  },
+  {
+   "text": "successful",
+   "sent": 6,
+   "ko": "성공한",
+   "gloss": "성공한",
+   "syn": [
+    "accomplished"
+   ],
+   "ant": [
+    "unsuccessful"
+   ]
+  },
+  {
+   "text": "equipment",
+   "sent": 6,
+   "ko": "장비",
+   "gloss": "장비",
+   "syn": [
+    "gear"
+   ],
+   "ant": []
+  },
+  {
+   "text": "hardship",
+   "sent": 6,
+   "ko": "고난, 어려움",
+   "gloss": "고난",
+   "syn": [
+    "difficulty"
+   ],
+   "ant": [
+    "comfort"
+   ]
+  },
+  {
+   "text": "preparation",
+   "sent": 8,
+   "ko": "준비",
+   "gloss": "준비",
+   "syn": [
+    "readiness"
+   ],
+   "ant": []
+  },
+  {
+   "text": "mindset",
+   "sent": 8,
+   "ko": "사고방식, 마음가짐",
+   "gloss": "사고방식",
+   "syn": [
+    "attitude"
+   ],
+   "ant": []
+  },
+  {
+   "text": "struggle",
+   "sent": 9,
+   "ko": "고투, 몸부림",
+   "gloss": "고투",
+   "syn": [
+    "effort"
+   ],
+   "ant": [
+    "ease"
+   ]
+  },
+  {
+   "text": "lesson",
+   "sent": 10,
+   "ko": "교훈",
+   "gloss": "교훈",
+   "syn": [
+    "moral"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "We often try to make cuts in our challenges and "
+   },
+   {
+    "t": "take",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " the easy route."
+   }
+  ],
+  [
+   {
+    "t": "When taking",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " the quick exit, we fail "
+   },
+   {
+    "t": "to acquire",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "acquire",
+      "c": "v",
+      "id": "v0"
+     }
+    ]
+   },
+   {
+    "t": " the strength to compete."
+   }
+  ],
+  [
+   {
+    "t": "We often take the easy route "
+   },
+   {
+    "t": "to improve",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "improve",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " our skills."
+   }
+  ],
+  [
+   {
+    "t": "Many of us never really "
+   },
+   {
+    "t": "work",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " to achieve "
+   },
+   {
+    "t": "mastery",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " in the key areas of life."
+   }
+  ],
+  [
+   {
+    "t": "These skills are key tools "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " can be "
+   },
+   {
+    "t": "useful",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "useful",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " to our career, health, and "
+   },
+   {
+    "t": "prosperity",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Highly "
+   },
+   {
+    "t": "successful",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " athletes don’t win because of better "
+   },
+   {
+    "t": "equipment",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": "; they win by "
+   },
+   {
+    "t": "facing",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "hardship",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " to gain strength and skill."
+   }
+  ],
+  [
+   {
+    "t": "They win through preparation."
+   }
+  ],
+  [
+   {
+    "t": "It’s the mental "
+   },
+   {
+    "t": "preparation",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": ", winning "
+   },
+   {
+    "t": "mindset",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": ", strategy, and skill "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "set",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " them apart."
+   }
+  ],
+  [
+   {
+    "t": "Strength comes from "
+   },
+   {
+    "t": "struggle",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": ", not from "
+   },
+   {
+    "t": "taking",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " the path of least resistance."
+   }
+  ],
+  [
+   {
+    "t": "Hardship is not just a "
+   },
+   {
+    "t": "lesson",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " for the next time in front of us."
+   }
+  ],
+  [
+   {
+    "t": "Hardship will be the "
+   },
+   {
+    "t": "greatest",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " teacher we will ever have in life."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     5
+    ],
+    "text": "쉬운 길만 택하면 겨룰 힘과 중요한 능력을 얻지 못한다",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     6,
+     7
+    ],
+    "text": "성공한 선수들은 장비가 아니라 고난에 맞서고 준비해서 이긴다",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     8,
+     8
+    ],
+    "text": "정신적 준비와 마음가짐, 전략, 기술이 선수를 남다르게 만든다",
+    "star": false
+   },
+   {
+    "label": "주장",
+    "sents": [
+     9,
+     11
+    ],
+    "text": "힘은 고투에서 나오며 고난은 가장 훌륭한 스승이다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "Highly successful athletes",
+   "It’s the mental preparation",
+   "Strength comes from struggle"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "df5705055aca1ede",
+  "original_marks.json": "d6416673c0e8be40",
+  "passage_src.json": "c38ceab4c7f3f2b1",
+  "study_portrait.json": "1d01fb174bc54fb5",
+  "study_x.json": "96c2717bb2b6f55d",
+  "topic_items.json": "0af388eca60f4e3e",
+  "workbook_src.json": "8698b31a73049a40"
+ }
+}

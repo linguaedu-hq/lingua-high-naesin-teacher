@@ -1,0 +1,593 @@
+{
+ "meta": {
+  "id": "H1_2403_22",
+  "grade": "고1",
+  "year": 2024,
+  "month": 3,
+  "item_no": 22,
+  "orig_type": "요지",
+  "words": 125,
+  "exam": "2024학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "누구에게나 열려 있는 리더의 길",
+  "title_ko": "평범한 사람에서 시작하는 리더",
+  "title_en": "Leaders Start as Ordinary People",
+  "gist_ko": "위대한 리더들도 평범한 사람으로 시작해 생각을 나누며 성장했으므로, 누구나 나이나 경험과 상관없이 리더가 될 수 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "When we think of leaders, we may think of people such as Abraham Lincoln or Martin Luther King, Jr. If you consider the historical importance and far-reaching influence of these individuals, leadership might seem like a noble and high goal.",
+   "ko": "리더를 떠올리면 우리는 에이브러햄 링컨이나 마틴 루서 킹 주니어 같은 사람들을 생각할지도 모른다. 이 인물들의 역사적 중요성과 멀리까지 미친 영향력을 생각하면, 리더십은 숭고하고 드높은 목표로 느껴질 수 있다."
+  },
+  {
+   "n": 2,
+   "en": "But like all of us, these people started out as students, workers, and citizens who possessed ideas about how some aspect of daily life could be improved on a larger scale.",
+   "ko": "하지만 이 사람들도 우리 모두처럼 처음에는 일상생활의 어떤 면을 더 큰 규모로 나아지게 할 방법에 대한 생각을 지닌 학생, 노동자, 시민이었다."
+  },
+  {
+   "n": 3,
+   "en": "Through diligence and experience, they improved upon their ideas by sharing them with others, seeking their opinions and feedback and constantly looking for the best way to accomplish goals for a group.",
+   "ko": "그들은 성실한 노력과 경험으로 자기 생각을 다른 사람들과 나누고, 의견과 반응을 구하며, 집단의 목표를 이룰 가장 좋은 방법을 끊임없이 찾으면서 그 생각을 더 낫게 다듬었다."
+  },
+  {
+   "n": 4,
+   "en": "Thus we all have the potential to be leaders at school, in our communities, and at work, regardless of age or experience.",
+   "ko": "따라서 우리 모두는 나이나 경험과 상관없이 학교와 지역 사회, 직장에서 리더가 될 가능성을 지니고 있다."
+  }
+ ],
+ "topic": 4,
+ "gist": 4,
+ "hl": [
+  {
+   "sent": 4,
+   "text": "we all have the potential to be leaders"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "But",
+   "rel": "역접"
+  },
+  {
+   "sent": 4,
+   "text": "Thus",
+   "rel": "결과"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "these people",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "Abraham Lincoln",
+   "ko": "링컨 · 킹 목사 같은 위인들"
+  },
+  {
+   "sent": 3,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "these people",
+   "ko": "처음에 평범했던 위인들"
+  },
+  {
+   "sent": 3,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "their ideas",
+   "ko": "그들이 지닌 생각"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 230,
+   "text": "high",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "high",
+   "wrong": [
+    "highly"
+   ],
+   "rule": "and 가 형용사 noble 과 high 를 나란히 이어 goal 을 꾸미므로 형용사 high 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 80,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "앞의 students, workers, and citizens 가 사람이고 절 안에서 주어 구실을 하므로 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 106,
+   "text": "how",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "how",
+   "wrong": [
+    "what"
+   ],
+   "rule": "전치사 about 뒤에서 「어떻게 ~할 수 있는지」라는 명사절을 이끌고 절 안에 빠진 말이 없으므로 how 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 142,
+   "text": "be improved",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "be improved",
+   "wrong": [
+    "improving"
+   ],
+   "rule": "생활의 어떤 면이 나아지게 되는 쪽이므로 could 다음에 「be + 과거분사」 꼴을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 68,
+   "text": "sharing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "sharing",
+   "wrong": [
+    "share"
+   ],
+   "rule": "전치사 by 뒤에는 동명사가 오므로 sharing 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 3,
+   "pos": 170,
+   "text": "to accomplish",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to accomplish",
+   "wrong": [
+    "accomplishing"
+   ],
+   "rule": "명사 the best way 를 뒤에서 꾸며 「~을 이룰 방법」을 나타내므로 to부정사를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 4,
+   "pos": 12,
+   "text": "have",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "have",
+   "wrong": [
+    "has"
+   ],
+   "rule": "주어 we 가 복수이므로 have 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "historical",
+   "sent": 1,
+   "ko": "역사적인",
+   "gloss": "역사적인",
+   "syn": [
+    "historic"
+   ],
+   "ant": []
+  },
+  {
+   "text": "far-reaching",
+   "sent": 1,
+   "ko": "멀리까지 미치는, 광범위한",
+   "gloss": "멀리까지 미치는",
+   "syn": [
+    "wide-ranging"
+   ],
+   "ant": [
+    "limited"
+   ]
+  },
+  {
+   "text": "influence",
+   "sent": 1,
+   "ko": "영향(력)",
+   "gloss": "영향(력)",
+   "syn": [
+    "impact"
+   ],
+   "ant": []
+  },
+  {
+   "text": "noble",
+   "sent": 1,
+   "ko": "고귀한, 숭고한",
+   "gloss": "고귀한",
+   "syn": [
+    "honorable"
+   ],
+   "ant": [
+    "ignoble"
+   ]
+  },
+  {
+   "text": "possessed",
+   "sent": 2,
+   "ko": "지니다, 가지다",
+   "gloss": "지니다",
+   "syn": [
+    "own"
+   ],
+   "ant": [
+    "lack"
+   ]
+  },
+  {
+   "text": "aspect",
+   "sent": 2,
+   "ko": "측면, 면",
+   "gloss": "측면",
+   "syn": [
+    "feature"
+   ],
+   "ant": []
+  },
+  {
+   "text": "diligence",
+   "sent": 3,
+   "ko": "부지런함, 근면",
+   "gloss": "부지런함",
+   "syn": [
+    "hard work"
+   ],
+   "ant": [
+    "laziness"
+   ]
+  },
+  {
+   "text": "improved",
+   "sent": 3,
+   "ko": "개선하다, 발전시키다",
+   "gloss": "개선하다",
+   "syn": [
+    "enhance"
+   ],
+   "ant": [
+    "worsen"
+   ]
+  },
+  {
+   "text": "seeking",
+   "sent": 3,
+   "ko": "구하다, 찾다",
+   "gloss": "구하다",
+   "syn": [
+    "search for"
+   ],
+   "ant": [
+    "avoid"
+   ]
+  },
+  {
+   "text": "constantly",
+   "sent": 3,
+   "ko": "끊임없이",
+   "gloss": "끊임없이",
+   "syn": [
+    "continually"
+   ],
+   "ant": [
+    "rarely"
+   ]
+  },
+  {
+   "text": "accomplish",
+   "sent": 3,
+   "ko": "이루다, 성취하다",
+   "gloss": "이루다",
+   "syn": [
+    "achieve"
+   ],
+   "ant": [
+    "fail"
+   ]
+  },
+  {
+   "text": "potential",
+   "sent": 4,
+   "ko": "가능성, 잠재력",
+   "gloss": "가능성",
+   "syn": [
+    "possibility"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "When we think of leaders, we may think of people such as Abraham Lincoln or Martin Luther King, Jr. If you consider the "
+   },
+   {
+    "t": "historical",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " importance and "
+   },
+   {
+    "t": "far-reaching",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "influence",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " of these individuals, leadership might seem like a "
+   },
+   {
+    "t": "noble",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "high",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " goal."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " like all of us, these people started out as students, workers, and citizens "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "possessed",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " ideas about "
+   },
+   {
+    "t": "how",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " some "
+   },
+   {
+    "t": "aspect",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " of daily life could "
+   },
+   {
+    "t": "be improved",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " on a larger scale."
+   }
+  ],
+  [
+   {
+    "t": "Through "
+   },
+   {
+    "t": "diligence",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " and experience, they "
+   },
+   {
+    "t": "improved",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " upon their ideas by "
+   },
+   {
+    "t": "sharing",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " them with others, "
+   },
+   {
+    "t": "seeking",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " their opinions and feedback and "
+   },
+   {
+    "t": "constantly",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " looking for the best way "
+   },
+   {
+    "t": "to accomplish",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "accomplish",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " goals for a group."
+   }
+  ],
+  [
+   {
+    "t": "Thus",
+    "c": "c",
+    "id": "c1",
+    "lab": "결과"
+   },
+   {
+    "t": " we all "
+   },
+   {
+    "t": "have",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "potential",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " to be leaders at school, in our communities, and at work, regardless of age or experience."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "통념",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "리더십은 위인들만 이루는 드높은 목표로 느껴진다",
+    "star": false
+   },
+   {
+    "label": "반박",
+    "sents": [
+     2,
+     2
+    ],
+    "text": "위인들도 처음에는 평범한 학생, 노동자, 시민이었다",
+    "star": false
+   },
+   {
+    "label": "반박 근거",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "생각을 나누고 의견을 구하며 노력과 경험으로 성장했다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "누구나 나이나 경험과 상관없이 리더가 될 수 있다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "But",
+   "Through diligence and experience",
+   "Thus"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "b1c152dc6a75f361",
+  "original_marks.json": "0bef7f919187bcf0",
+  "passage_src.json": "f19294f842e6c602",
+  "study_portrait.json": "6a45114924e6c691",
+  "study_x.json": "f486e8831785a1d1",
+  "topic_items.json": "9bd0ae50aaa013c5",
+  "workbook_src.json": "9f2148e941c9237c"
+ }
+}

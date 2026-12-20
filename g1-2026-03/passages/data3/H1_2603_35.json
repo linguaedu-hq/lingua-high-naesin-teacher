@@ -1,0 +1,646 @@
+{
+ "meta": {
+  "id": "H1_2603_35",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 35,
+  "orig_type": "무관한 문장",
+  "words": 157,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "지방 세포의 설정값이 식욕에 미치는 영향",
+  "title_ko": "다이어트가 힘든 까닭",
+  "title_en": "Why Dieting Feels Like a Fight",
+  "gist_ko": "지방 세포가 많고 설정값이 높은 사람은 다이어트를 할 때 강한 식욕과 싸워야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The “set point theory” concept is that your body has a stable quantity of fat cells by the time you are an adult.",
+   "ko": "「설정값 이론」이라는 개념에 따르면, 성인이 될 무렵 우리 몸은 일정한 양의 지방 세포를 갖는다."
+  },
+  {
+   "n": 2,
+   "en": "The more weight you carried in your childhood and your teenage years, the more fat cells you will have as an adult.",
+   "ko": "어릴 적과 십 대 때 몸무게가 많이 나갔을수록 성인이 되어 갖게 되는 지방 세포도 더 많아진다."
+  },
+  {
+   "n": 3,
+   "en": "These fat cells then become “fuller” or “thinner” as you gain and lose weight as an adult.",
+   "ko": "성인이 된 뒤에는 몸무게가 늘거나 줄면서 이 지방 세포들이 「더 통통해지거나」 「더 홀쭉해진다」."
+  },
+  {
+   "n": 4,
+   "en": "The set point is the trigger in these cells that will send a message to your brain saying that your fat cells are getting too thin and that you must eat more.",
+   "ko": "설정값은 이 세포들 안에 있는 일종의 방아쇠로, 지방 세포가 너무 홀쭉해지고 있으니 더 먹어야 한다는 신호를 뇌에 보낸다."
+  },
+  {
+   "n": 5,
+   "en": "Different people’s fat cells will have different set points, and the strength of the message is affected by the number of cells.",
+   "ko": "사람마다 지방 세포의 설정값이 다르고, 신호의 세기는 세포의 수에 따라 영향을 받는다."
+  },
+  {
+   "n": 6,
+   "en": "Some researchers report that fat cells can release hormones and other chemicals that could help treat a disease.",
+   "ko": "몇몇 연구자는 지방 세포가 병을 치료하는 데 도움이 될 수 있는 호르몬과 그 밖의 화학 물질을 내보낼 수 있다고 보고한다."
+  },
+  {
+   "n": 7,
+   "en": "Thus a person with lots of fat cells and a high set point will battle with a strong desire for food when dieting.",
+   "ko": "따라서 지방 세포가 많고 설정값이 높은 사람은 다이어트를 할 때 음식을 먹고 싶은 강한 욕구와 싸우게 된다."
+  }
+ ],
+ "topic": 1,
+ "gist": 7,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "your body has a stable quantity of fat cells by the time you are an adult"
+  },
+  {
+   "sent": 7,
+   "text": "will battle with a strong desire for food when dieting"
+  }
+ ],
+ "con": [
+  {
+   "sent": 7,
+   "text": "Thus",
+   "rel": "결과"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "These fat cells",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "fat cells",
+   "ko": "성인이 되어 갖게 되는 지방 세포"
+  },
+  {
+   "sent": 4,
+   "text": "these cells",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "These fat cells",
+   "ko": "통통해지거나 홀쭉해지는 지방 세포"
+  },
+  {
+   "sent": 5,
+   "text": "the message",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "a message",
+   "ko": "더 먹어야 한다는 신호"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 49,
+   "text": "has",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "has",
+   "wrong": [
+    "have"
+   ],
+   "rule": "that 절의 주어 your body 가 단수이므로 has 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 0,
+   "text": "The more",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "The more",
+   "wrong": [
+    "The most"
+   ],
+   "rule": "「the 비교급 ~, the 비교급 …」 꼴로 「~할수록 더 …하다」를 나타내므로 The more 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 20,
+   "text": "carried",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "carried",
+   "wrong": [
+    "carry"
+   ],
+   "rule": "어린 시절과 십 대 시절이라는 지난 때의 일이므로 과거형 carried 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 21,
+   "text": "become",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "become",
+   "wrong": [
+    "becomes"
+   ],
+   "rule": "주어 These fat cells 가 복수이므로 become 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 44,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 명사 the trigger 를 꾸미면서 뒤 절의 주어 구실을 하는 말이 필요해 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 83,
+   "text": "saying",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "saying",
+   "wrong": [
+    "said"
+   ],
+   "rule": "신호가 무엇이라고 말하는 쪽이므로 현재분사 saying 이 a message 를 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 93,
+   "text": "is affected",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is affected",
+   "wrong": [
+    "affects"
+   ],
+   "rule": "신호의 세기는 세포 수에 영향을 받는 쪽이므로 수동태 is affected 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 7,
+   "pos": 105,
+   "text": "dieting",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "dieting",
+   "wrong": [
+    "dieted"
+   ],
+   "rule": "when 뒤에 주어와 be동사가 빠진 꼴로, 사람이 다이어트를 하는 쪽이므로 현재분사 dieting 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "concept",
+   "sent": 1,
+   "ko": "개념",
+   "gloss": "개념",
+   "syn": [
+    "idea"
+   ],
+   "ant": []
+  },
+  {
+   "text": "stable",
+   "sent": 1,
+   "ko": "안정된, 일정한",
+   "gloss": "안정된",
+   "syn": [
+    "steady"
+   ],
+   "ant": [
+    "unstable"
+   ]
+  },
+  {
+   "text": "quantity",
+   "sent": 1,
+   "ko": "양, 수량",
+   "gloss": "양",
+   "syn": [
+    "amount"
+   ],
+   "ant": []
+  },
+  {
+   "text": "childhood",
+   "sent": 2,
+   "ko": "어린 시절",
+   "gloss": "어린 시절",
+   "syn": [
+    "youth"
+   ],
+   "ant": [
+    "adulthood"
+   ]
+  },
+  {
+   "text": "thinner",
+   "sent": 3,
+   "ko": "마른, 홀쭉한",
+   "gloss": "마른",
+   "syn": [
+    "slim"
+   ],
+   "ant": [
+    "fat"
+   ]
+  },
+  {
+   "text": "gain",
+   "sent": 3,
+   "ko": "(몸무게가) 늘다, 얻다",
+   "gloss": "(몸무게가) 늘다",
+   "syn": [
+    "increase"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "trigger",
+   "sent": 4,
+   "ko": "계기, 방아쇠",
+   "gloss": "계기",
+   "syn": [
+    "cause"
+   ],
+   "ant": []
+  },
+  {
+   "text": "send",
+   "sent": 4,
+   "ko": "보내다",
+   "gloss": "보내다",
+   "syn": [
+    "deliver"
+   ],
+   "ant": [
+    "receive"
+   ]
+  },
+  {
+   "text": "different",
+   "sent": 5,
+   "ko": "서로 다른",
+   "gloss": "서로 다른",
+   "syn": [
+    "distinct"
+   ],
+   "ant": [
+    "same"
+   ]
+  },
+  {
+   "text": "strength",
+   "sent": 5,
+   "ko": "세기, 힘",
+   "gloss": "세기",
+   "syn": [
+    "power"
+   ],
+   "ant": [
+    "weakness"
+   ]
+  },
+  {
+   "text": "affected",
+   "sent": 5,
+   "ko": "영향을 주다",
+   "gloss": "영향을 주다",
+   "syn": [
+    "influence"
+   ],
+   "ant": []
+  },
+  {
+   "text": "desire",
+   "sent": 7,
+   "ko": "욕구, 바람",
+   "gloss": "욕구",
+   "syn": [
+    "craving"
+   ],
+   "ant": [
+    "aversion"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The “set point theory” "
+   },
+   {
+    "t": "concept",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " is that your body "
+   },
+   {
+    "t": "has",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "stable",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "quantity",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " of fat cells by the time you are an adult."
+   }
+  ],
+  [
+   {
+    "t": "The more",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " weight you "
+   },
+   {
+    "t": "carried",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " in your "
+   },
+   {
+    "t": "childhood",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " and your teenage years, the more fat cells you will have as an adult."
+   }
+  ],
+  [
+   {
+    "t": "These fat cells then "
+   },
+   {
+    "t": "become",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " “fuller” or “"
+   },
+   {
+    "t": "thinner",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": "” as you "
+   },
+   {
+    "t": "gain",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " and lose weight as an adult."
+   }
+  ],
+  [
+   {
+    "t": "The set point is the "
+   },
+   {
+    "t": "trigger",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " in these cells "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " will "
+   },
+   {
+    "t": "send",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " a message to your brain "
+   },
+   {
+    "t": "saying",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " that your fat cells are getting too thin and that you must eat more."
+   }
+  ],
+  [
+   {
+    "t": "Different people’s fat cells will have "
+   },
+   {
+    "t": "different",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " set points, and the "
+   },
+   {
+    "t": "strength",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " of the message "
+   },
+   {
+    "t": "is affected",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "is "
+     },
+     {
+      "t": "affected",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " by the number of cells."
+   }
+  ],
+  [
+   {
+    "t": "Some researchers report that fat cells can release hormones and other chemicals that could help treat a disease."
+   }
+  ],
+  [
+   {
+    "t": "Thus",
+    "c": "c",
+    "id": "c0",
+    "lab": "결과"
+   },
+   {
+    "t": " a person with lots of fat cells and a high set point will battle with a strong "
+   },
+   {
+    "t": "desire",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " for food when "
+   },
+   {
+    "t": "dieting",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "설정값 이론 — 성인이 되면 지방 세포의 양이 일정해진다",
+    "star": false
+   },
+   {
+    "label": "부연 1",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "어린 시절 몸무게 → 지방 세포 수 / 성인 뒤에는 세포 크기만 바뀐다",
+    "star": false
+   },
+   {
+    "label": "부연 2",
+    "sents": [
+     4,
+     5
+    ],
+    "text": "세포가 홀쭉해지면 뇌에 더 먹으라는 신호 · 세포가 많을수록 신호가 세다",
+    "star": false
+   },
+   {
+    "label": "관계없는 문장",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "지방 세포가 내보내는 물질과 병 치료 — 식욕 이야기와 관계없음",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "세포가 많고 설정값이 높으면 다이어트 때 식욕과 싸운다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "The more weight",
+   "The set point",
+   "Some researchers report",
+   "Thus"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "1c38bb9c1b9b3657",
+  "original_marks.json": "6ea7a67b634f647b",
+  "passage_src.json": "49cf7a3a94052ffa",
+  "study_portrait.json": "e027f3163e0a5f58",
+  "study_x.json": "efca3dbc40b0ccc0",
+  "topic_items.json": "5672832640ce66ca",
+  "workbook_src.json": "38086b3bc7dc583d"
+ }
+}

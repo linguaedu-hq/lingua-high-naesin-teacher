@@ -1,0 +1,611 @@
+{
+ "meta": {
+  "id": "H1_2403_18",
+  "grade": "고1",
+  "year": 2024,
+  "month": 3,
+  "item_no": 18,
+  "orig_type": "목적",
+  "words": 100,
+  "exam": "2024학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "작가에게 학교 방문과 특별 강연을 부탁하는 편지",
+  "title_ko": "작가에게 보내는 특별 강연 부탁",
+  "title_en": "Please Come and Speak to Our Students",
+  "gist_ko": "과학 교사가 책을 읽고 토론한 학생들을 위해 작가에게 학교를 찾아와 특별 강연을 해 달라고 부탁한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Dear Ms. Jane Watson, I am John Austin, a science teacher at Crestville High School.",
+   "ko": "Jane Watson 작가님께, 저는 John Austin이고, Crestville 고등학교에서 과학 교사로 일하고 있어요."
+  },
+  {
+   "n": 2,
+   "en": "Recently I was impressed by the latest book you wrote about the environment.",
+   "ko": "얼마 전 작가님이 환경을 주제로 새로 쓰신 책을 읽고 깊은 감동을 받았어요."
+  },
+  {
+   "n": 3,
+   "en": "Also my students read your book and had a class discussion about it.",
+   "ko": "또 제 학생들도 그 책을 읽고 수업 시간에 그 책을 두고 토론을 했어요."
+  },
+  {
+   "n": 4,
+   "en": "They are big fans of your book, so I’d like to ask you to visit our school and give a special lecture.",
+   "ko": "학생들이 작가님 책을 무척 좋아해서, 저희 학교를 방문해 특별 강연을 해 주십사 하고 부탁드리려고 해요."
+  },
+  {
+   "n": 5,
+   "en": "We can set the date and time to suit your schedule.",
+   "ko": "날짜와 시간은 작가님 일정에 맞춰 정할 수 있어요."
+  },
+  {
+   "n": 6,
+   "en": "Having you at our school would be a fantastic experience for the students.",
+   "ko": "작가님을 학교에 모시는 일은 학생들에게 정말 멋진 경험이 될 거예요."
+  },
+  {
+   "n": 7,
+   "en": "We would be very grateful if you could come.",
+   "ko": "와 주신다면 정말 감사하겠어요."
+  },
+  {
+   "n": 8,
+   "en": "Best regards, John Austin",
+   "ko": "안부를 전하며, John Austin 드림"
+  }
+ ],
+ "topic": 4,
+ "gist": 4,
+ "hl": [
+  {
+   "sent": 4,
+   "text": "I’d like to ask you to visit our school and give a special lecture"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "Also",
+   "rel": "첨가"
+  },
+  {
+   "sent": 4,
+   "text": "so",
+   "rel": "결과"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "They",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "my students",
+   "ko": "책을 읽고 토론한 글쓴이의 학생들"
+  },
+  {
+   "sent": 3,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "your book",
+   "ko": "작가가 새로 쓴 환경 책"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 2,
+   "pos": 11,
+   "text": "was impressed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "was impressed",
+   "wrong": [
+    "was impressing"
+   ],
+   "rule": "주어 I 가 감동을 받는 쪽이므로 was 뒤에 과거분사 impressed 를 써서 수동태를 만든다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 3,
+   "pos": 36,
+   "text": "had",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "had",
+   "wrong": [
+    "having"
+   ],
+   "rule": "and 가 앞의 동사 read 와 had 를 나란히 이으므로 과거시제 동사 had 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 4,
+   "pos": 5,
+   "text": "are",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are",
+   "wrong": [
+    "is"
+   ],
+   "rule": "주어 They 가 복수이므로 복수 동사 are 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 44,
+   "text": "to ask",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to ask",
+   "wrong": [
+    "asking"
+   ],
+   "rule": "would like 뒤에는 to부정사가 와서 「~하고 싶다」는 뜻을 만든다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 55,
+   "text": "to visit",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to visit",
+   "wrong": [
+    "visiting"
+   ],
+   "rule": "ask 는 「목적어 + to부정사」 꼴을 취하므로 you 뒤에 to visit 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 79,
+   "text": "give",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "give",
+   "wrong": [
+    "giving"
+   ],
+   "rule": "and 가 to 뒤의 visit 와 give 를 나란히 이으므로 동사원형 give 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 29,
+   "text": "to suit",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to suit",
+   "wrong": [
+    "suiting"
+   ],
+   "rule": "날짜와 시간을 정하는 목적을 나타내므로 to부정사 to suit 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 0,
+   "text": "Having",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "Having",
+   "wrong": [
+    "Have"
+   ],
+   "rule": "문장의 주어로 쓰였으므로 동사원형이 아니라 동명사 Having 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 7,
+   "pos": 17,
+   "text": "grateful",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "grateful",
+   "wrong": [
+    "gratefully"
+   ],
+   "rule": "be 동사 뒤에서 주어의 상태를 나타내는 보어이므로 형용사 grateful 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Recently",
+   "sent": 2,
+   "ko": "최근에, 얼마 전",
+   "gloss": "최근에",
+   "syn": [
+    "lately"
+   ],
+   "ant": []
+  },
+  {
+   "text": "impressed",
+   "sent": 2,
+   "ko": "깊은 인상을 주다, 감동시키다",
+   "gloss": "깊은 인상을 주다",
+   "syn": [
+    "move"
+   ],
+   "ant": [
+    "disappoint"
+   ]
+  },
+  {
+   "text": "latest",
+   "sent": 2,
+   "ko": "최신의, 가장 최근의",
+   "gloss": "최신의",
+   "syn": [
+    "newest"
+   ],
+   "ant": [
+    "oldest"
+   ]
+  },
+  {
+   "text": "fans",
+   "sent": 4,
+   "ko": "팬, 열렬히 좋아하는 사람",
+   "gloss": "팬",
+   "syn": [
+    "admirer"
+   ],
+   "ant": [
+    "critic"
+   ]
+  },
+  {
+   "text": "special",
+   "sent": 4,
+   "ko": "특별한",
+   "gloss": "특별한",
+   "syn": [
+    "exceptional"
+   ],
+   "ant": [
+    "ordinary"
+   ]
+  },
+  {
+   "text": "lecture",
+   "sent": 4,
+   "ko": "강연, 강의",
+   "gloss": "강연",
+   "syn": [
+    "talk"
+   ],
+   "ant": []
+  },
+  {
+   "text": "suit",
+   "sent": 5,
+   "ko": "~에 맞다, 어울리다",
+   "gloss": "~에 맞다",
+   "syn": [
+    "fit"
+   ],
+   "ant": []
+  },
+  {
+   "text": "fantastic",
+   "sent": 6,
+   "ko": "환상적인, 아주 멋진",
+   "gloss": "환상적인",
+   "syn": [
+    "wonderful"
+   ],
+   "ant": [
+    "terrible"
+   ]
+  },
+  {
+   "text": "grateful",
+   "sent": 7,
+   "ko": "고마워하는, 감사하는",
+   "gloss": "고마워하는",
+   "syn": [
+    "thankful"
+   ],
+   "ant": [
+    "ungrateful"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Dear Ms. Jane Watson, I am John Austin, a science teacher at Crestville High School."
+   }
+  ],
+  [
+   {
+    "t": "Recently",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " I "
+   },
+   {
+    "t": "was impressed",
+    "c": "g",
+    "id": "g1",
+    "kids": [
+     {
+      "t": "was "
+     },
+     {
+      "t": "impressed",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " by the "
+   },
+   {
+    "t": "latest",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " book you wrote about the environment."
+   }
+  ],
+  [
+   {
+    "t": "Also",
+    "c": "c",
+    "id": "c0",
+    "lab": "첨가"
+   },
+   {
+    "t": " my students read your book and "
+   },
+   {
+    "t": "had",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " a class discussion about it."
+   }
+  ],
+  [
+   {
+    "t": "They "
+   },
+   {
+    "t": "are",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " big "
+   },
+   {
+    "t": "fans",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " of your book, "
+   },
+   {
+    "t": "so",
+    "c": "c",
+    "id": "c1",
+    "lab": "결과"
+   },
+   {
+    "t": " I’d like "
+   },
+   {
+    "t": "to ask",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " you "
+   },
+   {
+    "t": "to visit",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " our school and "
+   },
+   {
+    "t": "give",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "special",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "lecture",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "We can set the date and time "
+   },
+   {
+    "t": "to suit",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "suit",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " your schedule."
+   }
+  ],
+  [
+   {
+    "t": "Having",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " you at our school would be a "
+   },
+   {
+    "t": "fantastic",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " experience for the students."
+   }
+  ],
+  [
+   {
+    "t": "We would be very "
+   },
+   {
+    "t": "grateful",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "grateful",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " if you could come."
+   }
+  ],
+  [
+   {
+    "t": "Best regards, John Austin"
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "인사",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "과학 교사가 자기를 소개한다",
+    "star": false
+   },
+   {
+    "label": "상황 설명",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "작가의 새 책에 감동했고 학생들도 읽고 토론했다",
+    "star": false
+   },
+   {
+    "label": "요청",
+    "sents": [
+     4,
+     6
+    ],
+    "text": "학교 방문과 특별 강연을 부탁하고 일정은 작가에게 맞춘다",
+    "star": true
+   },
+   {
+    "label": "맺음말",
+    "sents": [
+     7,
+     8
+    ],
+    "text": "와 준다면 고맙겠다고 하며 편지를 맺는다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Recently",
+   "so I’d like",
+   "We would be very grateful"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "a636b140e274b8ab",
+  "original_marks.json": "30aeb56fd4b907c0",
+  "passage_src.json": "97b5c0bc5f313165",
+  "study_portrait.json": "c0db4d5d69330da9",
+  "study_x.json": "802e5b9bb1abe5a4",
+  "topic_items.json": "1946ab9558924ae6",
+  "workbook_src.json": "f750e30672a7b23f"
+ }
+}

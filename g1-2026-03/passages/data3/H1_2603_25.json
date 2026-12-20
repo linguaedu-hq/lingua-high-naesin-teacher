@@ -1,0 +1,592 @@
+{
+ "meta": {
+  "id": "H1_2603_25",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 25,
+  "orig_type": "도표",
+  "words": 120,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "2023년 조사로 본 재택근무의 주요 이점",
+  "title_ko": "재택근무의 이점 순위",
+  "title_en": "What Workers Like Most About Working from Home",
+  "gist_ko": "2023년 세계 조사에서 근로자들은 재택근무의 가장 큰 이점으로 출퇴근이 없다는 점을 꼽았고, 회의가 줄어든다는 점은 가장 적게 꼽았다."
+ },
+ "kind": "chart",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The above graph shows the top benefits of working from home, based on a 2023 global survey of over 20,000 workers.",
+   "ko": "위 그래프는 2만 명이 넘는 근로자를 대상으로 한 2023년 세계 조사를 바탕으로 재택근무의 가장 큰 이점들을 보여 준다."
+  },
+  {
+   "n": 2,
+   "en": "The biggest benefit was ‘No Commute,’ chosen by just under 60 percent of respondents.",
+   "ko": "가장 큰 이점은 '출퇴근 없음'으로, 응답자의 60퍼센트에 조금 못 미치는 사람이 이것을 골랐다."
+  },
+  {
+   "n": 3,
+   "en": "‘Save on Gas and Lunch Costs’ came in second place, and ‘Flexibility over When I Work’ ranked third.",
+   "ko": "'기름값과 점심값 절약'이 2위, '일하는 시간을 정하는 유연성'이 3위였다."
+  },
+  {
+   "n": 4,
+   "en": "The percentage of respondents who selected ‘Less Time Getting Ready for Work’ was over 30 percent.",
+   "ko": "'출근 준비 시간 줄어듦'을 고른 응답자의 비율은 30퍼센트가 넘었다."
+  },
+  {
+   "n": 5,
+   "en": "The percentage of respondents citing ‘Individual Quiet Time’ was lower than that of those who selected ‘Spending More Time with Family and Friends.’",
+   "ko": "'혼자만의 조용한 시간'을 꼽은 응답자의 비율은 '가족 · 친구와 더 많은 시간 보내기'를 고른 응답자의 비율보다 낮았다(도표와 다름: 35.27% · 28.55%)."
+  },
+  {
+   "n": 6,
+   "en": "The gap between the percentage of respondents who selected ‘Fewer Meetings’ and that of those who selected ‘No Commute’ was about 50 percentage points.",
+   "ko": "'회의 감소'를 고른 응답자의 비율과 '출퇴근 없음'을 고른 응답자의 비율의 차이는 약 50퍼센트포인트였다."
+  }
+ ],
+ "topic": 1,
+ "gist": null,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "the top benefits of working from home"
+  },
+  {
+   "sent": 5,
+   "text": "was lower than that of those"
+  }
+ ],
+ "con": [],
+ "ref": [
+  {
+   "sent": 5,
+   "text": "that",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "The percentage",
+   "ko": "응답자의 비율"
+  },
+  {
+   "sent": 6,
+   "text": "that",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "the percentage",
+   "ko": "응답자의 비율"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 16,
+   "text": "shows",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "shows",
+   "wrong": [
+    "show"
+   ],
+   "rule": "주어 The above graph 가 단수이므로 shows 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 61,
+   "text": "based",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "based",
+   "wrong": [
+    "basing"
+   ],
+   "rule": "그래프가 조사에 바탕을 둔 것이므로 과거분사 based 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 38,
+   "text": "chosen",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "chosen",
+   "wrong": [
+    "choosing"
+   ],
+   "rule": "'출퇴근 없음'이 응답자에게 골라진 것이므로 과거분사 chosen 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 4,
+   "pos": 30,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사가 사람(응답자)이고 관계절 안에서 주어 노릇을 하므로 who 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 78,
+   "text": "was",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "was",
+   "wrong": [
+    "were"
+   ],
+   "rule": "주어의 중심 낱말 The percentage 가 단수이므로 was 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 30,
+   "text": "citing",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "citing",
+   "wrong": [
+    "cited"
+   ],
+   "rule": "응답자가 스스로 꼽는 것이므로 현재분사 citing 이 respondents 를 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 76,
+   "text": "that",
+   "cat": "대명사·재귀대명사",
+   "chip": "대명사·재귀대명사",
+   "right": "that",
+   "wrong": [
+    "those"
+   ],
+   "rule": "앞의 단수 명사 The percentage 를 다시 받으므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 120,
+   "text": "was",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "was",
+   "wrong": [
+    "were"
+   ],
+   "rule": "주어의 중심 낱말 The gap 이 단수이므로 was 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "benefits",
+   "sent": 1,
+   "ko": "이점, 혜택",
+   "gloss": "이점",
+   "syn": [
+    "advantage"
+   ],
+   "ant": [
+    "drawback"
+   ]
+  },
+  {
+   "text": "global",
+   "sent": 1,
+   "ko": "세계적인",
+   "gloss": "세계적인",
+   "syn": [
+    "worldwide"
+   ],
+   "ant": [
+    "local"
+   ]
+  },
+  {
+   "text": "survey",
+   "sent": 1,
+   "ko": "(설문) 조사",
+   "gloss": "(설문) 조사",
+   "syn": [
+    "poll"
+   ],
+   "ant": []
+  },
+  {
+   "text": "biggest",
+   "sent": 2,
+   "ko": "큰",
+   "gloss": "큰",
+   "syn": [
+    "large"
+   ],
+   "ant": [
+    "small"
+   ]
+  },
+  {
+   "text": "Commute",
+   "sent": 2,
+   "ko": "통근, 출퇴근",
+   "gloss": "통근",
+   "syn": [
+    "journey"
+   ],
+   "ant": []
+  },
+  {
+   "text": "chosen",
+   "sent": 2,
+   "ko": "고르다",
+   "gloss": "고르다",
+   "syn": [
+    "pick"
+   ],
+   "ant": [
+    "reject"
+   ]
+  },
+  {
+   "text": "respondents",
+   "sent": 2,
+   "ko": "응답자",
+   "gloss": "응답자",
+   "syn": [
+    "participant"
+   ],
+   "ant": []
+  },
+  {
+   "text": "Costs",
+   "sent": 3,
+   "ko": "비용",
+   "gloss": "비용",
+   "syn": [
+    "expense"
+   ],
+   "ant": []
+  },
+  {
+   "text": "Flexibility",
+   "sent": 3,
+   "ko": "유연성",
+   "gloss": "유연성",
+   "syn": [
+    "adaptability"
+   ],
+   "ant": [
+    "rigidity"
+   ]
+  },
+  {
+   "text": "ranked",
+   "sent": 3,
+   "ko": "(순위를) 차지하다",
+   "gloss": "(순위를) 차지하다",
+   "syn": [
+    "place"
+   ],
+   "ant": []
+  },
+  {
+   "text": "percentage",
+   "sent": 4,
+   "ko": "비율, 백분율",
+   "gloss": "비율",
+   "syn": [
+    "proportion"
+   ],
+   "ant": []
+  },
+  {
+   "text": "selected",
+   "sent": 4,
+   "ko": "고르다, 선택하다",
+   "gloss": "고르다",
+   "syn": [
+    "choose"
+   ],
+   "ant": [
+    "reject"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The above graph "
+   },
+   {
+    "t": "shows",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " the top "
+   },
+   {
+    "t": "benefits",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " of working from home, "
+   },
+   {
+    "t": "based",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " on a 2023 "
+   },
+   {
+    "t": "global",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "survey",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " of over 20,000 workers."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "biggest",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " benefit was ‘No "
+   },
+   {
+    "t": "Commute",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": ",’ "
+   },
+   {
+    "t": "chosen",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "chosen",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " by just under 60 percent of "
+   },
+   {
+    "t": "respondents",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "‘Save on Gas and Lunch "
+   },
+   {
+    "t": "Costs",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": "’ came in second place, and ‘"
+   },
+   {
+    "t": "Flexibility",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " over When I Work’ "
+   },
+   {
+    "t": "ranked",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " third."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "percentage",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " of respondents "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "selected",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " ‘Less Time Getting Ready for Work’ "
+   },
+   {
+    "t": "was",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " over 30 percent."
+   }
+  ],
+  [
+   {
+    "t": "The percentage of respondents "
+   },
+   {
+    "t": "citing",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " ‘Individual Quiet Time’ was lower than "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " of those who selected ‘Spending More Time with Family and Friends.’"
+   }
+  ],
+  [
+   {
+    "t": "The gap between the percentage of respondents who selected ‘Fewer Meetings’ and that of those who selected ‘No Commute’ "
+   },
+   {
+    "t": "was",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " about 50 percentage points."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도표 소개",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "2023년 세계 조사 · 재택근무의 주요 이점",
+    "star": false
+   },
+   {
+    "label": "순위",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "1위 출퇴근 없음 · 2위 기름값과 점심값 절약 · 3위 유연성",
+    "star": false
+   },
+   {
+    "label": "수치 비교",
+    "sents": [
+     4,
+     6
+    ],
+    "text": "출근 준비 시간 30% 넘음 · 조용한 시간과 가족 시간 · 회의 감소와의 차이",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "The biggest benefit",
+   "The percentage of respondents"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "88cd3d5c33c6d5c1",
+  "original_marks.json": "b9ba481745a778a6",
+  "passage_src.json": "d437648dcc52d7c3",
+  "study_portrait.json": "1c4d2299f0eb869b",
+  "study_x.json": "6df77792d96d702d",
+  "topic_items.json": "5177404af86bcb5e",
+  "workbook_src.json": "85be1b483f260755"
+ }
+}

@@ -1,0 +1,653 @@
+{
+ "meta": {
+  "id": "H1_2406_27",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 27,
+  "orig_type": "안내문 일치",
+  "words": 74,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "고메 베이킹 대회의 일정과 참가 방법 안내",
+  "title_ko": "제빵 대회 참가 안내",
+  "title_en": "Show Your Best Bake",
+  "gist_ko": "안내문은 고메 베이킹 대회의 일시와 장소, 온라인 등록 방법, 한 부문만 나가는 규칙, 상과 기념품을 알린다."
+ },
+ "kind": "notice",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Gourmet Baking Competition",
+   "ko": "고메 베이킹 대회"
+  },
+  {
+   "n": 2,
+   "en": "Get out your cookbooks and dust off your greatest baking recipes.",
+   "ko": "요리책을 꺼내 여러분이 가장 자신 있는 제빵 레시피의 먼지를 털어 보세요."
+  },
+  {
+   "n": 3,
+   "en": "When & Where",
+   "ko": "일시와 장소"
+  },
+  {
+   "n": 4,
+   "en": "• 5 p.m. - 7 p.m. Saturday, August 3rd",
+   "ko": "• 8월 3일(토) 오후 5시~7시"
+  },
+  {
+   "n": 5,
+   "en": "• Gourmet Baking Studio",
+   "ko": "• 고메 베이킹 스튜디오"
+  },
+  {
+   "n": 6,
+   "en": "Registration",
+   "ko": "등록"
+  },
+  {
+   "n": 7,
+   "en": "• Register online at www.bakeoff.org by July 25th.",
+   "ko": "• 7월 25일까지 대회 누리집에서 온라인으로 등록해 주세요."
+  },
+  {
+   "n": 8,
+   "en": "• Anyone can participate in the competition.",
+   "ko": "• 누구나 대회에 참가할 수 있어요."
+  },
+  {
+   "n": 9,
+   "en": "Categories",
+   "ko": "부문"
+  },
+  {
+   "n": 10,
+   "en": "• Pies, Cakes, and Cookies",
+   "ko": "• 파이, 케이크, 쿠키"
+  },
+  {
+   "n": 11,
+   "en": "• Each person can only enter one category.",
+   "ko": "• 한 사람은 한 부문에만 나갈 수 있어요."
+  },
+  {
+   "n": 12,
+   "en": "Prizes & Gifts",
+   "ko": "상과 선물"
+  },
+  {
+   "n": 13,
+   "en": "• Prizes will be given to the top three in each category.",
+   "ko": "• 부문마다 상위 3명에게 상을 줘요."
+  },
+  {
+   "n": 14,
+   "en": "• Souvenirs will be given to every participant.",
+   "ko": "• 참가자 모두에게 기념품을 드려요."
+  }
+ ],
+ "topic": 2,
+ "gist": 2,
+ "hl": [
+  {
+   "sent": 2,
+   "text": "and dust off your greatest baking recipes"
+  },
+  {
+   "sent": 4,
+   "text": "5 p.m. - 7 p.m. Saturday, August 3rd"
+  },
+  {
+   "sent": 7,
+   "text": "Register online at www.bakeoff.org by July 25th"
+  },
+  {
+   "sent": 8,
+   "text": "Anyone can participate in the competition"
+  },
+  {
+   "sent": 11,
+   "text": "Each person can only enter one category"
+  },
+  {
+   "sent": 13,
+   "text": "to the top three in each"
+  },
+  {
+   "sent": 14,
+   "text": "Souvenirs will be given to every participant"
+  }
+ ],
+ "con": [],
+ "ref": [],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 2,
+   "pos": 0,
+   "text": "Get",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "Get",
+   "wrong": [
+    "Getting"
+   ],
+   "rule": "주어 없이 요리책을 꺼내라고 권하는 명령문이라 동사원형 Get 으로 시작한다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 27,
+   "text": "dust",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "dust",
+   "wrong": [
+    "dusting"
+   ],
+   "rule": "and 가 명령문 동사 Get 과 dust 를 이어 주므로 같은 동사원형 dust 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 7,
+   "pos": 2,
+   "text": "Register",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "Register",
+   "wrong": [
+    "Registering"
+   ],
+   "rule": "등록하라고 알리는 명령문이라 동사원형 Register 로 시작한다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 8,
+   "pos": 9,
+   "text": "can participate",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "can participate",
+   "wrong": [
+    "can participating"
+   ],
+   "rule": "조동사 can 뒤에는 동사원형 participate 가 온다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 11,
+   "pos": 14,
+   "text": "can only enter",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "can only enter",
+   "wrong": [
+    "can only entering"
+   ],
+   "rule": "조동사 can 과 부사 only 뒤에는 동사원형 enter 가 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 13,
+   "pos": 9,
+   "text": "will be given",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "will be given",
+   "wrong": [
+    "will give"
+   ],
+   "rule": "상은 주어지는 대상이라 will 뒤에 be given 을 써서 수동태로 나타낸다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 14,
+   "pos": 12,
+   "text": "will be given",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "will be given",
+   "wrong": [
+    "will give"
+   ],
+   "rule": "기념품은 주어지는 대상이라 will 뒤에 be given 을 써서 수동태로 나타낸다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "cookbooks",
+   "sent": 2,
+   "ko": "요리책",
+   "gloss": "요리책",
+   "syn": [
+    "recipe book"
+   ],
+   "ant": []
+  },
+  {
+   "text": "recipes",
+   "sent": 2,
+   "ko": "조리법, 레시피",
+   "gloss": "조리법",
+   "syn": [
+    "formula"
+   ],
+   "ant": []
+  },
+  {
+   "text": "Registration",
+   "sent": 6,
+   "ko": "등록, 신청",
+   "gloss": "등록",
+   "syn": [
+    "enrollment"
+   ],
+   "ant": []
+  },
+  {
+   "text": "Register",
+   "sent": 7,
+   "ko": "등록하다, 신청하다",
+   "gloss": "등록하다",
+   "syn": [
+    "enroll"
+   ],
+   "ant": [
+    "withdraw"
+   ]
+  },
+  {
+   "text": "online",
+   "sent": 7,
+   "ko": "온라인으로, 인터넷으로",
+   "gloss": "온라인으로",
+   "syn": [
+    "on the Internet"
+   ],
+   "ant": [
+    "offline"
+   ]
+  },
+  {
+   "text": "participate",
+   "sent": 8,
+   "ko": "참가하다",
+   "gloss": "참가하다",
+   "syn": [
+    "join"
+   ],
+   "ant": [
+    "abstain"
+   ]
+  },
+  {
+   "text": "competition",
+   "sent": 8,
+   "ko": "대회, 시합",
+   "gloss": "대회",
+   "syn": [
+    "contest"
+   ],
+   "ant": [
+    "cooperation"
+   ]
+  },
+  {
+   "text": "Categories",
+   "sent": 9,
+   "ko": "부문, 범주",
+   "gloss": "부문",
+   "syn": [
+    "division"
+   ],
+   "ant": []
+  },
+  {
+   "text": "enter",
+   "sent": 11,
+   "ko": "(대회 · 부문에) 나가다, 참가하다",
+   "gloss": "(대회 · 부문에) 나가다",
+   "syn": [
+    "compete"
+   ],
+   "ant": [
+    "quit"
+   ]
+  },
+  {
+   "text": "Prizes",
+   "sent": 13,
+   "ko": "상, 상품",
+   "gloss": "상",
+   "syn": [
+    "award"
+   ],
+   "ant": [
+    "penalty"
+   ]
+  },
+  {
+   "text": "Souvenirs",
+   "sent": 14,
+   "ko": "기념품",
+   "gloss": "기념품",
+   "syn": [
+    "keepsake"
+   ],
+   "ant": []
+  },
+  {
+   "text": "participant",
+   "sent": 14,
+   "ko": "참가자",
+   "gloss": "참가자",
+   "syn": [
+    "entrant"
+   ],
+   "ant": [
+    "spectator"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Gourmet Baking Competition"
+   }
+  ],
+  [
+   {
+    "t": "Get",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " out your "
+   },
+   {
+    "t": "cookbooks",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "dust",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " off your greatest baking "
+   },
+   {
+    "t": "recipes",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "When & Where"
+   }
+  ],
+  [
+   {
+    "t": "• 5 p.m. - 7 p.m. Saturday, August 3rd"
+   }
+  ],
+  [
+   {
+    "t": "• Gourmet Baking Studio"
+   }
+  ],
+  [
+   {
+    "t": "Registration",
+    "c": "v",
+    "id": "v2"
+   }
+  ],
+  [
+   {
+    "t": "• "
+   },
+   {
+    "t": "Register",
+    "c": "g",
+    "id": "g3",
+    "kids": [
+     {
+      "t": "Register",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "online",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " at www.bakeoff.org by July 25th."
+   }
+  ],
+  [
+   {
+    "t": "• Anyone "
+   },
+   {
+    "t": "can participate",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "can "
+     },
+     {
+      "t": "participate",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " in the "
+   },
+   {
+    "t": "competition",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Categories",
+    "c": "v",
+    "id": "v7"
+   }
+  ],
+  [
+   {
+    "t": "• Pies, Cakes, and Cookies"
+   }
+  ],
+  [
+   {
+    "t": "• Each person "
+   },
+   {
+    "t": "can only enter",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "can only "
+     },
+     {
+      "t": "enter",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " one category."
+   }
+  ],
+  [
+   {
+    "t": "Prizes & Gifts"
+   }
+  ],
+  [
+   {
+    "t": "• "
+   },
+   {
+    "t": "Prizes",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "will be given",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " to the top three in each category."
+   }
+  ],
+  [
+   {
+    "t": "• "
+   },
+   {
+    "t": "Souvenirs",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "will be given",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " to every "
+   },
+   {
+    "t": "participant",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "행사 소개",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "고메 베이킹 대회 · 자신 있는 레시피로 참가 권유",
+    "star": true
+   },
+   {
+    "label": "일시 · 장소",
+    "sents": [
+     3,
+     5
+    ],
+    "text": "8월 3일(토) 오후 5~7시 · 고메 베이킹 스튜디오",
+    "star": false
+   },
+   {
+    "label": "참가 방법",
+    "sents": [
+     6,
+     11
+    ],
+    "text": "7월 25일까지 온라인 등록 · 누구나 참가 · 파이 · 케이크 · 쿠키 가운데 한 부문만",
+    "star": false
+   },
+   {
+    "label": "상품 · 혜택",
+    "sents": [
+     12,
+     14
+    ],
+    "text": "부문마다 상위 3명 상 · 참가자 모두 기념품",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "When & Where",
+   "Registration",
+   "Prizes & Gifts"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "11e5db597358f4a2",
+  "original_marks.json": "68aa61e40f1aaf1f",
+  "passage_src.json": "ead099014044d17d",
+  "study_portrait.json": "a971a3bb75f3a0bd",
+  "study_x.json": "fa149aec2d251dce",
+  "topic_items.json": "db8c3e613a318966",
+  "workbook_src.json": "1acfce9540d6d86a"
+ }
+}

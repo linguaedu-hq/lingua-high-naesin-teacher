@@ -1,0 +1,781 @@
+{
+ "meta": {
+  "id": "H1_2403_31",
+  "grade": "고1",
+  "year": 2024,
+  "month": 3,
+  "item_no": 31,
+  "orig_type": "빈칸",
+  "words": 124,
+  "exam": "2024학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "기후 변화에 따라 옮겨 가는 생물의 이동 능력",
+  "title_ko": "기후를 따라 움직이는 생물",
+  "title_en": "On the Move with the Climate",
+  "gist_ko": "기후가 바뀌면 생물은 살기 좋은 곳을 찾아 옮겨 가야 하며, 꼼짝하지 않는 듯한 생물도 어느 정도는 이동할 수 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Every species has certain climatic requirements — what degree of heat or cold it can endure, for example.",
+   "ko": "모든 종에게는 정해진 기후 조건이 있는데, 이를테면 더위나 추위를 어느 만큼 견디는가이다."
+  },
+  {
+   "n": 2,
+   "en": "When the climate changes, the places that satisfy those requirements change, too.",
+   "ko": "기후가 달라지면 그 조건에 맞는 장소들도 함께 달라진다."
+  },
+  {
+   "n": 3,
+   "en": "Species are forced to follow.",
+   "ko": "종은 어쩔 수 없이 그 장소를 뒤따라가야 한다."
+  },
+  {
+   "n": 4,
+   "en": "All creatures are capable of some degree of movement.",
+   "ko": "모든 생물은 어느 만큼은 옮겨 다닐 수 있다."
+  },
+  {
+   "n": 5,
+   "en": "Even creatures that appear immobile, like trees and barnacles, are capable of dispersal at some stage of their life — as a seed, in the case of the tree, or as a larva, in the case of the barnacle.",
+   "ko": "나무나 따개비처럼 꼼짝하지 않는 듯한 생물조차 일생의 어떤 시기에는 퍼져 나갈 수 있으니, 나무는 씨앗일 때, 따개비는 유충일 때 그렇다."
+  },
+  {
+   "n": 6,
+   "en": "A creature must get from the place it is born — often occupied by its parent — to a place where it can survive, grow, and reproduce.",
+   "ko": "생물은 흔히 부모가 차지하고 있는 태어난 곳을 떠나, 살아남고 자라며 번식할 수 있는 곳으로 가야 한다."
+  },
+  {
+   "n": 7,
+   "en": "From fossils, scientists know that even creatures like trees moved with surprising speed during past periods of climate change.",
+   "ko": "과학자들은 화석을 근거로, 나무 같은 생물조차 지난날 기후가 바뀌던 시기에 놀랄 만큼 빠르게 옮겨 갔다는 사실을 안다."
+  }
+ ],
+ "topic": 4,
+ "gist": 4,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "Species are forced to follow"
+  },
+  {
+   "sent": 4,
+   "text": "All creatures are capable of some degree of movement"
+  },
+  {
+   "sent": 7,
+   "text": "even creatures like trees moved with surprising speed"
+  }
+ ],
+ "con": [
+  {
+   "sent": 1,
+   "text": "for example",
+   "rel": "예시"
+  },
+  {
+   "sent": 2,
+   "text": "too",
+   "rel": "첨가"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 1,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "Every species",
+   "ko": "각각의 생물 종"
+  },
+  {
+   "sent": 2,
+   "text": "those requirements",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "certain climatic requirements",
+   "ko": "종마다 가진 정해진 기후 조건"
+  },
+  {
+   "sent": 6,
+   "text": "its parent",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "A creature",
+   "ko": "태어난 그 생물"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 14,
+   "text": "has",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "has",
+   "wrong": [
+    "have"
+   ],
+   "rule": "주어 Every species 는 every 가 붙어 단수로 받으므로 has 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 50,
+   "text": "what",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "what",
+   "wrong": [
+    "that"
+   ],
+   "rule": "what degree of ~ 는 '어느 정도의 ~'라는 뜻의 의문사 절이라 that 으로 바꿀 수 없다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 37,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 명사 the places 가 선행사이고 뒤 절에 주어가 없으니 that 이 맞다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 69,
+   "text": "change",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "change",
+   "wrong": [
+    "changes"
+   ],
+   "rule": "주어 the places 가 복수라 change 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 8,
+   "text": "are forced",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "are forced",
+   "wrong": [
+    "are forcing"
+   ],
+   "rule": "종이 어쩔 수 없이 따라가게 되는 쪽이라 수동태 are forced 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 14,
+   "text": "are",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "are",
+   "wrong": [
+    "is"
+   ],
+   "rule": "주어 All creatures 가 복수라 are 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 15,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "앞의 명사 creatures 가 선행사이고 뒤 절에 주어가 없으니 that 이 맞다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 38,
+   "text": "is born",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is born",
+   "wrong": [
+    "is bearing"
+   ],
+   "rule": "생물이 태어나는 쪽이라 수동의 is born 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 54,
+   "text": "occupied",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "occupied",
+   "wrong": [
+    "occupying"
+   ],
+   "rule": "장소가 부모에게 차지되는 쪽이라 과거분사 occupied 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 90,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "뒤 절이 빠진 말 없이 완전하므로 장소 a place 를 받는 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 30,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤 절이 완전하고 know 의 목적어가 되므로 명사절 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 7,
+   "pos": 61,
+   "text": "moved",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "moved",
+   "wrong": [
+    "move"
+   ],
+   "rule": "과거의 기후 변화 시기에 일어난 일이라 과거형 moved 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g13",
+   "sent": 7,
+   "pos": 72,
+   "text": "surprising",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "surprising",
+   "wrong": [
+    "surprised"
+   ],
+   "rule": "속도가 놀라움을 주는 쪽이라 현재분사 surprising 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "species",
+   "sent": 1,
+   "ko": "(생물의) 종",
+   "gloss": "(생물의) 종",
+   "syn": [
+    "kind"
+   ],
+   "ant": []
+  },
+  {
+   "text": "requirements",
+   "sent": 1,
+   "ko": "필요조건",
+   "gloss": "필요조건",
+   "syn": [
+    "need"
+   ],
+   "ant": []
+  },
+  {
+   "text": "endure",
+   "sent": 1,
+   "ko": "견디다",
+   "gloss": "견디다",
+   "syn": [
+    "bear"
+   ],
+   "ant": []
+  },
+  {
+   "text": "satisfy",
+   "sent": 2,
+   "ko": "충족시키다",
+   "gloss": "충족시키다",
+   "syn": [
+    "meet"
+   ],
+   "ant": [
+    "dissatisfy"
+   ]
+  },
+  {
+   "text": "capable",
+   "sent": 4,
+   "ko": "~할 수 있는",
+   "gloss": "~할 수 있는",
+   "syn": [
+    "able"
+   ],
+   "ant": [
+    "incapable"
+   ]
+  },
+  {
+   "text": "movement",
+   "sent": 4,
+   "ko": "움직임, 이동",
+   "gloss": "움직임",
+   "syn": [
+    "motion"
+   ],
+   "ant": [
+    "stillness"
+   ]
+  },
+  {
+   "text": "immobile",
+   "sent": 5,
+   "ko": "움직이지 않는",
+   "gloss": "움직이지 않는",
+   "syn": [
+    "motionless"
+   ],
+   "ant": [
+    "mobile"
+   ]
+  },
+  {
+   "text": "dispersal",
+   "sent": 5,
+   "ko": "퍼짐, 분산",
+   "gloss": "퍼짐",
+   "syn": [
+    "spread"
+   ],
+   "ant": [
+    "concentration"
+   ]
+  },
+  {
+   "text": "occupied",
+   "sent": 6,
+   "ko": "차지하다",
+   "gloss": "차지하다",
+   "syn": [
+    "inhabit"
+   ],
+   "ant": [
+    "vacate"
+   ]
+  },
+  {
+   "text": "survive",
+   "sent": 6,
+   "ko": "살아남다",
+   "gloss": "살아남다",
+   "syn": [
+    "live on"
+   ],
+   "ant": [
+    "die"
+   ]
+  },
+  {
+   "text": "reproduce",
+   "sent": 6,
+   "ko": "번식하다",
+   "gloss": "번식하다",
+   "syn": [
+    "breed"
+   ],
+   "ant": []
+  },
+  {
+   "text": "surprising",
+   "sent": 7,
+   "ko": "놀라운",
+   "gloss": "놀라운",
+   "syn": [
+    "amazing"
+   ],
+   "ant": [
+    "unsurprising"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Every "
+   },
+   {
+    "t": "species",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "has",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " certain climatic "
+   },
+   {
+    "t": "requirements",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " — "
+   },
+   {
+    "t": "what",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " degree of heat or cold it can "
+   },
+   {
+    "t": "endure",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "for example",
+    "c": "c",
+    "id": "c0",
+    "lab": "예시"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "When the climate changes, the places "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "satisfy",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " those requirements "
+   },
+   {
+    "t": "change",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "too",
+    "c": "c",
+    "id": "c1",
+    "lab": "첨가"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Species "
+   },
+   {
+    "t": "are forced",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " to follow."
+   }
+  ],
+  [
+   {
+    "t": "All creatures "
+   },
+   {
+    "t": "are",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "capable",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " of some degree of "
+   },
+   {
+    "t": "movement",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Even creatures "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " appear "
+   },
+   {
+    "t": "immobile",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": ", like trees and barnacles, are capable of "
+   },
+   {
+    "t": "dispersal",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " at some stage of their life — as a seed, in the case of the tree, or as a larva, in the case of the barnacle."
+   }
+  ],
+  [
+   {
+    "t": "A creature must get from the place it "
+   },
+   {
+    "t": "is born",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " — often "
+   },
+   {
+    "t": "occupied",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "occupied",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": " by its parent — to a place "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " it can "
+   },
+   {
+    "t": "survive",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": ", grow, and "
+   },
+   {
+    "t": "reproduce",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "From fossils, scientists know "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " even creatures like trees "
+   },
+   {
+    "t": "moved",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " with "
+   },
+   {
+    "t": "surprising",
+    "c": "g",
+    "id": "g13",
+    "kids": [
+     {
+      "t": "surprising",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " speed during past periods of climate change."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     3
+    ],
+    "text": "기후가 바뀌면 조건에 맞는 장소가 바뀌어 종도 따라가야 한다",
+    "star": false
+   },
+   {
+    "label": "주제 제시",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "모든 생물은 어느 정도 이동할 수 있다",
+    "star": true
+   },
+   {
+    "label": "예시",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "나무는 씨앗으로, 따개비는 유충으로 퍼져 나간다",
+    "star": false
+   },
+   {
+    "label": "부연",
+    "sents": [
+     6,
+     6
+    ],
+    "text": "태어난 곳을 떠나 살아남고 번식할 수 있는 곳으로 가야 한다",
+    "star": false
+   },
+   {
+    "label": "연구 결과",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "화석 — 과거 기후 변화 때 나무도 빠르게 이동했다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "All creatures",
+   "Even creatures",
+   "A creature must get",
+   "From fossils"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "7ae3de9d93ee7d9c",
+  "original_marks.json": "da67e9543e53afa7",
+  "passage_src.json": "7b893a0c1503ebdc",
+  "study_portrait.json": "fde6826427076dbb",
+  "study_x.json": "309b1fd1ce83843e",
+  "topic_items.json": "57e7d5490d35ffd9",
+  "workbook_src.json": "93218e1f9d412469"
+ }
+}

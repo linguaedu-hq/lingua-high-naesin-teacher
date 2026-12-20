@@ -1,0 +1,677 @@
+{
+ "meta": {
+  "id": "H1_2503_35",
+  "grade": "고1",
+  "year": 2025,
+  "month": 3,
+  "item_no": 35,
+  "orig_type": "무관한 문장",
+  "words": 151,
+  "exam": "2025학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "관객의 감정 반응을 이끄는 주인공과의 관계",
+  "title_ko": "관객이 주인공에게 마음을 쏟는 까닭",
+  "title_en": "Why We Care About Some Characters",
+  "gist_ko": "관객이 강한 감정을 느끼려면 인물을 우군이나 적으로 분명히 느끼고 그 인물에게 감정을 쏟아야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "What does it mean for a character to be a hero as opposed to a villain?",
+   "ko": "인물이 악당이 아니라 영웅이 된다는 것은 무슨 뜻인가?"
+  },
+  {
+   "n": 2,
+   "en": "In artistic and entertainment descriptions, it’s essential for the author to establish a positive relationship between a protagonist and the audience.",
+   "ko": "예술 작품과 오락물을 그릴 때는 작가가 주인공과 관객을 좋은 관계로 이어 주는 일이 꼭 필요하다."
+  },
+  {
+   "n": 3,
+   "en": "In order for tragedy or misfortune to draw out an emotional response in viewers, the character must be adjusted so as to be recognizable as either friend or enemy.",
+   "ko": "비극이나 불행이 보는 이의 감정 반응을 끌어내려면, 인물을 친구나 적 가운데 하나로 알아볼 수 있게 다듬어야 한다."
+  },
+  {
+   "n": 4,
+   "en": "Likewise, the line between friends and enemies is not clear in reality.",
+   "ko": "마찬가지로 현실에서도 친구와 적의 경계는 분명하지 않다."
+  },
+  {
+   "n": 5,
+   "en": "Whether the portrayal is fictional or documentary, we must feel that the protagonist is someone whose actions benefit us; the protagonist is, or would be, a worthy companion or valued ally.",
+   "ko": "묘사가 허구이든 기록이든, 우리는 주인공을 자기 행동으로 우리에게 이익을 주는 사람, 곧 가치 있는 동료나 소중한 우군이거나 그렇게 될 사람으로 느껴야 한다."
+  },
+  {
+   "n": 6,
+   "en": "Violent action films are often filled with dozens of incidental deaths of minor characters that draw out little response in the audience.",
+   "ko": "폭력적인 액션 영화는 흔히 단역 인물들의 부수적인 죽음 수십 건으로 가득 차 있는데, 관객은 그 죽음에 거의 반응하지 않는다."
+  },
+  {
+   "n": 7,
+   "en": "In order to feel strong emotions, the audience must be emotionally invested in a character as either ally or enemy.",
+   "ko": "강한 감정을 느끼려면 관객은 인물에게 우군으로든 적으로든 감정을 깊이 쏟아야 한다."
+  }
+ ],
+ "topic": 2,
+ "gist": 7,
+ "hl": [
+  {
+   "sent": 2,
+   "text": "it’s essential for the author to establish a positive relationship between a protagonist and the audience"
+  },
+  {
+   "sent": 7,
+   "text": "the audience must be emotionally invested in a character as either ally or enemy"
+  }
+ ],
+ "con": [
+  {
+   "sent": 4,
+   "text": "Likewise",
+   "rel": "비교"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 3,
+   "text": "the character",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "a protagonist",
+   "ko": "작품 속 주인공"
+  },
+  {
+   "sent": 5,
+   "text": "us",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "the audience",
+   "ko": "관객인 우리"
+  },
+  {
+   "sent": 6,
+   "text": "that",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "incidental deaths",
+   "ko": "단역 인물들의 부수적인 죽음"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 34,
+   "text": "to be",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to be",
+   "wrong": [
+    "being"
+   ],
+   "rule": "의미상 주어 for a character 뒤에 to부정사 to be 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 74,
+   "text": "to establish",
+   "cat": "가주어·가목적어",
+   "chip": "가주어·가목적어",
+   "right": "to establish",
+   "wrong": [
+    "establishing"
+   ],
+   "rule": "it 이 가주어이고, for the author 를 의미상 주어로 둔 to부정사 to establish 가 진주어다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 35,
+   "text": "to draw",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to draw",
+   "wrong": [
+    "drawing"
+   ],
+   "rule": "In order for 뒤에 의미상 주어 tragedy or misfortune 과 to부정사 to draw 가 와서 목적을 나타낸다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 103,
+   "text": "adjusted",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "adjusted",
+   "wrong": [
+    "adjusting"
+   ],
+   "rule": "인물은 다듬어지는 쪽이라 must be 뒤에 과거분사 adjusted 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 96,
+   "text": "whose",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "whose",
+   "wrong": [
+    "who"
+   ],
+   "rule": "뒤에 오는 명사 actions 가 선행사 someone 의 것임을 나타내므로 whose 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 110,
+   "text": "benefit",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "benefit",
+   "wrong": [
+    "benefits"
+   ],
+   "rule": "관계절의 주어 actions 가 복수라 benefit 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 31,
+   "text": "filled",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "filled",
+   "wrong": [
+    "filling"
+   ],
+   "rule": "영화는 채워지는 쪽이라 are 뒤에 과거분사 filled 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 96,
+   "text": "draw",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "draw",
+   "wrong": [
+    "draws"
+   ],
+   "rule": "관계절 that draw out 이 꾸미는 deaths 가 복수라 동사도 복수형 draw 다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 67,
+   "text": "invested",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "invested",
+   "wrong": [
+    "investing"
+   ],
+   "rule": "be invested in 꼴로 「~에 마음을 쏟다」를 나타내므로 be 뒤에 과거분사 invested 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "villain",
+   "sent": 1,
+   "ko": "악당",
+   "gloss": "악당",
+   "syn": [
+    "wrongdoer"
+   ],
+   "ant": [
+    "hero"
+   ]
+  },
+  {
+   "text": "essential",
+   "sent": 2,
+   "ko": "꼭 필요한",
+   "gloss": "꼭 필요한",
+   "syn": [
+    "vital"
+   ],
+   "ant": [
+    "unnecessary"
+   ]
+  },
+  {
+   "text": "establish",
+   "sent": 2,
+   "ko": "맺다, 세우다",
+   "gloss": "맺다",
+   "syn": [
+    "build"
+   ],
+   "ant": [
+    "destroy"
+   ]
+  },
+  {
+   "text": "positive",
+   "sent": 2,
+   "ko": "긍정적인",
+   "gloss": "긍정적인",
+   "syn": [
+    "favorable"
+   ],
+   "ant": [
+    "negative"
+   ]
+  },
+  {
+   "text": "protagonist",
+   "sent": 2,
+   "ko": "주인공",
+   "gloss": "주인공",
+   "syn": [
+    "hero"
+   ],
+   "ant": [
+    "antagonist"
+   ]
+  },
+  {
+   "text": "tragedy",
+   "sent": 3,
+   "ko": "비극",
+   "gloss": "비극",
+   "syn": [
+    "disaster"
+   ],
+   "ant": [
+    "comedy"
+   ]
+  },
+  {
+   "text": "misfortune",
+   "sent": 3,
+   "ko": "불행",
+   "gloss": "불행",
+   "syn": [
+    "bad luck"
+   ],
+   "ant": [
+    "fortune"
+   ]
+  },
+  {
+   "text": "adjusted",
+   "sent": 3,
+   "ko": "다듬다, 조정하다",
+   "gloss": "다듬다",
+   "syn": [
+    "modify"
+   ],
+   "ant": []
+  },
+  {
+   "text": "recognizable",
+   "sent": 3,
+   "ko": "알아볼 수 있는",
+   "gloss": "알아볼 수 있는",
+   "syn": [
+    "identifiable"
+   ],
+   "ant": [
+    "unrecognizable"
+   ]
+  },
+  {
+   "text": "fictional",
+   "sent": 5,
+   "ko": "허구의",
+   "gloss": "허구의",
+   "syn": [
+    "imaginary"
+   ],
+   "ant": [
+    "factual"
+   ]
+  },
+  {
+   "text": "worthy",
+   "sent": 5,
+   "ko": "가치 있는",
+   "gloss": "가치 있는",
+   "syn": [
+    "valuable"
+   ],
+   "ant": [
+    "worthless"
+   ]
+  },
+  {
+   "text": "ally",
+   "sent": 5,
+   "ko": "우군, 같은 편",
+   "gloss": "우군",
+   "syn": [
+    "supporter"
+   ],
+   "ant": [
+    "enemy"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "What does it mean for a character "
+   },
+   {
+    "t": "to be",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " a hero as opposed to a "
+   },
+   {
+    "t": "villain",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": "?"
+   }
+  ],
+  [
+   {
+    "t": "In artistic and entertainment descriptions, it’s "
+   },
+   {
+    "t": "essential",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " for the author "
+   },
+   {
+    "t": "to establish",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "establish",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "positive",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " relationship between a "
+   },
+   {
+    "t": "protagonist",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " and the audience."
+   }
+  ],
+  [
+   {
+    "t": "In order for "
+   },
+   {
+    "t": "tragedy",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " or "
+   },
+   {
+    "t": "misfortune",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to draw",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " out an emotional response in viewers, the character must be "
+   },
+   {
+    "t": "adjusted",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "adjusted",
+      "c": "v",
+      "id": "v7"
+     }
+    ]
+   },
+   {
+    "t": " so as to be "
+   },
+   {
+    "t": "recognizable",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " as either friend or enemy."
+   }
+  ],
+  [
+   {
+    "t": "Likewise",
+    "c": "c",
+    "id": "c0",
+    "lab": "비교"
+   },
+   {
+    "t": ", the line between friends and enemies is not clear in reality."
+   }
+  ],
+  [
+   {
+    "t": "Whether the portrayal is "
+   },
+   {
+    "t": "fictional",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " or documentary, we must feel that the protagonist is someone "
+   },
+   {
+    "t": "whose",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " actions "
+   },
+   {
+    "t": "benefit",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " us; the protagonist is, or would be, a "
+   },
+   {
+    "t": "worthy",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " companion or valued "
+   },
+   {
+    "t": "ally",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Violent action films are often "
+   },
+   {
+    "t": "filled",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " with dozens of incidental deaths of minor characters that "
+   },
+   {
+    "t": "draw",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " out little response in the audience."
+   }
+  ],
+  [
+   {
+    "t": "In order to feel strong emotions, the audience must be emotionally "
+   },
+   {
+    "t": "invested",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " in a character as either ally or enemy."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "영웅과 악당의 차이 → 작가는 주인공과 관객을 좋은 관계로 이어야 한다",
+    "star": false
+   },
+   {
+    "label": "부연 1",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "감정 반응을 끌어내려면 인물을 친구나 적으로 알아보게 다듬는다",
+    "star": false
+   },
+   {
+    "label": "관계없는 문장",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "현실의 친구와 적의 경계 — 작품 속 인물 이야기와 관계없음",
+    "star": false
+   },
+   {
+    "label": "부연 2",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "주인공 = 우리에게 이로운 동료 · 우군 / 단역의 죽음에는 반응이 거의 없음",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "강한 감정 = 인물에게 우군이나 적으로 감정을 쏟을 때",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "In order for",
+   "Likewise",
+   "Whether",
+   "In order to feel"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "366f9cce9b84e952",
+  "original_marks.json": "eb32ab23cb07e2a7",
+  "passage_src.json": "b80b86584fc36309",
+  "study_portrait.json": "addb64fa8c73d3b7",
+  "study_x.json": "3956b2592dedb2b0",
+  "topic_items.json": "9f1c0f79ab676533",
+  "workbook_src.json": "b938551e6b689964"
+ }
+}

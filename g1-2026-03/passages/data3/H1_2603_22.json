@@ -1,0 +1,752 @@
+{
+ "meta": {
+  "id": "H1_2603_22",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 22,
+  "orig_type": "요지",
+  "words": 133,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "평생에 걸쳐 바뀔 수 있는 입맛",
+  "title_ko": "평생 바뀌는 입맛",
+  "title_en": "Your Taste Can Change at Any Age",
+  "gist_ko": "입맛은 뇌의 적응력 덕분에 평생 바뀔 수 있으므로 어른도 반복해서 먹어 보며 나쁜 식습관을 고칠 수 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Despite learned eating behaviors that are formed in early childhood and inborn biological differences, taste preferences can be changed throughout our lives due to neuroplasticity, our brain’s amazing adaptability: There is far more flexibility in our food behaviors than most think, even as we age.",
+   "ko": "어린 시절에 형성되어 몸에 밴 식습관과 태어날 때부터 지닌 생물학적 차이가 있어도, 환경에 맞춰 스스로 바뀌는 뇌의 힘, 곧 신경 가소성 덕분에 입맛은 평생 변할 수 있으니, 나이가 들어도 우리의 식습관은 대부분의 사람이 생각하는 것보다 훨씬 더 유연하다."
+  },
+  {
+   "n": 2,
+   "en": "This is terrific news for adventurous eaters who want to expand their dinner menu — it’s a big, tasty world out there! — but it’s amazing news for those eager to break poor diet habits.",
+   "ko": "이는 저녁 메뉴를 넓히고 싶은 모험심 많은 사람들에게 아주 반가운 소식이지만(세상에는 크고 맛있는 음식이 가득하니까!), 나쁜 식습관을 끊고 싶어 하는 사람들에게는 그야말로 놀라운 소식이다."
+  },
+  {
+   "n": 3,
+   "en": "Just as kids gradually learn to like nutritious foods, so, too, can adults readjust their taste.",
+   "ko": "아이들이 영양가 있는 음식을 점차 좋아하게 되는 것처럼, 어른들도 입맛을 다시 맞출 수 있다."
+  },
+  {
+   "n": 4,
+   "en": "Many who switch from processed grain foods like white bread and white rice to whole grain types, for instance, gradually learn to prefer the nutty flavors and chewy textures.",
+   "ko": "예를 들어 흰 빵이나 흰쌀처럼 가공한 곡물 음식을 먹다가 통곡물 음식으로 바꾼 많은 사람은 점차 고소한 맛과 쫄깃한 식감을 더 좋아하게 된다."
+  },
+  {
+   "n": 5,
+   "en": "Repeated exposure — and a willingness to change — is the key.",
+   "ko": "반복된 노출, 그리고 바꾸려는 의지가 핵심이다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "taste preferences can be changed throughout our lives"
+  },
+  {
+   "sent": 3,
+   "text": "so, too, can adults readjust their taste"
+  },
+  {
+   "sent": 5,
+   "text": "Repeated exposure"
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 4,
+   "text": "for instance",
+   "rel": "예시"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "taste preferences can be changed throughout our lives",
+   "ko": "입맛이 평생에 걸쳐 바뀔 수 있다는 사실"
+  },
+  {
+   "sent": 3,
+   "text": "their",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "adults",
+   "ko": "어른들"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 8,
+   "text": "learned",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "learned",
+   "wrong": [
+    "learning"
+   ],
+   "rule": "식습관이 학습되어 몸에 밴 것이므로 명사 behaviors 를 앞에서 꾸미는 과거분사 learned 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 33,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "선행사 behaviors 뒤에서 주어가 빠진 절을 이끌어야 하므로 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 38,
+   "text": "are formed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "are formed",
+   "wrong": [
+    "form"
+   ],
+   "rule": "식습관이 형성되는 대상이므로 수동태 are formed 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 1,
+   "pos": 125,
+   "text": "be changed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "be changed",
+   "wrong": [
+    "change"
+   ],
+   "rule": "입맛이 바뀌는 쪽이므로 can 다음에 be + 과거분사 꼴인 be changed 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 1,
+   "pos": 224,
+   "text": "far",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "far",
+   "wrong": [
+    "very"
+   ],
+   "rule": "비교급 more 를 강조할 때는 very 가 아니라 far 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 2,
+   "pos": 45,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 eaters 가 사람이고 뒤에 주어가 빠진 절이 오므로 who 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 2,
+   "pos": 54,
+   "text": "to expand",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to expand",
+   "wrong": [
+    "expanding"
+   ],
+   "rule": "동사 want 다음에는 to부정사가 와야 하므로 to expand 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 2,
+   "pos": 153,
+   "text": "eager",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "eager",
+   "wrong": [
+    "eagerly"
+   ],
+   "rule": "those 를 뒤에서 꾸미는 말이므로 부사가 아니라 형용사 eager 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 3,
+   "pos": 29,
+   "text": "to like",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to like",
+   "wrong": [
+    "liking"
+   ],
+   "rule": "learn 뒤에 to부정사를 이어 「~하게 되다」를 나타내므로 to like 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g10",
+   "sent": 3,
+   "pos": 64,
+   "text": "can adults",
+   "cat": "도치·강조",
+   "chip": "도치·강조",
+   "right": "can adults",
+   "wrong": [
+    "adults can"
+   ],
+   "rule": "so, too 가 문장 앞에 나와 조동사 can 이 주어 adults 앞에 오므로 can adults 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 4,
+   "pos": 5,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 Many 가 사람들을 뜻하므로 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 4,
+   "pos": 127,
+   "text": "to prefer",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to prefer",
+   "wrong": [
+    "preferring"
+   ],
+   "rule": "learn 뒤에 to부정사가 와 「~하게 되다」를 나타내므로 to prefer 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 5,
+   "pos": 50,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "대시 사이 어구는 덧붙인 말이고 주어 Repeated exposure 가 단수이므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "inborn",
+   "sent": 1,
+   "ko": "타고난",
+   "gloss": "타고난",
+   "syn": [
+    "innate"
+   ],
+   "ant": [
+    "acquired"
+   ]
+  },
+  {
+   "text": "preferences",
+   "sent": 1,
+   "ko": "선호, 좋아하는 것",
+   "gloss": "선호",
+   "syn": [
+    "liking"
+   ],
+   "ant": [
+    "aversion"
+   ]
+  },
+  {
+   "text": "adaptability",
+   "sent": 1,
+   "ko": "적응력",
+   "gloss": "적응력",
+   "syn": [
+    "flexibility"
+   ],
+   "ant": [
+    "rigidity"
+   ]
+  },
+  {
+   "text": "terrific",
+   "sent": 2,
+   "ko": "아주 좋은, 훌륭한",
+   "gloss": "아주 좋은",
+   "syn": [
+    "wonderful"
+   ],
+   "ant": [
+    "terrible"
+   ]
+  },
+  {
+   "text": "adventurous",
+   "sent": 2,
+   "ko": "모험심 많은",
+   "gloss": "모험심 많은",
+   "syn": [
+    "daring"
+   ],
+   "ant": [
+    "cautious"
+   ]
+  },
+  {
+   "text": "expand",
+   "sent": 2,
+   "ko": "넓히다, 늘리다",
+   "gloss": "넓히다",
+   "syn": [
+    "broaden"
+   ],
+   "ant": [
+    "narrow"
+   ]
+  },
+  {
+   "text": "eager",
+   "sent": 2,
+   "ko": "간절히 바라는",
+   "gloss": "간절히 바라는",
+   "syn": [
+    "keen"
+   ],
+   "ant": [
+    "reluctant"
+   ]
+  },
+  {
+   "text": "gradually",
+   "sent": 3,
+   "ko": "점차, 서서히",
+   "gloss": "점차",
+   "syn": [
+    "slowly"
+   ],
+   "ant": [
+    "suddenly"
+   ]
+  },
+  {
+   "text": "nutritious",
+   "sent": 3,
+   "ko": "영양가 있는",
+   "gloss": "영양가 있는",
+   "syn": [
+    "healthy"
+   ],
+   "ant": [
+    "unhealthy"
+   ]
+  },
+  {
+   "text": "processed",
+   "sent": 4,
+   "ko": "가공된",
+   "gloss": "가공된",
+   "syn": [
+    "refined"
+   ],
+   "ant": [
+    "unprocessed"
+   ]
+  },
+  {
+   "text": "exposure",
+   "sent": 5,
+   "ko": "노출, 접함",
+   "gloss": "노출",
+   "syn": [
+    "contact"
+   ],
+   "ant": []
+  },
+  {
+   "text": "willingness",
+   "sent": 5,
+   "ko": "기꺼이 하려는 마음",
+   "gloss": "기꺼이 하려는 마음",
+   "syn": [
+    "readiness"
+   ],
+   "ant": [
+    "reluctance"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Despite "
+   },
+   {
+    "t": "learned",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " eating behaviors "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "are formed",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " in early childhood and "
+   },
+   {
+    "t": "inborn",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " biological differences, taste "
+   },
+   {
+    "t": "preferences",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " can "
+   },
+   {
+    "t": "be changed",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " throughout our lives due to neuroplasticity, our brain’s amazing "
+   },
+   {
+    "t": "adaptability",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": ": There is "
+   },
+   {
+    "t": "far",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " more flexibility in our food behaviors than most think, even as we age."
+   }
+  ],
+  [
+   {
+    "t": "This is "
+   },
+   {
+    "t": "terrific",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " news for "
+   },
+   {
+    "t": "adventurous",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " eaters "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " want "
+   },
+   {
+    "t": "to expand",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "expand",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " their dinner menu — it’s a big, tasty world out there! — "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " it’s amazing news for those "
+   },
+   {
+    "t": "eager",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "eager",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " to break poor diet habits."
+   }
+  ],
+  [
+   {
+    "t": "Just as kids "
+   },
+   {
+    "t": "gradually",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " learn "
+   },
+   {
+    "t": "to like",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "nutritious",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " foods, so, too, "
+   },
+   {
+    "t": "can adults",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " readjust their taste."
+   }
+  ],
+  [
+   {
+    "t": "Many "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " switch from "
+   },
+   {
+    "t": "processed",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " grain foods like white bread and white rice to whole grain types, "
+   },
+   {
+    "t": "for instance",
+    "c": "c",
+    "id": "c1",
+    "lab": "예시"
+   },
+   {
+    "t": ", gradually learn "
+   },
+   {
+    "t": "to prefer",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " the nutty flavors and chewy textures."
+   }
+  ],
+  [
+   {
+    "t": "Repeated "
+   },
+   {
+    "t": "exposure",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " — and a "
+   },
+   {
+    "t": "willingness",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " to change — "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " the key."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주장",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "입맛은 뇌의 적응력 덕분에 평생 바뀔 수 있다",
+    "star": true
+   },
+   {
+    "label": "부연",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "식습관을 고치려는 사람에게 좋은 소식이며 어른도 입맛을 다시 맞출 수 있다",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "통곡물로 바꾼 사람들은 점차 그 맛을 좋아하게 된다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "반복된 노출과 바꾸려는 의지가 핵심이다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "This is terrific news",
+   "for instance",
+   "Repeated exposure"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "d31e0ea408e67e24",
+  "original_marks.json": "02e5ee19b2681f17",
+  "passage_src.json": "f6ebf6f3f3c63113",
+  "study_portrait.json": "d85b92900a1b5d1c",
+  "study_x.json": "cee8cbcea7462ab7",
+  "topic_items.json": "243de6ba08dd4881",
+  "workbook_src.json": "9c11d6781c81b1cc"
+ }
+}

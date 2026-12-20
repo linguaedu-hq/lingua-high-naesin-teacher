@@ -1,0 +1,722 @@
+{
+ "meta": {
+  "id": "H1_2603_36",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 36,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "단순함을 좇는 생각이 없애는 일상의 습관",
+  "title_ko": "단순함이 지우는 습관",
+  "title_en": "The Hidden Cost of Less Is More",
+  "gist_ko": "「적을수록 좋다」는 사고방식 때문에 일상생활의 어떤 습관들이 서서히 사라진다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Initially the catchphrase “less is more” had a simple meaning.",
+   "ko": "처음에 「적을수록 더 좋다」라는 표어는 뜻이 단순했다."
+  },
+  {
+   "n": 2,
+   "en": "First mentioned in Robert Browning’s poem “Andrea del Sarto,” it suggests that everything simple is better and more beautiful than the complex and tangled.",
+   "ko": "로버트 브라우닝의 시 「Andrea del Sarto」에서 처음 언급된 이 표어는, 단순한 것이라면 무엇이든 복잡하고 얽히고설킨 것에 비해 뛰어나고 아름답다는 의미를 지닌다."
+  },
+  {
+   "n": 3,
+   "en": "Nowadays this phrase is heard often — maybe even too often.",
+   "ko": "요즘 이 문구는 자주, 어쩌면 지나치게 자주 들린다."
+  },
+  {
+   "n": 4,
+   "en": "But it’s important to recognize that the way of thinking that lies behind these words slowly extinguishes certain habits from our daily life.",
+   "ko": "하지만 이 말 뒤에 놓인 사고방식이 우리 일상생활에서 어떤 습관들을 서서히 없애고 있다는 점을 알아차리는 일이 중요하다."
+  },
+  {
+   "n": 5,
+   "en": "For example, think about the heavy, massive radio receivers that existed back in the day.",
+   "ko": "예를 들어, 예전에 있던 무겁고 커다란 라디오 수신기를 떠올려 보라."
+  },
+  {
+   "n": 6,
+   "en": "Over time, many of their buttons became viewed as “extra” and were removed, and with each reduction these devices eventually developed into the phones in our pockets.",
+   "ko": "시간이 흐르면서 그 수신기의 많은 버튼이 「여분」으로 여겨져 없어졌고, 버튼이 하나씩 줄어들 때마다 이 기기들은 결국 우리 주머니 속 휴대폰으로 발전했다."
+  },
+  {
+   "n": 7,
+   "en": "The scale of the object became smaller, and the functions of the buttons got lost in the three-dot menus and multilayered folders of our phones.",
+   "ko": "물건의 크기는 더 작아졌고, 버튼이 하던 기능은 휴대폰의 점 세 개짜리 메뉴와 여러 겹의 폴더 속으로 사라져 버렸다."
+  }
+ ],
+ "topic": 4,
+ "gist": 4,
+ "hl": [
+  {
+   "sent": 4,
+   "text": "slowly extinguishes certain habits from our daily life"
+  },
+  {
+   "sent": 7,
+   "text": "the functions of the buttons got lost"
+  }
+ ],
+ "con": [
+  {
+   "sent": 4,
+   "text": "But",
+   "rel": "역접"
+  },
+  {
+   "sent": 5,
+   "text": "For example",
+   "rel": "예시"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "the catchphrase",
+   "ko": "적을수록 좋다는 표어"
+  },
+  {
+   "sent": 3,
+   "text": "this phrase",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "the catchphrase",
+   "ko": "적을수록 좋다는 표어"
+  },
+  {
+   "sent": 4,
+   "text": "these words",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "less is more",
+   "ko": "적을수록 더 좋다는 말"
+  },
+  {
+   "sent": 6,
+   "text": "these devices",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "radio receivers",
+   "ko": "예전의 라디오 수신기"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 2,
+   "pos": 6,
+   "text": "mentioned",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "mentioned",
+   "wrong": [
+    "mentioning"
+   ],
+   "rule": "주어인 표어가 언급되는 대상이므로 과거분사로 시작하는 분사구문 mentioned 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 65,
+   "text": "suggests",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "suggests",
+   "wrong": [
+    "suggest"
+   ],
+   "rule": "주어 it 이 단수이므로 suggests 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 74,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤에 빠진 말이 없는 절이 suggests 의 목적어가 되므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 21,
+   "text": "is heard",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "is heard",
+   "wrong": [
+    "hears"
+   ],
+   "rule": "문구는 사람들에게 들리는 대상이므로 수동태 is heard 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 19,
+   "text": "to recognize",
+   "cat": "가주어·가목적어",
+   "chip": "가주어·가목적어",
+   "right": "to recognize",
+   "wrong": [
+    "recognize"
+   ],
+   "rule": "it 이 가주어이고 진주어가 뒤에 오므로 to부정사 to recognize 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 62,
+   "text": "lies",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "lies",
+   "wrong": [
+    "lie"
+   ],
+   "rule": "관계대명사 that 의 선행사 the way of thinking 이 단수이므로 lies 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 93,
+   "text": "extinguishes",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "extinguishes",
+   "wrong": [
+    "extinguish"
+   ],
+   "rule": "긴 주어의 중심 낱말 way 가 단수이므로 본동사는 extinguishes 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 60,
+   "text": "that",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "radio receivers 를 꾸미는 절에 주어가 빠져 있어 that 이 그 절의 주어 구실을 한다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 40,
+   "text": "viewed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "viewed",
+   "wrong": [
+    "viewing"
+   ],
+   "rule": "버튼이 여분으로 여겨지는 대상이므로 became 뒤에 과거분사 viewed 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 62,
+   "text": "were removed",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "were removed",
+   "wrong": [
+    "removed"
+   ],
+   "rule": "버튼이 없어지는 대상이므로 수동태 were removed 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 31,
+   "text": "smaller",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "smaller",
+   "wrong": [
+    "more smaller"
+   ],
+   "rule": "small 의 비교급은 smaller 이고 more 를 함께 쓰지 않는다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Initially",
+   "sent": 1,
+   "ko": "처음에",
+   "gloss": "처음에",
+   "syn": [
+    "originally"
+   ],
+   "ant": [
+    "finally"
+   ]
+  },
+  {
+   "text": "suggests",
+   "sent": 2,
+   "ko": "뜻하다, 암시하다",
+   "gloss": "뜻하다",
+   "syn": [
+    "imply"
+   ],
+   "ant": []
+  },
+  {
+   "text": "complex",
+   "sent": 2,
+   "ko": "복잡한",
+   "gloss": "복잡한",
+   "syn": [
+    "complicated"
+   ],
+   "ant": [
+    "simple"
+   ]
+  },
+  {
+   "text": "tangled",
+   "sent": 2,
+   "ko": "뒤얽힌",
+   "gloss": "뒤얽힌",
+   "syn": [
+    "messy"
+   ],
+   "ant": [
+    "neat"
+   ]
+  },
+  {
+   "text": "recognize",
+   "sent": 4,
+   "ko": "알아차리다, 인식하다",
+   "gloss": "알아차리다",
+   "syn": [
+    "realize"
+   ],
+   "ant": [
+    "overlook"
+   ]
+  },
+  {
+   "text": "extinguishes",
+   "sent": 4,
+   "ko": "소멸시키다, 없애다",
+   "gloss": "소멸시키다",
+   "syn": [
+    "eliminate"
+   ],
+   "ant": [
+    "create"
+   ]
+  },
+  {
+   "text": "habits",
+   "sent": 4,
+   "ko": "습관",
+   "gloss": "습관",
+   "syn": [
+    "custom"
+   ],
+   "ant": []
+  },
+  {
+   "text": "massive",
+   "sent": 5,
+   "ko": "거대한, 육중한",
+   "gloss": "거대한",
+   "syn": [
+    "huge"
+   ],
+   "ant": [
+    "tiny"
+   ]
+  },
+  {
+   "text": "reduction",
+   "sent": 6,
+   "ko": "축소, 줄임",
+   "gloss": "축소",
+   "syn": [
+    "cutback"
+   ],
+   "ant": [
+    "expansion"
+   ]
+  },
+  {
+   "text": "devices",
+   "sent": 6,
+   "ko": "기기, 장치",
+   "gloss": "기기",
+   "syn": [
+    "machine"
+   ],
+   "ant": []
+  },
+  {
+   "text": "eventually",
+   "sent": 6,
+   "ko": "결국, 마침내",
+   "gloss": "결국",
+   "syn": [
+    "finally"
+   ],
+   "ant": [
+    "initially"
+   ]
+  },
+  {
+   "text": "scale",
+   "sent": 7,
+   "ko": "크기, 규모",
+   "gloss": "크기",
+   "syn": [
+    "size"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Initially",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " the catchphrase “less is more” had a simple meaning."
+   }
+  ],
+  [
+   {
+    "t": "First "
+   },
+   {
+    "t": "mentioned",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " in Robert Browning’s poem “Andrea del Sarto,” it "
+   },
+   {
+    "t": "suggests",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "suggests",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " everything simple is better and more beautiful than the "
+   },
+   {
+    "t": "complex",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " and "
+   },
+   {
+    "t": "tangled",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Nowadays this phrase "
+   },
+   {
+    "t": "is heard",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " often — maybe even too often."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " it’s important "
+   },
+   {
+    "t": "to recognize",
+    "c": "g",
+    "id": "g5",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "recognize",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " that the way of thinking that "
+   },
+   {
+    "t": "lies",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " behind these words slowly "
+   },
+   {
+    "t": "extinguishes",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "extinguishes",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " certain "
+   },
+   {
+    "t": "habits",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " from our daily life."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c1",
+    "lab": "예시"
+   },
+   {
+    "t": ", think about the heavy, "
+   },
+   {
+    "t": "massive",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " radio receivers "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " existed back in the day."
+   }
+  ],
+  [
+   {
+    "t": "Over time, many of their buttons became "
+   },
+   {
+    "t": "viewed",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " as “extra” and "
+   },
+   {
+    "t": "were removed",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": ", and with each "
+   },
+   {
+    "t": "reduction",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " these "
+   },
+   {
+    "t": "devices",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "eventually",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " developed into the phones in our pockets."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "scale",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " of the object became "
+   },
+   {
+    "t": "smaller",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": ", and the functions of the buttons got lost in the three-dot menus and multilayered folders of our phones."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "적을수록 좋다는 표어는 처음에 단순한 것이 더 낫다는 뜻이었다",
+    "star": false
+   },
+   {
+    "label": "주제 제시",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "이 말 뒤의 사고방식이 일상의 어떤 습관을 서서히 없앤다",
+    "star": true
+   },
+   {
+    "label": "예시",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "버튼이 많던 라디오가 버튼을 줄이며 휴대폰으로 바뀌었다",
+    "star": false
+   },
+   {
+    "label": "결과",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "물건은 작아지고 버튼의 기능은 메뉴와 폴더 속으로 사라졌다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "Nowadays this phrase",
+   "For example",
+   "The scale of the object"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "6ce205a31389d582",
+  "check_conf.json": "93f45647ea44ec8e",
+  "original_marks.json": "43792a50ca6f762f",
+  "passage_src.json": "1dbcb84054a80dc1",
+  "source_restored.json": "534ee462414e9ee4",
+  "study_portrait.json": "91786acd10b2fde1",
+  "study_x.json": "f9ac62c85b940bb2",
+  "topic_items.json": "4c8e612abb929b66",
+  "workbook_src.json": "afcf0939e4c95e8b"
+ }
+}

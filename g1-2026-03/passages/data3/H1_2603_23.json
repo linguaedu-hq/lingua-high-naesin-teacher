@@ -1,0 +1,767 @@
+{
+ "meta": {
+  "id": "H1_2603_23",
+  "grade": "고1",
+  "year": 2026,
+  "month": 3,
+  "item_no": 23,
+  "orig_type": "주제",
+  "words": 139,
+  "exam": "2026학년도 3월 전국연합학력평가 고1 영어",
+  "topic_ko": "나이에 따라 달라지는 청소년의 동조",
+  "title_ko": "나이에 따라 달라지는 동조",
+  "title_en": "When Teens Follow the Crowd Most",
+  "gist_ko": "청소년의 동조는 14살 무렵 가장 강했다가 나이가 들수록 줄어들어, 또래 집단의 영향력은 나이에 따라 다르다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Conformity in the teenage years has been studied by putting young people in situations where they are asked to make a choice or decision where that appears to go against what everyone else in the group is saying.",
+   "ko": "10대 시절의 동조는, 무리의 다른 모든 사람이 하는 말을 거스르는 것처럼 보이는 선택이나 결정을 하도록 요구받는 상황에 청소년들을 놓아 보는 방식으로 연구되어 왔다."
+  },
+  {
+   "n": 2,
+   "en": "The fascinating thing about the results of these studies is that conformity is not spread equally across all age groups.",
+   "ko": "이 연구 결과에서 흥미로운 점은 동조가 모든 연령 집단에 고르게 나타나지 않는다는 것이다."
+  },
+  {
+   "n": 3,
+   "en": "Thus, the willingness to go along with others reaches a peak around the age of 14.",
+   "ko": "따라서 남을 따르려는 마음은 14살 무렵에 정점에 이른다."
+  },
+  {
+   "n": 4,
+   "en": "After that, this tendency decreases, so that by 16 or 17, young people are much more able to disagree with the group and to stand up for their own opinion.",
+   "ko": "그 뒤로 이 경향은 줄어들어, 16살이나 17살이 되면 청소년들은 무리와 다른 의견을 내고 자기 의견을 지키는 일을 훨씬 더 잘하게 된다."
+  },
+  {
+   "n": 5,
+   "en": "This is an important finding.",
+   "ko": "이것은 중요한 발견이다."
+  },
+  {
+   "n": 6,
+   "en": "It demonstrates that the influence of the peer group is not the same across all ages.",
+   "ko": "이 발견은 또래 집단의 영향력이 모든 나이에서 같지 않다는 점을 보여 준다."
+  },
+  {
+   "n": 7,
+   "en": "As young people mature, they become more resilient, and more able to defend their opinions as individuals.",
+   "ko": "청소년들은 성숙해지면서 더 강인해지고, 한 개인으로서 자기 의견을 더 잘 지킬 수 있게 된다."
+  }
+ ],
+ "topic": 2,
+ "gist": 2,
+ "hl": [
+  {
+   "sent": 2,
+   "text": "conformity is not spread equally across all age groups"
+  },
+  {
+   "sent": 7,
+   "text": "more able to defend their opinions as individuals"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "Thus",
+   "rel": "결과"
+  },
+  {
+   "sent": 4,
+   "text": "After that",
+   "rel": "시간"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "this tendency",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "the willingness to go along with others",
+   "ko": "남을 따르려는 마음"
+  },
+  {
+   "sent": 5,
+   "text": "This",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "the willingness to go along with others reaches a peak around the age of 14",
+   "ko": "동조가 14살 무렵 정점에 이르렀다가 줄어든다는 결과"
+  },
+  {
+   "sent": 6,
+   "text": "It",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "an important finding",
+   "ko": "앞에서 말한 중요한 발견"
+  },
+  {
+   "sent": 7,
+   "text": "they",
+   "occ": 0,
+   "to_sent": 7,
+   "to": "young people",
+   "ko": "청소년들"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 32,
+   "text": "has been studied",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "has been studied",
+   "wrong": [
+    "has studied"
+   ],
+   "rule": "동조가 연구되는 대상이고 지금까지 이어진 일이므로 현재완료 수동태 has been studied 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 52,
+   "text": "putting",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "putting",
+   "wrong": [
+    "put"
+   ],
+   "rule": "전치사 by 뒤에는 동명사가 오므로 putting 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 1,
+   "pos": 87,
+   "text": "where",
+   "cat": "관계부사·전치사+관계대명사",
+   "chip": "관계사",
+   "right": "where",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 situations 뒤에 빠진 말이 없는 절이 오므로 관계부사 where 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 1,
+   "pos": 108,
+   "text": "to make",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to make",
+   "wrong": [
+    "making"
+   ],
+   "rule": "청소년이 요구받는 내용이 뒤에 이어지므로 are asked 다음에 to부정사 to make 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 1,
+   "pos": 170,
+   "text": "what",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "what",
+   "wrong": [
+    "that"
+   ],
+   "rule": "앞에 선행사가 없고 saying 의 목적어가 빠진 절을 이끌므로 what 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 2,
+   "pos": 57,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어의 중심 낱말 thing 이 단수이므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 2,
+   "pos": 60,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤에 빠진 말이 없는 절이 와서 is 의 보어가 되므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 3,
+   "pos": 46,
+   "text": "reaches",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "reaches",
+   "wrong": [
+    "reach"
+   ],
+   "rule": "주어 the willingness 가 단수이므로 reaches 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 4,
+   "pos": 26,
+   "text": "decreases",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "decreases",
+   "wrong": [
+    "decrease"
+   ],
+   "rule": "주어 this tendency 가 단수이므로 decreases 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 4,
+   "pos": 121,
+   "text": "to stand",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "to stand",
+   "wrong": [
+    "standing"
+   ],
+   "rule": "and 로 to disagree 와 나란히 able 뒤에 이어지므로 to stand 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g11",
+   "sent": 6,
+   "pos": 16,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "뒤에 빠진 말이 없는 절이 와서 demonstrates 의 목적어가 되므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g12",
+   "sent": 7,
+   "pos": 41,
+   "text": "resilient",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "resilient",
+   "wrong": [
+    "resiliently"
+   ],
+   "rule": "become 뒤에서 주어의 상태를 나타내는 보어이므로 형용사 resilient 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g13",
+   "sent": 7,
+   "pos": 66,
+   "text": "to defend",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to defend",
+   "wrong": [
+    "defending"
+   ],
+   "rule": "be able 뒤에는 to부정사가 오므로 to defend 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "Conformity",
+   "sent": 1,
+   "ko": "동조, 순응",
+   "gloss": "동조",
+   "syn": [
+    "compliance"
+   ],
+   "ant": [
+    "individuality"
+   ]
+  },
+  {
+   "text": "fascinating",
+   "sent": 2,
+   "ko": "매우 흥미로운",
+   "gloss": "매우 흥미로운",
+   "syn": [
+    "interesting"
+   ],
+   "ant": [
+    "boring"
+   ]
+  },
+  {
+   "text": "equally",
+   "sent": 2,
+   "ko": "고르게, 똑같이",
+   "gloss": "고르게",
+   "syn": [
+    "evenly"
+   ],
+   "ant": [
+    "unequally"
+   ]
+  },
+  {
+   "text": "willingness",
+   "sent": 3,
+   "ko": "기꺼이 하려는 마음",
+   "gloss": "기꺼이 하려는 마음",
+   "syn": [
+    "readiness"
+   ],
+   "ant": [
+    "reluctance"
+   ]
+  },
+  {
+   "text": "peak",
+   "sent": 3,
+   "ko": "정점, 최고조",
+   "gloss": "정점",
+   "syn": [
+    "height"
+   ],
+   "ant": [
+    "bottom"
+   ]
+  },
+  {
+   "text": "tendency",
+   "sent": 4,
+   "ko": "경향",
+   "gloss": "경향",
+   "syn": [
+    "inclination"
+   ],
+   "ant": []
+  },
+  {
+   "text": "decreases",
+   "sent": 4,
+   "ko": "줄어들다",
+   "gloss": "줄어들다",
+   "syn": [
+    "decline"
+   ],
+   "ant": [
+    "increase"
+   ]
+  },
+  {
+   "text": "disagree",
+   "sent": 4,
+   "ko": "의견이 다르다",
+   "gloss": "의견이 다르다",
+   "syn": [
+    "differ"
+   ],
+   "ant": [
+    "agree"
+   ]
+  },
+  {
+   "text": "finding",
+   "sent": 5,
+   "ko": "(연구의) 결과, 발견",
+   "gloss": "(연구의) 결과",
+   "syn": [
+    "discovery"
+   ],
+   "ant": []
+  },
+  {
+   "text": "demonstrates",
+   "sent": 6,
+   "ko": "보여 주다, 입증하다",
+   "gloss": "보여 주다",
+   "syn": [
+    "show"
+   ],
+   "ant": [
+    "disprove"
+   ]
+  },
+  {
+   "text": "influence",
+   "sent": 6,
+   "ko": "영향(력)",
+   "gloss": "영향(력)",
+   "syn": [
+    "effect"
+   ],
+   "ant": []
+  },
+  {
+   "text": "mature",
+   "sent": 7,
+   "ko": "성숙해지다",
+   "gloss": "성숙해지다",
+   "syn": [
+    "grow"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Conformity",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " in the teenage years "
+   },
+   {
+    "t": "has been studied",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " by "
+   },
+   {
+    "t": "putting",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " young people in situations "
+   },
+   {
+    "t": "where",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " they are asked "
+   },
+   {
+    "t": "to make",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " a choice or decision where that appears to go against "
+   },
+   {
+    "t": "what",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " everyone else in the group is saying."
+   }
+  ],
+  [
+   {
+    "t": "The "
+   },
+   {
+    "t": "fascinating",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " thing about the results of these studies "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " conformity is not spread "
+   },
+   {
+    "t": "equally",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " across all age groups."
+   }
+  ],
+  [
+   {
+    "t": "Thus",
+    "c": "c",
+    "id": "c0",
+    "lab": "결과"
+   },
+   {
+    "t": ", the "
+   },
+   {
+    "t": "willingness",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " to go along with others "
+   },
+   {
+    "t": "reaches",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "peak",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " around the age of 14."
+   }
+  ],
+  [
+   {
+    "t": "After that",
+    "c": "c",
+    "id": "c1",
+    "lab": "시간"
+   },
+   {
+    "t": ", this "
+   },
+   {
+    "t": "tendency",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "decreases",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "decreases",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": ", so that by 16 or 17, young people are much more able to "
+   },
+   {
+    "t": "disagree",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " with the group and "
+   },
+   {
+    "t": "to stand",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " up for their own opinion."
+   }
+  ],
+  [
+   {
+    "t": "This is an important "
+   },
+   {
+    "t": "finding",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "It "
+   },
+   {
+    "t": "demonstrates",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "influence",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " of the peer group is not the same across all ages."
+   }
+  ],
+  [
+   {
+    "t": "As young people "
+   },
+   {
+    "t": "mature",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": ", they become more "
+   },
+   {
+    "t": "resilient",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": ", and more able "
+   },
+   {
+    "t": "to defend",
+    "c": "g",
+    "id": "g13"
+   },
+   {
+    "t": " their opinions as individuals."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "연구 소개",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "무리와 다른 선택을 하게 하는 상황으로 10대의 동조를 연구했다",
+    "star": false
+   },
+   {
+    "label": "연구 결과",
+    "sents": [
+     2,
+     4
+    ],
+    "text": "동조는 14살 무렵 가장 강하고 16~17살이 되면 줄어든다",
+    "star": true
+   },
+   {
+    "label": "결과 해석",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "또래 집단의 영향력은 나이에 따라 다르다",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "청소년은 성숙하면서 자기 의견을 더 잘 지키게 된다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "The fascinating thing",
+   "This is an important finding",
+   "As young people mature"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "105261eb4b3b8931",
+  "original_marks.json": "70059fac4b767901",
+  "passage_src.json": "c56d21901e660f22",
+  "study_portrait.json": "5cba97e24cfe03dc",
+  "study_x.json": "a23871142b5c41c6",
+  "topic_items.json": "c5b9f232ddfb49b4",
+  "workbook_src.json": "de916ac40b6a19d5"
+ }
+}

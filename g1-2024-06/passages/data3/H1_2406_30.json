@@ -1,0 +1,761 @@
+{
+ "meta": {
+  "id": "H1_2406_30",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 30,
+  "orig_type": "어휘",
+  "words": 141,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "유혹 앞에서 저축을 너무 일찍 써 버리는 의지의 나약함",
+  "title_ko": "모은 돈을 미리 써 버리는 까닭",
+  "title_en": "Why We Spend What We Save",
+  "gist_ko": "사람은 가장 큰 이익을 얻도록 저축을 쓰겠다고 마음먹어도, 눈앞의 즐거움이라는 유혹이 생기면 그와 다르게 행동할 수 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Many human and non-human animals save commodities or money for future consumption.",
+   "ko": "사람을 비롯한 많은 동물은 나중에 쓰려고 물품이나 돈을 모아 둔다."
+  },
+  {
+   "n": 2,
+   "en": "This behavior seems to reveal a preference of a delayed reward over an immediate one: the agent gives up some immediate pleasure in exchange for a future one.",
+   "ko": "이 행동은 당장 받는 보상보다 늦게 받는 보상을 더 좋아한다는 것을 드러내는 듯하다. 곧 행위자는 앞으로 누릴 즐거움과 맞바꾸려고 지금 누릴 즐거움을 얼마간 포기한다."
+  },
+  {
+   "n": 3,
+   "en": "Thus the discounted value of the future reward should be greater than the un-discounted value of the present one.",
+   "ko": "그러므로 미래 보상을 할인해서 매긴 가치가 할인하지 않은 현재 보상의 가치보다 커야 한다."
+  },
+  {
+   "n": 4,
+   "en": "However, in some cases the agent does not wait for the envisioned occasion but uses their savings prematurely.",
+   "ko": "그러나 어떤 경우에 행위자는 마음속에 그려 둔 때를 기다리지 않고 모아 둔 것을 너무 이르게 써 버린다."
+  },
+  {
+   "n": 5,
+   "en": "For example, early in the year an employee might set aside money to buy Christmas presents but then spend it on a summer vacation instead.",
+   "ko": "예를 들어 한 직원이 연초에 크리스마스 선물을 사려고 돈을 따로 떼어 두었다가, 그 돈을 대신 여름휴가에 써 버릴 수도 있다."
+  },
+  {
+   "n": 6,
+   "en": "Such cases could be examples of weakness of will.",
+   "ko": "이런 경우는 의지가 약해서 생기는 일의 예라고 볼 수 있다."
+  },
+  {
+   "n": 7,
+   "en": "That is, the agents may judge or resolve to spend their savings in a certain way for the greatest benefit but then act differently when temptation for immediate pleasure appears.",
+   "ko": "다시 말해 행위자는 가장 큰 이익을 얻도록 모아 둔 것을 어떤 방식으로 쓰겠다고 판단하거나 마음먹을 수 있지만, 눈앞의 즐거움을 바라는 유혹이 생기면 그와 다르게 행동한다."
+  }
+ ],
+ "topic": 7,
+ "gist": 7,
+ "hl": [
+  {
+   "sent": 7,
+   "text": "but then act differently when temptation for immediate pleasure appears"
+  }
+ ],
+ "con": [
+  {
+   "sent": 3,
+   "text": "Thus",
+   "rel": "결과"
+  },
+  {
+   "sent": 4,
+   "text": "However",
+   "rel": "역접"
+  },
+  {
+   "sent": 5,
+   "text": "For example",
+   "rel": "예시"
+  },
+  {
+   "sent": 7,
+   "text": "That is",
+   "rel": "환언"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 2,
+   "text": "This behavior",
+   "occ": 0,
+   "to_sent": 1,
+   "to": "save commodities or money for future consumption",
+   "ko": "나중에 쓰려고 물품이나 돈을 모아 두는 일"
+  },
+  {
+   "sent": 5,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 5,
+   "to": "money",
+   "ko": "크리스마스 선물을 사려고 떼어 둔 돈"
+  },
+  {
+   "sent": 6,
+   "text": "Such cases",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "uses their savings prematurely",
+   "ko": "모아 둔 것을 정한 때보다 일찍 써 버리는 경우"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 2,
+   "pos": 14,
+   "text": "seems",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "seems",
+   "wrong": [
+    "seem"
+   ],
+   "rule": "주어 This behavior 가 단수이므로 seems 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 20,
+   "text": "to reveal",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to reveal",
+   "wrong": [
+    "revealing"
+   ],
+   "rule": "seem 뒤에 to부정사가 와서 「~하는 듯하다」의 뜻이 된다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 96,
+   "text": "gives up",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "gives up",
+   "wrong": [
+    "give up"
+   ],
+   "rule": "주어 the agent 가 단수이므로 gives up 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 9,
+   "text": "discounted",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "discounted",
+   "wrong": [
+    "discounting"
+   ],
+   "rule": "가치가 할인되는 쪽이므로 과거분사 discounted 가 명사 value 를 꾸민다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 57,
+   "text": "greater",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "greater",
+   "wrong": [
+    "great"
+   ],
+   "rule": "뒤에 than 이 오므로 비교급 greater 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 79,
+   "text": "uses",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "uses",
+   "wrong": [
+    "using"
+   ],
+   "rule": "but 이 does not wait 와 uses 를 나란히 잇고, 주어가 단수라 uses 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 98,
+   "text": "prematurely",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "prematurely",
+   "wrong": [
+    "premature"
+   ],
+   "rule": "동사 uses 를 꾸미므로 부사 prematurely 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 65,
+   "text": "to buy",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to buy",
+   "wrong": [
+    "buying"
+   ],
+   "rule": "돈을 떼어 두는 까닭(목적)을 밝히므로 to buy 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 100,
+   "text": "spend",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "spend",
+   "wrong": [
+    "spends"
+   ],
+   "rule": "but then 이 조동사 might 뒤의 set 과 spend 를 나란히 이으므로 동사원형 spend 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 41,
+   "text": "to spend",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to spend",
+   "wrong": [
+    "spending"
+   ],
+   "rule": "resolve 뒤에 to부정사가 와서 「~하기로 마음먹다」의 뜻이 된다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 7,
+   "pos": 119,
+   "text": "differently",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "differently",
+   "wrong": [
+    "different"
+   ],
+   "rule": "동사 act 를 꾸미므로 부사 differently 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 7,
+   "pos": 170,
+   "text": "appears",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "appears",
+   "wrong": [
+    "appear"
+   ],
+   "rule": "when 절의 주어 temptation 이 단수이므로 appears 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "save",
+   "sent": 1,
+   "ko": "모으다, 저축하다",
+   "gloss": "모으다",
+   "syn": [
+    "store"
+   ],
+   "ant": [
+    "spend"
+   ]
+  },
+  {
+   "text": "consumption",
+   "sent": 1,
+   "ko": "소비",
+   "gloss": "소비",
+   "syn": [
+    "use"
+   ],
+   "ant": [
+    "production"
+   ]
+  },
+  {
+   "text": "reveal",
+   "sent": 2,
+   "ko": "드러내다, 보여 주다",
+   "gloss": "드러내다",
+   "syn": [
+    "show"
+   ],
+   "ant": [
+    "hide"
+   ]
+  },
+  {
+   "text": "preference",
+   "sent": 2,
+   "ko": "선호, 더 좋아함",
+   "gloss": "선호",
+   "syn": [
+    "liking"
+   ],
+   "ant": [
+    "dislike"
+   ]
+  },
+  {
+   "text": "delayed",
+   "sent": 2,
+   "ko": "늦춰진, 나중에 오는",
+   "gloss": "늦춰진",
+   "syn": [
+    "later"
+   ],
+   "ant": [
+    "immediate"
+   ]
+  },
+  {
+   "text": "immediate",
+   "sent": 2,
+   "ko": "당장의, 즉각적인",
+   "gloss": "당장의",
+   "syn": [
+    "instant"
+   ],
+   "ant": [
+    "delayed"
+   ]
+  },
+  {
+   "text": "exchange",
+   "sent": 2,
+   "ko": "교환, 맞바꿈",
+   "gloss": "교환",
+   "syn": [
+    "trade"
+   ],
+   "ant": []
+  },
+  {
+   "text": "envisioned",
+   "sent": 4,
+   "ko": "마음속에 그리다, 상상하다",
+   "gloss": "마음속에 그리다",
+   "syn": [
+    "imagine"
+   ],
+   "ant": []
+  },
+  {
+   "text": "prematurely",
+   "sent": 4,
+   "ko": "너무 이르게, 때가 되기 전에",
+   "gloss": "너무 이르게",
+   "syn": [
+    "early"
+   ],
+   "ant": [
+    "late"
+   ]
+  },
+  {
+   "text": "resolve",
+   "sent": 7,
+   "ko": "결심하다, 마음먹다",
+   "gloss": "결심하다",
+   "syn": [
+    "decide"
+   ],
+   "ant": [
+    "hesitate"
+   ]
+  },
+  {
+   "text": "benefit",
+   "sent": 7,
+   "ko": "이익, 혜택",
+   "gloss": "이익",
+   "syn": [
+    "advantage"
+   ],
+   "ant": [
+    "harm"
+   ]
+  },
+  {
+   "text": "temptation",
+   "sent": 7,
+   "ko": "유혹",
+   "gloss": "유혹",
+   "syn": [
+    "lure"
+   ],
+   "ant": []
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Many human and non-human animals "
+   },
+   {
+    "t": "save",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " commodities or money for future "
+   },
+   {
+    "t": "consumption",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "This behavior "
+   },
+   {
+    "t": "seems",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to reveal",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "reveal",
+      "c": "v",
+      "id": "v2"
+     }
+    ]
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "preference",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " of a "
+   },
+   {
+    "t": "delayed",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " reward over an "
+   },
+   {
+    "t": "immediate",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " one: the agent "
+   },
+   {
+    "t": "gives up",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " some immediate pleasure in "
+   },
+   {
+    "t": "exchange",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " for a future one."
+   }
+  ],
+  [
+   {
+    "t": "Thus",
+    "c": "c",
+    "id": "c0",
+    "lab": "결과"
+   },
+   {
+    "t": " the "
+   },
+   {
+    "t": "discounted",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " value of the future reward should be "
+   },
+   {
+    "t": "greater",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " than the un-discounted value of the present one."
+   }
+  ],
+  [
+   {
+    "t": "However",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": ", in some cases the agent does not wait for the "
+   },
+   {
+    "t": "envisioned",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " occasion but "
+   },
+   {
+    "t": "uses",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " their savings "
+   },
+   {
+    "t": "prematurely",
+    "c": "g",
+    "id": "g7",
+    "kids": [
+     {
+      "t": "prematurely",
+      "c": "v",
+      "id": "v8"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c2",
+    "lab": "예시"
+   },
+   {
+    "t": ", early in the year an employee might set aside money "
+   },
+   {
+    "t": "to buy",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " Christmas presents but then "
+   },
+   {
+    "t": "spend",
+    "c": "g",
+    "id": "g9"
+   },
+   {
+    "t": " it on a summer vacation instead."
+   }
+  ],
+  [
+   {
+    "t": "Such cases could be examples of weakness of will."
+   }
+  ],
+  [
+   {
+    "t": "That is",
+    "c": "c",
+    "id": "c3",
+    "lab": "환언"
+   },
+   {
+    "t": ", the agents may judge or "
+   },
+   {
+    "t": "resolve",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "to spend",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " their savings in a certain way for the greatest "
+   },
+   {
+    "t": "benefit",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " but then act "
+   },
+   {
+    "t": "differently",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " when "
+   },
+   {
+    "t": "temptation",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " for immediate pleasure "
+   },
+   {
+    "t": "appears",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "도입",
+    "sents": [
+     1,
+     3
+    ],
+    "text": "저축은 늦게 받는 보상을 더 좋아한다는 표시이다",
+    "star": false
+   },
+   {
+    "label": "전환",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "때를 기다리지 않고 모은 것을 일찍 쓰기도 한다",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "선물값으로 모은 돈을 여름휴가에 써 버린 직원",
+    "star": false
+   },
+   {
+    "label": "결론",
+    "sents": [
+     6,
+     7
+    ],
+    "text": "유혹 앞에서 판단과 다르게 행동하는 의지의 나약함",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "However",
+   "For example",
+   "Such cases"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "bca762ca5489ffc6",
+  "original_marks.json": "76b6cb7cd34fa69d",
+  "passage_src.json": "eb83f938106ba84e",
+  "study_portrait.json": "c8d1563334cc8726",
+  "study_x.json": "c322b91d221b62f2",
+  "topic_items.json": "a25351f529dc9902",
+  "workbook_src.json": "0b453f5f1a8284f1"
+ }
+}

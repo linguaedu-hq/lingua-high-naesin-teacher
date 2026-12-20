@@ -1,0 +1,696 @@
+{
+ "meta": {
+  "id": "H1_2406_19",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 19,
+  "orig_type": "심경 변화",
+  "words": 102,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "대학 합격 편지를 열며 바뀌는 화자의 심경",
+  "title_ko": "기다리던 대학 합격 편지",
+  "title_en": "An Envelope Full of Good News",
+  "gist_ko": "합격 결과를 초조하게 기다리던 화자는 대학에서 온 합격 편지를 확인하고 기쁨에 차서 대학 생활을 꿈꾼다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "As I walked from the mailbox, my heart was beating rapidly.",
+   "ko": "우편함에서 걸어 나오는데 심장이 빠르게 뛰고 있었다."
+  },
+  {
+   "n": 2,
+   "en": "In my hands, I held the letter from the university I had applied to.",
+   "ko": "내 손에는 지원했던 대학에서 온 편지가 들려 있었다."
+  },
+  {
+   "n": 3,
+   "en": "I thought my grades were good enough to cross the line and my application letter was well-written, but was it enough?",
+   "ko": "성적은 합격선을 넘을 만큼 좋았고 지원서도 잘 썼다고 생각했지만, 과연 그 정도로 충분했을까?"
+  },
+  {
+   "n": 4,
+   "en": "I hadn’t slept a wink for days.",
+   "ko": "나는 며칠째 한숨도 자지 못했다."
+  },
+  {
+   "n": 5,
+   "en": "As I carefully tore into the paper of the envelope, the letter slowly emerged with the opening phrase, “It is our great pleasure...”",
+   "ko": "조심스럽게 봉투를 뜯자 편지가 천천히 모습을 드러냈고, 첫 구절은 “기쁜 마음으로 알려 드립니다...”였다."
+  },
+  {
+   "n": 6,
+   "en": "I shouted with joy, “I am in!”",
+   "ko": "나는 기뻐서 “붙었다!” 하고 소리쳤다."
+  },
+  {
+   "n": 7,
+   "en": "As I held the letter, I began to make a fantasy about my college life in a faraway city.",
+   "ko": "편지를 손에 든 채, 나는 먼 도시에서 보낼 대학 생활을 상상하기 시작했다."
+  }
+ ],
+ "topic": 6,
+ "gist": 6,
+ "hl": [
+  {
+   "sent": 6,
+   "text": "I shouted with joy"
+  }
+ ],
+ "con": [
+  {
+   "sent": 1,
+   "text": "As",
+   "rel": "시간"
+  },
+  {
+   "sent": 3,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 5,
+   "text": "As",
+   "rel": "시간"
+  },
+  {
+   "sent": 7,
+   "text": "As",
+   "rel": "시간"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 5,
+   "text": "the letter",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "the letter from the university",
+   "ko": "화자가 지원한 대학에서 온 편지"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 39,
+   "text": "was beating",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "was beating",
+   "wrong": [
+    "is beating"
+   ],
+   "rule": "지난 일을 그리는 이야기라 그때 이어지던 동작을 과거진행형 was beating 으로 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 51,
+   "text": "rapidly",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "rapidly",
+   "wrong": [
+    "rapid"
+   ],
+   "rule": "동사 was beating 을 꾸미므로 부사 rapidly 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 2,
+   "pos": 53,
+   "text": "had applied",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "had applied",
+   "wrong": [
+    "have applied"
+   ],
+   "rule": "편지를 쥔 때보다 지원한 일이 먼저라 과거완료 had applied 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 20,
+   "text": "were",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "were",
+   "wrong": [
+    "was"
+   ],
+   "rule": "주어 my grades 가 복수이므로 were 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 37,
+   "text": "to cross",
+   "cat": "관용 구문(too~to · so~that 등)",
+   "chip": "관용 구문(too~to · so~that 등)",
+   "right": "to cross",
+   "wrong": [
+    "crossing"
+   ],
+   "rule": "「형용사 + enough + to부정사」는 「~할 정도로 …하다」라는 뜻이라 to cross 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 3,
+   "pos": 85,
+   "text": "well-written",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "well-written",
+   "wrong": [
+    "well-writing"
+   ],
+   "rule": "지원서가 쓰인 쪽이라 과거분사가 든 well-written 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 9,
+   "text": "slept",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "slept",
+   "wrong": [
+    "sleep"
+   ],
+   "rule": "hadn’t 뒤에 과거분사 slept 가 와서 과거완료가 된다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 5,
+   "text": "carefully",
+   "cat": "형용사·부사",
+   "chip": "형용사·부사",
+   "right": "carefully",
+   "wrong": [
+    "careful"
+   ],
+   "rule": "동사 tore 를 꾸미므로 부사 carefully 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 70,
+   "text": "emerged",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "emerged",
+   "wrong": [
+    "was emerged"
+   ],
+   "rule": "emerge 는 목적어를 두지 않는 동사라 수동태로 쓰지 않고 emerged 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 30,
+   "text": "to make",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to make",
+   "wrong": [
+    "made"
+   ],
+   "rule": "began 뒤에 목적어로 to부정사 to make 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  }
+ ],
+ "vocab": [
+  {
+   "text": "mailbox",
+   "sent": 1,
+   "ko": "우편함",
+   "gloss": "우편함",
+   "syn": [
+    "postbox"
+   ],
+   "ant": []
+  },
+  {
+   "text": "rapidly",
+   "sent": 1,
+   "ko": "빠르게",
+   "gloss": "빠르게",
+   "syn": [
+    "quickly"
+   ],
+   "ant": [
+    "slowly"
+   ]
+  },
+  {
+   "text": "grades",
+   "sent": 3,
+   "ko": "성적",
+   "gloss": "성적",
+   "syn": [
+    "mark"
+   ],
+   "ant": []
+  },
+  {
+   "text": "application",
+   "sent": 3,
+   "ko": "지원, 지원서",
+   "gloss": "지원",
+   "syn": [
+    "request"
+   ],
+   "ant": []
+  },
+  {
+   "text": "carefully",
+   "sent": 5,
+   "ko": "조심스럽게",
+   "gloss": "조심스럽게",
+   "syn": [
+    "cautiously"
+   ],
+   "ant": [
+    "carelessly"
+   ]
+  },
+  {
+   "text": "tore",
+   "sent": 5,
+   "ko": "찢다, 뜯다",
+   "gloss": "찢다",
+   "syn": [
+    "rip"
+   ],
+   "ant": []
+  },
+  {
+   "text": "emerged",
+   "sent": 5,
+   "ko": "나타나다, 모습을 드러내다",
+   "gloss": "나타나다",
+   "syn": [
+    "appear"
+   ],
+   "ant": [
+    "disappear"
+   ]
+  },
+  {
+   "text": "pleasure",
+   "sent": 5,
+   "ko": "기쁨, 즐거움",
+   "gloss": "기쁨",
+   "syn": [
+    "delight"
+   ],
+   "ant": [
+    "pain"
+   ]
+  },
+  {
+   "text": "shouted",
+   "sent": 6,
+   "ko": "외치다, 소리치다",
+   "gloss": "외치다",
+   "syn": [
+    "yell"
+   ],
+   "ant": [
+    "whisper"
+   ]
+  },
+  {
+   "text": "joy",
+   "sent": 6,
+   "ko": "기쁨",
+   "gloss": "기쁨",
+   "syn": [
+    "happiness"
+   ],
+   "ant": [
+    "sorrow"
+   ]
+  },
+  {
+   "text": "fantasy",
+   "sent": 7,
+   "ko": "공상, 상상",
+   "gloss": "공상",
+   "syn": [
+    "daydream"
+   ],
+   "ant": [
+    "reality"
+   ]
+  },
+  {
+   "text": "faraway",
+   "sent": 7,
+   "ko": "멀리 떨어진",
+   "gloss": "멀리 떨어진",
+   "syn": [
+    "distant"
+   ],
+   "ant": [
+    "nearby"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "As",
+    "c": "c",
+    "id": "c0",
+    "lab": "시간"
+   },
+   {
+    "t": " I walked from the "
+   },
+   {
+    "t": "mailbox",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": ", my heart "
+   },
+   {
+    "t": "was beating",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "rapidly",
+    "c": "g",
+    "id": "g2",
+    "kids": [
+     {
+      "t": "rapidly",
+      "c": "v",
+      "id": "v1"
+     }
+    ]
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "In my hands, I held the letter from the university I "
+   },
+   {
+    "t": "had applied",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " to."
+   }
+  ],
+  [
+   {
+    "t": "I thought my "
+   },
+   {
+    "t": "grades",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "were",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " good enough "
+   },
+   {
+    "t": "to cross",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " the line and my "
+   },
+   {
+    "t": "application",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " letter was "
+   },
+   {
+    "t": "well-written",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c1",
+    "lab": "역접"
+   },
+   {
+    "t": " was it enough?"
+   }
+  ],
+  [
+   {
+    "t": "I hadn’t "
+   },
+   {
+    "t": "slept",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " a wink for days."
+   }
+  ],
+  [
+   {
+    "t": "As",
+    "c": "c",
+    "id": "c2",
+    "lab": "시간"
+   },
+   {
+    "t": " I "
+   },
+   {
+    "t": "carefully",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "carefully",
+      "c": "v",
+      "id": "v4"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "tore",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " into the paper of the envelope, the letter slowly "
+   },
+   {
+    "t": "emerged",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "emerged",
+      "c": "v",
+      "id": "v6"
+     }
+    ]
+   },
+   {
+    "t": " with the opening phrase, “It is our great "
+   },
+   {
+    "t": "pleasure",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": "...”"
+   }
+  ],
+  [
+   {
+    "t": "I "
+   },
+   {
+    "t": "shouted",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " with "
+   },
+   {
+    "t": "joy",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": ", “I am in!”"
+   }
+  ],
+  [
+   {
+    "t": "As",
+    "c": "c",
+    "id": "c3",
+    "lab": "시간"
+   },
+   {
+    "t": " I held the letter, I began "
+   },
+   {
+    "t": "to make",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "fantasy",
+    "c": "v",
+    "id": "v10"
+   },
+   {
+    "t": " about my college life in a "
+   },
+   {
+    "t": "faraway",
+    "c": "v",
+    "id": "v11"
+   },
+   {
+    "t": " city."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "발단",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "대학에서 온 편지를 들고 심장이 빠르게 뛴다",
+    "star": false
+   },
+   {
+    "label": "전개",
+    "sents": [
+     3,
+     4
+    ],
+    "text": "합격할 수 있을지 걱정하며 며칠째 잠을 못 잤다",
+    "star": false
+   },
+   {
+    "label": "절정",
+    "sents": [
+     5,
+     6
+    ],
+    "text": "봉투를 뜯어 첫 구절을 보고 합격했다며 소리친다",
+    "star": true
+   },
+   {
+    "label": "결말",
+    "sents": [
+     7,
+     7
+    ],
+    "text": "먼 도시의 대학 생활을 상상하기 시작한다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "I thought",
+   "As I carefully tore",
+   "As I held the letter"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "19a3d6f3f9132d07",
+  "original_marks.json": "438159513dcaca0e",
+  "passage_src.json": "2d68db45bd1c1734",
+  "study_portrait.json": "2064f4815479c00f",
+  "study_x.json": "0550409ea7bf1d92",
+  "topic_items.json": "eaef100c918d0557",
+  "workbook_src.json": "25802fc41c09bd68"
+ }
+}

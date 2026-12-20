@@ -1,0 +1,670 @@
+{
+ "meta": {
+  "id": "H1_2406_18",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 18,
+  "orig_type": "목적",
+  "words": 92,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "종이 잡지 구독자에게 온라인 회원권을 권하는 편지",
+  "title_ko": "온라인 회원권 전환 권유",
+  "title_en": "Go Online with TourTide at Half Price",
+  "gist_ko": "잡지사가 종이 구독자에게 반값에 온라인 회원권으로 바꾸라고 권한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Dear Reader, We always appreciate your support.",
+   "ko": "독자님께, 늘 보내 주시는 성원에 감사드려요."
+  },
+  {
+   "n": 2,
+   "en": "As you know, our service is now available through an app.",
+   "ko": "아시다시피, 이제 저희 서비스는 앱으로도 이용하실 수 있어요."
+  },
+  {
+   "n": 3,
+   "en": "There has never been a better time to switch to an online membership of TourTide Magazine.",
+   "ko": "TourTide Magazine 온라인 회원권으로 바꾸시기에 지금보다 더 좋은 때는 없었어요."
+  },
+  {
+   "n": 4,
+   "en": "At a 50% discount off your current print subscription, you can access a full year of online reading.",
+   "ko": "지금 받아 보시는 종이 잡지 구독료에서 50% 할인된 값으로 1년 동안 온라인 읽을거리를 마음껏 보실 수 있어요."
+  },
+  {
+   "n": 5,
+   "en": "Get new issues and daily web pieces at TourTide.com, read or listen to TourTide Magazine via the app, and get our members-only newsletter.",
+   "ko": "TourTide.com 에서 새로 나온 호와 날마다 올라오는 웹 기사를 받아 보시고, 앱으로 TourTide Magazine 을 읽거나 들으시고, 회원만 받는 소식지도 받아 보세요."
+  },
+  {
+   "n": 6,
+   "en": "You’ll also gain access to our editors’ selections of the best articles.",
+   "ko": "편집자들이 골라 둔 가장 좋은 기사들도 보실 수 있게 돼요."
+  },
+  {
+   "n": 7,
+   "en": "Join today!",
+   "ko": "오늘 가입해 보세요!"
+  },
+  {
+   "n": 8,
+   "en": "Yours, TourTide Team",
+   "ko": "마음을 담아, TourTide 팀 드림"
+  }
+ ],
+ "topic": 3,
+ "gist": 3,
+ "hl": [
+  {
+   "sent": 3,
+   "text": "There has never been a better time to switch to an online membership"
+  }
+ ],
+ "con": [
+  {
+   "sent": 6,
+   "text": "also",
+   "rel": "첨가"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 5,
+   "text": "the app",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "an app",
+   "ko": "잡지 서비스를 이용할 수 있는 앱"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 2,
+   "pos": 25,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어 our service 가 단수이므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 3,
+   "pos": 6,
+   "text": "has",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "has",
+   "wrong": [
+    "have"
+   ],
+   "rule": "There 구문에서 뒤에 오는 주어 time 이 단수이므로 has 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 16,
+   "text": "been",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "been",
+   "wrong": [
+    "be"
+   ],
+   "rule": "has never 뒤에 과거분사 been 이 와서 현재완료가 된다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 35,
+   "text": "to switch",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to switch",
+   "wrong": [
+    "switching"
+   ],
+   "rule": "명사 time 을 뒤에서 꾸미는 to부정사 to switch 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 92,
+   "text": "reading",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "reading",
+   "wrong": [
+    "read"
+   ],
+   "rule": "전치사 of 뒤에서 명사처럼 쓰이므로 동명사 reading 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 5,
+   "pos": 0,
+   "text": "Get",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "Get",
+   "wrong": [
+    "Getting"
+   ],
+   "rule": "명령문이므로 주어를 쓰지 않고 동사원형 Get 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 53,
+   "text": "read",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "read",
+   "wrong": [
+    "reading"
+   ],
+   "rule": "Get, read, get 이 and 로 이어진 명령문 동사라 동사원형 read 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 6,
+   "pos": 12,
+   "text": "gain",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "gain",
+   "wrong": [
+    "gaining"
+   ],
+   "rule": "조동사 will(’ll) 뒤에는 동사원형 gain 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 6,
+   "pos": 58,
+   "text": "best",
+   "cat": "비교",
+   "chip": "비교",
+   "right": "best",
+   "wrong": [
+    "better"
+   ],
+   "rule": "여러 기사 가운데 가장 좋은 것을 말하므로 the 뒤에 최상급 best 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 7,
+   "pos": 0,
+   "text": "Join",
+   "cat": "문장 형식·어순",
+   "chip": "어순",
+   "right": "Join",
+   "wrong": [
+    "Joining"
+   ],
+   "rule": "가입을 권하는 명령문이라 동사원형 Join 으로 시작한다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "appreciate",
+   "sent": 1,
+   "ko": "고마워하다, 감사하다",
+   "gloss": "고마워하다",
+   "syn": [
+    "value"
+   ],
+   "ant": []
+  },
+  {
+   "text": "support",
+   "sent": 1,
+   "ko": "지지, 성원",
+   "gloss": "지지",
+   "syn": [
+    "backing"
+   ],
+   "ant": [
+    "opposition"
+   ]
+  },
+  {
+   "text": "available",
+   "sent": 2,
+   "ko": "이용할 수 있는",
+   "gloss": "이용할 수 있는",
+   "syn": [
+    "accessible"
+   ],
+   "ant": [
+    "unavailable"
+   ]
+  },
+  {
+   "text": "switch",
+   "sent": 3,
+   "ko": "바꾸다, 전환하다",
+   "gloss": "바꾸다",
+   "syn": [
+    "change"
+   ],
+   "ant": []
+  },
+  {
+   "text": "online",
+   "sent": 3,
+   "ko": "온라인의",
+   "gloss": "온라인의",
+   "syn": [
+    "digital"
+   ],
+   "ant": [
+    "offline"
+   ]
+  },
+  {
+   "text": "membership",
+   "sent": 3,
+   "ko": "회원권, 회원 자격",
+   "gloss": "회원권",
+   "syn": [
+    "registration"
+   ],
+   "ant": []
+  },
+  {
+   "text": "discount",
+   "sent": 4,
+   "ko": "할인",
+   "gloss": "할인",
+   "syn": [
+    "reduction"
+   ],
+   "ant": []
+  },
+  {
+   "text": "current",
+   "sent": 4,
+   "ko": "지금의, 현재의",
+   "gloss": "지금의",
+   "syn": [
+    "present"
+   ],
+   "ant": [
+    "former"
+   ]
+  },
+  {
+   "text": "full",
+   "sent": 4,
+   "ko": "온전한, 꼬박 채운",
+   "gloss": "온전한",
+   "syn": [
+    "whole"
+   ],
+   "ant": [
+    "partial"
+   ]
+  },
+  {
+   "text": "daily",
+   "sent": 5,
+   "ko": "날마다의, 매일의",
+   "gloss": "날마다의",
+   "syn": [
+    "everyday"
+   ],
+   "ant": [
+    "occasional"
+   ]
+  },
+  {
+   "text": "gain",
+   "sent": 6,
+   "ko": "얻다",
+   "gloss": "얻다",
+   "syn": [
+    "obtain"
+   ],
+   "ant": [
+    "lose"
+   ]
+  },
+  {
+   "text": "best",
+   "sent": 6,
+   "ko": "가장 좋은",
+   "gloss": "가장 좋은",
+   "syn": [
+    "finest"
+   ],
+   "ant": [
+    "worst"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Dear Reader, We always "
+   },
+   {
+    "t": "appreciate",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " your "
+   },
+   {
+    "t": "support",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "As you know, our service "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " now "
+   },
+   {
+    "t": "available",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " through an app."
+   }
+  ],
+  [
+   {
+    "t": "There "
+   },
+   {
+    "t": "has",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " never "
+   },
+   {
+    "t": "been",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " a better time "
+   },
+   {
+    "t": "to switch",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "to "
+     },
+     {
+      "t": "switch",
+      "c": "v",
+      "id": "v3"
+     }
+    ]
+   },
+   {
+    "t": " to an "
+   },
+   {
+    "t": "online",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "membership",
+    "c": "v",
+    "id": "v5"
+   },
+   {
+    "t": " of TourTide Magazine."
+   }
+  ],
+  [
+   {
+    "t": "At a 50% "
+   },
+   {
+    "t": "discount",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " off your "
+   },
+   {
+    "t": "current",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " print subscription, you can access a "
+   },
+   {
+    "t": "full",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " year of online "
+   },
+   {
+    "t": "reading",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "Get",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " new issues and "
+   },
+   {
+    "t": "daily",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " web pieces at TourTide.com, "
+   },
+   {
+    "t": "read",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " or listen to TourTide Magazine via the app, and get our members-only newsletter."
+   }
+  ],
+  [
+   {
+    "t": "You’ll "
+   },
+   {
+    "t": "also",
+    "c": "c",
+    "id": "c0",
+    "lab": "첨가"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "gain",
+    "c": "g",
+    "id": "g8",
+    "kids": [
+     {
+      "t": "gain",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " access to our editors’ selections of the "
+   },
+   {
+    "t": "best",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "best",
+      "c": "v",
+      "id": "v11"
+     }
+    ]
+   },
+   {
+    "t": " articles."
+   }
+  ],
+  [
+   {
+    "t": "Join",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " today!"
+   }
+  ],
+  [
+   {
+    "t": "Yours, TourTide Team"
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "인사",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "늘 보내 주는 성원에 고마움을 전한다",
+    "star": false
+   },
+   {
+    "label": "요청",
+    "sents": [
+     2,
+     3
+    ],
+    "text": "앱 서비스를 알리고 온라인 회원권으로 바꾸라고 권한다",
+    "star": true
+   },
+   {
+    "label": "근거",
+    "sents": [
+     4,
+     6
+    ],
+    "text": "반값 할인과 웹 기사 · 앱 · 소식지 · 편집자 추천 기사를 든다",
+    "star": false
+   },
+   {
+    "label": "맺음말",
+    "sents": [
+     7,
+     8
+    ],
+    "text": "오늘 가입하라고 하고 팀 이름으로 맺는다",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "As you know",
+   "At a 50% discount",
+   "Join today"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "c1b257ba7da59b3c",
+  "original_marks.json": "5afde4d8e099769f",
+  "passage_src.json": "0962309f547f1001",
+  "study_portrait.json": "bb96e4ac152b7138",
+  "study_x.json": "006729aa79a11135",
+  "topic_items.json": "b8e294dbeb2b40cc",
+  "workbook_src.json": "d0a1d3cec4d6caf5"
+ }
+}

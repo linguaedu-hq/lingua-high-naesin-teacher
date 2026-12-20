@@ -1,0 +1,721 @@
+{
+ "meta": {
+  "id": "H1_2606_37",
+  "grade": "고1",
+  "year": 2026,
+  "month": 6,
+  "item_no": 37,
+  "exam": "2026학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "작업 기억과 장기 기억의 차이 및 작업 기억의 한계",
+  "title_ko": "작은 창문 같은 작업 기억",
+  "title_en": "Working Memory: A Small Window to What We Know",
+  "gist_ko": "우리는 작업 기억 속 정보만 뚜렷이 의식할 수 있어서, 장기 기억 속 정보는 작업 기억으로 가져와야 하며 그 양에도 한계가 있다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "The big difference between working and long-term memory is that we are explicitly aware of the information in working memory, but we are not able to directly access the information in our long-term memory.",
+   "ko": "작업 기억에 든 정보는 우리가 뚜렷이 의식하지만 장기 기억에 든 정보에는 곧바로 다가갈 수 없다는 점에서 두 기억은 크게 다르다."
+  },
+  {
+   "n": 2,
+   "en": "We access long-term memory by bringing the information into working memory.",
+   "ko": "우리는 정보를 작업 기억으로 가져오는 방식으로 장기 기억에 접근한다."
+  },
+  {
+   "n": 3,
+   "en": "For example, right now you are not aware of all the actors you have ever seen.",
+   "ko": "이를테면 여러분은 지금 이 순간 이제껏 본 모든 배우를 떠올리고 있지는 않다."
+  },
+  {
+   "n": 4,
+   "en": "They are stored in your long-term memory outside your consciousness.",
+   "ko": "그 배우들은 여러분의 의식 바깥, 장기 기억 속에 담겨 있다."
+  },
+  {
+   "n": 5,
+   "en": "However, if I asked you to list all the actors, you would use your working memory to retrieve them one by one and reel them off.",
+   "ko": "하지만 내가 그 배우들을 모두 꼽아 보라고 하면, 여러분은 작업 기억을 써서 배우 이름을 하나씩 떠올려 줄줄이 늘어놓게 된다."
+  },
+  {
+   "n": 6,
+   "en": "Your working memory can access your long-term memory and bring those memories to awareness.",
+   "ko": "작업 기억은 장기 기억에 다가가 그 기억들을 의식 위로 끌어올릴 수 있다."
+  },
+  {
+   "n": 7,
+   "en": "But remember it has a limit of seven items or chunks.",
+   "ko": "그러나 작업 기억에는 일곱 개의 항목, 곧 일곱 덩어리라는 한계가 있다는 점을 기억하라."
+  },
+  {
+   "n": 8,
+   "en": "Each actor would be an item.",
+   "ko": "배우 한 명이 항목 하나가 되는 셈이다."
+  },
+  {
+   "n": 9,
+   "en": "Try and hold all the actors you know in your explicit awareness.",
+   "ko": "여러분이 아는 배우를 모두 한꺼번에 뚜렷이 의식해 보라."
+  },
+  {
+   "n": 10,
+   "en": "You might try to visualize a large group of them.",
+   "ko": "그 배우들을 커다란 무리로 머릿속에 그려 보려고 할 수도 있다."
+  },
+  {
+   "n": 11,
+   "en": "But you still would only be aware of a few actors at any one time.",
+   "ko": "그래도 여러분이 한 번에 의식할 수 있는 배우는 몇 명뿐이다."
+  }
+ ],
+ "topic": 1,
+ "gist": 1,
+ "hl": [
+  {
+   "sent": 1,
+   "text": "we are explicitly aware of the information in working memory, but we are not able to directly access the information in our long-term memory"
+  }
+ ],
+ "con": [
+  {
+   "sent": 1,
+   "text": "but",
+   "rel": "역접"
+  },
+  {
+   "sent": 3,
+   "text": "For example",
+   "rel": "예시"
+  },
+  {
+   "sent": 5,
+   "text": "However",
+   "rel": "역접"
+  },
+  {
+   "sent": 7,
+   "text": "But",
+   "rel": "역접"
+  },
+  {
+   "sent": 11,
+   "text": "But",
+   "rel": "역접"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "They",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "all the actors",
+   "ko": "여러분이 지금까지 본 모든 배우"
+  },
+  {
+   "sent": 7,
+   "text": "it",
+   "occ": 0,
+   "to_sent": 6,
+   "to": "Your working memory",
+   "ko": "작업 기억"
+  },
+  {
+   "sent": 10,
+   "text": "them",
+   "occ": 0,
+   "to_sent": 9,
+   "to": "all the actors you know",
+   "ko": "여러분이 아는 모든 배우"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 56,
+   "text": "is",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "is",
+   "wrong": [
+    "are"
+   ],
+   "rule": "주어의 중심 낱말 difference 가 단수이므로 is 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 1,
+   "pos": 59,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "what"
+   ],
+   "rule": "is 뒤에서 보어 노릇을 하는 완전한 절을 이끌므로 접속사 that 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 2,
+   "pos": 30,
+   "text": "bringing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "bringing",
+   "wrong": [
+    "bring"
+   ],
+   "rule": "전치사 by 뒤이므로 동명사 bringing 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g5",
+   "sent": 3,
+   "pos": 73,
+   "text": "seen",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "seen",
+   "wrong": [
+    "saw"
+   ],
+   "rule": "have 뒤에서 지금까지의 경험을 나타내는 현재완료이므로 과거분사 seen 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 5,
+   "text": "are stored",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "are stored",
+   "wrong": [
+    "are storing"
+   ],
+   "rule": "배우들에 대한 기억은 저장되는 대상이므로 수동태 are stored 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g7",
+   "sent": 5,
+   "pos": 14,
+   "text": "asked",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "asked",
+   "wrong": [
+    "ask"
+   ],
+   "rule": "지금 일어나지 않은 일을 가정하는 가정법 과거라 if 절에 과거형 asked, 주절에 would use 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 24,
+   "text": "to list",
+   "cat": "5형식 목적격보어",
+   "chip": "목적격보어",
+   "right": "to list",
+   "wrong": [
+    "list"
+   ],
+   "rule": "ask + 목적어 뒤에는 목적격보어로 to부정사가 오므로 to list 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 6,
+   "pos": 57,
+   "text": "bring",
+   "cat": "병렬",
+   "chip": "병렬",
+   "right": "bring",
+   "wrong": [
+    "brings"
+   ],
+   "rule": "조동사 can 에 access 와 함께 이어지므로 동사원형 bring 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 10,
+   "pos": 14,
+   "text": "to visualize",
+   "cat": "to부정사",
+   "chip": "to부정사",
+   "right": "to visualize",
+   "wrong": [
+    "visualize"
+   ],
+   "rule": "try 뒤에서 「~하려고 애쓰다」의 뜻이므로 to부정사 to visualize 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "difference",
+   "sent": 1,
+   "ko": "차이",
+   "gloss": "차이",
+   "syn": [
+    "distinction"
+   ],
+   "ant": [
+    "similarity"
+   ]
+  },
+  {
+   "text": "explicitly",
+   "sent": 1,
+   "ko": "뚜렷이, 명시적으로",
+   "gloss": "뚜렷이",
+   "syn": [
+    "clearly"
+   ],
+   "ant": [
+    "implicitly"
+   ]
+  },
+  {
+   "text": "aware",
+   "sent": 1,
+   "ko": "알고 있는, 의식하는",
+   "gloss": "알고 있는",
+   "syn": [
+    "conscious"
+   ],
+   "ant": [
+    "unaware"
+   ]
+  },
+  {
+   "text": "directly",
+   "sent": 1,
+   "ko": "곧바로, 직접",
+   "gloss": "곧바로",
+   "syn": [
+    "straight"
+   ],
+   "ant": [
+    "indirectly"
+   ]
+  },
+  {
+   "text": "access",
+   "sent": 2,
+   "ko": "접근하다",
+   "gloss": "접근하다",
+   "syn": [
+    "reach"
+   ],
+   "ant": []
+  },
+  {
+   "text": "stored",
+   "sent": 4,
+   "ko": "저장하다",
+   "gloss": "저장하다",
+   "syn": [
+    "keep"
+   ],
+   "ant": [
+    "discard"
+   ]
+  },
+  {
+   "text": "consciousness",
+   "sent": 4,
+   "ko": "의식",
+   "gloss": "의식",
+   "syn": [
+    "mind"
+   ],
+   "ant": [
+    "unconsciousness"
+   ]
+  },
+  {
+   "text": "retrieve",
+   "sent": 5,
+   "ko": "(기억을) 생각해 내다",
+   "gloss": "(기억을) 생각해 내다",
+   "syn": [
+    "recall"
+   ],
+   "ant": [
+    "forget"
+   ]
+  },
+  {
+   "text": "awareness",
+   "sent": 6,
+   "ko": "의식, 인식",
+   "gloss": "의식",
+   "syn": [
+    "recognition"
+   ],
+   "ant": [
+    "ignorance"
+   ]
+  },
+  {
+   "text": "hold",
+   "sent": 9,
+   "ko": "붙잡아 두다",
+   "gloss": "붙잡아 두다",
+   "syn": [
+    "grasp"
+   ],
+   "ant": [
+    "release"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "The big "
+   },
+   {
+    "t": "difference",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": " between working and long-term memory "
+   },
+   {
+    "t": "is",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " we are "
+   },
+   {
+    "t": "explicitly",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "aware",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " of the information in working memory, "
+   },
+   {
+    "t": "but",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": " we are not able to "
+   },
+   {
+    "t": "directly",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": " access the information in our long-term memory."
+   }
+  ],
+  [
+   {
+    "t": "We "
+   },
+   {
+    "t": "access",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " long-term memory by "
+   },
+   {
+    "t": "bringing",
+    "c": "g",
+    "id": "g4"
+   },
+   {
+    "t": " the information into working memory."
+   }
+  ],
+  [
+   {
+    "t": "For example",
+    "c": "c",
+    "id": "c1",
+    "lab": "예시"
+   },
+   {
+    "t": ", right now you are not aware of all the actors you have ever "
+   },
+   {
+    "t": "seen",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "They "
+   },
+   {
+    "t": "are stored",
+    "c": "g",
+    "id": "g6",
+    "kids": [
+     {
+      "t": "are "
+     },
+     {
+      "t": "stored",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " in your long-term memory outside your "
+   },
+   {
+    "t": "consciousness",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "However",
+    "c": "c",
+    "id": "c2",
+    "lab": "역접"
+   },
+   {
+    "t": ", if I "
+   },
+   {
+    "t": "asked",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " you "
+   },
+   {
+    "t": "to list",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " all the actors, you would use your working memory to "
+   },
+   {
+    "t": "retrieve",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " them one by one and reel them off."
+   }
+  ],
+  [
+   {
+    "t": "Your working memory can access your long-term memory and "
+   },
+   {
+    "t": "bring",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " those memories to "
+   },
+   {
+    "t": "awareness",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c3",
+    "lab": "역접"
+   },
+   {
+    "t": " remember it has a limit of seven items or chunks."
+   }
+  ],
+  [
+   {
+    "t": "Each actor would be an item."
+   }
+  ],
+  [
+   {
+    "t": "Try and "
+   },
+   {
+    "t": "hold",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " all the actors you know in your explicit awareness."
+   }
+  ],
+  [
+   {
+    "t": "You might try "
+   },
+   {
+    "t": "to visualize",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " a large group of them."
+   }
+  ],
+  [
+   {
+    "t": "But",
+    "c": "c",
+    "id": "c4",
+    "lab": "역접"
+   },
+   {
+    "t": " you still would only be aware of a few actors at any one time."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "주제 제시",
+    "sents": [
+     1,
+     1
+    ],
+    "text": "작업 기억 속 정보 = 뚜렷이 의식 · 장기 기억 속 정보 = 곧바로 다가갈 수 없음",
+    "star": true
+   },
+   {
+    "label": "원리",
+    "sents": [
+     2,
+     2
+    ],
+    "text": "정보를 작업 기억으로 가져와야 장기 기억을 쓸 수 있음",
+    "star": false
+   },
+   {
+    "label": "예시",
+    "sents": [
+     3,
+     6
+    ],
+    "text": "지금껏 본 배우들 = 의식 밖 장기 기억 → 꼽아 보라고 하면 작업 기억이 하나씩 끌어올림",
+    "star": false
+   },
+   {
+    "label": "한계",
+    "sents": [
+     7,
+     8
+    ],
+    "text": "작업 기억 = 일곱 개 정도의 항목(덩어리) · 배우 한 명 = 항목 하나",
+    "star": false
+   },
+   {
+    "label": "적용",
+    "sents": [
+     9,
+     11
+    ],
+    "text": "아는 배우를 모두 의식해 보려 해도 한 번에 몇 명뿐",
+    "star": false
+   }
+  ],
+  "arrows": [
+   "We access",
+   "For example",
+   "But remember",
+   "Try and hold"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "a6c8012e13e5996d",
+  "check_conf.json": "be5ef2ccd78a0074",
+  "original_marks.json": "28982952a16d57f3",
+  "passage_src.json": "979a9ea9204c55de",
+  "source_restored.json": "6fac066846dce067",
+  "study_portrait.json": "f0624f3b92a28308",
+  "study_x.json": "71f286851f9f6668",
+  "topic_items.json": "20b9e11820826c9d",
+  "workbook_src.json": "fda44412d2ab780d"
+ }
+}

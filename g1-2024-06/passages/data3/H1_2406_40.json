@@ -1,0 +1,713 @@
+{
+ "meta": {
+  "id": "H1_2406_40",
+  "grade": "고1",
+  "year": 2024,
+  "month": 6,
+  "item_no": 40,
+  "orig_type": "요약문",
+  "words": 184,
+  "exam": "2024학년도 6월 전국연합학력평가 고1 영어",
+  "topic_ko": "디지털 프로젝트에서 장애인의 요구를 고려할 필요성",
+  "title_ko": "모든 이용자를 위한 디지털 설계",
+  "title_en": "Design Digital Projects for Every User",
+  "gist_ko": "디지털 프로젝트는 장애가 있는 사람까지 포함해 되도록 많은 이용자를 염두에 두고 설계해야 한다."
+ },
+ "kind": "normal",
+ "boards": [
+  {
+   "key": "topic",
+   "no": "①",
+   "name": "주제문",
+   "full": "① 주제문 판"
+  },
+  {
+   "key": "gram",
+   "no": "②",
+   "name": "어법 · 어휘",
+   "full": "② 어법 · 어휘 판"
+  },
+  {
+   "key": "all",
+   "no": "③",
+   "name": "전체",
+   "full": "③ 전체 판"
+  }
+ ],
+ "sents": [
+  {
+   "n": 1,
+   "en": "Over the last several decades, scholars have developed standards for how best to create, organize, present, and preserve digital information for future generations.",
+   "ko": "학자들은 지난 몇십 년 사이, 미래 세대에게 남길 디지털 정보를 어떻게 하면 가장 잘 만들어 정리하고, 보여 주고, 보존할지에 관한 기준을 세워 왔다."
+  },
+  {
+   "n": 2,
+   "en": "What has remained neglected for the most part, however, are the needs of people with disabilities.",
+   "ko": "그러나 지금까지 대체로 관심을 받지 못한 것은 장애가 있는 사람들의 요구이다."
+  },
+  {
+   "n": 3,
+   "en": "As a result, many of the otherwise most valuable digital resources are useless for people who are deaf or hard of hearing, as well as for people who are blind, have low vision, or have difficulty distinguishing particular colors.",
+   "ko": "그 결과, 다른 점에서는 아주 값진 디지털 자료 가운데 다수가 귀가 들리지 않거나 잘 듣지 못하는 사람들, 그리고 앞을 보지 못하거나 시력이 낮거나 특정한 색을 구별하기 어려운 사람들에게 쓸모가 없다."
+  },
+  {
+   "n": 4,
+   "en": "While professionals working in educational technology and commercial web design have made significant progress in meeting the needs of such users, some scholars creating digital projects all too often fail to take these needs into account.",
+   "ko": "교육 공학과 상업용 웹 디자인 쪽에서 일하는 전문가들은 이런 이용자의 요구를 맞추는 일에서 꽤 큰 발전을 이뤘으나, 디지털 작업을 하는 학자 가운데 일부는 이 요구를 고려하지 못하는 일이 너무나 잦다."
+  },
+  {
+   "n": 5,
+   "en": "This situation would be much improved if more projects embraced the idea that we should always keep the largest possible audience in mind as we make design decisions, ensuring that our final product serves the needs of those with disabilities as well as those without.",
+   "ko": "디자인을 결정할 때 가능한 한 가장 많은 이용자를 늘 염두에 두어 최종 결과물이 장애가 있는 사람과 없는 사람 모두의 요구를 채우게 해야 한다는 생각을 더 많은 프로젝트가 받아들인다면, 이 상황은 크게 나아질 수 있다."
+  }
+ ],
+ "topic": 5,
+ "gist": 5,
+ "hl": [
+  {
+   "sent": 5,
+   "text": "This situation would be much improved if more projects embraced the idea that we should always keep the largest possible audience in mind as we make design decisions, ensuring that our final product serves the needs of those with disabilities as well as those without."
+  }
+ ],
+ "con": [
+  {
+   "sent": 2,
+   "text": "however",
+   "rel": "역접"
+  },
+  {
+   "sent": 3,
+   "text": "As a result",
+   "rel": "결과"
+  },
+  {
+   "sent": 4,
+   "text": "While",
+   "rel": "양보"
+  }
+ ],
+ "ref": [
+  {
+   "sent": 4,
+   "text": "such users",
+   "occ": 0,
+   "to_sent": 3,
+   "to": "people who are deaf or hard of hearing",
+   "ko": "듣거나 보는 데 어려움이 있는 사람들"
+  },
+  {
+   "sent": 4,
+   "text": "these needs",
+   "occ": 0,
+   "to_sent": 2,
+   "to": "the needs of people with disabilities",
+   "ko": "장애가 있는 사람들의 요구"
+  },
+  {
+   "sent": 5,
+   "text": "This situation",
+   "occ": 0,
+   "to_sent": 4,
+   "to": "some scholars creating digital projects all too often fail to take these needs into account",
+   "ko": "일부 학자들이 장애가 있는 이용자의 요구를 고려하지 못하는 상황"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "sent": 1,
+   "pos": 45,
+   "text": "developed",
+   "cat": "시제",
+   "chip": "시제",
+   "right": "developed",
+   "wrong": [
+    "develop"
+   ],
+   "rule": "Over the last several decades 로 지난 수십 년 동안 이어져 온 일을 말하므로 have 뒤에 과거분사 developed 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g2",
+   "sent": 2,
+   "pos": 0,
+   "text": "What",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "What",
+   "wrong": [
+    "That"
+   ],
+   "rule": "선행사 없이 '~하는 것'의 뜻으로 주어 절을 이끌고, 뒤의 절에 주어가 없으므로 관계대명사 What 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g3",
+   "sent": 3,
+   "pos": 90,
+   "text": "who",
+   "cat": "관계대명사",
+   "chip": "관계사",
+   "right": "who",
+   "wrong": [
+    "which"
+   ],
+   "rule": "선행사 people 이 사람이고 뒤의 절에 주어가 없으므로 주격 관계대명사 who 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g4",
+   "sent": 3,
+   "pos": 196,
+   "text": "distinguishing",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "distinguishing",
+   "wrong": [
+    "to distinguish"
+   ],
+   "rule": "have difficulty 뒤에는 동명사가 오므로 distinguishing 을 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g5",
+   "sent": 4,
+   "pos": 20,
+   "text": "working",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "working",
+   "wrong": [
+    "worked"
+   ],
+   "rule": "전문가들이 일하는 쪽이므로 현재분사 working 이 professionals 를 뒤에서 꾸민다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g6",
+   "sent": 4,
+   "pos": 114,
+   "text": "meeting",
+   "cat": "동명사",
+   "chip": "동명사",
+   "right": "meeting",
+   "wrong": [
+    "meet"
+   ],
+   "rule": "전치사 in 뒤이므로 동명사 meeting 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g7",
+   "sent": 4,
+   "pos": 161,
+   "text": "creating",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "creating",
+   "wrong": [
+    "created"
+   ],
+   "rule": "학자들이 프로젝트를 만드는 쪽이므로 현재분사 creating 이 scholars 를 꾸미고 뒤에 목적어 digital projects 가 온다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g8",
+   "sent": 5,
+   "pos": 29,
+   "text": "improved",
+   "cat": "태(능동·수동)",
+   "chip": "태",
+   "right": "improved",
+   "wrong": [
+    "improving"
+   ],
+   "rule": "상황은 나아지게 되는 쪽이므로 be 뒤에 과거분사 improved 를 쓴다.",
+   "imp": 0,
+   "deck": true
+  },
+  {
+   "id": "g9",
+   "sent": 5,
+   "pos": 55,
+   "text": "embraced",
+   "cat": "조동사·가정법",
+   "chip": "조동사",
+   "right": "embraced",
+   "wrong": [
+    "embrace"
+   ],
+   "rule": "주절에 would be 가 쓰인 가정법 과거이므로 if 절에는 과거형 embraced 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g10",
+   "sent": 5,
+   "pos": 73,
+   "text": "that",
+   "cat": "접속사(명사절·부사절·동격)",
+   "chip": "접속사",
+   "right": "that",
+   "wrong": [
+    "which"
+   ],
+   "rule": "the idea 의 내용을 풀어 주는 동격의 that 이고, 뒤의 절에 빠진 성분이 없어 which 는 쓸 수 없다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g11",
+   "sent": 5,
+   "pos": 167,
+   "text": "ensuring",
+   "cat": "분사·분사구문",
+   "chip": "분사",
+   "right": "ensuring",
+   "wrong": [
+    "ensured"
+   ],
+   "rule": "쉼표 뒤에서 앞 절의 내용을 이어 받는 분사구문이고, 우리가 확실히 하는 쪽이므로 현재분사 ensuring 을 쓴다.",
+   "imp": 0,
+   "deck": false
+  },
+  {
+   "id": "g12",
+   "sent": 5,
+   "pos": 199,
+   "text": "serves",
+   "cat": "동사 수 일치",
+   "chip": "수일치",
+   "right": "serves",
+   "wrong": [
+    "serve"
+   ],
+   "rule": "that 절의 주어 our final product 가 단수이므로 serves 를 쓴다.",
+   "imp": 0,
+   "deck": false
+  }
+ ],
+ "vocab": [
+  {
+   "text": "organize",
+   "sent": 1,
+   "ko": "정리하다, 체계화하다",
+   "gloss": "정리하다",
+   "syn": [
+    "arrange"
+   ],
+   "ant": [
+    "scatter"
+   ]
+  },
+  {
+   "text": "preserve",
+   "sent": 1,
+   "ko": "보존하다",
+   "gloss": "보존하다",
+   "syn": [
+    "protect"
+   ],
+   "ant": [
+    "destroy"
+   ]
+  },
+  {
+   "text": "neglected",
+   "sent": 2,
+   "ko": "소홀히 하다, 돌보지 않다",
+   "gloss": "소홀히 하다",
+   "syn": [
+    "ignore"
+   ],
+   "ant": [
+    "value"
+   ]
+  },
+  {
+   "text": "disabilities",
+   "sent": 2,
+   "ko": "장애",
+   "gloss": "장애",
+   "syn": [
+    "handicap"
+   ],
+   "ant": [
+    "ability"
+   ]
+  },
+  {
+   "text": "valuable",
+   "sent": 3,
+   "ko": "값진, 가치 있는",
+   "gloss": "값진",
+   "syn": [
+    "precious"
+   ],
+   "ant": [
+    "worthless"
+   ]
+  },
+  {
+   "text": "distinguishing",
+   "sent": 3,
+   "ko": "구별하다",
+   "gloss": "구별하다",
+   "syn": [
+    "differentiate"
+   ],
+   "ant": [
+    "confuse"
+   ]
+  },
+  {
+   "text": "particular",
+   "sent": 3,
+   "ko": "특정한",
+   "gloss": "특정한",
+   "syn": [
+    "specific"
+   ],
+   "ant": [
+    "general"
+   ]
+  },
+  {
+   "text": "professionals",
+   "sent": 4,
+   "ko": "전문가",
+   "gloss": "전문가",
+   "syn": [
+    "expert"
+   ],
+   "ant": [
+    "amateur"
+   ]
+  },
+  {
+   "text": "significant",
+   "sent": 4,
+   "ko": "상당한, 중요한",
+   "gloss": "상당한",
+   "syn": [
+    "considerable"
+   ],
+   "ant": [
+    "minor"
+   ]
+  },
+  {
+   "text": "progress",
+   "sent": 4,
+   "ko": "진전, 발전",
+   "gloss": "진전",
+   "syn": [
+    "advance"
+   ],
+   "ant": [
+    "decline"
+   ]
+  },
+  {
+   "text": "embraced",
+   "sent": 5,
+   "ko": "(생각을) 받아들이다",
+   "gloss": "(생각을) 받아들이다",
+   "syn": [
+    "accept"
+   ],
+   "ant": [
+    "reject"
+   ]
+  }
+ ],
+ "runs": [
+  [
+   {
+    "t": "Over the last several decades, scholars have "
+   },
+   {
+    "t": "developed",
+    "c": "g",
+    "id": "g1"
+   },
+   {
+    "t": " standards for how best to create, "
+   },
+   {
+    "t": "organize",
+    "c": "v",
+    "id": "v0"
+   },
+   {
+    "t": ", present, and "
+   },
+   {
+    "t": "preserve",
+    "c": "v",
+    "id": "v1"
+   },
+   {
+    "t": " digital information for future generations."
+   }
+  ],
+  [
+   {
+    "t": "What",
+    "c": "g",
+    "id": "g2"
+   },
+   {
+    "t": " has remained "
+   },
+   {
+    "t": "neglected",
+    "c": "v",
+    "id": "v2"
+   },
+   {
+    "t": " for the most part, "
+   },
+   {
+    "t": "however",
+    "c": "c",
+    "id": "c0",
+    "lab": "역접"
+   },
+   {
+    "t": ", are the needs of people with "
+   },
+   {
+    "t": "disabilities",
+    "c": "v",
+    "id": "v3"
+   },
+   {
+    "t": "."
+   }
+  ],
+  [
+   {
+    "t": "As a result",
+    "c": "c",
+    "id": "c1",
+    "lab": "결과"
+   },
+   {
+    "t": ", many of the otherwise most "
+   },
+   {
+    "t": "valuable",
+    "c": "v",
+    "id": "v4"
+   },
+   {
+    "t": " digital resources are useless for people "
+   },
+   {
+    "t": "who",
+    "c": "g",
+    "id": "g3"
+   },
+   {
+    "t": " are deaf or hard of hearing, as well as for people who are blind, have low vision, or have difficulty "
+   },
+   {
+    "t": "distinguishing",
+    "c": "g",
+    "id": "g4",
+    "kids": [
+     {
+      "t": "distinguishing",
+      "c": "v",
+      "id": "v5"
+     }
+    ]
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "particular",
+    "c": "v",
+    "id": "v6"
+   },
+   {
+    "t": " colors."
+   }
+  ],
+  [
+   {
+    "t": "While",
+    "c": "c",
+    "id": "c2",
+    "lab": "양보"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "professionals",
+    "c": "v",
+    "id": "v7"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "working",
+    "c": "g",
+    "id": "g5"
+   },
+   {
+    "t": " in educational technology and commercial web design have made "
+   },
+   {
+    "t": "significant",
+    "c": "v",
+    "id": "v8"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "progress",
+    "c": "v",
+    "id": "v9"
+   },
+   {
+    "t": " in "
+   },
+   {
+    "t": "meeting",
+    "c": "g",
+    "id": "g6"
+   },
+   {
+    "t": " the needs of such users, some scholars "
+   },
+   {
+    "t": "creating",
+    "c": "g",
+    "id": "g7"
+   },
+   {
+    "t": " digital projects all too often fail to take these needs into account."
+   }
+  ],
+  [
+   {
+    "t": "This situation would be much "
+   },
+   {
+    "t": "improved",
+    "c": "g",
+    "id": "g8"
+   },
+   {
+    "t": " if more projects "
+   },
+   {
+    "t": "embraced",
+    "c": "g",
+    "id": "g9",
+    "kids": [
+     {
+      "t": "embraced",
+      "c": "v",
+      "id": "v10"
+     }
+    ]
+   },
+   {
+    "t": " the idea "
+   },
+   {
+    "t": "that",
+    "c": "g",
+    "id": "g10"
+   },
+   {
+    "t": " we should always keep the largest possible audience in mind as we make design decisions, "
+   },
+   {
+    "t": "ensuring",
+    "c": "g",
+    "id": "g11"
+   },
+   {
+    "t": " that our final product "
+   },
+   {
+    "t": "serves",
+    "c": "g",
+    "id": "g12"
+   },
+   {
+    "t": " the needs of those with disabilities as well as those without."
+   }
+  ]
+ ],
+ "missing": [],
+ "flow": {
+  "boxes": [
+   {
+    "label": "문제 제기",
+    "sents": [
+     1,
+     2
+    ],
+    "text": "디지털 정보 기준은 발전했으나 장애인 이용자의 요구는 대체로 무시되어 왔다",
+    "star": false
+   },
+   {
+    "label": "문제점 1",
+    "sents": [
+     3,
+     3
+    ],
+    "text": "그 결과 값진 디지털 자료가 듣거나 보는 데 어려움이 있는 사람들에게 쓸모없다",
+    "star": false
+   },
+   {
+    "label": "문제점 2",
+    "sents": [
+     4,
+     4
+    ],
+    "text": "다른 분야와 달리 디지털 작업을 하는 학자 몇몇은 이 요구를 자주 고려하지 않는다",
+    "star": false
+   },
+   {
+    "label": "해결책",
+    "sents": [
+     5,
+     5
+    ],
+    "text": "가능한 한 많은 이용자를 염두에 두고 설계하면 상황이 크게 나아질 수 있다",
+    "star": true
+   }
+  ],
+  "arrows": [
+   "As a result",
+   "While",
+   "This situation"
+  ]
+ },
+ "src": {
+  "analogy_items.json": "1163cb7384a3f331",
+  "original_marks.json": "0d6135e26fa49b25",
+  "passage_src.json": "4fa9713e668cf2b2",
+  "study_portrait.json": "b8d0e2a60bbd877f",
+  "study_x.json": "8f43866d20a7e2ed",
+  "topic_items.json": "557ec4ebaf16301b",
+  "workbook_src.json": "a456002bfe342d4a"
+ }
+}
