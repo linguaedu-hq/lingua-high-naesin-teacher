@@ -62,7 +62,7 @@
   }
  ],
  "topic": 4,
- "gist": 5,
+ "gist": 4,
  "hl": [
   {
    "sent": 1,
@@ -633,7 +633,7 @@
      4
     ],
     "text": "정착지 · 농업 발달 → 인구 밀도 크게 증가",
-    "star": false
+    "star": true
    },
    {
     "label": "결론",
@@ -642,7 +642,7 @@
      5
     ],
     "text": "신석기 시대 = 인류 발달의 큰 전환점 → 소도시 · 도시 · 문명",
-    "star": true
+    "star": false
    }
   ],
   "arrows": [
@@ -654,9 +654,9 @@
  "src": {
   "analogy_items.json": "46c3abf081ef8150",
   "original_marks.json": "95902c81ae1f387e",
-  "passage_src.json": "0ad45c3749a680b5",
+  "passage_src.json": "e9cb7b92cbd5a543",
   "study_portrait.json": "475c5b33554999de",
-  "study_x.json": "1617ad304b76b597",
+  "study_x.json": "a888c01d105f1794",
   "topic_items.json": "b0a17c7569c9489a",
   "workbook_src.json": "2531eedcb57f78a6"
  }

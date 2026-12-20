@@ -91,8 +91,8 @@
    "ko": "나는 마음이 편안해지기 시작한다."
   }
  ],
- "topic": 11,
- "gist": 11,
+ "topic": 7,
+ "gist": 8,
  "hl": [
   {
    "sent": 11,
@@ -787,9 +787,9 @@
  "src": {
   "analogy_items.json": "a925bd3c6cc406fb",
   "original_marks.json": "82c257142b016c26",
-  "passage_src.json": "244e3f87d9c37db5",
+  "passage_src.json": "2dc7312a6beb3a0a",
   "study_portrait.json": "2c58feaea5b6f219",
-  "study_x.json": "52fc54ed886d216a",
+  "study_x.json": "504d96032df2df53",
   "topic_items.json": "211c632e09df8537",
   "workbook_src.json": "deea537055757c01"
  }

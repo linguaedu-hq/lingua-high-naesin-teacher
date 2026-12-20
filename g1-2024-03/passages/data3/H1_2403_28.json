@@ -101,8 +101,8 @@
    "ko": "더 자세한 내용은 저희 웹사이트 www.lovelwplus.com에 들어가 보세요."
   }
  ],
- "topic": 2,
- "gist": 3,
+ "topic": 3,
+ "gist": null,
  "hl": [
   {
    "sent": 5,
@@ -623,7 +623,7 @@
      3
     ],
     "text": "옷 업사이클링 대회 2024 · 패션과 환경에 관심 있는 사람 대상",
-    "star": true
+    "star": false
    },
    {
     "label": "참가 대상",
@@ -672,10 +672,10 @@
  "src": {
   "analogy_items.json": "f8670300fd8a3aaf",
   "original_marks.json": "3724e17cc70fd78b",
-  "passage_src.json": "243e9ef219a09a33",
+  "passage_src.json": "e0471eb3cacf7232",
   "study_portrait.json": "6de4b7a9682d366b",
-  "study_x.json": "216b5d9badc83392",
-  "topic_items.json": "07c910a9948112ec",
+  "study_x.json": "e4527d289819db04",
+  "topic_items.json": "039897e780ecf3f2",
   "workbook_src.json": "82c4485341eae477"
  }
 }

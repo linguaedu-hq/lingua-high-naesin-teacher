@@ -11,7 +11,7 @@
   "topic_ko": "실제와 다를 수 있는 컴퓨터의 개념 모형",
   "title_ko": "실제와 다른 개념 모형",
   "title_en": "The Folders That Are Not Really There",
-  "gist_ko": "개념 모형은 하나로 이어진 그림처럼 보이지만 실제로는 여러 기계에 흩어진 부분들로 이루어져 있을 수 있다."
+  "gist_ko": "개념 모형은 작동 방식을 단순하게 줄인 설명이며, 쓸모만 있다면 완전하거나 정확하지 않아도 된다."
  },
  "kind": "normal",
  "boards": [
@@ -77,7 +77,7 @@
   }
  ],
  "topic": 1,
- "gist": 8,
+ "gist": 2,
  "hl": [
   {
    "sent": 1,
@@ -756,7 +756,7 @@
      2
     ],
     "text": "개념 모형 = 작동 방식을 단순하게 줄인 설명 · 쓸모 있으면 정확하지 않아도 됨",
-    "star": false
+    "star": true
    },
    {
     "label": "특징",
@@ -783,7 +783,7 @@
      8
     ],
     "text": "하나로 이어진 그림 vs 세계 곳곳 기계에 흩어진 부분",
-    "star": true
+    "star": false
    }
   ],
   "arrows": [
@@ -795,9 +795,9 @@
  "src": {
   "analogy_items.json": "a4d48f1d1796d656",
   "original_marks.json": "f9aa31296ccaf061",
-  "passage_src.json": "4f7d53abdcb69124",
+  "passage_src.json": "646937832602caac",
   "study_portrait.json": "3e243869e284ac4c",
-  "study_x.json": "995df9882a4a2b71",
+  "study_x.json": "daca39039eb8749a",
   "topic_items.json": "1986ca28803a5457",
   "workbook_src.json": "da06a0bea98a51bf"
  }

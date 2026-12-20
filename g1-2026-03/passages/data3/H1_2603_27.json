@@ -97,7 +97,7 @@
   }
  ],
  "topic": 2,
- "gist": 3,
+ "gist": 2,
  "hl": [
   {
    "sent": 2,
@@ -693,9 +693,9 @@
  "src": {
   "analogy_items.json": "0eff9b184dd5a5e6",
   "original_marks.json": "86cc0795b2b06576",
-  "passage_src.json": "f968245e8b8baa38",
+  "passage_src.json": "787800684f1c67ed",
   "study_portrait.json": "924d0c3405f180cc",
-  "study_x.json": "aaf967c687a38f86",
+  "study_x.json": "1383667a85cfc419",
   "topic_items.json": "44b053157daadd5e",
   "workbook_src.json": "d62060de8d056c5a"
  }

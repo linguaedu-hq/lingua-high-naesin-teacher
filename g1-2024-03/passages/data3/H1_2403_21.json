@@ -81,7 +81,7 @@
    "ko": "동물의 감각을 아리스토텔레스식 통에 억지로 밀어 넣으려 하지 말고, 있는 그대로 연구해야 한다."
   }
  ],
- "topic": 9,
+ "topic": 8,
  "gist": 9,
  "hl": [
   {
@@ -735,10 +735,10 @@
  "src": {
   "analogy_items.json": "eaefeb16267eec19",
   "original_marks.json": "b247f4aaced2d0e7",
-  "passage_src.json": "ac2ad90c0703e358",
+  "passage_src.json": "b0b63553d3c31da3",
   "study_portrait.json": "4d910c53af8249ca",
-  "study_x.json": "9142ae481a3f6459",
-  "topic_items.json": "e034df343f38d9cf",
+  "study_x.json": "5a02933a886e0681",
+  "topic_items.json": "3b46986a6631785d",
   "workbook_src.json": "3a52850f6ba33d50"
  }
 }

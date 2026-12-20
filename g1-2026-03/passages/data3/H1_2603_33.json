@@ -11,7 +11,7 @@
   "topic_ko": "세는 물건과 떼어 낸 수를 생각해 낸 수메르인의 도약",
   "title_ko": "물건에서 떨어져 나온 수",
   "title_en": "When Numbers Broke Free from Things",
-  "gist_ko": "수를 세는 물건에서 떼어 낸 해방된 수는 오늘날 당연해 보이지만 이른 문명에는 새롭고 강력한 생각이었다."
+  "gist_ko": "수메르인이 이룬 첫 번째 큰 지적 도약은 세는 물건에서 수를 떼어 내 따로 나타낸 일이었다."
  },
  "kind": "normal",
  "boards": [
@@ -72,7 +72,7 @@
   }
  ],
  "topic": 3,
- "gist": 7,
+ "gist": 3,
  "hl": [
   {
    "sent": 3,
@@ -690,7 +690,7 @@
      3
     ],
     "text": "첫 지적 도약 = 세는 물건에서 수를 떼어 냄",
-    "star": false
+    "star": true
    },
    {
     "label": "부연",
@@ -708,7 +708,7 @@
      7
     ],
     "text": "해방된 수 — 지금은 당연하지만 이른 문명에는 새롭고 강력한 생각",
-    "star": true
+    "star": false
    }
   ],
   "arrows": [
@@ -720,9 +720,9 @@
  "src": {
   "analogy_items.json": "8ae708f31e5aa8a1",
   "original_marks.json": "32cd9b2bc1759cfe",
-  "passage_src.json": "42105079a6fbc36a",
+  "passage_src.json": "4b3a44d98a7bc793",
   "study_portrait.json": "9352489462255c0a",
-  "study_x.json": "d963b1cebe98ecfe",
+  "study_x.json": "3e3ccbf0f37700b7",
   "topic_items.json": "326a28c536cac178",
   "workbook_src.json": "733b1b4bab0c3196"
  }
